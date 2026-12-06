@@ -1,0 +1,114 @@
+/* Route card. Lives with the component, not in home.css: the same markup is
+   rendered on the homepage and on /routes, and Next only loads a page's
+   stylesheet on that page — so the card arrived at /routes completely
+   unstyled. */
+.cj-routes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 56px;
+}
+.cj-route {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  color: inherit;
+}
+.cj-route:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 44px rgba(60, 45, 30, 0.11);
+  border-color: transparent;
+}
+.cj-route .pic {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.cj-route .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.cj-route:hover .pic img {
+  transform: scale(1.05);
+}
+.cj-route .tier {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  color: #fff;
+}
+.cj-route .body {
+  padding: 22px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.cj-route .dur {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a8175;
+  margin-bottom: 8px;
+}
+.cj-route h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+}
+.cj-route .tag {
+  margin-top: 9px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.62;
+}
+.cj-route .foot {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cj-route .foot .price {
+  font-size: 16px;
+  font-weight: 600;
+}
+.cj-route .foot .price small {
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.cj-route .arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  flex: 0 0 auto;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+.cj-route:hover .arrow {
+  background: var(--ink);
+  color: var(--cream);
+  border-color: var(--ink);
+}
+
+@media (max-width: 860px) {
+  .cj-routes {
+    grid-template-columns: 1fr;
+  }
+}

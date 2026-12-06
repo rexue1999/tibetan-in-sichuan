@@ -1,0 +1,971 @@
+/* ============================================================================
+   Homepage — editorial layout.
+
+   A second, page-scoped type system rather than a Tailwind rewrite of every
+   block: the homepage is the only place that needs full-bleed photography,
+   overlay chips and a 112px section rhythm, and doing that with arbitrary
+   values across ten sections put the numbers in ten different files. Tokens
+   below are the ones from the design study; the rest of the site keeps its
+   existing utilities.
+
+   Everything is scoped under `.cj` so nothing here can reach an inner page.
+   ========================================================================= */
+
+/* Tokens on :root, not .cj — the route card markup is also rendered on
+   /routes, which has no .cj wrapper, and it would have inherited nine
+   undefined custom properties. */
+:root {
+  --cream: #f5f2ed;
+  --paper: #fbf9f5;
+  --ink: #1f1f1f;
+  --muted: #6e665c;
+  --brick: #8c3b2e;
+  --clay: #c97f6b;
+  --sand: #e7dac3;
+  --line: rgba(31, 31, 31, 0.12);
+  --r: 12px;
+}
+
+.cj {
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+.cj-wrap {
+  width: 100%;
+  max-width: 1240px;
+  /* Longhand, not `margin: 0 auto`: the shorthand also zeroes margin-top, and
+     because this file loads after the Tailwind layer it was silently wiping
+     `mt-16` on every wrapper that carried both. */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 40px;
+}
+.cj-sec {
+  padding: 112px 0;
+  position: relative;
+}
+
+.cj-eyebrow {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--brick);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cj-eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+  flex: 0 0 auto;
+}
+
+/* Display type. Chinese needs the weight to carry at 60px; Latin at 600 in
+   Helvetica reads as an editorial headline rather than a UI label, which is
+   what the old `font-light` treatment was losing. */
+.cj-display {
+  font-family: 'Helvetica Neue', Inter, system-ui, 'PingFang SC', 'Microsoft YaHei',
+    'Noto Sans Thai', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  line-height: 1.07;
+  /* Chinese has no spaces, so the default break-anywhere rule lets a balanced
+     two-line headline split a word down the middle ("许 / 可线"). keep-all
+     restricts breaks to punctuation, which is where a translator would have
+     put them. Latin, Spanish and Thai are unaffected — they break on spaces. */
+  word-break: keep-all;
+}
+
+.cj-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 60px;
+  margin-bottom: 52px;
+}
+.cj-head h2 {
+  font-size: clamp(29px, 3.3vw, 46px);
+  margin-top: 18px;
+}
+.cj-head .cj-side {
+  max-width: 32em;
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--muted);
+  flex: 0 1 auto;
+}
+
+/* ── HERO ───────────────────────────────────────────────────────────────── */
+.cj-hero {
+  position: relative;
+  min-height: min(94svh, 900px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: #22201c;
+  isolation: isolate;
+}
+.cj-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+      180deg,
+      rgba(12, 11, 9, 0.55) 0%,
+      rgba(12, 11, 9, 0.08) 26%,
+      rgba(12, 11, 9, 0) 42%,
+      rgba(12, 11, 9, 0.74) 100%
+    ),
+    linear-gradient(
+      92deg,
+      rgba(12, 11, 9, 0.5) 0%,
+      rgba(12, 11, 9, 0.22) 40%,
+      rgba(12, 11, 9, 0) 72%
+    );
+}
+.cj-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 140px;
+  padding-bottom: 56px;
+}
+.cj-kicker {
+  font-size: 11.5px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #f0cfc2;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.35);
+}
+.cj-kicker::before {
+  content: '';
+  width: 26px;
+  height: 1px;
+  background: #f0cfc2;
+}
+.cj-hero h1 {
+  color: #fff;
+  font-size: clamp(40px, 5.6vw, 84px);
+  letter-spacing: -0.028em;
+  line-height: 1.03;
+  max-width: 16em;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.16);
+}
+.cj-hero h1 em {
+  font-style: normal;
+  display: block;
+}
+.cj-hero .cj-sub {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+  line-height: 1.75;
+  max-width: 34em;
+  margin-top: 22px;
+  text-shadow: 0 1px 18px rgba(0, 0, 0, 0.4);
+}
+.cj-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+.cj-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border-radius: 999px;
+  padding: 14px 26px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: transform 0.22s, background 0.22s, color 0.22s, border-color 0.22s;
+}
+.cj-btn:hover {
+  transform: translateY(-1px);
+}
+.cj-btn-light {
+  background: #fff;
+  color: var(--ink);
+}
+.cj-btn-light:hover {
+  background: var(--cream);
+}
+.cj-btn-ghost {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #fff;
+}
+.cj-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.cj-btn-dark {
+  background: var(--ink);
+  color: var(--cream);
+}
+.cj-btn-dark:hover {
+  background: #332e28;
+}
+.cj-btn-outline {
+  border-color: rgba(31, 31, 31, 0.26);
+  color: var(--ink);
+}
+.cj-btn-outline:hover {
+  border-color: var(--ink);
+  background: rgba(31, 31, 31, 0.04);
+}
+
+/* ── REGIONS ────────────────────────────────────────────────────────────── */
+.cj-regions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 56px;
+}
+.cj-region {
+  display: block;
+  color: inherit;
+}
+.cj-region .cj-frame {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--r);
+  overflow: hidden;
+  background: #ddd;
+}
+.cj-region .cj-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.cj-region:hover .cj-frame img {
+  transform: scale(1.045);
+}
+.cj-region .cj-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.12) 0%,
+    rgba(0, 0, 0, 0) 34%,
+    rgba(0, 0, 0, 0.72) 100%
+  );
+}
+.cj-chip {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: rgba(20, 18, 16, 0.42);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  padding: 6px 11px;
+  max-width: calc(100% - 28px);
+}
+.cj-chip.is-open {
+  background: rgba(245, 242, 237, 0.92);
+  color: #3f5545;
+  border-color: transparent;
+}
+.cj-region .cj-name {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 18px;
+  z-index: 2;
+  color: #fff;
+}
+.cj-region .cj-name .cn {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+.cj-region .cj-name .en {
+  font-size: 10.5px;
+  letter-spacing: 0.28em;
+  opacity: 0.75;
+  margin-top: 7px;
+  text-transform: uppercase;
+}
+.cj-region p {
+  margin-top: 16px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+.cj-region p b {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ── BRICK BAND ─────────────────────────────────────────────────────────── */
+.cj-band {
+  background: var(--brick);
+  color: var(--cream);
+  padding: 112px 0 96px;
+  position: relative;
+  overflow: hidden;
+}
+.cj-band .cj-inner {
+  position: relative;
+  z-index: 2;
+}
+.cj-band .cj-mark {
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  opacity: 0.84;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.cj-band h2 {
+  font-size: clamp(30px, 4.2vw, 58px);
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  max-width: 20em;
+}
+.cj-band .cj-lede {
+  margin-top: 24px;
+  font-size: 15.5px;
+  line-height: 1.8;
+  color: rgba(245, 242, 237, 0.86);
+  max-width: 44em;
+}
+.cj-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: rgba(245, 242, 237, 0.22);
+  margin-top: 60px;
+}
+.cj-fact {
+  background: var(--brick);
+  padding: 30px 32px 34px 0;
+}
+.cj-fact:nth-child(even) {
+  padding-left: 32px;
+  padding-right: 0;
+}
+.cj-fact .n {
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  color: rgba(245, 242, 237, 0.72);
+  margin-bottom: 14px;
+}
+.cj-fact h3 {
+  font-size: 17.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 10px;
+}
+.cj-fact p {
+  font-size: 14px;
+  line-height: 1.72;
+  color: rgba(245, 242, 237, 0.85);
+}
+.cj-turn {
+  margin-top: 56px;
+  border-top: 1px solid rgba(245, 242, 237, 0.24);
+  padding-top: 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.cj-turn p {
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.5;
+  max-width: 26em;
+  font-weight: 500;
+}
+.cj-turn .cj-note {
+  font-size: 14px;
+  line-height: 1.75;
+  color: rgba(245, 242, 237, 0.85);
+  max-width: 26em;
+  margin-top: 14px;
+  font-weight: 400;
+}
+.cj-link-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cream);
+  border-bottom: 1px solid rgba(245, 242, 237, 0.4);
+  padding-bottom: 4px;
+  white-space: nowrap;
+}
+
+/* ── COMPARE TABLE ──────────────────────────────────────────────────────── */
+.cj-compare {
+  margin-top: 52px;
+}
+.cj-row {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr 1fr;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+.cj-row.is-head {
+  border-bottom: 1px solid rgba(31, 31, 31, 0.4);
+  padding-bottom: 14px;
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.cj-row.is-head span {
+  color: #8a8175;
+}
+.cj-row.is-head span:last-child {
+  color: var(--brick);
+}
+.cj-row .k {
+  font-size: 15px;
+  font-weight: 600;
+}
+.cj-row .tar {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.cj-row .kham {
+  font-size: 14.5px;
+  line-height: 1.7;
+  border-left: 1px solid rgba(140, 59, 46, 0.35);
+  padding-left: 20px;
+}
+.cj-compare .cj-note {
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #8a8175;
+  max-width: 46em;
+  margin-top: 26px;
+}
+
+/* ── LAND ───────────────────────────────────────────────────────────────── */
+.cj-land {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px 40px;
+  margin-top: 56px;
+}
+.cj-land .meta {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brick);
+  margin-bottom: 10px;
+}
+.cj-land h3 {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+.cj-land p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* ── PEOPLE ─────────────────────────────────────────────────────────────── */
+.cj-people {
+  background: var(--sand);
+}
+.cj-people-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin: 56px auto 0;
+  max-width: 1120px;
+}
+/* Horizontal, not a 1:1 portrait blown up to 480px. Both photographs in the
+   set are phone selfies; at full card width the face is larger than life and
+   the section reads as a personal blog rather than a company. A 240px portrait
+   sitting beside the copy keeps the person recognisable at a size the source
+   file can actually carry. */
+.cj-person .card {
+  background: var(--paper);
+  border-radius: var(--r);
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(60, 45, 30, 0.14);
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  align-items: stretch;
+}
+.cj-person .pic {
+  overflow: hidden;
+  min-height: 250px;
+}
+.cj-person .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.cj-person:hover .pic img {
+  transform: scale(1.04);
+}
+.cj-person .meta {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cj-person .row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.cj-person .nm {
+  font-size: 22px;
+  font-weight: 600;
+}
+.cj-person .role {
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brick);
+  text-align: right;
+}
+.cj-person .bio {
+  margin-top: 12px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #4a443c;
+}
+.cj-person .go {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 12.5px;
+  color: var(--brick);
+  border-bottom: 1px solid rgba(140, 59, 46, 0.35);
+  padding-bottom: 3px;
+}
+.cj-people-cta {
+  margin-top: 44px;
+  text-align: center;
+}
+
+/* ── FULL-BLEED BAND ────────────────────────────────────────────────────── */
+.cj-fullband {
+  position: relative;
+  height: clamp(300px, 42vw, 580px);
+  overflow: hidden;
+  background: #141210;
+}
+.cj-fullband img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 52%;
+}
+.cj-fullband::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 11, 9, 0.2),
+    rgba(12, 11, 9, 0) 32%,
+    rgba(12, 11, 9, 0.12) 58%,
+    rgba(12, 11, 9, 0.76)
+  );
+}
+.cj-fullband figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 32px;
+  z-index: 2;
+  padding: 0 40px;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--cream);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 16px rgba(0, 0, 0, 0.65);
+}
+.cj-fullband figcaption em {
+  font-style: normal;
+  opacity: 0.68;
+}
+
+/* ── REVIEWS ────────────────────────────────────────────────────────────── */
+.cj-reviews {
+  display: grid;
+  /* Track count follows how many reviews are actually published — with two
+     reviews a fixed three-column grid left a third of the row empty. */
+  grid-template-columns: repeat(var(--n, 3), 1fr);
+  gap: 22px;
+  margin-top: 52px;
+}
+.cj-review {
+  background: var(--paper);
+  border-radius: var(--r);
+  padding: 30px 30px 26px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+}
+.cj-review:nth-child(2) {
+  background: var(--ink);
+  color: var(--cream);
+  border-color: transparent;
+}
+.cj-review .qmeta {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 20px;
+}
+.cj-review blockquote {
+  font-size: 16.5px;
+  line-height: 1.7;
+  letter-spacing: -0.005em;
+}
+.cj-review .who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(127, 127, 127, 0.24);
+  margin-top: auto;
+}
+.cj-review .mono {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-size: 10.5px;
+  flex: 0 0 auto;
+  background: rgba(127, 127, 127, 0.16);
+}
+.cj-review .who .n {
+  font-size: 13px;
+  font-weight: 600;
+}
+.cj-review .who .m {
+  font-size: 11px;
+  opacity: 0.62;
+  margin-top: 2px;
+}
+.cj-review .evidence {
+  margin: 22px 0 24px;
+  max-width: 200px;
+  transform: rotate(-1.4deg);
+}
+.cj-review .evidence img {
+  border-radius: 6px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  width: 100%;
+  height: auto;
+}
+
+/* ── GALLERY FILMSTRIP ──────────────────────────────────────────────────── */
+.cj-strip {
+  display: flex;
+  gap: 14px;
+  margin-top: 44px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+}
+.cj-strip::-webkit-scrollbar {
+  height: 3px;
+}
+.cj-strip::-webkit-scrollbar-thumb {
+  background: rgba(31, 31, 31, 0.18);
+}
+.cj-tile {
+  position: relative;
+  flex: 0 0 260px;
+  aspect-ratio: 3 / 4;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e3ddd4;
+  scroll-snap-align: start;
+}
+.cj-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.cj-tile:hover img {
+  transform: scale(1.05);
+}
+.cj-tile span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 26px 12px 10px;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.6));
+}
+
+/* ── GUIDES ─────────────────────────────────────────────────────────────── */
+.cj-guides {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-top: 52px;
+}
+.cj-guide img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.cj-guide h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+.cj-guide p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ── FAQ ────────────────────────────────────────────────────────────────── */
+.cj-faq {
+  margin-top: 44px;
+  border-top: 1px solid var(--line);
+}
+.cj-faq details {
+  border-bottom: 1px solid var(--line);
+}
+.cj-faq summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.cj-faq summary::-webkit-details-marker {
+  display: none;
+}
+.cj-faq summary span {
+  font-size: 16.5px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.cj-faq summary i {
+  font-style: normal;
+  color: var(--brick);
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.2s;
+  flex: 0 0 auto;
+  padding-top: 2px;
+}
+.cj-faq details[open] summary i {
+  transform: rotate(45deg);
+}
+.cj-faq dd {
+  padding: 0 40px 24px 0;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--muted);
+  max-width: 46em;
+}
+
+/* ── CTA ────────────────────────────────────────────────────────────────── */
+.cj-cta {
+  padding: 120px 0;
+  text-align: center;
+  background: var(--cream);
+}
+.cj-cta h2 {
+  font-size: clamp(32px, 4.2vw, 56px);
+  line-height: 1.1;
+}
+.cj-cta p {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 15.5px;
+}
+.cj-cta .row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+/* ── responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 1080px) {
+  .cj-wrap {
+    padding: 0 26px;
+  }
+  .cj-sec {
+    padding: 88px 0;
+  }
+  .cj-head {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 860px) {
+  .cj-wrap {
+    padding: 0 22px;
+  }
+  .cj-sec {
+    padding: 72px 0;
+  }
+  .cj-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 34px;
+  }
+  .cj-head .cj-side {
+    font-size: 14.5px;
+  }
+  .cj-hero {
+    min-height: 0;
+  }
+  .cj-hero-inner {
+    padding-top: 116px;
+    /* Room for the carousel controls, which sit on the bottom edge. At 40px
+       they landed on top of the two buttons. */
+    padding-bottom: 88px;
+  }
+  .cj-hero h1 {
+    font-size: clamp(34px, 9.4vw, 44px);
+  }
+  .cj-hero .cj-sub {
+    font-size: 14.5px;
+  }
+  .cj-regions,
+  .cj-routes,
+  .cj-reviews,
+  .cj-guides,
+  .cj-people-grid {
+    grid-template-columns: 1fr;
+  }
+  .cj-person .card {
+    grid-template-columns: 1fr;
+  }
+  .cj-person .pic {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+  }
+  .cj-person .meta {
+    padding: 22px 22px 26px;
+  }
+  .cj-land {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .cj-facts {
+    grid-template-columns: 1fr;
+  }
+  .cj-fact,
+  .cj-fact:nth-child(even) {
+    padding: 26px 0;
+  }
+  .cj-band {
+    padding: 72px 0 64px;
+  }
+  .cj-turn {
+    margin-top: 40px;
+  }
+  .cj-row,
+  .cj-row.is-head {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 18px 0;
+  }
+  .cj-row.is-head {
+    display: none;
+  }
+  .cj-row .kham {
+    border-left: 0;
+    padding-left: 0;
+    color: var(--ink);
+  }
+  .cj-row .kham::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--brick);
+    margin-bottom: 3px;
+  }
+  .cj-row .tar::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #8a8175;
+    margin-bottom: 3px;
+  }
+  .cj-person .nm {
+    font-size: 22px;
+  }
+  .cj-cta {
+    padding: 80px 0;
+  }
+  .cj-tile {
+    flex-basis: 200px;
+  }
+  .cj-fullband figcaption {
+    padding: 0 22px;
+    bottom: 20px;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .cj-hero h1 {
+    font-size: 32px;
+  }
+}

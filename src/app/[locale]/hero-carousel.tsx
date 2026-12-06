@@ -126,10 +126,12 @@ export default function HeroCarousel({
         carries its own shadow, because a photograph behind it can be anything
         from a white sky to a dark forest.
       */}
-      <div className="absolute bottom-16 right-6 md:bottom-20 md:right-[330px] z-30 pointer-events-none text-right md:text-left">
+      {/* Hidden on phones: the copy block fills the frame there, and the only
+          free space is the strip the controls already occupy. */}
+      <div className="hidden md:block absolute bottom-20 right-10 z-30 pointer-events-none text-right">
         <p
           key={slides[index].src}
-          className="text-[10px] md:text-[11px] font-medium tracking-[4px] uppercase text-white animate-[heroCaptionIn_900ms_ease-out]"
+          className="text-[10px] md:text-[11px] font-medium tracking-[3px] uppercase text-white animate-[heroCaptionIn_900ms_ease-out]"
           style={{ textShadow: '0 1px 12px rgba(0,0,0,0.55)' }}
         >
           {slides[index].caption}
@@ -137,25 +139,15 @@ export default function HeroCarousel({
       </div>
 
       {total > 1 && (
-        <>
+        <div className="absolute bottom-4 right-4 md:bottom-6 md:right-8 z-30 flex items-center gap-3">
           <button
             type="button"
             onClick={prev}
             aria-label={previousLabel}
-            className="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center text-white/70 hover:text-white transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-white/70"
+            className="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-full text-white/75 hover:text-white hover:bg-white/10 transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-white/70"
           >
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M15 5l-7 7 7 7" stroke="currentColor" strokeWidth="1.2" />
-            </svg>
-          </button>
-          <button
-            type="button"
-            onClick={next}
-            aria-label={nextLabel}
-            className="absolute right-3 md:right-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center text-white/70 hover:text-white transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-white/70"
-          >
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M9 5l7 7-7 7" stroke="currentColor" strokeWidth="1.2" />
             </svg>
           </button>
 
@@ -164,37 +156,51 @@ export default function HeroCarousel({
             active one visibly advances, which tells the visitor the carousel
             is moving without needing a pause control. `key` on the inner span
             restarts the CSS animation on every change of slide.
+
+            They sit next to the arrows, not at the opposite corner, because the
+            headline now occupies the bottom-left of the frame.
           */}
-          <div className="absolute bottom-8 right-6 md:right-12 z-30 flex items-center gap-2">
+          <div className="flex items-center gap-2">
             {slides.map((s, i) => {
               const isActive = i === index;
               return (
-              <button
-                key={s.src}
-                type="button"
-                onClick={() => go(i)}
-                aria-label={slideLabel[i]}
-                aria-current={isActive}
-                className="group py-2 focus:outline-none"
-              >
-                <span
-                  className={
-                    'block h-[2px] transition-all duration-300 ' +
-                    (isActive ? 'w-10 bg-white/40' : 'w-5 bg-white/25 group-hover:bg-white/50')
-                  }
+                <button
+                  key={s.src}
+                  type="button"
+                  onClick={() => go(i)}
+                  aria-label={slideLabel[i]}
+                  aria-current={isActive}
+                  className="group py-2 focus:outline-none"
                 >
-                  {isActive && !paused && !reduced && (
-                    <span
-                      key={`${s.src}-${index}`}
-                      className="block h-full bg-white animate-[heroProgress_6s_linear_forwards]"
-                    />
-                  )}
-                </span>
-              </button>
+                  <span
+                    className={
+                      'block h-[2px] transition-all duration-300 ' +
+                      (isActive ? 'w-9 bg-white/40' : 'w-4 bg-white/25 group-hover:bg-white/50')
+                    }
+                  >
+                    {isActive && !paused && !reduced && (
+                      <span
+                        key={`${s.src}-${index}`}
+                        className="block h-full bg-white animate-[heroProgress_6s_linear_forwards]"
+                      />
+                    )}
+                  </span>
+                </button>
               );
             })}
           </div>
-        </>
+
+          <button
+            type="button"
+            onClick={next}
+            aria-label={nextLabel}
+            className="w-9 h-9 md:w-10 md:h-10 flex items-center justify-center rounded-full text-white/75 hover:text-white hover:bg-white/10 transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-white/70"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 5l7 7-7 7" stroke="currentColor" strokeWidth="1.2" />
+            </svg>
+          </button>
+        </div>
       )}
 
       {/* Announce slide changes without moving focus. */}

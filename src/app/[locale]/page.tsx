@@ -13,6 +13,7 @@ import { buildLocalizedAlternates } from '../../lib/seo';
 import { guides } from '../../content/guides';
 import { publishedReviews, reviewText } from '../../content/reviews';
 import { routes } from '../../content/routes';
+import '../home.css';
 
 /**
  * Hero carousel frames, in order. Only the image paths live here; the captions
@@ -23,23 +24,12 @@ import { routes } from '../../content/routes';
  * trim it in the browser would ship three-quarters of a picture for pixels no
  * visitor will ever see — about 2.4MB across five files. The exported JPEGs are
  * already 16:9, cropped at the anchor chosen in `export-hero-frames.py`.
- *
- * That is also why there is no `focus` on these entries any more: cropping
- * twice, once in the file and once with `object-position`, is two places to
- * change when a frame needs to move, and only the first one is real.
- *
- * There is deliberately no per-frame veil. Two rounds of tuning one are
- * documented at the panel below; the short version is that no amount of
- * darkening makes #3A3A3A body text legible over these pictures — at a veil of
- * 1.0, solid black, three of the five frames still measured under 4.5:1. The
- * copy reads against a pale panel instead, which clears 22:1 on the worst of
- * them and needs no per-image tuning at all.
  */
 const HERO_FRAMES = [
-  { src: '/images/hero-batang.jpg' },
-  { src: '/images/hero-gongga.jpg' },
   { src: '/images/hero-genie.jpg' },
+  { src: '/images/hero-gongga.jpg' },
   { src: '/images/hero-ya318.jpg' },
+  { src: '/images/hero-batang.jpg' },
   { src: '/images/hero-potala.jpg' },
 ] as const;
 
@@ -48,6 +38,34 @@ const homeReviews = publishedReviews.slice(0, 3);
 
 /** Three guides to surface on the homepage. */
 const homeGuides = guides.slice(0, 3);
+
+/** Review rows store the route slug; the copy lives under `routes.<key>`. */
+const routeKeyBySlug: Record<string, string> = Object.fromEntries(
+  routes.map((r) => [r.slug, r.key])
+);
+
+/** The gallery, with its caption key in `gallery.captionN`. */
+const GALLERY = [
+  { src: '/images/litang.jpg?v=2', key: 'caption1' },
+  { src: '/images/gongga.jpg?v=2', key: 'caption2' },
+  { src: '/images/tagong.jpg?v=2', key: 'caption3' },
+  { src: '/images/serda.jpg', key: 'caption4' },
+  { src: '/images/grassland.jpg', key: 'caption5' },
+  { src: '/images/lakes.jpg', key: 'caption6' },
+  { src: '/images/yading.jpg', key: 'caption7' },
+  { src: '/images/danba.jpg', key: 'caption8' },
+  { src: '/images/muya.jpg', key: 'caption9' },
+  { src: '/images/erhai-cangshan.jpg?v=1', key: 'caption10' },
+  { src: '/images/meili-sunrise.jpg?v=1', key: 'caption11' },
+  { src: '/images/potala-panorama.jpg?v=1', key: 'caption12' },
+  { src: '/images/lugu-lake.jpg?v=1', key: 'caption13' },
+] as const;
+
+const VIDEOS = [
+  { src: '/videos/horses.mp4', position: 'center 65%' },
+  { src: '/videos/marmot.mp4', position: 'center 60%' },
+  { src: '/videos/peaks.mp4', position: 'center 50%' },
+] as const;
 
 export async function generateMetadata({
   params: { locale },
@@ -72,15 +90,6 @@ export async function generateMetadata({
       type: 'website',
     },
   };
-}
-
-function SectionTitle({ label, title }: { label: string; title: string }) {
-  return (
-    <div className="mb-12">
-      <p className="text-[10px] font-semibold tracking-[4px] uppercase text-[#8C3B2E] mb-4">{label}</p>
-      <h2 className="text-3xl md:text-5xl font-light tracking-[-0.5px] leading-tight">{title}</h2>
-    </div>
-  );
 }
 
 export default async function Home({ params: { locale } }: { params: { locale: string } }) {
@@ -129,29 +138,32 @@ export default async function Home({ params: { locale } }: { params: { locale: s
   };
 
   return (
-    <>
+    <div className="cj">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
+
       {/* ==============================
           HERO
-          ============================== */}
-      {/*
-        The hero was one static photograph at 40% opacity. The photo library
-        from the phone backups is far stronger than anything that was on hand,
-        and five of the best frames are 2.7:1 panoramas shot on these routes —
-        they are wasted in a 13-tile grid. So the backdrop is now a carousel.
+          ==============================
+          The copy used to sit on a 94%-opaque beige panel that covered the left
+          62% of the frame. That panel existed for one reason: #3A3A3A body text
+          cannot hold 4.5:1 over five different photographs, and two rounds of
+          darkening the pictures did not fix it.
 
-        The headline, the two buttons and the ridge line stay exactly where they
-        were, and the gradient scrim is unchanged: it is what keeps dark text
-        legible over a bright sky. Only the picture behind them moves.
+          This version moves the type instead. The headline is white and sits at
+          the foot of the image, where the photographs are already dark
+          (foreground, trees, road), on a scrim that goes to 74% at the bottom
+          edge. Nothing is asked of the middle of the frame, so the picture can
+          stay bright — which is the whole difference between a travel site and
+          a form.
 
-        `z-0` puts the carousel under the scrim (z-10) and the copy (z-20). The
-        scrim has to stay ABOVE the images — a veil under the photography
-        darkens nothing, and the captions in the corners lose their contrast.
+          The carousel keeps its own scrim and caption; `cj-hero-scrim` is a
+          second layer so the type stays legible when a bright frame (Potala at
+          midday) comes round.
       */}
-      <section className="relative min-h-screen flex items-center overflow-hidden">
+      <section className="cj-hero">
         <div className="absolute inset-0 z-0">
           <HeroCarousel
             slides={heroSlides}
@@ -160,98 +172,30 @@ export default async function Home({ params: { locale } }: { params: { locale: s
             nextLabel={t('nextSlide')}
           />
         </div>
-        {/*
-          This veil is much lighter than the one the old static hero needed
-          (90%→60%). That figure was compensating for a photograph rendered at
-          40% opacity; now the pictures are shown at full strength and this
-          only has to hold the contrast steady. Each slide adds its own
-          left-weighted wash on top, sized to that photograph — see
-          HERO_FRAMES.
+        <div className="cj-hero-scrim" aria-hidden />
 
-          It still has to sit ABOVE the carousel: a veil underneath the images
-          darkens nothing, and the corner captions lose their contrast.
-        */}
-        {/*
-          The copy sits on a PALE panel, not on a darkened photograph.
-
-          This went the wrong way twice before it went right. Two rounds of
-          per-slide dark veils were spent trying to make #3A3A3A body text
-          legible over moving imagery by darkening the picture — and an offline
-          alpha-composite model showed why that can never work: at a veil of 1.0,
-          i.e. solid black, three of the five frames still measured under 4.5:1.
-          The text colour and the frame brightness were fighting each other.
-
-          The brand already had the answer. On the original beige, #E8E1D9, the
-          same text measures 26:1; composited over the brightest frame at 80%
-          opacity it still measures 22:1. So the veil is pale and nearly opaque
-          across the copy, then releases to nothing by 62% so the photograph is
-          untouched where there is no text. The `photo/scrim` field is gone from
-          HERO_FRAMES — one value for all five frames, because the panel is what
-          makes them all legible, not the darkness behind it.
-
-          It must sit ABOVE the carousel: underneath, it would tint nothing and
-          the corner captions would lose their contrast.
-        */}
-        <div
-          className="absolute inset-y-0 left-0 z-10"
-          style={{
-            width: '62%',
-            background:
-              'linear-gradient(90deg, rgba(232,225,217,0.94) 0%, rgba(232,225,217,0.9) 46%, rgba(232,225,217,0.62) 74%, rgba(232,225,217,0) 100%)',
-          }}
-        />
-        <div className="relative z-20 px-6 max-w-6xl mx-auto w-full pt-24 pb-20">
-          <p className="text-[10px] font-semibold tracking-[5px] uppercase text-[#8C3B2E] mb-7">
-            {t('kicker')}
-          </p>
-          <h1 className="text-4xl md:text-7xl font-light tracking-[-1px] leading-[1.05] text-[#1F1F1F] max-w-2xl mb-7">
+        <div className="cj-wrap cj-hero-inner">
+          <p className="cj-kicker">{t('kicker')}</p>
+          <h1 className="cj-display">
             {t.rich('title', {
-              em: (chunks) => <em className="not-italic text-[#8C3B2E] block">{chunks}</em>,
+              em: (chunks) => <em>{chunks}</em>,
             }) ?? t('title')}
           </h1>
-          <p className="text-base md:text-lg leading-relaxed text-[#3A3A3A] max-w-lg mb-10">
-            {t('subtitle')}
-          </p>
-          <div className="flex gap-4 flex-wrap">
-            <Link
-              href={`/${locale}#trips`}
-              className="inline-flex items-center gap-2 bg-[#1F1F1F] text-[#E8E1D9] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#8C3B2E] transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-[#8C3B2E]/20"
-            >
-              {t('cta')} →
+          <p className="cj-sub">{t('subtitle')}</p>
+          <div className="cj-actions">
+            <Link href={`/${locale}/routes`} className="cj-btn cj-btn-light">
+              {t('cta')} <span aria-hidden>→</span>
             </Link>
-            <Link
-              href={`/${locale}#permit`}
-              className="inline-flex items-center gap-2 border border-[#1F1F1F] text-[#1F1F1F] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#1F1F1F] hover:text-[#E8E1D9] transition-all"
-            >
+            <Link href={`/${locale}#permit`} className="cj-btn cj-btn-ghost">
               {t('learnMore')}
             </Link>
           </div>
         </div>
-        {/*
-          The decorative SVG ridgeline that used to sit here is gone.
-
-          It was drawn at 7% opacity to be almost invisible over a single
-          40%-opacity photograph. Over full-strength photography that reasoning
-          stopped holding, and it read as a second image showing through: a row
-          of hard-edged triangular peaks lying across the bottom of the frame,
-          plainly not part of the landscape behind it. On the Bingzhongluo
-          forest frame — pale mist, low contrast — it was the most obvious thing
-          on the screen.
-
-          A backdrop made of real photographs does not need a drawn mountain
-          range. The genuine ridgeline in the picture is the one worth keeping.
-        */}
       </section>
 
       {/* ==============================
           THE ARGUMENT
           ==============================
-          These four blocks replace two sections that used to sit here and were
-          both made of adjectives: "not what you expect" and "why travel with
-          us". Neither said anything a competitor could not copy in an
-          afternoon, and neither answered the only question this product has to
-          answer — why come here instead of to Tibet.
-
           Order matters. First the map (the plateau is three cultures, and only
           one of them sits behind the permit), because without it "Tibet
           without the permit" reads as "not really Tibet" — the one suspicion
@@ -267,34 +211,40 @@ export default async function Home({ params: { locale } }: { params: { locale: s
       <LandSection locale={locale} />
 
       {/* ==============================
+          FULL-BLEED BREATH
+          ==============================
+          Six sections of argument in a row is a wall. This is the one place on
+          the page that asks nothing of the reader: a photograph at full width,
+          a single line of coordinates. It also marks the turn from "why here"
+          to "what you can book".
+      */}
+      <figure className="cj-fullband">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/home/band-meadow.jpg?v=1" alt="" loading="lazy" aria-hidden />
+        <figcaption>
+          {tg('caption5')} <em>— {tv('label')}</em>
+        </figcaption>
+      </figure>
+
+      {/* ==============================
           PRODUCT TIERS
           ============================== */}
-      <section id="trips" className="py-24 md:py-32 px-6 bg-[#F5F2ED]">
-        <div className="max-w-7xl mx-auto">
-          <SectionTitle label={tr('subtitle')} title={tr('title')} />
-          <div className="grid md:grid-cols-3 gap-6 mt-12">
+      <section id="trips" className="cj-sec">
+        <div className="cj-wrap">
+          <div className="cj-head">
+            <div>
+              <p className="cj-eyebrow">{tr('subtitle')}</p>
+              <h2 className="cj-display">{tr('title')}</h2>
+            </div>
+          </div>
+          <div className="cj-routes">
             {routes.map((route) => (
-              <RouteCard
-                key={route.slug}
-                route={route}
-                locale={locale}
-                tr={tr}
-              />
+              <RouteCard key={route.slug} route={route} locale={locale} tr={tr} />
             ))}
           </div>
-          {/*
-            "Explore All Trips" goes to the routes hub, not to the section it
-            already sits in. It used to link to `#trips` on this same page — a
-            button labelled "explore all" that scrolls nowhere is a dead end,
-            and there was no /routes index for it to point at. Both problems
-            are fixed by the hub page.
-          */}
-          <div className="text-center mt-12">
-            <Link
-              href={`/${locale}/routes`}
-              className="inline-flex items-center gap-2 bg-[#1F1F1F] text-[#E8E1D9] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#8C3B2E] transition-all"
-            >
-              {tr('ctaAll')} →
+          <div className="text-center mt-14">
+            <Link href={`/${locale}/routes`} className="cj-btn cj-btn-dark">
+              {tr('ctaAll')} <span aria-hidden>→</span>
             </Link>
           </div>
         </div>
@@ -307,150 +257,50 @@ export default async function Home({ params: { locale } }: { params: { locale: s
 
       {/* ==============================
           GALLERY
-          ============================== */}
-      <section id="gallery" className="py-24 md:py-32 px-6 bg-[#F5F2ED]">
-        <div className="max-w-7xl mx-auto">
-          <SectionTitle label={tg('label')} title={tg('title')} />
-          {/*
-            Row heights must be declared for EVERY row the tiles need, at every
-            breakpoint — not just the ones the desktop grid happens to use.
-
-            The lead tile spans two columns, so the tile count and the row count
-            differ by breakpoint: 4 columns need 4 rows for 13 tiles (1 lead
-            occupying 2x2, plus 12), while 2 columns need 7. `gridTemplateRows`
-            only declares the first four; the remaining rows are implicit, and an
-            implicit row over an empty div has height 0. The last six photos were
-            therefore invisible on phones — invisible, not missing, which is why
-            the HTML check passed and the screenshot had to be looked at.
-
-            `auto-rows` covers the implicit rows at the phone breakpoint, and
-            `md:grid-rows-[repeat(4,240px)]` restores the fixed-height desktop
-            grid, where every tile is exactly one row tall.
-          */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 auto-rows-[168px] md:auto-rows-auto md:grid-rows-[repeat(4,240px)]">
-            <div
-              className="md:row-span-2 col-span-2 rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/litang.jpg?v=2)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/20" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption1')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/gongga.jpg?v=2)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption2')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/tagong.jpg?v=2)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption3')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/serda.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/20" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption4')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/grassland.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption5')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/lakes.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption6')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/yading.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption7')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/danba.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption8')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/muya.jpg)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption9')}</span>
-            </div>
-            {/*
-              Four more tiles, added once real photographs of the Yunnan and
-              Lhasa legs came out of the drive. The grid above is nine frames of
-              Sichuan and western Sichuan, which made the site read as a single
-              region; these four give the gallery a second and third country in
-              it. Four rows, not three, because the lead tile takes a 2x2 block
-              and 12 small tiles fill the remaining twelve cells exactly.
-            */}
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/erhai-cangshan.jpg?v=1)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption10')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/meili-sunrise.jpg?v=1)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption11')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/potala-panorama.jpg?v=1)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption12')}</span>
-            </div>
-            <div
-              className="rounded-sm overflow-hidden relative bg-cover bg-center"
-              style={{ backgroundImage: 'url(/images/lugu-lake.jpg?v=1)' }}
-            >
-              <div className="absolute inset-0 bg-[#1F1F1F]/15" />
-              <span className="absolute bottom-3 left-3 text-[9px] tracking-[2px] uppercase text-white/80">{tg('caption13')}</span>
+          ==============================
+          A scrollable strip instead of a 13-tile grid. The grid was four rows
+          tall and pushed everything below it out of reach on a phone; a strip
+          is one row at every width, snaps, and holds all thirteen frames. The
+          captions stay — they are the only place on the page that names these
+          places.
+      */}
+      <section id="gallery" className="cj-sec">
+        <div className="cj-wrap">
+          <div className="cj-head">
+            <div>
+              <p className="cj-eyebrow">{tg('label')}</p>
+              <h2 className="cj-display">{tg('title')}</h2>
             </div>
           </div>
-
-          {/* Video strip */}
-          <div className="mt-16">
-            <SectionTitle label={tv('label')} title={tv('title')} />
+        </div>
+        <div className="cj-wrap">
+          <div className="cj-strip">
+            {GALLERY.map((g) => (
+              <div key={g.src} className="cj-tile">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={g.src} alt={tg(g.key as any)} loading="lazy" />
+                <span>{tg(g.key as any)}</span>
+              </div>
+            ))}
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
-            <video
-              className="w-full h-[240px] object-cover rounded-sm"
-              style={{ objectPosition: 'center 65%' }}
-              src="/videos/horses.mp4"
-              autoPlay muted loop playsInline preload="metadata"
-            />
-            <video
-              className="w-full h-[240px] object-cover rounded-sm"
-              style={{ objectPosition: 'center 60%' }}
-              src="/videos/marmot.mp4"
-              autoPlay muted loop playsInline preload="metadata"
-            />
-            <video
-              className="w-full h-[240px] object-cover rounded-sm"
-              src="/videos/peaks.mp4"
-              autoPlay muted loop playsInline preload="metadata"
-            />
+        </div>
+
+        <div className="cj-wrap mt-16">
+          <p className="cj-eyebrow">{tv('label')}</p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-[14px] mt-6">
+            {VIDEOS.map((v) => (
+              <video
+                key={v.src}
+                className="w-full h-[260px] object-cover rounded-lg"
+                style={{ objectPosition: v.position }}
+                src={v.src}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+              />
+            ))}
           </div>
         </div>
       </section>
@@ -460,41 +310,59 @@ export default async function Home({ params: { locale } }: { params: { locale: s
           Renders only once at least one real review is published.
           ============================== */}
       {homeReviews.length > 0 && (
-        <section id="reviews" className="py-24 md:py-32 px-6 bg-[#F5F2ED]">
-          <div className="max-w-5xl mx-auto">
-            <SectionTitle label={trv('label')} title={trv('homeTitle')} />
-            <div className="mt-12 grid md:grid-cols-3 gap-6">
+        <section id="reviews" className="cj-sec" style={{ background: 'var(--paper)' }}>
+          <div className="cj-wrap">
+            <div className="cj-head">
+              <div>
+                <p className="cj-eyebrow">{trv('label')}</p>
+                <h2 className="cj-display">{trv('homeTitle')}</h2>
+              </div>
+            </div>
+            <div
+              className="cj-reviews"
+              style={{ ['--n' as string]: Math.min(homeReviews.length, 3) } as React.CSSProperties}
+            >
               {homeReviews.map((r) => (
-                <blockquote key={r.id} className="bg-white rounded-sm p-7 flex flex-col">
-                  {typeof r.rating === 'number' && (
-                    <div className="flex gap-0.5 mb-4" aria-label={`${r.rating} / 5`}>
-                      {[1, 2, 3, 4, 5].map((n) => (
-                        <svg key={n} width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
-                          <path
-                            d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9L12 2.5z"
-                            fill={n <= r.rating! ? '#BA7517' : 'none'}
-                            stroke={n <= r.rating! ? '#BA7517' : '#D3D1C7'}
-                            strokeWidth="1.3"
-                          />
-                        </svg>
-                      ))}
-                    </div>
+                <blockquote key={r.id} className="cj-review">
+                  <div className="qmeta">{trv('verified')}</div>
+                  <p className="text-[16.5px] leading-[1.7]">{reviewText(r, locale)}</p>
+                  {/*
+                    The screenshot of the original message. It is the difference
+                    between "trust us" and "here is the chat", and the files were
+                    already in the repo for the reviews page — the homepage was
+                    simply showing five gold stars instead.
+                  */}
+                  {r.images?.[0] && (
+                    <figure className="evidence">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={r.images[0].src} alt={r.images[0].alt} loading="lazy" />
+                    </figure>
                   )}
-                  <p className="text-sm leading-[1.9] text-stone-600 mb-6 flex-1">
-                    {reviewText(r, locale)}
-                  </p>
-                  <footer className="text-[10px] tracking-[2px] uppercase text-stone-400">
-                    {r.name} · {r.country}
-                  </footer>
+                  <div className="who">
+                    <div className="mono">
+                      {r.name
+                        .split(' ')
+                        .map((w) => w[0])
+                        .join('')
+                        .slice(0, 2)
+                        .toUpperCase()}
+                    </div>
+                    <div>
+                      <div className="n">{r.name}</div>
+                      <div className="m">
+                        {r.country}
+                        {r.route && routeKeyBySlug[r.route]
+                          ? ` · ${tr(`${routeKeyBySlug[r.route]}.name` as any)}`
+                          : ''}
+                      </div>
+                    </div>
+                  </div>
                 </blockquote>
               ))}
             </div>
-            <div className="text-center mt-10">
-              <Link
-                href={`/${locale}/reviews`}
-                className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"
-              >
-                {trv('readMore')} →
+            <div className="text-center mt-12">
+              <Link href={`/${locale}/reviews`} className="cj-btn cj-btn-outline">
+                {trv('readMore')} <span aria-hidden>→</span>
               </Link>
             </div>
           </div>
@@ -506,34 +374,29 @@ export default async function Home({ params: { locale } }: { params: { locale: s
           Drives internal links to the guide hub, which is where most
           long-tail search traffic lands.
           ============================== */}
-      <section id="guides" className="py-24 md:py-32 px-6 bg-white">
-        <div className="max-w-5xl mx-auto">
-          <SectionTitle label={tgi('label')} title={tgi('title')} />
-          <div className="grid md:grid-cols-3 gap-8">
+      <section id="guides" className="cj-sec">
+        <div className="cj-wrap">
+          <div className="cj-head">
+            <div>
+              <p className="cj-eyebrow">{tgi('label')}</p>
+              <h2 className="cj-display">{tgi('title')}</h2>
+            </div>
+          </div>
+          <div className="cj-guides">
             {homeGuides.map((g) => (
-              <Link key={g.slug} href={`/${locale}/guides/${g.slug}`} className="group block">
+              <Link key={g.slug} href={`/${locale}/guides/${g.slug}`} className="cj-guide group">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={g.image}
-                  alt={tgd(`${g.slug}.title` as any)}
-                  className="w-full h-[180px] object-cover rounded-sm mb-4 group-hover:opacity-90 transition-opacity"
-                  loading="lazy"
-                />
-                <h3 className="text-base font-normal leading-snug mb-2 group-hover:text-[#8C3B2E] transition-colors">
+                <img src={g.image} alt={tgd(`${g.slug}.title` as any)} loading="lazy" />
+                <h3 className="group-hover:text-[#8C3B2E] transition-colors">
                   {tgd(`${g.slug}.title` as any)}
                 </h3>
-                <p className="text-xs leading-relaxed text-stone-500">
-                  {tgd(`${g.slug}.excerpt` as any)}
-                </p>
+                <p>{tgd(`${g.slug}.excerpt` as any)}</p>
               </Link>
             ))}
           </div>
-          <div className="text-center mt-10">
-            <Link
-              href={`/${locale}/guides`}
-              className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"
-            >
-              {tgi('back')} →
+          <div className="text-center mt-12">
+            <Link href={`/${locale}/guides`} className="cj-btn cj-btn-outline">
+              {tgi('back')} <span aria-hidden>→</span>
             </Link>
           </div>
         </div>
@@ -542,23 +405,24 @@ export default async function Home({ params: { locale } }: { params: { locale: s
       {/* ==============================
           FAQ
           ============================== */}
-      <section id="faq" className="py-24 md:py-32 px-6 bg-white">
-        <div className="max-w-3xl mx-auto">
-          <SectionTitle label={tf('label')} title={tf('title')} />
-          <dl className="mt-12 divide-y divide-black/5 border-t border-black/5">
+      <section id="faq" className="cj-sec" style={{ background: 'var(--paper)' }}>
+        <div className="cj-wrap">
+          <div className="cj-head">
+            <div>
+              <p className="cj-eyebrow">{tf('label')}</p>
+              <h2 className="cj-display">{tf('title')}</h2>
+            </div>
+          </div>
+          <dl className="cj-faq">
             {([1, 2, 3, 4, 5, 6] as const).map((i) => (
-              <details key={i} className="group py-6">
-                <summary className="flex items-start justify-between gap-6 cursor-pointer list-none">
-                  <dt className="text-base md:text-lg font-normal text-[#1F1F1F] leading-snug">
-                    {tf(`q${i}` as any)}
+              <details key={i}>
+                <summary>
+                  <dt>
+                    <span>{tf(`q${i}` as any)}</span>
                   </dt>
-                  <span className="text-[#8C3B2E] text-xl leading-none transition-transform group-open:rotate-45 shrink-0 pt-1">
-                    +
-                  </span>
+                  <i aria-hidden>+</i>
                 </summary>
-                <dd className="mt-4 text-sm md:text-base leading-relaxed text-stone-500 pr-10">
-                  {tf(`a${i}` as any)}
-                </dd>
+                <dd>{tf(`a${i}` as any)}</dd>
               </details>
             ))}
           </dl>
@@ -568,28 +432,26 @@ export default async function Home({ params: { locale } }: { params: { locale: s
       {/* ==============================
           CTA CONVERSION
           ============================== */}
-      <section id="contact" className="py-24 md:py-32 px-6 bg-[#1F1F1F] text-center">
-        <div className="max-w-2xl mx-auto">
-          <p className="text-[10px] font-semibold tracking-[4px] uppercase text-[#B85C4E] mb-5">{tc('label')}</p>
-          <h2 className="text-3xl md:text-5xl font-light tracking-[-0.5px] leading-tight text-[#E8E1D9] mb-6">{tc('title')}</h2>
-          <p className="text-base leading-relaxed text-white/60 mb-10">{tc('text')}</p>
-          <div className="flex gap-4 justify-center flex-wrap">
-            <Link
-              href={`/${locale}/booking`}
-              className="inline-flex items-center gap-2 bg-[#E8E1D9] text-[#1F1F1F] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-white transition-all hover:-translate-y-0.5"
-            >
-              {tc('book')} →
+      <section id="contact" className="cj-cta">
+        <div className="cj-wrap">
+          <p className="cj-eyebrow justify-center" style={{ justifyContent: 'center' }}>
+            {tc('label')}
+          </p>
+          <h2 className="cj-display mt-6">{tc('title')}</h2>
+          <p>{tc('text')}</p>
+          <div className="row">
+            <Link href={`/${locale}/booking`} className="cj-btn cj-btn-dark">
+              {tc('book')} <span aria-hidden>→</span>
+            </Link>
+            <Link href={`/${locale}/routes`} className="cj-btn cj-btn-outline">
+              {t('cta')}
             </Link>
           </div>
+          <p className="text-xs leading-relaxed text-[#8a8175] mt-10 mx-auto max-w-xl">
+            {tu('text')}
+          </p>
         </div>
       </section>
-
-      {/* Upsell banner */}
-      <div className="bg-[#1F1F1F] border-t border-white/5 py-4 px-6 text-center">
-        <p className="text-sm leading-relaxed text-white/60">
-          {tu('text')}
-        </p>
-      </div>
-    </>
+    </div>
   );
 }

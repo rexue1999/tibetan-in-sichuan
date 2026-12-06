@@ -3,22 +3,16 @@ import Link from 'next/link';
 import { teamMembers } from '../../content/company';
 
 /**
- * The repositioning blocks.
+ * The argument blocks, rebuilt on the editorial layout.
  *
- * The homepage used to open with a hero and go straight into a product grid,
- * with four generic reasons ("small groups", "local insight") standing in for
- * an argument. Nothing on it said *why* a traveller should come to Sichuan
- * rather than to Tibet proper — which is the only question that matters for
- * this product. These four blocks answer it in order:
+ * Same order and same copy as before — three regions, then the permit, then the
+ * comparison, then the land, then the people. What changed is the form: the
+ * regions are now photographs with the region name set into the frame instead
+ * of a dark card grid, and the permit facts sit on the brick band that used to
+ * be reserved for the closing statement.
  *
- *   ThreeRegionsSection — the plateau is three cultures, not one
- *   PermitSection  — the four barriers to the Tibet Autonomous Region
- *   CompareSection — the same plateau, two different rulebooks
- *   LandSection    — what is actually out there, named and dated
- *   WhoSection     — the two people who take you
- *
- * They are server components: all copy comes from `messages/*.json`, so the
- * four locales cannot drift apart.
+ * All copy still comes from `messages/*.json`, so the four locales cannot drift
+ * apart; the only literals here are image paths and the chip styling.
  */
 
 type Fact = { n: string; title: string; text: string };
@@ -33,201 +27,94 @@ type RegionCard = {
   state: 'closed' | 'open' | 'split';
 };
 
-const eyebrow =
-  'text-[10px] font-semibold tracking-[4px] uppercase text-[#8C3B2E] mb-5';
-const h2 =
-  'text-3xl md:text-5xl font-light tracking-[-0.5px] leading-[1.12] max-w-3xl';
-const lede = 'text-base md:text-lg leading-relaxed text-stone-500 max-w-2xl mt-6';
-
-/*
-  Accent colours for the dark block. #8C3B2E — the brick used everywhere else —
-  measures 2.2:1 on #1F1F1F, so it cannot carry text here. These two are the
-  same hue lifted until they clear 4.5:1 against the dark ground.
-*/
-const DARK = '#1F1F1F';
-const BONE = '#E8E1D9';
-const BRICK_ON_DARK = '#C97F6B';
-
 /**
- * Three regions, one of which is behind the permit.
- *
- * This block exists because the whole positioning collapses without it. "Tibet
- * without the permit" reads as "not really Tibet" to anyone who has not
- * thought about how the plateau is divided, and that suspicion is fatal on a
- * page whose entire job is trust. So before the permit section argues anything,
- * this one corrects the map: Ü-Tsang, Amdo and Kham are three cultures that
- * have been distinct for a millennium, and the permit is issued for an
- * administrative border that cuts across two of them.
- *
- * The three cards are marked with a two-pixel rule rather than a written
- * legend, because the split card has to *look* split. Kham is the one region
- * that is administered on both sides of the line — Chamdo needs the permit,
- * Garzê does not — and that single fact is the strongest answer to the
- * "substitute Tibet" objection available anywhere on this site.
+ * One photograph per region, in the same order as `three.cards` — Ü-Tsang,
+ * Amdo, Kham. They are 3:4 crops, cut in the file rather than by the browser:
+ * the cards are one width on desktop and another on a phone, and `object-fit`
+ * on a 4:3 source would ship the middle third of a mountain.
  */
+const REGION_IMAGES = [
+  '/images/home/region-utsang.jpg?v=1',
+  '/images/home/region-amdo.jpg?v=1',
+  '/images/home/region-kham.jpg?v=1',
+] as const;
+
 export async function ThreeRegionsSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'three' });
   const cards = t.raw('cards') as RegionCard[];
 
-  const rule: Record<RegionCard['state'], string> = {
-    closed: 'rgba(232,225,217,0.22)',
-    open: BRICK_ON_DARK,
-    // Half brick, half ground: the border runs through this one.
-    split: `linear-gradient(90deg, ${BRICK_ON_DARK} 0%, ${BRICK_ON_DARK} 50%, rgba(232,225,217,0.22) 50%, rgba(232,225,217,0.22) 100%)`,
-  };
-  const statusColor: Record<RegionCard['state'], string> = {
-    closed: 'rgba(232,225,217,0.62)',
-    open: BRICK_ON_DARK,
-    split: BRICK_ON_DARK,
-  };
-
   return (
-    <section
-      id="three"
-      className="py-24 md:py-32 px-6 scroll-mt-16"
-      style={{ background: DARK, color: BONE }}
-    >
-      <div className="max-w-7xl mx-auto">
-        <p
-          className="text-[10px] font-semibold tracking-[4px] uppercase mb-5"
-          style={{ color: BRICK_ON_DARK }}
-        >
-          {t('label')}
-        </p>
-        <h2 className="text-3xl md:text-5xl font-light tracking-[-0.5px] leading-[1.14] max-w-4xl">
-          {t('title')}
-        </h2>
-        <p
-          className="text-base md:text-lg leading-relaxed max-w-3xl mt-6"
-          style={{ color: 'rgba(232,225,217,0.72)' }}
-        >
-          {t('lede')}
-        </p>
-
-        <div className="grid md:grid-cols-3 gap-x-10 gap-y-12 mt-16">
-          {cards.map((c) => (
-            <article key={c.rom} className="flex flex-col h-full">
-              <span
-                aria-hidden
-                className="block h-[3px] w-full mb-7"
-                style={{ background: rule[c.state] }}
-              />
-              <div className="flex items-baseline gap-3 flex-wrap">
-                <h3 className="text-2xl md:text-[28px] font-light leading-none">
-                  {c.cn}
-                </h3>
-                <span
-                  className="text-[10px] tracking-[3px] uppercase"
-                  style={{ color: 'rgba(232,225,217,0.55)' }}
-                >
-                  {c.rom}
-                </span>
-              </div>
-              <p
-                className="text-[10px] tracking-[2px] uppercase mt-4"
-                style={{ color: 'rgba(232,225,217,0.6)' }}
-              >
-                {c.where}
-              </p>
-              <p
-                className="text-sm leading-relaxed mt-5"
-                style={{ color: 'rgba(232,225,217,0.72)' }}
-              >
-                {c.text}
-              </p>
-              <p
-                className="mt-auto pt-6 inline-flex items-center gap-2 text-[10px] font-semibold tracking-[2.5px] uppercase"
-                style={{ color: statusColor[c.state] }}
-              >
-                <span
-                  aria-hidden
-                  className="w-1.5 h-1.5 rounded-full"
-                  style={{ background: statusColor[c.state] }}
-                />
-                {c.status}
-              </p>
-            </article>
-          ))}
+    <section id="three" className="cj-sec">
+      <div className="cj-wrap">
+        <div className="cj-head">
+          <div>
+            <p className="cj-eyebrow">{t('label')}</p>
+            <h2 className="cj-display">{t('title')}</h2>
+          </div>
+          <p className="cj-side">{t('lede')}</p>
         </div>
 
-        {/*
-          One sentence the reader should be able to repeat to a friend. It is
-          set larger than the body and given its own rule so the section ends on
-          the argument rather than trailing off in a card.
-        */}
-        <div
-          className="mt-16 md:mt-20 pt-10"
-          style={{ borderTop: '1px solid rgba(232,225,217,0.15)' }}
-        >
-          <p className="text-xl md:text-3xl font-light leading-snug max-w-3xl">
-            {t('punch')}
-          </p>
-          <p
-            className="text-sm leading-relaxed max-w-2xl mt-5"
-            style={{ color: 'rgba(232,225,217,0.62)' }}
-          >
-            {t('note')}
-          </p>
+        <div className="cj-regions">
+          {cards.map((c, i) => (
+            <article key={c.rom} className="cj-region">
+              <div className="cj-frame">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={REGION_IMAGES[i]} alt={c.where} loading="lazy" />
+                <span className={'cj-chip' + (c.state === 'open' ? ' is-open' : '')}>
+                  {c.status}
+                </span>
+                <div className="cj-name">
+                  <div className="cn">{c.cn}</div>
+                  <div className="en">{c.rom}</div>
+                </div>
+              </div>
+              <p className="text-[10px] tracking-[0.18em] uppercase text-[#8C3B2E] mt-4 mb-2">
+                {c.where}
+              </p>
+              <p>{c.text}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>
   );
 }
 
-/**
- * Four barriers, laid out as a hairline grid. `gap-px` over a tinted parent is
- * how the rules stay exactly one pixel at every breakpoint — border utilities
- * on a two-column grid produce doubled lines wherever two cells meet.
- */
 export async function PermitSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'permit' });
   const tl = await getTranslations({ locale, namespace: 'permitPage' });
   const facts = t.raw('facts') as Fact[];
 
   return (
-    <section id="permit" className="py-24 md:py-32 px-6 bg-white scroll-mt-16">
-      <div className="max-w-7xl mx-auto">
-        <p className={eyebrow}>{t('label')}</p>
-        <h2 className={h2}>{t('title')}</h2>
-        <p className={lede}>{t('lede')}</p>
+    <section id="permit" className="cj-band scroll-mt-16">
+      <div className="cj-wrap cj-inner">
+        <p className="cj-mark">{t('label')}</p>
+        <h2 className="cj-display">{t('title')}</h2>
+        <p className="cj-lede">{t('lede')}</p>
 
-        <div className="grid md:grid-cols-2 gap-px bg-black/10 border border-black/10 mt-16">
+        <div className="cj-facts">
           {facts.map((f) => (
-            <div key={f.n} className="bg-white p-8 md:p-10">
-              <p className="text-[10px] tracking-[3px] text-[#8C3B2E] mb-4">
-                {f.n}
-              </p>
-              <h3 className="text-lg font-medium mb-3 leading-snug">
-                {f.title}
-              </h3>
-              <p className="text-sm leading-relaxed text-stone-500">{f.text}</p>
+            <div key={f.n} className="cj-fact">
+              <p className="n">{f.n}</p>
+              <h3>{f.title}</h3>
+              <p>{f.text}</p>
             </div>
           ))}
         </div>
 
         {/*
-          The turn. Dark block, because it is the hinge of the whole page: the
-          four cards above are the objection, this is the answer.
+          The turn. Same dark block as before, but it no longer needs its own
+          background: sitting at the foot of the brick band with a hairline above
+          it, the contrast does the work and the page keeps one band instead of
+          three stacked panels.
         */}
-        <div className="mt-14 bg-[#1F1F1F] text-[#E8E1D9] px-8 py-12 md:px-14 md:py-14">
-          <p className="text-xl md:text-3xl font-light leading-snug mb-5 max-w-2xl">
-            {t('turnTitle')}
-          </p>
-          <p className="text-sm md:text-base leading-relaxed text-[#E8E1D9]/70 max-w-2xl">
-            {t('turnText')}
-          </p>
-          {/*
-            The homepage states the claim; /tibet-without-permit argues it in
-            full. Without this link the long page has no internal referrer at
-            all, and the only people who ever read it are the ones who search
-            for the exact phrase.
-          */}
-          <Link
-            href={`/${locale}/tibet-without-permit`}
-            className="inline-flex items-center gap-2 mt-8 text-[11px] font-semibold tracking-[2.5px] uppercase text-[#C97F6B] hover:text-[#E8E1D9] transition-colors"
-          >
-            {tl('link')}
-            <span aria-hidden>→</span>
+        <div className="cj-turn">
+          <div>
+            <p>{t('turnTitle')}</p>
+            <p className="cj-note">{t('turnText')}</p>
+          </div>
+          <Link href={`/${locale}/tibet-without-permit`} className="cj-link-light">
+            {tl('link')} <span aria-hidden>→</span>
           </Link>
         </div>
       </div>
@@ -235,94 +122,71 @@ export async function PermitSection({ locale }: { locale: string }) {
   );
 }
 
-/**
- * The comparison table.
- *
- * A real `<table>` on desktop would be the semantic choice, but the same markup
- * has to work at 390px where three columns of prose is unreadable. Rather than
- * duplicating the content into a card layout, each row is a CSS grid whose
- * cells stack on a phone and pick up their column label from a label element
- * that is only shown at that size. One copy of the text, two layouts.
- */
 export async function CompareSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'compare' });
   const rows = t.raw('rows') as CompareRow[];
   const head = t.raw('head') as string[];
 
   return (
-    <section id="why" className="py-24 md:py-32 px-6 bg-[#F5F2ED] scroll-mt-16">
-      <div className="max-w-7xl mx-auto">
-        <p className={eyebrow}>{t('label')}</p>
-        <h2 className={h2}>{t('title')}</h2>
-        <p className={lede}>{t('lede')}</p>
-
-        <div className="mt-14">
-          <div className="hidden md:grid grid-cols-[1.05fr_1fr_1fr] gap-6 pb-4 border-b border-black/20 text-[10px] tracking-[3px] uppercase">
-            <span className="text-stone-400">{head[0]}</span>
-            <span className="text-stone-400">{head[1]}</span>
-            <span className="text-[#8C3B2E] border-l border-[#8C3B2E]/40 pl-5">
-              {head[2]}
-            </span>
+    <section id="why" className="cj-sec scroll-mt-16">
+      <div className="cj-wrap">
+        <div className="cj-head">
+          <div>
+            <p className="cj-eyebrow">{t('label')}</p>
+            <h2 className="cj-display">{t('title')}</h2>
           </div>
+          <p className="cj-side">{t('lede')}</p>
+        </div>
 
+        <div className="cj-compare">
+          <div className="cj-row is-head">
+            <span>{head[0]}</span>
+            <span>{head[1]}</span>
+            <span>{head[2]}</span>
+          </div>
           {rows.map((r) => (
-            <div
-              key={r.k}
-              className="grid md:grid-cols-[1.05fr_1fr_1fr] gap-x-6 gap-y-2 py-6 md:py-5 border-b border-black/10"
-            >
-              <span className="text-sm font-medium text-[#1F1F1F]">{r.k}</span>
-
-              {/* stone-500, not stone-400: 400 measures about 2.4:1 on this
-                  beige, which is under the 4.5:1 floor for 14px text. The
-                  left column reads as secondary through weight and the absence
-                  of the brick rule, not through low contrast. */}
-              <span className="text-sm leading-relaxed text-stone-500">
-                <span className="md:hidden block text-[9px] tracking-[2px] uppercase text-stone-400/80 mb-1">
-                  {head[1]}
-                </span>
+            <div key={r.k} className="cj-row">
+              <div className="k">{r.k}</div>
+              {/* `data-label` feeds the column header back in on phones, where
+                  the header row is hidden and three columns of prose would be
+                  unreadable. One copy of the text, two layouts. */}
+              <div className="tar" data-label={head[1]}>
                 {r.tar}
-              </span>
-
-              <span className="text-sm leading-relaxed text-[#1F1F1F] md:border-l md:border-[#8C3B2E]/40 md:pl-5">
-                <span className="md:hidden block text-[9px] tracking-[2px] uppercase text-[#8C3B2E] mb-1">
-                  {head[2]}
-                </span>
+              </div>
+              <div className="kham" data-label={head[2]}>
                 {r.kham}
-              </span>
+              </div>
             </div>
           ))}
         </div>
 
-        <p className="text-xs leading-relaxed text-stone-400 max-w-2xl mt-8">
-          {t('note')}
-        </p>
+        <p className="cj-note">{t('note')}</p>
       </div>
     </section>
   );
 }
 
-/** Six concrete things, each with a place and an altitude. No adjectives. */
 export async function LandSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'land' });
   const items = t.raw('items') as LandItem[];
 
   return (
-    <section id="land" className="py-24 md:py-32 px-6 bg-white scroll-mt-16">
-      <div className="max-w-7xl mx-auto">
-        <p className={eyebrow}>{t('label')}</p>
-        <h2 className={h2}>{t('title')}</h2>
-        <p className={lede}>{t('lede')}</p>
+    <section id="land" className="cj-sec scroll-mt-16" style={{ background: 'var(--paper)' }}>
+      <div className="cj-wrap">
+        <div className="cj-head">
+          <div>
+            <p className="cj-eyebrow">{t('label')}</p>
+            <h2 className="cj-display">{t('title')}</h2>
+          </div>
+          <p className="cj-side">{t('lede')}</p>
+        </div>
 
-        <div className="grid md:grid-cols-3 gap-px bg-black/10 border-t border-black/10 mt-16">
+        <div className="cj-land">
           {items.map((item) => (
-            <div key={item.name} className="bg-white pt-8 pb-10 md:pr-8">
-              <p className="text-[9px] font-semibold tracking-[2.5px] uppercase text-[#8C3B2E] mb-3">
-                {item.meta}
-              </p>
-              <h3 className="text-xl font-light mb-3">{item.name}</h3>
-              <p className="text-sm leading-relaxed text-stone-500">
-                {item.text}
-              </p>
+            <div key={item.name}>
+              <p className="meta">{item.meta}</p>
+              <h3>{item.name}</h3>
+              <p>{item.text}</p>
             </div>
           ))}
         </div>
@@ -331,58 +195,49 @@ export async function LandSection({ locale }: { locale: string }) {
   );
 }
 
-/**
- * Who takes you.
- *
- * Portraits come from `teamMembers`; the role line comes from `about.team.*`
- * so it stays in step with the About page. Only the pull-quote is new, and it
- * is keyed by member id (`who.aaronQuote`), so adding a third guide means
- * adding a quote and nothing else.
- */
 export async function WhoSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'who' });
   const ta = await getTranslations({ locale, namespace: 'about' });
 
   return (
-    <section id="who" className="py-24 md:py-32 px-6 bg-[#F5F2ED] scroll-mt-16">
-      <div className="max-w-7xl mx-auto">
-        <p className={eyebrow}>{t('label')}</p>
-        <h2 className={h2}>{t('title')}</h2>
-        <p className={lede}>{t('lede')}</p>
+    <section id="who" className="cj-sec cj-people scroll-mt-16">
+      <div className="cj-wrap">
+        <div className="cj-head">
+          <div>
+            <p className="cj-eyebrow">{t('label')}</p>
+            <h2 className="cj-display">{t('title')}</h2>
+          </div>
+          <p className="cj-side">{t('lede')}</p>
+        </div>
 
-        <div className="grid md:grid-cols-2 gap-10 md:gap-14 mt-16">
+        <div className="cj-people-grid">
           {teamMembers.map((m) => (
-            <figure key={m.id} className="md:flex md:gap-8 items-start">
-              <div className="w-32 h-40 md:w-48 md:h-60 shrink-0 overflow-hidden bg-[#E8E1D9] mb-6 md:mb-0">
-                {m.photo ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={m.photo}
-                    alt={m.name}
-                    className="w-full h-full object-cover"
-                  />
-                ) : null}
-              </div>
-              <div>
-                <figcaption className="text-lg font-medium">{m.name}</figcaption>
-                <p className="text-[10px] tracking-[2.5px] uppercase text-[#8C3B2E] mt-1 mb-5">
-                  {m.i18nKey ? ta(`team.${m.i18nKey}.role` as any) : m.role}
-                </p>
-                <blockquote className="text-sm md:text-base leading-relaxed text-stone-600">
-                  {t(`${m.id}Quote` as any)}
-                </blockquote>
+            <figure key={m.id} className="cj-person">
+              <div className="card">
+                <div className="pic">
+                  {m.photo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={m.photo} alt={m.name} loading="lazy" />
+                  ) : null}
+                </div>
+                <figcaption className="meta">
+                  <div className="row">
+                    <div className="nm">{m.name}</div>
+                    <div className="role">
+                      {m.i18nKey ? ta(`team.${m.i18nKey}.role` as any) : m.role}
+                    </div>
+                  </div>
+                  <p className="bio">{t(`${m.id}Quote` as any)}</p>
+                </figcaption>
               </div>
             </figure>
           ))}
         </div>
 
-        <div className="mt-14">
-          <a
-            href={`/${locale}/about`}
-            className="inline-flex items-center gap-2 border border-[#1F1F1F] text-[#1F1F1F] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#1F1F1F] hover:text-[#E8E1D9] transition-all"
-          >
-            {t('cta')} →
-          </a>
+        <div className="cj-people-cta">
+          <Link href={`/${locale}/about`} className="cj-btn cj-btn-outline">
+            {t('cta')} <span aria-hidden>→</span>
+          </Link>
         </div>
       </div>
     </section>
