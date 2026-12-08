@@ -297,7 +297,15 @@ export default async function RouteDetail({
                       ))}
                     </ul>
                     {priceNote && (
-                      <p className="text-[11px] leading-relaxed text-white/50 mt-3 pt-3 border-t border-white/10">
+                      <p
+                        className="text-[11px] leading-relaxed text-white/60 mt-3 pt-3 border-t border-white/10"
+                        /* The price note sits in a 320px column. Chinese lets the
+                           browser break between any two characters, so it split
+                           "商务车" across lines; keep-all keeps breaks at
+                           punctuation. Scoped to Chinese — Thai has no spaces at
+                           all and would run past the edge of the card. */
+                        style={locale === 'zh' ? { wordBreak: 'keep-all' } : undefined}
+                      >
                         {priceNote}
                       </p>
                     )}
@@ -306,7 +314,15 @@ export default async function RouteDetail({
                   <>
                     <p className="text-xl font-light text-white">{pricing}</p>
                     {priceNote && (
-                      <p className="text-[11px] leading-relaxed text-white/50 mt-3 pt-3 border-t border-white/10">
+                      <p
+                        className="text-[11px] leading-relaxed text-white/60 mt-3 pt-3 border-t border-white/10"
+                        /* The price note sits in a 320px column. Chinese lets the
+                           browser break between any two characters, so it split
+                           "商务车" across lines; keep-all keeps breaks at
+                           punctuation. Scoped to Chinese — Thai has no spaces at
+                           all and would run past the edge of the card. */
+                        style={locale === 'zh' ? { wordBreak: 'keep-all' } : undefined}
+                      >
                         {priceNote}
                       </p>
                     )}

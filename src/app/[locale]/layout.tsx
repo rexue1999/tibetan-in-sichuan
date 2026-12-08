@@ -246,14 +246,21 @@ export default async function LocaleLayout({
               The charter is a Service, not a TouristTrip: there is no fixed
               itinerary and the price does not move with group size. Declaring
               it per person would misprice it to anyone reading the markup.
+
+              Two offers, not one aggregate: the SUV and the van are different
+              vehicles at different prices, and an AggregateOffer would have
+              collapsed that back into a range that says nothing about which
+              car you get. `unitText: DAY` is the part that matters — this is
+              the only product on the site priced by the day rather than by the
+              trip.
             */
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
               serviceType: 'Private car with driver',
-              name: 'Private Charter — by the day',
+              name: 'Private Charter — 5-seat SUV, by the day',
               description:
-                'A car and an English-speaking driver with fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan.',
+                'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
               url: `${SITE_URL}/${locale}/routes/private-charter`,
               areaServed: { '@type': 'Place', name: 'Sichuan' },
             },
@@ -263,6 +270,32 @@ export default async function LocaleLayout({
             priceSpecification: {
               '@type': 'UnitPriceSpecification',
               price: '1200',
+              priceCurrency: 'CNY',
+              unitText: 'DAY',
+              referenceQuantity: {
+                '@type': 'QuantitativeValue',
+                value: 1,
+                unitCode: 'DAY',
+              },
+            },
+          },
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              serviceType: 'Private car with driver',
+              name: 'Private Charter — 7-seat van, by the day',
+              description:
+                'A 7-seat van for 5–6 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
+              url: `${SITE_URL}/${locale}/routes/private-charter`,
+              areaServed: { '@type': 'Place', name: 'Sichuan' },
+            },
+            price: '1500',
+            priceCurrency: 'CNY',
+            availability: 'https://schema.org/InStock',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: '1500',
               priceCurrency: 'CNY',
               unitText: 'DAY',
               referenceQuantity: {

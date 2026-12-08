@@ -446,13 +446,14 @@
       "tagline": "One car, one English-speaking driver, your route",
       "duration": "From 1 day · priced daily",
       "tier": "Charter",
-      "pricing": "¥1,200 / day",
+      "pricing": "¥1,200–1,500 / day",
       "meetingPoint": "Any hotel in downtown Chengdu",
       "meetingTime": "Whenever you like",
-      "description": "A car and a driver for ¥1,200 a day. Vehicle, English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours a day with no surcharge — Dujiangyan, Qingcheng Shan, Siguniang Shan, Danba, Xinduqiao, Seda: you pick the direction, and the car stops when you ask. 2–4 people get an SUV, 5–6 a van, at the same price.",
+      "description": "A car and a driver from ¥1,200 a day — ¥1,200 for a 5-seat SUV, ¥1,500 for a 7-seat van. Vehicle, English-speaking driver, fuel, tolls and insurance included, and on multi-day trips the driver’s own food and lodging are on us. Up to 300 km or 9 hours a day with no surcharge — Dujiangyan, Qingcheng Shan, Siguniang Shan, Danba, Xinduqiao, Seda: you pick the direction, and the car stops when you ask.",
       "highlights": [
         "The car is yours for the day",
         "300 km / 9 hours included, no surcharge",
+        "Driver’s food and lodging covered on multi-day trips",
         "A driver you can actually talk to",
         "Door to door from your Chengdu hotel"
       ],
@@ -479,22 +480,23 @@
         }
       ],
       "includes": [
-        "Vehicle — SUV for 2–4, van for 5–6",
+        "5-seat SUV (2–4 guests) — ¥1,200 / day",
+        "7-seat van (5–6 guests) — ¥1,500 / day",
         "English-speaking driver",
         "Fuel",
         "Tolls and bridge fees",
         "Vehicle and passenger insurance",
         "300 km or 9 hours per day, whichever comes first",
-        "Pickup and drop-off at any downtown Chengdu hotel"
+        "Pickup and drop-off at any downtown Chengdu hotel",
+        "Driver’s food and lodging on multi-day trips"
       ],
       "excludes": [
-        "Accommodation and meals",
+        "Your accommodation and meals",
         "Entrance tickets",
-        "Driver's food and lodging on multi-day trips",
         "Anything beyond 300 km / 9 hours (agreed before departure, billed on actuals)",
         "Tips (optional)"
       ],
-      "priceNote": "Priced per car, not per person — ¥1,200 a day for 1–6 guests. Multi-day trips add up by the day and the total is confirmed before you leave. Insurance included.",
+      "priceNote": "Priced per car, not per person. Multi-day trips add up by the day — from ¥3,600 for 3 days, from ¥6,000 for 5. The driver’s food and lodging are already inside it, and the total is confirmed before you leave. Insurance included.",
       "groupSize": "1–6 guests (vehicle matched to group size)",
       "hotelStandard": "Not included — we can book it to your budget",
       "cancellation": [
@@ -504,27 +506,23 @@
       ],
       "priceTiers": [
         {
-          "days": "1",
-          "label": "1 day",
-          "price": "¥1,200",
-          "note": "Dujiangyan, Qingcheng Shan, Jiezi"
+          "label": "5-seat SUV",
+          "price": "¥1,200 / day",
+          "note": "2–4 guests"
         },
         {
-          "days": "3",
-          "label": "3 days",
-          "price": "¥3,600",
-          "note": "Siguniang Shan, Danba, Xinduqiao"
-        },
-        {
-          "days": "5",
-          "label": "5 days",
-          "price": "¥6,000",
-          "note": "Full western Sichuan loop, Seda or Daocheng"
+          "label": "7-seat van",
+          "price": "¥1,500 / day",
+          "note": "5–6 guests"
         }
       ],
-      "priceHead": "Per day",
+      "priceHead": "By vehicle · by day",
       "itineraryHead": "A charter day, hour by hour",
       "faq": [
+        {
+          "q": "What is the difference between ¥1,200 and ¥1,500?",
+          "a": "The car. ¥1,200 is a 5-seat SUV for 2–4 guests; ¥1,500 is a 7-seat van for 5–6, with room to spare for the bags. What is included is the same: vehicle, English-speaking driver, fuel, tolls and insurance."
+        },
         {
           "q": "How is the 300 km counted?",
           "a": "By the distance actually driven that day, from hotel pickup to hotel drop-off. Around Chengdu a normal day is 150–250 km, which covers Dujiangyan, Qingcheng Shan and Jiezi."
@@ -538,16 +536,12 @@
           "a": "Yes — route, timing, meals and hotels are all fine in English. He does not guide at sights; if you want commentary we can add a guide."
         },
         {
-          "q": "What does ¥1,200 include?",
-          "a": "The car, an English-speaking driver, fuel, tolls and bridge fees, and vehicle plus passenger insurance. Tickets, meals and accommodation are not included."
-        },
-        {
           "q": "Can we change the route on the day?",
-          "a": "Change direction or add a stop as long as you stay inside 300 km / 9 hours, at no extra cost. A whole new route needs a day's notice so the driver can replan."
+          "a": "Change direction or add a stop as long as you stay inside 300 km / 9 hours, at no extra cost. A whole new route needs a day’s notice so the driver can replan."
         },
         {
-          "q": "Where does the driver sleep on multi-day trips?",
-          "a": "He arranges his own room. On multi-day trips his food and lodging are covered by the guests, or folded into the daily rate — agreed before you leave."
+          "q": "Do we pay extra for the driver’s food and lodging?",
+          "a": "No. On multi-day trips they are already inside the daily rate. He arranges his own — he does not take the room you booked, and he does not join your table."
         }
       ]
     },
@@ -584,17 +578,28 @@
   "charter": {
     "eyebrow": "Private Charter",
     "title": "One car. Your route.",
-    "lead": "¥1,200 a day buys the car, an English-speaking driver, fuel, tolls and insurance. Up to 300 km or 9 hours a day, with no surcharge.",
+    "lead": "¥1,200 a day for a 5-seat SUV, ¥1,500 for a 7-seat van. The car, an English-speaking driver, fuel, tolls and insurance are all in it; up to 300 km or 9 hours a day with no surcharge.",
     "priceLabel": "Per car · per day",
-    "price": "¥1,200",
-    "note": "SUV for 2–4, van for 5–6, same price. Multi-day trips add up by the day.",
+    "note": "Priced per car, not per person. Multi-day trips add up by the day, with the driver’s own food and lodging included.",
     "facts": [
       "300 km / 9 hours a day",
       "English-speaking driver",
       "Fuel, tolls, insurance",
       "Hotel pickup in Chengdu"
     ],
-    "cta": "How the charter works"
+    "cta": "How the charter works",
+    "rates": [
+      {
+        "vehicle": "5-seat SUV",
+        "seats": "2–4 guests",
+        "price": "¥1,200"
+      },
+      {
+        "vehicle": "7-seat van",
+        "seats": "5–6 guests",
+        "price": "¥1,500"
+      }
+    ]
   },
   "why": {
     "label": "The difference",

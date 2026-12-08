@@ -14,9 +14,14 @@ import '../charter.css';
  * Styles live in charter.css and are imported here, not in home.css: this
  * component also renders on /routes, which never loads the homepage sheet.
  */
+type Rate = { vehicle: string; seats: string; price: string };
+
 export default async function CharterBand({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'charter' });
   const facts = (t.raw('facts') as string[]) ?? [];
+  // Two rates, not one. A single big number invited the wrong assumption: that
+  // the van costs the same as the SUV, which is what the first version said.
+  const rates = (t.raw('rates') as Rate[]) ?? [];
 
   return (
     <section className="cj-charter">
@@ -34,7 +39,17 @@ export default async function CharterBand({ locale }: { locale: string }) {
 
         <div className="cj-charter-price">
           <p className="label">{t('priceLabel')}</p>
-          <p className="amount">{t('price')}</p>
+          <ul className="rates">
+            {rates.map((rate) => (
+              <li key={rate.vehicle}>
+                <span className="v">
+                  {rate.vehicle}
+                  <span className="seats">{rate.seats}</span>
+                </span>
+                <span className="amt">{rate.price}</span>
+              </li>
+            ))}
+          </ul>
           <p className="note">{t('note')}</p>
           <Link href={`/${locale}/routes/${charterRoute.slug}`} className="cta">
             {t('cta')} <span aria-hidden>→</span>
