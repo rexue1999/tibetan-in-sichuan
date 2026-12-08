@@ -901,6 +901,29 @@
   }
   .cj-turn {
     margin-top: 40px;
+    /* Stack, so the link gets the full column width and can wrap inside it. */
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  /* The link is nowrap so the underline does not break mid-phrase on desktop,
+     where it sits on one line. On a 390px phone the English and Spanish labels
+     ("The full answer, with altitudes and drive times") are 46–55 characters of
+     letterspaced uppercase — 457px and 522px wide in a 342px column. They
+     overflowed under a clipping ancestor, so nothing scrolled and nothing
+     looked broken: the tail was simply gone.
+
+     Now it wraps, and the underline has to come from text-decoration rather
+     than a border: a border on a block box draws one line under the whole box,
+     which at this width is a rule hanging in space past the last word. */
+  .cj-link-light {
+    display: block;
+    white-space: normal;
+    border-bottom: 0;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgba(245, 242, 237, 0.4);
+    text-underline-offset: 5px;
   }
   .cj-row,
   .cj-row.is-head {
