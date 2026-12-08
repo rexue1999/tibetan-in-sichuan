@@ -19,11 +19,19 @@
  * per locale like everything else on the site.
  */
 
-export type RouteKey = 'route1' | 'route2' | 'route3';
+export type RouteKey = 'route1' | 'route2' | 'route3' | 'route4';
 
 export type RouteMeta = {
   /** URL segment, used in /routes/[slug]. */
   slug: string;
+  /**
+   * `route` for a planned itinerary sold per person, `charter` for a service
+   * sold per vehicle-day. The homepage and the /routes hub both list the three
+   * itineraries as cards and the charter as its own full-width band, because
+   * "three routes" is a real distinction: a charter has no fixed itinerary and
+   * its price does not move with group size.
+   */
+  kind: 'route' | 'charter';
   /** Which `routes.<key>` block in messages holds this route's copy. */
   key: RouteKey;
   /** Cover image (cards + detail hero), already cache-busted. */
@@ -39,6 +47,7 @@ export type RouteMeta = {
 export const routes: RouteMeta[] = [
   {
     slug: 'tibetan-walk-chengdu',
+    kind: 'route',
     key: 'route1',
     image: '/images/walk-tour.jpg?v=2',
     tierColor: 'bg-[#5B7B5A]',
@@ -52,6 +61,7 @@ export const routes: RouteMeta[] = [
   },
   {
     slug: 'go-west-go-tibet',
+    kind: 'route',
     key: 'route2',
     image: '/images/highland-trip.jpg?v=2',
     tierColor: 'bg-[#B8934E]',
@@ -66,6 +76,7 @@ export const routes: RouteMeta[] = [
   },
   {
     slug: 'tibetan-nomad',
+    kind: 'route',
     key: 'route3',
     image: '/images/nomad.jpg?v=2',
     tierColor: 'bg-[#8C3B2E]',
@@ -77,7 +88,28 @@ export const routes: RouteMeta[] = [
       'Sichuan nomad family stay',
     ],
   },
+  {
+    slug: 'private-charter',
+    kind: 'charter',
+    key: 'route4',
+    image: '/images/g318-hairpins.jpg?v=2',
+    tierColor: 'bg-[#6E665C]',
+    priority: 0.9,
+    keywords: [
+      'Chengdu private driver',
+      'Sichuan car with driver',
+      'Chengdu charter van English driver',
+      'Western Sichuan road trip driver',
+      'Chengdu to Tagong private car',
+    ],
+  },
 ];
+
+/** The three planned itineraries — what the cards on the homepage list. */
+export const itineraryRoutes = routes.filter((r) => r.kind === 'route');
+
+/** The per-day charter service, wherever its band is rendered. */
+export const charterRoute = routes.find((r) => r.kind === 'charter')!;
 
 /** Route metadata by slug, or undefined for unknown slugs. */
 export function getRoute(slug: string): RouteMeta | undefined {

@@ -441,6 +441,116 @@
         }
       ]
     },
+    "route4": {
+      "name": "Private Charter — by the day",
+      "tagline": "One car, one English-speaking driver, your route",
+      "duration": "From 1 day · priced daily",
+      "tier": "Charter",
+      "pricing": "¥1,200 / day",
+      "meetingPoint": "Any hotel in downtown Chengdu",
+      "meetingTime": "Whenever you like",
+      "description": "A car and a driver for ¥1,200 a day. Vehicle, English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours a day with no surcharge — Dujiangyan, Qingcheng Shan, Siguniang Shan, Danba, Xinduqiao, Seda: you pick the direction, and the car stops when you ask. 2–4 people get an SUV, 5–6 a van, at the same price.",
+      "highlights": [
+        "The car is yours for the day",
+        "300 km / 9 hours included, no surcharge",
+        "A driver you can actually talk to",
+        "Door to door from your Chengdu hotel"
+      ],
+      "itinerary": [
+        {
+          "title": "Hotel pickup",
+          "duration": "08:00",
+          "desc": "We confirm the time the night before. The driver waits at your hotel door; bags go in the back."
+        },
+        {
+          "title": "On the road",
+          "duration": "Morning",
+          "desc": "You set the direction. A photo stop, a village tea house, a temple you spotted from the road — say so and the car stops."
+        },
+        {
+          "title": "Lunch",
+          "duration": "Midday",
+          "desc": "The driver takes you where locals eat, or you pick your own place. Meals are not part of the car price."
+        },
+        {
+          "title": "Drop-off",
+          "duration": "Evening",
+          "desc": "He drops you at tonight's hotel and confirms tomorrow's start. The day runs until your 300 km or 9 hours are used."
+        }
+      ],
+      "includes": [
+        "Vehicle — SUV for 2–4, van for 5–6",
+        "English-speaking driver",
+        "Fuel",
+        "Tolls and bridge fees",
+        "Vehicle and passenger insurance",
+        "300 km or 9 hours per day, whichever comes first",
+        "Pickup and drop-off at any downtown Chengdu hotel"
+      ],
+      "excludes": [
+        "Accommodation and meals",
+        "Entrance tickets",
+        "Driver's food and lodging on multi-day trips",
+        "Anything beyond 300 km / 9 hours (agreed before departure, billed on actuals)",
+        "Tips (optional)"
+      ],
+      "priceNote": "Priced per car, not per person — ¥1,200 a day for 1–6 guests. Multi-day trips add up by the day and the total is confirmed before you leave. Insurance included.",
+      "groupSize": "1–6 guests (vehicle matched to group size)",
+      "hotelStandard": "Not included — we can book it to your budget",
+      "cancellation": [
+        "6 days or more before departure: full refund",
+        "2–6 days before departure: 50% refund",
+        "Under 2 days: no refund"
+      ],
+      "priceTiers": [
+        {
+          "days": "1",
+          "label": "1 day",
+          "price": "¥1,200",
+          "note": "Dujiangyan, Qingcheng Shan, Jiezi"
+        },
+        {
+          "days": "3",
+          "label": "3 days",
+          "price": "¥3,600",
+          "note": "Siguniang Shan, Danba, Xinduqiao"
+        },
+        {
+          "days": "5",
+          "label": "5 days",
+          "price": "¥6,000",
+          "note": "Full western Sichuan loop, Seda or Daocheng"
+        }
+      ],
+      "priceHead": "Per day",
+      "itineraryHead": "A charter day, hour by hour",
+      "faq": [
+        {
+          "q": "How is the 300 km counted?",
+          "a": "By the distance actually driven that day, from hotel pickup to hotel drop-off. Around Chengdu a normal day is 150–250 km, which covers Dujiangyan, Qingcheng Shan and Jiezi."
+        },
+        {
+          "q": "What if we go over 300 km or 9 hours?",
+          "a": "Tell us in advance and there is no hidden charge. We agree the rough route before departure; the excess is billed on actual distance and time and written into the confirmation — not sprung on you mid-road."
+        },
+        {
+          "q": "Does the driver really speak English?",
+          "a": "Yes — route, timing, meals and hotels are all fine in English. He does not guide at sights; if you want commentary we can add a guide."
+        },
+        {
+          "q": "What does ¥1,200 include?",
+          "a": "The car, an English-speaking driver, fuel, tolls and bridge fees, and vehicle plus passenger insurance. Tickets, meals and accommodation are not included."
+        },
+        {
+          "q": "Can we change the route on the day?",
+          "a": "Change direction or add a stop as long as you stay inside 300 km / 9 hours, at no extra cost. A whole new route needs a day's notice so the driver can replan."
+        },
+        {
+          "q": "Where does the driver sleep on multi-day trips?",
+          "a": "He arranges his own room. On multi-day trips his food and lodging are covered by the guests, or folded into the daily rate — agreed before you leave."
+        }
+      ]
+    },
     "tierHead": "Per person",
     "tierLabel": "Option",
     "labels": {
@@ -470,6 +580,21 @@
     "indexSubtitle": "A two-hour city walk, a highland loop, or four days with a nomad family — every trip runs as a small group with someone who lives here.",
     "indexCtaTitle": "Not sure which one fits?",
     "indexCtaText": "Tell us your dates, your group size and what you want to see — we will match the route, or build a private one around you."
+  },
+  "charter": {
+    "eyebrow": "Private Charter",
+    "title": "One car. Your route.",
+    "lead": "¥1,200 a day buys the car, an English-speaking driver, fuel, tolls and insurance. Up to 300 km or 9 hours a day, with no surcharge.",
+    "priceLabel": "Per car · per day",
+    "price": "¥1,200",
+    "note": "SUV for 2–4, van for 5–6, same price. Multi-day trips add up by the day.",
+    "facts": [
+      "300 km / 9 hours a day",
+      "English-speaking driver",
+      "Fuel, tolls, insurance",
+      "Hotel pickup in Chengdu"
+    ],
+    "cta": "How the charter works"
   },
   "why": {
     "label": "The difference",

@@ -241,6 +241,37 @@ export default async function LocaleLayout({
               valueAddedTaxIncluded: false,
             },
           },
+          {
+            /*
+              The charter is a Service, not a TouristTrip: there is no fixed
+              itinerary and the price does not move with group size. Declaring
+              it per person would misprice it to anyone reading the markup.
+            */
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              serviceType: 'Private car with driver',
+              name: 'Private Charter — by the day',
+              description:
+                'A car and an English-speaking driver with fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan.',
+              url: `${SITE_URL}/${locale}/routes/private-charter`,
+              areaServed: { '@type': 'Place', name: 'Sichuan' },
+            },
+            price: '1200',
+            priceCurrency: 'CNY',
+            availability: 'https://schema.org/InStock',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: '1200',
+              priceCurrency: 'CNY',
+              unitText: 'DAY',
+              referenceQuantity: {
+                '@type': 'QuantitativeValue',
+                value: 1,
+                unitCode: 'DAY',
+              },
+            },
+          },
         ],
       },
       {

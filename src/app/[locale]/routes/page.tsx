@@ -1,7 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import RouteCard from '../route-card';
-import { routes } from '../../../content/routes';
+import { routes, itineraryRoutes } from '../../../content/routes';
+import CharterBand from '../charter-band';
 import { CONTACT } from '../../../content/company';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
 
@@ -109,12 +110,16 @@ export default async function RoutesIndexPage({
       <section className="py-20 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-3 gap-6">
-            {routes.map((route) => (
+            {itineraryRoutes.map((route) => (
               <RouteCard key={route.slug} route={route} locale={locale} tr={tr} />
             ))}
           </div>
         </div>
       </section>
+
+      {/* The charter is a service, not a fourth itinerary, so it gets the
+          full-width band instead of a fourth card in a 3-up grid. */}
+      <CharterBand locale={locale} />
 
       <section className="py-20 px-6 bg-[#F5F2ED] text-center">
         <div className="max-w-xl mx-auto">

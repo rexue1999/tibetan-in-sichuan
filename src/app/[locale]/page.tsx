@@ -12,7 +12,8 @@ import {
 import { buildLocalizedAlternates } from '../../lib/seo';
 import { guides } from '../../content/guides';
 import { publishedReviews, reviewText } from '../../content/reviews';
-import { routes } from '../../content/routes';
+import { routes, itineraryRoutes } from '../../content/routes';
+import CharterBand from './charter-band';
 import '../home.css';
 
 /**
@@ -238,7 +239,7 @@ export default async function Home({ params: { locale } }: { params: { locale: s
             </div>
           </div>
           <div className="cj-routes">
-            {routes.map((route) => (
+            {itineraryRoutes.map((route) => (
               <RouteCard key={route.slug} route={route} locale={locale} tr={tr} />
             ))}
           </div>
@@ -249,6 +250,14 @@ export default async function Home({ params: { locale } }: { params: { locale: s
           </div>
         </div>
       </section>
+
+      {/* ==============================
+          CHARTER
+          ==============================
+          A service, not a fourth itinerary: per car, per day, no fixed route.
+          It sits below the three cards rather than among them so the "three
+          ways" reading of the section above stays intact. */}
+      <CharterBand locale={locale} />
 
       {/* ==============================
           WHO TAKES YOU

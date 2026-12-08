@@ -111,6 +111,14 @@ export default async function RouteDetail({
   const priceTiers = (tr.raw(`${route.key}.priceTiers`) as unknown as PriceTier[]) ?? [];
   const tierHead = tr('tierHead' as any);
 
+  // A charter is priced per car-day, so "per person price" would be wrong on
+  // its price table. Both headings can be overridden per product from messages
+  // rather than branching on the slug here.
+  const priceHead =
+    (routeData.priceHead as string | undefined) ?? tierHead;
+  const itineraryHead =
+    (routeData.itineraryHead as string | undefined) ?? tr('labels.itinerary' as any);
+
   // Map day-count -> price so the itinerary tabs can show their own price.
   const pricesByDay: Record<string, string> = {};
   for (const tier of priceTiers) {
@@ -205,12 +213,31 @@ export default async function RouteDetail({
           style={{ backgroundImage: `url(${route.image})` }}
         />
         <div className="absolute inset-0 bg-[#1F1F1F]/60" />
-        <div className="absolute inset-0 flex items-center justify-center">
+        {/*
+          A flat 60% scrim is enough for a white headline but not for the
+          tagline, which is a mid-tone red: against the bright stretch of road
+          on the charter photo it sat at roughly 1.2:1. This ellipse darkens
+          only the centre, where the text is, so the photograph keeps its
+          edges without changing the tint of the whole frame.
+        */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 62% 78% at 50% 50%, rgba(31,31,31,0.62) 0%, rgba(31,31,31,0.34) 52%, rgba(31,31,31,0) 78%)',
+          }}
+        />
+        <div className="relative z-10 flex h-full items-center justify-center">
           <div className="text-center px-6">
             <h1 className="text-3xl md:text-5xl font-light tracking-[-0.5px] text-white mb-4">
               {tr(`${route.key}.name` as any)}
             </h1>
-            <p className="text-[#B85C4E] text-lg">{tr(`${route.key}.tagline` as any)}</p>
+            <p
+              className="text-[#E8A895] text-lg"
+              style={{ textShadow: '0 1px 20px rgba(0, 0, 0, 0.6)' }}
+            >
+              {tr(`${route.key}.tagline` as any)}
+            </p>
           </div>
         </div>
       </div>
@@ -229,7 +256,7 @@ export default async function RouteDetail({
 
         {/* Meeting info + Pricing card */}
         {(meetingPoint || pricing) && (
-          <div className="grid md:grid-cols-3 gap-4 mb-14">
+          <div className="grid md:grid-cols-3 gap-4 mb-14 items-start">
             {meetingPoint && (
               <>
                 <div className="bg-[#F5F2ED] rounded-sm p-5 border border-black/5">
@@ -245,7 +272,7 @@ export default async function RouteDetail({
             {pricing && (
               <div className={`bg-[#1F1F1F] rounded-sm p-5 ${meetingPoint ? '' : 'md:col-span-3'}`}>
                 <p className="text-[10px] font-semibold tracking-[2px] uppercase text-white/50 mb-2">
-                  {priceTiers.length > 1 ? tierHead : labels.price}
+                  {priceTiers.length > 1 ? priceHead : labels.price}
                 </p>
 
                 {priceTiers.length > 1 ? (
@@ -258,7 +285,7 @@ export default async function RouteDetail({
                           <span className="text-sm text-white/85 leading-snug">
                             {tier.label}
                             {tier.note && (
-                              <span className="block text-[11px] text-white/40 mt-0.5 leading-snug">
+                              <span className="block text-[11px] text-white/55 mt-0.5 leading-snug">
                                 {tier.note}
                               </span>
                             )}
@@ -292,7 +319,7 @@ export default async function RouteDetail({
 
         {/* Booking facts: group size, accommodation, cancellation */}
         {(groupSize || hotelStandard || cancellation.length > 0) && (
-          <div className="grid md:grid-cols-3 gap-4 mb-14">
+          <div className="grid md:grid-cols-3 gap-4 mb-14 items-start">
             {groupSize && (
               <div className="bg-[#F5F2ED] rounded-sm p-5 border border-black/5">
                 <p className="text-[10px] font-semibold tracking-[2px] uppercase text-[#8C3B2E] mb-2">
@@ -329,7 +356,7 @@ export default async function RouteDetail({
           itinerary={itinerary}
           itineraries={itineraries}
           prices={pricesByDay}
-          labels={labels}
+          labels={{ ...labels, itinerary: itineraryHead }}
           locale={locale}
         />
 

@@ -441,6 +441,116 @@
         }
       ]
     },
+    "route4": {
+      "name": "Coche con conductor, por días",
+      "tagline": "Un coche, un conductor que habla inglés y la ruta que tú decidas",
+      "duration": "Desde 1 día · tarifa diaria",
+      "tier": "Chárter",
+      "pricing": "¥1.200 / día",
+      "meetingPoint": "Cualquier hotel del centro de Chengdú",
+      "meetingTime": "La hora que prefieras",
+      "description": "Un coche y un conductor por ¥1.200 al día. Vehículo, conductor que habla inglés, combustible, peajes y seguro incluidos. Hasta 300 km o 9 horas al día sin recargo: Dujiangyan, Qingcheng Shan, Siguniang Shan, Danba, Xinduqiao o Seda. Tú eliges la dirección y el coche para donde quieras. De 2 a 4 personas viajan en SUV; de 5 a 6, en furgoneta. Mismo precio.",
+      "highlights": [
+        "El coche es solo para tu grupo",
+        "300 km / 9 horas al día sin recargo",
+        "Un conductor con el que puedes hablar",
+        "Recogida y regreso en tu hotel de Chengdú"
+      ],
+      "itinerary": [
+        {
+          "title": "Recogida en el hotel",
+          "duration": "08:00",
+          "desc": "Confirmamos la hora la noche anterior. El conductor te espera en la puerta y las maletas van en el maletero."
+        },
+        {
+          "title": "En la carretera",
+          "duration": "Mañana",
+          "desc": "Tú marcas la dirección. ¿Una foto, una casa de té en el pueblo, un templo que viste de lejos? Lo dices y el coche para."
+        },
+        {
+          "title": "Comida",
+          "duration": "Mediodía",
+          "desc": "El conductor te lleva a donde come la gente del lugar, o eliges tú. La comida no está incluida en el precio del coche."
+        },
+        {
+          "title": "Llegada",
+          "duration": "Tarde",
+          "desc": "Te deja en el hotel y confirma la salida del día siguiente. La jornada dura hasta agotar los 300 km o las 9 horas."
+        }
+      ],
+      "includes": [
+        "Vehículo: SUV para 2–4, furgoneta para 5–6",
+        "Conductor que habla inglés",
+        "Combustible",
+        "Peajes y pontazgos",
+        "Seguro del vehículo y de los pasajeros",
+        "300 km o 9 horas al día, lo que llegue primero",
+        "Recogida y regreso en cualquier hotel del centro de Chengdú"
+      ],
+      "excludes": [
+        "Alojamiento y comidas",
+        "Entradas a monumentos",
+        "Comida y alojamiento del conductor en viajes de varios días",
+        "Lo que exceda 300 km / 9 horas (acordado antes de salir, según consumo real)",
+        "Propinas (opcionales)"
+      ],
+      "priceNote": "El precio es por coche, no por persona: ¥1.200 al día para 1–6 pasajeros. Los viajes de varios días se suman por jornada y el total se confirma antes de salir. Seguro incluido.",
+      "groupSize": "1–6 pasajeros (vehículo según el grupo)",
+      "hotelStandard": "No incluido: te lo reservamos según tu presupuesto",
+      "cancellation": [
+        "6 días o más antes de la salida: reembolso completo",
+        "2–6 días antes de la salida: 50% de reembolso",
+        "Menos de 2 días: sin reembolso"
+      ],
+      "priceTiers": [
+        {
+          "days": "1",
+          "label": "1 día",
+          "price": "¥1.200",
+          "note": "Dujiangyan, Qingcheng Shan, Jiezi"
+        },
+        {
+          "days": "3",
+          "label": "3 días",
+          "price": "¥3.600",
+          "note": "Siguniang Shan, Danba, Xinduqiao"
+        },
+        {
+          "days": "5",
+          "label": "5 días",
+          "price": "¥6.000",
+          "note": "Ruta completa por el oeste de Sichuan"
+        }
+      ],
+      "priceHead": "Por día",
+      "itineraryHead": "Un día de chárter, hora a hora",
+      "faq": [
+        {
+          "q": "¿Cómo se cuentan los 300 km?",
+          "a": "Por la distancia real del día, desde que te recogen hasta que te dejan en el hotel. Por la zona de Chengdú un día normal son 150–250 km: da para Dujiangyan, Qingcheng Shan y Jiezi."
+        },
+        {
+          "q": "¿Y si pasamos de 300 km o 9 horas?",
+          "a": "Avísanos antes y no hay cargo oculto. Acordamos la ruta aproximada antes de salir, el exceso se cobra según distancia y tiempo reales y queda escrito en la confirmación."
+        },
+        {
+          "q": "¿El conductor habla inglés de verdad?",
+          "a": "Sí: ruta, horarios, comidas y hoteles se tratan en inglés. No hace de guía en los monumentos; si quieres explicaciones, añadimos un guía."
+        },
+        {
+          "q": "¿Qué incluye ¥1.200?",
+          "a": "El coche, el conductor que habla inglés, combustible, peajes y pontazgos, y seguro del vehículo y de los pasajeros. Entradas, comidas y alojamiento no van incluidos."
+        },
+        {
+          "q": "¿Podemos cambiar la ruta el mismo día?",
+          "a": "Sí: cambiar de dirección o añadir una parada dentro de los 300 km / 9 horas no tiene coste extra. Cambiar la ruta entera necesita avisar el día anterior."
+        },
+        {
+          "q": "¿Dónde duerme el conductor en viajes largos?",
+          "a": "Él se busca su habitación. En viajes de varios días su comida y alojamiento corren por cuenta de los pasajeros, o se incluyen en la tarifa diaria: lo dejamos claro antes de salir."
+        }
+      ]
+    },
     "tierHead": "Precio por persona",
     "tierLabel": "Opción",
     "labels": {
@@ -470,6 +580,21 @@
     "indexSubtitle": "Un paseo de dos horas por la ciudad, un circuito por las tierras altas o cuatro días con una familia nómada: cada viaje se hace en grupo pequeño y con alguien que vive aquí.",
     "indexCtaTitle": "¿No sabes cuál te encaja?",
     "indexCtaText": "Cuéntanos tus fechas, el tamaño de tu grupo y qué quieres ver: te decimos qué ruta encaja, o armamos una privada para ti."
+  },
+  "charter": {
+    "eyebrow": "Chárter privado",
+    "title": "Un coche. Tu ruta.",
+    "lead": "¥1.200 al día incluyen el coche, un conductor que habla inglés, combustible, peajes y seguro. Hasta 300 km o 9 horas al día, sin recargo.",
+    "priceLabel": "Por coche · por día",
+    "price": "¥1.200",
+    "note": "SUV para 2–4, furgoneta para 5–6, mismo precio. Los días se suman.",
+    "facts": [
+      "300 km / 9 h al día",
+      "Conductor en inglés",
+      "Combustible, peajes, seguro",
+      "Recogida en tu hotel"
+    ],
+    "cta": "Cómo funciona el chárter"
   },
   "why": {
     "label": "La diferencia",
