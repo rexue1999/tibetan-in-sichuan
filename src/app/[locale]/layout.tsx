@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { locales, defaultLocale } from '../../i18n';
 import { SITE_URL, buildLocalizedAlternates } from '../../lib/seo';
 import '../globals.css';
+import '../tokens.css';
 import MobileMenu from './mobile-menu';
 import { SocialLinks } from '../../components/SocialLinks';
 import { activeSocialLinks, CONTACT } from '../../content/company';

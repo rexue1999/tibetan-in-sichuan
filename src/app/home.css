@@ -11,20 +11,8 @@
    Everything is scoped under `.cj` so nothing here can reach an inner page.
    ========================================================================= */
 
-/* Tokens on :root, not .cj — the route card markup is also rendered on
-   /routes, which has no .cj wrapper, and it would have inherited nine
-   undefined custom properties. */
-:root {
-  --cream: #f5f2ed;
-  --paper: #fbf9f5;
-  --ink: #1f1f1f;
-  --muted: #6e665c;
-  --brick: #8c3b2e;
-  --clay: #c97f6b;
-  --sand: #e7dac3;
-  --line: rgba(31, 31, 31, 0.12);
-  --r: 12px;
-}
+/* Tokens live in tokens.css and load from the locale layout: the route card
+   renders on pages that never import this file. */
 
 .cj {
   color: var(--ink);

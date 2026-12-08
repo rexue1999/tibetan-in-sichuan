@@ -1,0 +1,23 @@
+/* Design tokens for the editorial surfaces (homepage, route cards).
+
+   These began life as the CSS custom properties of the homepage redesign, but
+   the route card renders on /routes too, and Next only ships a page's
+   stylesheet on that page — so the card arrived without any of the nine
+   variables it references. `background: var(--paper)` with no definition is
+   invalid, which silently dropped the card's fill, its 1px border and its
+   radius while everything else looked fine.
+
+   Loading them once in the locale layout is the only arrangement where the
+   values cannot go missing: a page can forget to import a stylesheet, but it
+   cannot forget the layout that renders it. */
+:root {
+  --cream: #f5f2ed;
+  --paper: #fbf9f5;
+  --ink: #1f1f1f;
+  --muted: #6e665c;
+  --brick: #8c3b2e;
+  --clay: #c97f6b;
+  --sand: #e7dac3;
+  --line: rgba(31, 31, 31, 0.12);
+  --r: 12px;
+}
