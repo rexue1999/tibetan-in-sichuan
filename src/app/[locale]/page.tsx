@@ -190,9 +190,9 @@ export default async function Home({ params: { locale } }: { params: { locale: s
             </Link>
             {/*
               The charter sits in the hero rather than only further down: a
-              fair share of guests arrive from Singapore and Brunei already
-              looking for a car by the day, and without a first-screen door
-              they had to scroll past five argument sections to find it.
+              fair share of guests arrive from WhatsApp already looking for a
+              car by the day, and without a first-screen door they had to
+              scroll past five argument sections to find it.
             */}
             <Link
               href={`/${locale}/routes/${charterRoute.slug}`}

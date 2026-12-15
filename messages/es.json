@@ -545,8 +545,8 @@
           "a": "No. En viajes de varios días ya están incluidos en la tarifa diaria. Él se organiza por su cuenta: no ocupa la habitación que reserváis ni se sienta a vuestra mesa."
         },
         {
-          "q": "Llegamos desde Singapur o Brunéi, ¿cómo reservamos?",
-          "a": "Escríbenos por WhatsApp con tus fechas, cuántos viajan y más o menos adónde quieren ir. Confirmamos el coche, el conductor y el total antes de que vuelen. Chengdu, Singapur y Brunéi comparten UTC+8, así que no hay diferencia horaria que ajustar."
+          "q": "¿Cómo reservamos y qué datos necesitan?",
+          "a": "Escríbenos por WhatsApp con tus fechas, cuántos viajan y más o menos adónde quieren ir. Confirmamos el coche, el conductor y el total antes de que viajen."
         }
       ],
       "seoTitle": "Coche privado con conductor en Chengdu — desde ¥1.200/día",
@@ -608,7 +608,7 @@
       }
     ],
     "barTag": "Coche privado",
-    "barText": "Un coche con conductor que habla inglés desde ¥1.200 al día. Viajeros de Singapur y Brunéi reservan por WhatsApp.",
+    "barText": "Un coche con conductor que habla inglés desde ¥1.200 al día. Reserva directamente por WhatsApp.",
     "waCta": "Reservar por WhatsApp"
   },
   "why": {

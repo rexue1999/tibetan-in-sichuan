@@ -545,8 +545,8 @@
           "a": "No. On multi-day trips they are already inside the daily rate. He arranges his own — he does not take the room you booked, and he does not join your table."
         },
         {
-          "q": "We’re flying in from Singapore or Brunei — how do we book?",
-          "a": "Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you fly. Chengdu, Singapore and Brunei all keep UTC+8, so there is no time difference to plan around."
+          "q": "How do we book, and what do you need from us?",
+          "a": "Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you travel."
         }
       ],
       "seoTitle": "Chengdu Private Car with English-Speaking Driver — ¥1,200/Day",
@@ -608,7 +608,7 @@
       }
     ],
     "barTag": "Private car",
-    "barText": "A car and an English-speaking driver from ¥1,200 a day. Travellers from Singapore and Brunei book on WhatsApp.",
+    "barText": "A car and an English-speaking driver from ¥1,200 a day. Book directly on WhatsApp.",
     "waCta": "Book on WhatsApp"
   },
   "why": {

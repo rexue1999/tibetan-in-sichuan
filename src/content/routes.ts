@@ -102,8 +102,8 @@ export const routes: RouteMeta[] = [
       'Chengdu charter van English driver',
       'Western Sichuan road trip driver',
       'Chengdu to Tagong private car',
-      'Chengdu private car Singapore',
-      'Sichuan private driver Brunei',
+      'Chengdu private car hire',
+      'Sichuan private car with driver',
     ],
   },
 ];

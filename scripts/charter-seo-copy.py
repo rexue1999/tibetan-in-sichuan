@@ -5,7 +5,7 @@ Adds / updates in all four locales:
   - hero.privateCar               (third hero button, first screen)
   - charter.barTag/barText/waCta  (strip directly under the hero)
   - faq.q7/a7                     (homepage FAQ + FAQPage schema)
-  - routes.route4.seoTitle/seoDesc + one new FAQ entry (Singapore / Brunei)
+  - routes.route4.seoTitle/seoDesc + one new booking FAQ entry
   - seoPages.homeDesc             (mention private car with driver)
   - seoPagesExtra.routesIndexTitle/Desc (mention the charter)
 
@@ -27,22 +27,22 @@ HERO = {
 CHARTER = {
     'zh': {
         'barTag': '包车',
-        'barText': '一台车、一位英文司机，¥1,200/天起。新加坡、文莱的客人常直接在 WhatsApp 订车。',
+        'barText': '一台车、一位英文司机，¥1,200/天起。直接在 WhatsApp 上订车。',
         'waCta': 'WhatsApp 订车',
     },
     'en': {
         'barTag': 'Private car',
-        'barText': 'A car and an English-speaking driver from ¥1,200 a day. Travellers from Singapore and Brunei book on WhatsApp.',
+        'barText': 'A car and an English-speaking driver from ¥1,200 a day. Book directly on WhatsApp.',
         'waCta': 'Book on WhatsApp',
     },
     'es': {
         'barTag': 'Coche privado',
-        'barText': 'Un coche con conductor que habla inglés desde ¥1.200 al día. Viajeros de Singapur y Brunéi reservan por WhatsApp.',
+        'barText': 'Un coche con conductor que habla inglés desde ¥1.200 al día. Reserva directamente por WhatsApp.',
         'waCta': 'Reservar por WhatsApp',
     },
     'th': {
         'barTag': 'เช่ารถพร้อมคนขับ',
-        'barText': 'รถหนึ่งคันพร้อมคนขับที่พูดอังกฤษ เริ่ม ¥1,200/วัน นักเดินทางจากสิงคโปร์และบรูไนจองทาง WhatsApp',
+        'barText': 'รถหนึ่งคันพร้อมคนขับที่พูดอังกฤษ เริ่ม ¥1,200/วัน จองตรงทาง WhatsApp',
         'waCta': 'จองทาง WhatsApp',
     },
 }
@@ -97,20 +97,20 @@ ROUTE4_SEO = {
 
 ROUTE4_FAQ = {
     'zh': {
-        'q': '从新加坡或文莱出发，怎么订车？',
-        'a': '在 WhatsApp 上把日期、人数和大概想去的方向发给我们即可。出发前我们会确认车型、司机和总价。成都与新加坡、文莱同时区（UTC+8），不用倒时差。',
+        'q': '怎么订车？需要提前给哪些信息？',
+        'a': '在 WhatsApp 上把日期、人数和大概想去的方向发给我们即可。出发前我们会确认车型、司机和总价。',
     },
     'en': {
-        'q': 'We’re flying in from Singapore or Brunei — how do we book?',
-        'a': 'Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you fly. Chengdu, Singapore and Brunei all keep UTC+8, so there is no time difference to plan around.',
+        'q': 'How do we book, and what do you need from us?',
+        'a': 'Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you travel.',
     },
     'es': {
-        'q': 'Llegamos desde Singapur o Brunéi, ¿cómo reservamos?',
-        'a': 'Escríbenos por WhatsApp con tus fechas, cuántos viajan y más o menos adónde quieren ir. Confirmamos el coche, el conductor y el total antes de que vuelen. Chengdu, Singapur y Brunéi comparten UTC+8, así que no hay diferencia horaria que ajustar.',
+        'q': '¿Cómo reservamos y qué datos necesitan?',
+        'a': 'Escríbenos por WhatsApp con tus fechas, cuántos viajan y más o menos adónde quieren ir. Confirmamos el coche, el conductor y el total antes de que viajen.',
     },
     'th': {
-        'q': 'เดินทางจากสิงคโปร์หรือบรูไน จองอย่างไร?',
-        'a': 'ส่งข้อความทาง WhatsApp พร้อมวันที่ จำนวนคน และทิศทางที่อยากไปคร่าว ๆ เราจะยืนยันรถ คนขับ และราคารวมให้ก่อนท่านบิน เฉิงตู สิงคโปร์ และบรูไนอยู่ในเขตเวลา UTC+8 เดียวกัน จึงไม่มีปัญหาเรื่องเวลาต่างกัน',
+        'q': 'จองรถอย่างไร ต้องให้ข้อมูลอะไรบ้าง?',
+        'a': 'ส่งข้อความทาง WhatsApp พร้อมวันที่ จำนวนคน และทิศทางที่อยากไปคร่าว ๆ เราจะยืนยันรถ คนขับ และราคารวมให้ก่อนท่านเดินทาง',
     },
 }
 
@@ -183,8 +183,12 @@ def main():
         r4 = d['routes']['route4']
         r4['name'] = ROUTE4_NAME[loc]
         r4.update(ROUTE4_SEO[loc])
+        # The booking FAQ this script adds is the 7th entry; overwrite it in
+        # place on re-run so the wording can change without duplicating it.
         new_faq = dict(ROUTE4_FAQ[loc])
-        if not any(item.get('q') == new_faq['q'] for item in r4['faq']):
+        if len(r4['faq']) >= 7:
+            r4['faq'][6] = new_faq
+        elif not any(item.get('q') == new_faq['q'] for item in r4['faq']):
             r4['faq'].append(new_faq)
 
         # 5. homepage description

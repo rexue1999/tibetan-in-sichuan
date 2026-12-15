@@ -7,8 +7,8 @@ import '../charter.css';
 /**
  * The charter entry directly under the hero.
  *
- * Guests from Singapore and Brunei tend to arrive from WhatsApp already
- * knowing they want a car by the day, not a group itinerary. Putting the full
+ * Guests often arrive from WhatsApp already knowing they want a car by the
+ * day, not a group itinerary. Putting the full
  * band down among the argument sections meant scrolling past five screens
  * built to sell "Tibet without the permit" before seeing the thing they came
  * for. This is one line of what it is and two ways in: book on WhatsApp, or
