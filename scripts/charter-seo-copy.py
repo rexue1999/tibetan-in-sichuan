@@ -141,6 +141,29 @@ ROUTES_INDEX = {
 }
 
 
+# /routes hub intro. It used to read "Three ways to go deeper"; with the
+# charter band leading the page, the intro must include the car or it
+# contradicts what the visitor sees first.
+ROUTES_INTRO = {
+    'zh': {
+        'indexTitle': '小团线路，或一台只属于你们的车',
+        'indexSubtitle': '两小时的城市漫步、高原环线、与牧民家族同住四天；或者包一台车配英文司机，按天计价、路线自定。每条小团线路都由住在这里的人带队。',
+    },
+    'en': {
+        'indexTitle': 'Small-group trips — or a car of your own',
+        'indexSubtitle': 'A two-hour city walk, a highland loop, or four days with a nomad family. Or a private car and an English-speaking driver, priced by the day, route up to you. Every small-group trip is led by someone who lives here.',
+    },
+    'es': {
+        'indexTitle': 'Viajes en grupo pequeño — o un coche solo para vosotros',
+        'indexSubtitle': 'Un paseo de dos horas por la ciudad, un circuito por las tierras altas o cuatro días con una familia nómada. O un coche privado con conductor que habla inglés, por días y con la ruta a tu elección. Cada viaje en grupo pequeño lo guía alguien que vive aquí.',
+    },
+    'th': {
+        'indexTitle': 'ทัวร์กลุ่มเล็ก — หรือรถคันเดียวสำหรับคุณ',
+        'indexSubtitle': 'เดินชมเมืองสองชั่วโมง วนชมที่ราบสูง หรือสี่วันกับครอบครัวเร่นนาฏ หรือเช่ารถพร้อมคนขับที่พูดอังกฤษ คิดราคาตามวัน เลือกเส้นทางเอง ทุกทริปกลุ่มเล็กมีคนท้องถิ่นร่วมเดินทาง',
+    },
+}
+
+
 def main():
     for loc in ['zh', 'en', 'es', 'th']:
         path = os.path.join(BASE, f'{loc}.json')
@@ -167,9 +190,11 @@ def main():
         # 5. homepage description
         d['seoPages']['homeDesc'] = HOME_DESC[loc]
 
-        # 6. /routes hub metadata
+        # 6. /routes hub metadata + intro (now leads with the charter)
         d['seoPagesExtra']['routesIndexTitle'] = ROUTES_INDEX[loc]['title']
         d['seoPagesExtra']['routesIndexDesc'] = ROUTES_INDEX[loc]['desc']
+        d['routes']['indexTitle'] = ROUTES_INTRO[loc]['indexTitle']
+        d['routes']['indexSubtitle'] = ROUTES_INTRO[loc]['indexSubtitle']
 
         out = json.dumps(d, ensure_ascii=False, indent=2).replace('\n', '\r\n') + '\r\n'
         with io.open(path, 'w', encoding='utf-8', newline='') as f:
