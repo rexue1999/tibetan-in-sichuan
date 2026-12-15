@@ -9,7 +9,7 @@ import { routes as allRoutes } from '../content/routes';
  * crawlers see a meaningful lastmod instead of a timestamp that shifts on every
  * deploy (which Google learns to ignore).
  */
-const CONTENT_UPDATED = new Date('2026-10-19');
+const CONTENT_UPDATED = new Date('2026-12-15');
 
 /** Guide articles were added on this date. */
 const GUIDES_UPDATED = new Date('2026-10-19');

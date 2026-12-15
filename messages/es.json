@@ -24,7 +24,8 @@
     "slideOf": "Diapositiva {n} de {total}",
     "previousSlide": "Fotografía anterior",
     "nextSlide": "Fotografía siguiente",
-    "kicker": "Tíbet, sin el papeleo"
+    "kicker": "Tíbet, sin el papeleo",
+    "privateCar": "Coche privado · desde ¥1.200/día"
   },
   "expect": {
     "label": "Más allá de la postal",
@@ -442,7 +443,7 @@
       ]
     },
     "route4": {
-      "name": "Coche con conductor, por días",
+      "name": "Coche privado con conductor — por día",
       "tagline": "Un coche, un conductor que habla inglés y la ruta que tú decidas",
       "duration": "Desde 1 día · tarifa diaria",
       "tier": "Chárter",
@@ -542,8 +543,14 @@
         {
           "q": "¿Hay que pagar aparte la comida y el alojamiento del conductor?",
           "a": "No. En viajes de varios días ya están incluidos en la tarifa diaria. Él se organiza por su cuenta: no ocupa la habitación que reserváis ni se sienta a vuestra mesa."
+        },
+        {
+          "q": "Llegamos desde Singapur o Brunéi, ¿cómo reservamos?",
+          "a": "Escríbenos por WhatsApp con tus fechas, cuántos viajan y más o menos adónde quieren ir. Confirmamos el coche, el conductor y el total antes de que vuelen. Chengdu, Singapur y Brunéi comparten UTC+8, así que no hay diferencia horaria que ajustar."
         }
-      ]
+      ],
+      "seoTitle": "Coche privado con conductor en Chengdu — desde ¥1.200/día",
+      "seoDesc": "Coche privado con conductor que habla inglés en Chengdu y Sichuan Occidental: SUV ¥1.200/día, furgoneta de 7 plazas ¥1.500. Combustible, peajes y seguro incluidos. Reserva por WhatsApp."
     },
     "tierHead": "Precio por persona",
     "tierLabel": "Opción",
@@ -599,7 +606,10 @@
         "seats": "5–6 personas",
         "price": "¥1.500"
       }
-    ]
+    ],
+    "barTag": "Coche privado",
+    "barText": "Un coche con conductor que habla inglés desde ¥1.200 al día. Viajeros de Singapur y Brunéi reservan por WhatsApp.",
+    "waCta": "Reservar por WhatsApp"
   },
   "why": {
     "label": "La diferencia",
@@ -679,7 +689,7 @@
   },
   "seoPages": {
     "homeTitle": "Tíbet sin permiso | Viajes a la meseta tibetana desde Chengdu",
-    "homeDesc": "Sin permiso, sin itinerario fijo y sin grupo organizado. Kham y Amdo, dos de las tres regiones del Tíbet, empiezan a cuatro horas de Chengdu. Grupos de 2 a 8.",
+    "homeDesc": "Sin permiso, sin itinerario fijo y sin grupo organizado. Kham y Amdo empiezan a cuatro horas de Chengdu. Grupos privados de 2 a 8, o coche privado con conductor que habla inglés desde ¥1.200 al día.",
     "bookingTitle": "Reservar un tour por Chengdu o Sichuan Occidental - Contactanos",
     "bookingDesc": "Reserva un tour en grupo pequeno por Chengdu, el Tibet o el oeste de Sichuan. Escribenos por WhatsApp, correo o WeChat con tus fechas y numero de viajeros y preparamos un itinerario a medida en 24 horas."
   },
@@ -697,7 +707,9 @@
     "q5": "Cuanto cuesta un tour por el oeste de Sichuan y que incluye?",
     "a5": "Cada ruta indica un precio por persona, y el seguro de accidentes de viaje está incluido en el precio: el paseo tibetano por la ciudad desde US$39, la ruta por las tierras altas del oeste de Sichuan desde US$690 (3 días) hasta US$1,390 (7 días), y el campamento nómada desde US$999 para un grupo de cuatro, hasta US$875 por persona con cinco o seis personas. Un presupuesto estándar incluye el vehículo privado con conductor, un guía local que habla inglés, alojamiento, entradas a monasterios y zonas escénicas, y seguro nacional de accidentes de viaje con rescate en altura. Los vuelos internacionales y las compras personales no están incluidos.",
     "q6": "Pueden atender a quienes no hablan ingles o necesidades dieteticas?",
-    "a6": "Si. Nuestros guias hablan ingles, mandarin y tibetano, y tambien organizamos viajes en espanol y tailandes bajo peticion. Podemos arreglar comidas vegetarianas, veganas, halal y sin gluten en la ruta - indicalo al reservar para avisar a cada alojamiento con antelacion."
+    "a6": "Si. Nuestros guias hablan ingles, mandarin y tibetano, y tambien organizamos viajes en espanol y tailandes bajo peticion. Podemos arreglar comidas vegetarianas, veganas, halal y sin gluten en la ruta - indicalo al reservar para avisar a cada alojamiento con antelacion.",
+    "q7": "¿Puedo alquilar solo un coche con conductor, sin unirme a un tour?",
+    "a7": "Sí. Un SUV de 5 plazas (2–4 personas) cuesta ¥1.200 al día y una furgoneta de 7 plazas (5–6 personas) ¥1.500, con conductor que habla inglés, combustible, peajes y seguro incluidos. Hasta 300 km o 9 horas al día sin recargo, y en viajes de varios días la comida y el alojamiento del conductor están incluidos. Tú marcas la ruta: envía tus fechas y dirección por WhatsApp y te confirmamos el coche."
   },
   "seo": {
     "tagline": "La meseta tibetana sin permiso — viajes en pequeño grupo desde Chengdu",
@@ -1674,8 +1686,8 @@
     "aboutDesc": "Conoce al equipo de Chengdu Journeys. Viajes en grupos reducidos desde Chengdu al oeste tibetano de Sichuan, guiados por personas de las comunidades que visitamos.",
     "reviewsTitle": "Opiniones de Viajeros - Chengdu Journeys Sichuan y Tíbet",
     "reviewsDesc": "Lee lo que dicen los viajeros sobre nuestros viajes en grupo reducido desde Chengdu al altiplano tibetano del oeste de Sichuan.",
-    "routesIndexTitle": "Tours en Grupo Pequeño desde Chengdu - Viajes por Sichuan Occidental y el Tíbet",
-    "routesIndexDesc": "Compara nuestros viajes en grupo pequeño: un paseo de cultura tibetana por Chengdu, un circuito de 3-7 días por las tierras altas de Sichuan Occidental y una estancia con una familia nómada en las praderas de Zoige.",
+    "routesIndexTitle": "Tours en grupo pequeño y coche privado con conductor desde Chengdu",
+    "routesIndexDesc": "Tres viajes en grupo pequeño desde Chengdu — paseo de cultura tibetana, circuito por las tierras altas de Sichuan Occidental y estancia con familia nómada — más coche privado con conductor que habla inglés desde ¥1.200 al día. Reserva por WhatsApp.",
     "permitPageTitle": "Tíbet sin permiso: qué se puede y qué no",
     "permitPageDesc": "La Región Autónoma del Tíbet exige permiso, guía oficial e itinerario cerrado. Dos de las tres regiones no. Qué significa en la práctica."
   },

@@ -38,12 +38,23 @@ export async function generateMetadata({
   if (!route) return { title: 'Not Found' };
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
+  const messages = await getMessages();
+  const routeData = ((messages as any).routes?.[route.key] ?? {}) as Record<string, unknown>;
   const name = tr(`${route.key}.name` as any);
   const tagline = tr(`${route.key}.tagline` as any);
   const duration = tr(`${route.key}.duration` as any);
-  const description = tr(`${route.key}.description` as any);
 
-  const title = `${name} | ${tagline} - Chengdu Journeys`;
+  // The default title is `name | tagline - Chengdu Journeys`, which is the
+  // product's own voice but reads badly in a result snippet ("One car, one
+  // English-speaking driver, your route"). The charter overrides both title
+  // and description from messages with the words visitors actually search
+  // for — private car / private driver / English-speaking — the same way its
+  // price section overrides `priceHead`.
+  const seoTitle = routeData.seoTitle as string | undefined;
+  const seoDesc = routeData.seoDesc as string | undefined;
+  const description = seoDesc ?? tr(`${route.key}.description` as any);
+
+  const title = seoTitle ?? `${name} | ${tagline} - Chengdu Journeys`;
   const path = `/routes/${slug}`;
 
   return {

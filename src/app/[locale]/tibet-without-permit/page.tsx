@@ -90,6 +90,10 @@ const status: Record<Card['state'], string> = {
 
 export default async function PermitPage({ params: { locale } }: { params: { locale: string } }) {
   const t = await getTranslations({ locale, namespace: 'permitPage' });
+  // One more door out of this landing page: readers who want their own car
+  // and driver rather than a group trip. Reuses the charter's own label so
+  // there is no extra copy to keep translated.
+  const tch = await getTranslations({ locale, namespace: 'charter' });
 
   const answer = t.raw('answer.items') as string[];
   const cards = t.raw('regions.cards') as Card[];
@@ -396,6 +400,14 @@ export default async function PermitPage({ params: { locale } }: { params: { loc
               {t('cta.secondary')}
             </Link>
           </div>
+          <p className="mt-8 text-sm">
+            <Link
+              href={`/${locale}/routes/private-charter`}
+              className="text-[#8C3B2E] underline underline-offset-4 hover:text-[#1F1F1F] transition-colors"
+            >
+              {tch('cta')} <span aria-hidden>→</span>
+            </Link>
+          </p>
         </div>
       </section>
     </>

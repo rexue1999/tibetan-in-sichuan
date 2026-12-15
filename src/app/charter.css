@@ -156,8 +156,15 @@
   color: #6e665c;
 }
 
-.cj-charter-price .cta {
+.cj-charter-price .cta-row {
   margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+
+.cj-charter-price .cta {
   display: inline-flex;
   align-items: center;
   gap: 9px;
@@ -174,6 +181,119 @@
 .cj-charter-price .cta:hover {
   background: #75301f;
   transform: translateY(-1px);
+}
+
+/* Secondary route into the detail page. The WhatsApp button is the primary
+   action here because that is where these bookings actually start; the
+   detail link stays as text so it does not compete with it. */
+.cj-charter-price .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--brick);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.cj-charter-price .more:hover {
+  color: #5c2417;
+}
+
+/* ── Charter strip — the single-line door under the hero ─────────────────── */
+.cj-charter-bar {
+  background: var(--ink);
+  color: #f6f3ef;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.cj-charter-bar-wrap {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 32px;
+  flex-wrap: wrap;
+}
+
+.cj-charter-bar-copy {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 14px;
+  line-height: 1.55;
+  /* Basis 0, not auto: with `auto` the line-breaking pass measures the
+     unwrapped text, decides the row is full, and drops the buttons onto a
+     second line at the left edge. Letting the paragraph take whatever is
+     left lets it wrap inside its own column while the actions stay right. */
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.cj-charter-bar-tag {
+  flex: 0 0 auto;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--clay);
+  white-space: nowrap;
+}
+
+.cj-charter-bar-text {
+  color: rgba(246, 243, 239, 0.9);
+}
+
+.cj-charter-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px 20px;
+  flex-wrap: wrap;
+  flex: 0 0 auto;
+}
+
+.cj-charter-bar .wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: #25d366;
+  color: #0b3d22;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter 0.2s, transform 0.2s;
+}
+
+.cj-charter-bar .wa:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.cj-charter-bar .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: rgba(246, 243, 239, 0.82);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+
+.cj-charter-bar .more:hover {
+  color: #fff;
 }
 
 @media (max-width: 900px) {
@@ -197,6 +317,25 @@
   }
   .cj-charter-price .cta {
     width: 100%;
+    justify-content: center;
+  }
+
+  .cj-charter-bar-wrap {
+    padding: 14px 24px;
+  }
+  .cj-charter-bar-copy {
+    display: block;
+    font-size: 13.5px;
+  }
+  .cj-charter-bar-tag {
+    display: block;
+    margin-bottom: 3px;
+  }
+  .cj-charter-bar-actions {
+    width: 100%;
+  }
+  .cj-charter-bar .wa {
+    flex: 1 1 auto;
     justify-content: center;
   }
 }

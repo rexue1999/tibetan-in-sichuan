@@ -12,8 +12,9 @@ import {
 import { buildLocalizedAlternates } from '../../lib/seo';
 import { guides } from '../../content/guides';
 import { publishedReviews, reviewText } from '../../content/reviews';
-import { routes, itineraryRoutes } from '../../content/routes';
+import { routes, itineraryRoutes, charterRoute } from '../../content/routes';
 import CharterBand from './charter-band';
+import CharterStrip from './charter-strip';
 import '../home.css';
 
 /**
@@ -122,13 +123,13 @@ export default async function Home({ params: { locale } }: { params: { locale: s
     t('slideOf', { n: i + 1, total: HERO_FRAMES.length })
   );
 
-  // Site-wide FAQPage schema. Kept here (not in layout.tsx) because these six
+  // Site-wide FAQPage schema. Kept here (not in layout.tsx) because these
   // questions are only rendered on this page — FAQ markup must describe
   // content the user can actually see.
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: ([1, 2, 3, 4, 5, 6] as const).map((i) => ({
+    mainEntity: ([1, 2, 3, 4, 5, 6, 7] as const).map((i) => ({
       '@type': 'Question',
       name: tf(`q${i}` as any),
       acceptedAnswer: {
@@ -187,12 +188,33 @@ export default async function Home({ params: { locale } }: { params: { locale: s
             <Link href={`/${locale}/routes`} className="cj-btn cj-btn-light">
               {t('cta')} <span aria-hidden>→</span>
             </Link>
+            {/*
+              The charter sits in the hero rather than only further down: a
+              fair share of guests arrive from Singapore and Brunei already
+              looking for a car by the day, and without a first-screen door
+              they had to scroll past five argument sections to find it.
+            */}
+            <Link
+              href={`/${locale}/routes/${charterRoute.slug}`}
+              className="cj-btn cj-btn-ghost"
+            >
+              {t('privateCar')} <span aria-hidden>→</span>
+            </Link>
             <Link href={`/${locale}#permit`} className="cj-btn cj-btn-ghost">
               {t('learnMore')}
             </Link>
           </div>
         </div>
       </section>
+
+      {/* ==============================
+          CHARTER STRIP
+          ==============================
+          One line directly under the hero: what the charter is, and the two
+          ways in (WhatsApp, or the detail page). The full band with rates
+          reappears at the top of the product section below.
+      */}
+      <CharterStrip locale={locale} />
 
       {/* ==============================
           THE ARGUMENT
@@ -228,6 +250,15 @@ export default async function Home({ params: { locale } }: { params: { locale: s
       </figure>
 
       {/* ==============================
+          CHARTER
+          ==============================
+          A service, not a fourth itinerary: per car, per day, no fixed route.
+          It leads the product section rather than following the three cards,
+          so the visitor looking for a car sees rates before the itineraries;
+          the cards below are still the three planned routes. */}
+      <CharterBand locale={locale} />
+
+      {/* ==============================
           PRODUCT TIERS
           ============================== */}
       <section id="trips" className="cj-sec">
@@ -250,14 +281,6 @@ export default async function Home({ params: { locale } }: { params: { locale: s
           </div>
         </div>
       </section>
-
-      {/* ==============================
-          CHARTER
-          ==============================
-          A service, not a fourth itinerary: per car, per day, no fixed route.
-          It sits below the three cards rather than among them so the "three
-          ways" reading of the section above stays intact. */}
-      <CharterBand locale={locale} />
 
       {/* ==============================
           WHO TAKES YOU
@@ -423,7 +446,7 @@ export default async function Home({ params: { locale } }: { params: { locale: s
             </div>
           </div>
           <dl className="cj-faq">
-            {([1, 2, 3, 4, 5, 6] as const).map((i) => (
+            {([1, 2, 3, 4, 5, 6, 7] as const).map((i) => (
               <details key={i}>
                 <summary>
                   <dt>

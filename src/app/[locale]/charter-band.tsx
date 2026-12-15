@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { charterRoute } from '../../content/routes';
+import { CONTACT } from '../../content/company';
 import '../charter.css';
 
 /**
@@ -51,9 +52,23 @@ export default async function CharterBand({ locale }: { locale: string }) {
             ))}
           </ul>
           <p className="note">{t('note')}</p>
-          <Link href={`/${locale}/routes/${charterRoute.slug}`} className="cta">
-            {t('cta')} <span aria-hidden>→</span>
-          </Link>
+          <div className="cta-row">
+            {/* Primary action is WhatsApp: these bookings start there, and a
+                visitor who has already seen the rates should not have to read
+                a second page before they can ask. The detail page stays one
+                tap away as the secondary link. */}
+            <a
+              href={CONTACT.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cta"
+            >
+              {t('waCta')} <span aria-hidden>→</span>
+            </a>
+            <Link href={`/${locale}/routes/${charterRoute.slug}`} className="more">
+              {t('cta')} <span aria-hidden>→</span>
+            </Link>
+          </div>
         </div>
       </div>
     </section>

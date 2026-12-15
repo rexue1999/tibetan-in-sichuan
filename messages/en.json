@@ -24,7 +24,8 @@
     "slideOf": "Slide {n} of {total}",
     "previousSlide": "Previous photograph",
     "nextSlide": "Next photograph",
-    "kicker": "Tibet, without the paperwork"
+    "kicker": "Tibet, without the paperwork",
+    "privateCar": "Private car · from ¥1,200/day"
   },
   "expect": {
     "label": "Beyond the postcard",
@@ -442,7 +443,7 @@
       ]
     },
     "route4": {
-      "name": "Private Charter — by the day",
+      "name": "Private Car & Driver — by the Day",
       "tagline": "One car, one English-speaking driver, your route",
       "duration": "From 1 day · priced daily",
       "tier": "Charter",
@@ -542,8 +543,14 @@
         {
           "q": "Do we pay extra for the driver’s food and lodging?",
           "a": "No. On multi-day trips they are already inside the daily rate. He arranges his own — he does not take the room you booked, and he does not join your table."
+        },
+        {
+          "q": "We’re flying in from Singapore or Brunei — how do we book?",
+          "a": "Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you fly. Chengdu, Singapore and Brunei all keep UTC+8, so there is no time difference to plan around."
         }
-      ]
+      ],
+      "seoTitle": "Chengdu Private Car with English-Speaking Driver — ¥1,200/Day",
+      "seoDesc": "Private car with an English-speaking driver from Chengdu: 5-seat SUV ¥1,200/day, 7-seat van ¥1,500. Fuel, tolls and insurance included. Book on WhatsApp."
     },
     "tierHead": "Per person",
     "tierLabel": "Option",
@@ -599,7 +606,10 @@
         "seats": "5–6 guests",
         "price": "¥1,500"
       }
-    ]
+    ],
+    "barTag": "Private car",
+    "barText": "A car and an English-speaking driver from ¥1,200 a day. Travellers from Singapore and Brunei book on WhatsApp.",
+    "waCta": "Book on WhatsApp"
   },
   "why": {
     "label": "The difference",
@@ -679,7 +689,7 @@
   },
   "seoPages": {
     "homeTitle": "Tibet Without the Permit | Tibetan Plateau Tours from Chengdu",
-    "homeDesc": "No permit, no fixed itinerary, no tour group. Kham and Amdo — two of Tibet's three regions — start four hours west of Chengdu. Private groups of 2-8.",
+    "homeDesc": "Tibet without the permit: Kham and Amdo start four hours west of Chengdu. Private groups of 2–8, or a private car with an English-speaking driver from ¥1,200/day.",
     "bookingTitle": "Book a Chengdu or Western Sichuan Tour - Contact Us",
     "bookingDesc": "Book a small-group Chengdu, Tibet or Western Sichuan tour. Message us on WhatsApp, email or WeChat with your dates and group size and we will build a custom itinerary within 24 hours."
   },
@@ -697,7 +707,9 @@
     "q5": "What does a Western Sichuan tour typically cost, and what is included?",
     "a5": "Every route lists a price per person, and travel-accident insurance is included in the price: the Tibetan walking tour from US$39, the Western Sichuan highland loop from US$690 (3 days) up to US$1,390 (7 days), and the nomad camp from US$999 for a group of four, down to US$875 per person at five or six guests. A standard quote covers the private vehicle and driver, an English-speaking local guide, accommodation, entrance fees to monasteries and scenic areas, and domestic travel-accident insurance including highland rescue. International flights and personal shopping are not included.",
     "q6": "Can you accommodate non-English speakers or specific dietary needs?",
-    "a6": "Yes. Our guides speak English, Mandarin and Tibetan, and we also run trips in Spanish and Thai on request. Vegetarian, vegan, halal and gluten-free meals can be arranged along the route - just tell us at the time of booking so we can brief each guesthouse in advance."
+    "a6": "Yes. Our guides speak English, Mandarin and Tibetan, and we also run trips in Spanish and Thai on request. Vegetarian, vegan, halal and gluten-free meals can be arranged along the route - just tell us at the time of booking so we can brief each guesthouse in advance.",
+    "q7": "Can I hire just a car and driver, without joining a tour?",
+    "a7": "Yes. A 5-seat SUV (2–4 guests) is ¥1,200 a day and a 7-seat van (5–6 guests) ¥1,500, with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours a day with no surcharge, and the driver’s food and lodging are covered on multi-day trips. You set the route — send your dates and direction on WhatsApp and we confirm the car."
   },
   "seo": {
     "tagline": "The Tibetan plateau without the permit — small-group journeys from Chengdu",
@@ -1674,8 +1686,8 @@
     "aboutDesc": "Meet the small team behind Chengdu Journeys. Small-group journeys from Chengdu into Tibetan Western Sichuan, led by guides from the communities we visit.",
     "reviewsTitle": "Traveller Reviews - Chengdu Journeys Sichuan & Tibet Tours",
     "reviewsDesc": "Read what travellers say about our small-group journeys from Chengdu into the Tibetan highlands of Western Sichuan. Verified guest feedback.",
-    "routesIndexTitle": "Small-Group Tours from Chengdu - Western Sichuan & Tibet Trips",
-    "routesIndexDesc": "Compare our small-group trips: a Chengdu Tibetan culture walk, a 3-7 day Western Sichuan highland loop, and a nomad family stay on the Zoige grasslands.",
+    "routesIndexTitle": "Chengdu Small-Group Tours & Private Car with Driver — Western Sichuan",
+    "routesIndexDesc": "Three small-group trips from Chengdu — a Tibetan culture walk, a Western Sichuan highland loop and a nomad family stay — plus a private car with an English-speaking driver from ¥1,200 a day. Book on WhatsApp.",
     "permitPageTitle": "Tibet Without a Permit: What You Can and Cannot Do",
     "permitPageDesc": "The Tibet Autonomous Region needs a permit, a licensed guide and a fixed itinerary. Two of Tibet’s three regions do not. What that means in practice."
   },

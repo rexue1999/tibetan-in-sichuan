@@ -107,6 +107,12 @@ export default async function RoutesIndexPage({
         </div>
       </section>
 
+      {/* The charter is a service, not a fourth itinerary, so it gets the
+          full-width band instead of a fourth card in a 3-up grid. It comes
+          first on this hub: travellers who arrive looking for a car by the
+          day should meet it before the three planned routes. */}
+      <CharterBand locale={locale} />
+
       <section className="py-20 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-3 gap-6">
@@ -116,10 +122,6 @@ export default async function RoutesIndexPage({
           </div>
         </div>
       </section>
-
-      {/* The charter is a service, not a fourth itinerary, so it gets the
-          full-width band instead of a fourth card in a 3-up grid. */}
-      <CharterBand locale={locale} />
 
       <section className="py-20 px-6 bg-[#F5F2ED] text-center">
         <div className="max-w-xl mx-auto">
