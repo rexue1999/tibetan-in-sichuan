@@ -15,6 +15,7 @@ import { publishedReviews, reviewText } from '../../content/reviews';
 import { routes, itineraryRoutes, charterRoute } from '../../content/routes';
 import CharterBand from './charter-band';
 import CharterStrip from './charter-strip';
+import EnglishHome from './english-home';
 import '../home.css';
 
 /**
@@ -77,8 +78,14 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'hero' });
   const tp = await getTranslations({ locale, namespace: 'seoPages' });
 
+  const isEn = locale === 'en';
   const title = tp('homeTitle');
   const description = tp('homeDesc');
+  const ogTitle = isEn ? tp('homeOgTitle') : title;
+  const ogDescription = isEn ? tp('homeOgDesc') : description;
+  const ogAlt = isEn
+    ? tp('homeOgAlt')
+    : 'Chengdu Journeys — small-group trips and private cars from Chengdu into Western Sichuan';
 
   /*
     The homepage previously shipped without og:image / og:locale and without a
@@ -92,8 +99,8 @@ export async function generateMetadata({
     description,
     alternates: buildLocalizedAlternates(locale, ''),
     openGraph: {
-      title,
-      description,
+      title: ogTitle,
+      description: ogDescription,
       url: `${SITE_URL}/${locale}`,
       siteName: 'Chengdu Journeys',
       locale: ogLocale(locale),
@@ -104,14 +111,14 @@ export async function generateMetadata({
           url: '/images/og-image.png',
           width: 1200,
           height: 630,
-          alt: 'Chengdu Journeys — small-group trips and private cars from Chengdu into Western Sichuan',
+          alt: ogAlt,
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
-      title,
-      description,
+      title: ogTitle,
+      description: ogDescription,
       images: ['/images/og-image.png'],
     },
   };
@@ -119,6 +126,13 @@ export async function generateMetadata({
 
 export default async function Home({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale);
+
+  // English homepage carries the Private Car & Driver positioning. The other
+  // locales keep the original homepage implementation below, untouched.
+  if (locale === 'en') {
+    return <EnglishHome locale={locale} />;
+  }
+
   const t = await getTranslations({ locale, namespace: 'hero' });
   const tr = await getTranslations({ locale, namespace: 'routes' });
   const tg = await getTranslations({ locale, namespace: 'gallery' });

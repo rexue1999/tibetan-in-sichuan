@@ -273,9 +273,14 @@ export default async function LocaleLayout({
             itemOffered: {
               '@type': 'Service',
               serviceType: 'Private car with driver',
-              name: 'Private Charter — 5-seat SUV, by the day',
+              name:
+                locale === 'en'
+                  ? 'Private Car & Driver — 5-seat SUV, by the day'
+                  : 'Private Charter — 5-seat SUV, by the day',
               description:
-                'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
+                locale === 'en'
+                  ? 'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.'
+                  : 'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
               url: `${SITE_URL}/${locale}/routes/private-charter`,
               areaServed: { '@type': 'Place', name: 'Sichuan' },
             },
@@ -299,9 +304,14 @@ export default async function LocaleLayout({
             itemOffered: {
               '@type': 'Service',
               serviceType: 'Private car with driver',
-              name: 'Private Charter — 7-seat van, by the day',
+              name:
+                locale === 'en'
+                  ? 'Private Car & Driver — 7-seat van, by the day'
+                  : 'Private Charter — 7-seat van, by the day',
               description:
-                'A 7-seat van for 5–6 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
+                locale === 'en'
+                  ? 'A 7-seat van for 5–6 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.'
+                  : 'A 7-seat van for 5–6 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
               url: `${SITE_URL}/${locale}/routes/private-charter`,
               areaServed: { '@type': 'Place', name: 'Sichuan' },
             },

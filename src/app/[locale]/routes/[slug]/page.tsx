@@ -2,6 +2,7 @@ import { getTranslations, getMessages, setRequestLocale } from 'next-intl/server
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ItinerarySection from './itinerary-section';
+import EnglishPrivateCharter from '../../english-private-charter';
 import { locales } from '../../../../i18n';
 import {
   SITE_URL,
@@ -76,7 +77,16 @@ export async function generateMetadata({
   return {
     title,
     description,
-    keywords: route.keywords,
+    // English metadata uses the confirmed "Private Car & Driver" naming.
+    // Other locales keep the shared, locale-independent keyword list.
+    keywords:
+      locale === 'en'
+        ? route.keywords.map((k) => {
+            if (k === 'Chengdu private car hire') return 'Chengdu private car and driver';
+            if (k === 'Chengdu charter van English driver') return 'Chengdu private van with English-speaking driver';
+            return k;
+          })
+        : route.keywords,
     alternates: buildLocalizedAlternates(locale, path),
     openGraph: {
       title,
@@ -109,6 +119,38 @@ export default async function RouteDetail({
   if (!route) notFound();
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
+
+  // English Private Charter is a dedicated landing page (locale === 'en').
+  // Handled before the generic template reads route4 itinerary/FAQ fields,
+  // which are no longer present in en.json. zh/es/th keep the template below.
+  if (locale === 'en' && route.kind === 'charter') {
+    const breadcrumbJsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: tr('labels.home' as any),
+          item: `${SITE_URL}/${locale}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: tr('labels.trips' as any),
+          item: `${SITE_URL}/${locale}#trips`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: tr(`${route.key}.name` as any),
+          item: `${SITE_URL}/${locale}/routes/${slug}`,
+        },
+      ],
+    };
+    return <EnglishPrivateCharter locale={locale} breadcrumbJsonLd={breadcrumbJsonLd} />;
+  }
+
   const tu = await getTranslations({ locale, namespace: 'upsell' });
   const messages = await getMessages({ locale });
 

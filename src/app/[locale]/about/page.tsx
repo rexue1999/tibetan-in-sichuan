@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { teamMembers, companyFacts, companyValues, CONTACT } from '../../../content/company';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
+import EnglishAbout from '../english-about';
 
 export async function generateMetadata({
   params: { locale },
@@ -48,6 +49,11 @@ function initials(name: string): string {
 
 export default async function AboutPage({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale);
+
+  // English About is a dedicated component (locale === 'en').
+  // zh/es/th keep the original template and copy below.
+  if (locale === 'en') return <EnglishAbout locale={locale} />;
+
   const t = await getTranslations({ locale, namespace: 'about' });
 
   const story = t.raw('story') as unknown as string[];
