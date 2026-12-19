@@ -11,6 +11,26 @@ const nextConfig = {
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
+  /*
+    Locale-aware 404s. Next 14 prerenders a single root `_not-found.html` for
+    unmatched paths, so Vercel would serve the same English document for
+    `/zh/nope`, `/es/nope`, `/th/nope`, etc. Fallback rewrites run only after
+    every real route (static, SSG and dynamic) has been tried, so valid pages
+    are untouched. Unmatched `/<locale>/...` URLs are sent to the server route
+    handler, which returns a real 404 with the right `<html lang>` and copy.
+  */
+  async rewrites() {
+    return {
+      beforeFiles: [],
+      afterFiles: [],
+      fallback: [
+        {
+          source: '/:locale(en|es|th|zh)/:path*',
+          destination: '/api/not-found/:locale',
+        },
+      ],
+    };
+  },
   headers: async () => [
     {
       source: '/images/:path*',

@@ -4,9 +4,10 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { whatsappLink, WA_INQUIRY } from '../content/company';
 
+import { NOT_FOUND_COPY, resolveNotFoundLocale } from '../lib/not-found-copy';
+
 /**
- * Shared 404 body, used by both `app/not-found.tsx` (invalid locale or
- * unmatched path) and `app/[locale]/not-found.tsx` (unknown trip/guide slug).
+ * Shared 404 body rendered by the root `not-found.tsx` boundary.
  *
  * Styles are inline rather than Tailwind classes: the root 404 renders before
  * the `[locale]` layout — the only place the stylesheets are imported — so
@@ -14,49 +15,15 @@ import { whatsappLink, WA_INQUIRY } from '../content/company';
  *
  * The locale comes from the URL instead of params because not-found files
  * receive none. A visitor on /zh/... keeps Chinese copy and Chinese links.
+ * (Locale-prefixed misses are handled server-side by the rewrite in
+ * next.config.mjs and `/api/not-found/[locale]`; this component covers the
+ * static fallback, which defaults to English.)
  */
-const COPY = {
-  en: {
-    label: '404',
-    title: 'Page not found',
-    body: 'The page you were looking for does not exist or has moved.',
-    home: 'Back to home',
-    trips: 'Trips & private car',
-    wa: 'Ask on WhatsApp',
-  },
-  zh: {
-    label: '404',
-    title: '页面不存在',
-    body: '你访问的页面不存在，或者已经移动。',
-    home: '返回首页',
-    trips: '查看线路与包车',
-    wa: 'WhatsApp 咨询',
-  },
-  es: {
-    label: '404',
-    title: 'Página no encontrada',
-    body: 'La página que buscas no existe o se ha movido.',
-    home: 'Volver al inicio',
-    trips: 'Rutas y coche privado',
-    wa: 'Preguntar por WhatsApp',
-  },
-  th: {
-    label: '404',
-    title: 'ไม่พบหน้านี้',
-    body: 'หน้าที่คุณกำลังหาอาจไม่มีอยู่หรือถูกย้ายไปแล้ว',
-    home: 'กลับหน้าแรก',
-    trips: 'ดูเส้นทางและรถส่วนตัว',
-    wa: 'สอบถามทาง WhatsApp',
-  },
-} as const;
-
-type LocaleKey = keyof typeof COPY;
-
 export default function NotFoundBody() {
   const pathname = usePathname() ?? '';
   const match = pathname.match(/^\/(en|es|th|zh)(?:\/|$)/);
-  const loc = (match?.[1] ?? 'en') as LocaleKey;
-  const c = COPY[loc];
+  const loc = resolveNotFoundLocale(match?.[1]);
+  const c = NOT_FOUND_COPY[loc];
 
   const btnBase = {
     display: 'inline-block',
