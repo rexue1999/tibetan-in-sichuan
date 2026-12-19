@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import RouteCard from '../route-card';
+import EnglishRoutesBody from '../english-routes-body';
 import { routes, itineraryRoutes } from '../../../content/routes';
 import CharterBand from '../charter-band';
 import { whatsappLink, WA_INQUIRY } from '../../../content/company';
@@ -98,6 +99,10 @@ export default async function RoutesIndexPage({
 
   return (
     <>
+      {locale === 'en' ? (
+        <EnglishRoutesBody locale={locale} />
+      ) : (
+        <>
       <section className="pt-32 pb-16 px-6 bg-[#D9D0C5]">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-3xl md:text-5xl font-light tracking-[-0.5px] leading-tight mb-6">
@@ -147,6 +152,8 @@ export default async function RoutesIndexPage({
           </div>
         </div>
       </section>
+        </>
+      )}
 
       <script
         type="application/ld+json"

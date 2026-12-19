@@ -12,10 +12,17 @@
   },
   "hero": {
     "brand": "CHENGDU JOURNEYS",
-    "title": "The Tibetan plateau, <em>without the permit.</em>",
-    "subtitle": "The Tibet Autonomous Region needs a permit, a licensed guide and three weeks' notice. Western Sichuan needs a four-hour drive. The same monasteries, the same nomads, the same 7,556-metre peak.",
-    "cta": "See the routes",
-    "learnMore": "Why not Tibet?",
+    "kicker": "Private Car & Driver · Chengdu",
+    "title": "Discover Sichuan, <em>your way.</em>",
+    "subtitle": "Private Car & Driver from Chengdu, with an English-Speaking Driver.",
+    "lead": "A private vehicle of your own, an English-speaking driver and an itinerary built around your group. Explore Chengdu, the mountains of Western Sichuan and the road in between — at your own pace.",
+    "primaryCta": "Get a Free Private Trip Quote",
+    "secondaryCta": "Explore Private Car Services",
+    "pills": [
+      "Private vehicle only",
+      "English-speaking driver",
+      "From ¥1,200 / day"
+    ],
     "photo1": "Batang grassland under blue sky · western Sichuan",
     "photo2": "Gongga Mountain, 7,556 m · western Sichuan",
     "photo3": "Genie cloud sea over the ridge · western Sichuan",
@@ -23,9 +30,7 @@
     "photo5": "The Potala Palace · Lhasa",
     "slideOf": "Slide {n} of {total}",
     "previousSlide": "Previous photograph",
-    "nextSlide": "Next photograph",
-    "kicker": "Tibet, without the paperwork",
-    "privateCar": "Private car · from ¥1,200/day"
+    "nextSlide": "Next photograph"
   },
   "expect": {
     "label": "Beyond the postcard",
@@ -33,7 +38,7 @@
     "text": "Most travelers see cities. We take you further — into places where cultures shift, landscapes open, and the journey becomes the destination."
   },
   "routes": {
-    "insuranceBadge": "Insurance included",
+    "insuranceBadge": "Insurance details confirmed in your written quote",
     "title": "Three ways to go deeper.",
     "subtitle": "Our journeys",
     "ctaAll": "Explore All Trips",
@@ -78,8 +83,7 @@
         "All temple and site entrance fees",
         "Tibetan butter tea and snacks",
         "Guozhuang dance performance",
-        "Metro pickup at Gaoshengqiao Exit G",
-        "Domestic travel-accident insurance"
+        "Metro pickup at Gaoshengqiao Exit G"
       ],
       "excludes": [
         "Hotel pickup and drop-off",
@@ -98,7 +102,7 @@
         },
         {
           "q": "What happens if it rains?",
-          "a": "The walk runs in light rain and we adjust the route to stay under cover where possible. In the event of serious weather we will reschedule or refund in full."
+          "a": "The walk runs in light rain and we adjust the route to stay under cover where possible. If the weather is serious, contact us on WhatsApp and we will confirm the alternatives in writing."
         },
         {
           "q": "Can I join if I have dietary restrictions?",
@@ -109,19 +113,17 @@
           "a": "We meet at Gaoshengqiao Metro Station Exit G, which is on Line 3. Your guide will be holding a Chengdu Journeys sign. We will send the exact location on WhatsApp the day before."
         }
       ],
-      "priceNote": "Flat rate — private groups of up to 8 welcome, no minimum booking. Travel-accident insurance is included.",
+      "priceNote": "Flat rate for groups of up to 8, no minimum booking. Availability and departure dates are confirmed individually. Insurance: Coverage details will be confirmed in your written quotation.",
       "groupSize": "1–8 guests",
       "hotelStandard": "N/A — a walking tour, no overnight stay",
       "cancellation": [
-        "24 hours or more before departure: full refund",
-        "Under 24 hours: reschedule free of charge, or 50% refund",
-        "No-show: no refund"
+        "Cancellation and amendment terms will be confirmed in your written quotation."
       ],
       "priceTiers": [
         {
           "label": "Any group size",
           "price": "US$39 / person",
-          "note": "Flat rate, private groups welcome"
+          "note": "Flat rate, small groups up to 8"
         }
       ]
     },
@@ -261,8 +263,7 @@
         "All monastery and scenic area entrance fees",
         "Overnight accommodation as per your chosen itinerary",
         "Oxygen supply and a basic first-aid kit in the vehicle",
-        "Bottled water throughout the journey",
-        "Domestic travel-accident insurance, including highland rescue"
+        "Bottled water throughout the journey"
       ],
       "excludes": [
         "Meals not listed in the itinerary (budget roughly 60–120 CNY per day)",
@@ -291,13 +292,11 @@
           "a": "Late May to early October for reliable roads and green grasslands. Mid-October onwards brings the autumn colour but colder nights. Winter travel is possible, though some high passes may close after snow."
         }
       ],
-      "priceNote": "Based on 2 travellers sharing. Longer itineraries cost less per day — 3 days US$690, 4 days US$850, 5 days US$1,050, 7 days US$1,390. Travel-accident insurance is included.",
-      "groupSize": "2–8 guests (private departure)",
+      "priceNote": "Based on 2 travellers sharing. Longer itineraries cost less per day — 3 days US$690, 4 days US$850, 5 days US$1,050, 7 days US$1,390. Insurance: Coverage details will be confirmed in your written quotation.",
+      "groupSize": "2–8 guests",
       "hotelStandard": "Locally rated boutique hotels and Tibetan guesthouses, twin share. Higher categories available on request",
       "cancellation": [
-        "6 days or more before departure: full refund",
-        "2–6 days before departure: 50% refund",
-        "Under 2 days: no refund"
+        "Cancellation and amendment terms will be confirmed in your written quotation."
       ],
       "priceTiers": [
         {
@@ -382,8 +381,7 @@
         "Yak milking, butter-tea making and tsampa sessions with the family",
         "Plateau horse riding on the Yellow River grasslands",
         "Local Tibetan guide and camp hosts",
-        "Oxygen supply and a basic first-aid kit",
-        "Domestic travel-accident insurance, including highland rescue"
+        "Oxygen supply and a basic first-aid kit"
       ],
       "excludes": [
         "Travel to and from Chengdu (we can advise on flights and trains)",
@@ -409,16 +407,14 @@
         },
         {
           "q": "Is the departure date fixed?",
-          "a": "The listed dates are a sample. We run this journey on flexible dates for private groups, and it works best from June to September when the family is in their summer camp and the grasslands are green."
+          "a": "No fixed departure dates are promised. The itinerary shown is a four-day sample; availability and departure dates are confirmed individually. The camp works best from June to September, when the family is in their summer camp and the grasslands are green."
         }
       ],
-      "priceNote": "The camp is a fixed-cost stay, so the per-person price falls as your group grows — 2 guests US$1,490, 3 guests US$1,240, 4 guests US$999, 5–6 guests US$875. Four days, all meals and camp activities included. Travel-accident insurance is included.",
-      "groupSize": "2–6 guests (private departure)",
+      "priceNote": "The camp is a fixed-cost stay, so the per-person price falls as your group grows — 2 guests US$1,490, 3 guests US$1,240, 4 guests US$999, 5–6 guests US$875. Four days, all meals and camp activities included. Insurance: Coverage details will be confirmed in your written quotation.",
+      "groupSize": "2–6 guests",
       "hotelStandard": "Three nights in a traditional black yak-hair tent at the nomadic camp; one night in a Chengdu hotel at either end",
       "cancellation": [
-        "30 days or more before departure: full refund, less any camp deposit already paid",
-        "Under 30 days: the camp deposit is non-refundable",
-        "Dates are flexible — ask us to move your booking at no extra charge"
+        "Cancellation and amendment terms will be confirmed in your written quotation."
       ],
       "priceTiers": [
         {
@@ -443,114 +439,12 @@
       ]
     },
     "route4": {
-      "name": "Private Car & Driver — by the Day",
-      "tagline": "One car, one English-speaking driver, your route",
-      "duration": "From 1 day · priced daily",
+      "name": "Private Car & Driver from Chengdu",
+      "tagline": "A private vehicle, an English-speaking driver, your route",
+      "duration": "From 1 day · priced per vehicle, per day",
       "tier": "Charter",
-      "pricing": "¥1,200–1,500 / day",
-      "meetingPoint": "Any hotel in downtown Chengdu",
-      "meetingTime": "Whenever you like",
-      "description": "A car and a driver from ¥1,200 a day — ¥1,200 for a 5-seat SUV, ¥1,500 for a 7-seat van. Vehicle, English-speaking driver, fuel, tolls and insurance included, and on multi-day trips the driver’s own food and lodging are on us. Up to 300 km or 9 hours a day with no surcharge — Dujiangyan, Qingcheng Shan, Siguniang Shan, Danba, Xinduqiao, Seda: you pick the direction, and the car stops when you ask.",
-      "highlights": [
-        "The car is yours for the day",
-        "300 km / 9 hours included, no surcharge",
-        "Driver’s food and lodging covered on multi-day trips",
-        "A driver you can actually talk to",
-        "Door to door from your Chengdu hotel"
-      ],
-      "itinerary": [
-        {
-          "title": "Hotel pickup",
-          "duration": "08:00",
-          "desc": "We confirm the time the night before. The driver waits at your hotel door; bags go in the back."
-        },
-        {
-          "title": "On the road",
-          "duration": "Morning",
-          "desc": "You set the direction. A photo stop, a village tea house, a temple you spotted from the road — say so and the car stops."
-        },
-        {
-          "title": "Lunch",
-          "duration": "Midday",
-          "desc": "The driver takes you where locals eat, or you pick your own place. Meals are not part of the car price."
-        },
-        {
-          "title": "Drop-off",
-          "duration": "Evening",
-          "desc": "He drops you at tonight's hotel and confirms tomorrow's start. The day runs until your 300 km or 9 hours are used."
-        }
-      ],
-      "includes": [
-        "5-seat SUV (2–4 guests) — ¥1,200 / day",
-        "7-seat van (5–6 guests) — ¥1,500 / day",
-        "English-speaking driver",
-        "Fuel",
-        "Tolls and bridge fees",
-        "Vehicle and passenger insurance",
-        "300 km or 9 hours per day, whichever comes first",
-        "Pickup and drop-off at any downtown Chengdu hotel",
-        "Driver’s food and lodging on multi-day trips"
-      ],
-      "excludes": [
-        "Your accommodation and meals",
-        "Entrance tickets",
-        "Anything beyond 300 km / 9 hours (agreed before departure, billed on actuals)",
-        "Tips (optional)"
-      ],
-      "priceNote": "Priced per car, not per person. Multi-day trips add up by the day — from ¥3,600 for 3 days, from ¥6,000 for 5. The driver’s food and lodging are already inside it, and the total is confirmed before you leave. Insurance included.",
-      "groupSize": "1–6 guests (vehicle matched to group size)",
-      "hotelStandard": "Not included — we can book it to your budget",
-      "cancellation": [
-        "6 days or more before departure: full refund",
-        "2–6 days before departure: 50% refund",
-        "Under 2 days: no refund"
-      ],
-      "priceTiers": [
-        {
-          "label": "5-seat SUV",
-          "price": "¥1,200 / day",
-          "note": "2–4 guests"
-        },
-        {
-          "label": "7-seat van",
-          "price": "¥1,500 / day",
-          "note": "5–6 guests"
-        }
-      ],
-      "priceHead": "By vehicle · by day",
-      "itineraryHead": "A charter day, hour by hour",
-      "faq": [
-        {
-          "q": "What is the difference between ¥1,200 and ¥1,500?",
-          "a": "The car. ¥1,200 is a 5-seat SUV for 2–4 guests; ¥1,500 is a 7-seat van for 5–6, with room to spare for the bags. What is included is the same: vehicle, English-speaking driver, fuel, tolls and insurance."
-        },
-        {
-          "q": "How is the 300 km counted?",
-          "a": "By the distance actually driven that day, from hotel pickup to hotel drop-off. Around Chengdu a normal day is 150–250 km, which covers Dujiangyan, Qingcheng Shan and Jiezi."
-        },
-        {
-          "q": "What if we go over 300 km or 9 hours?",
-          "a": "Tell us in advance and there is no hidden charge. We agree the rough route before departure; the excess is billed on actual distance and time and written into the confirmation — not sprung on you mid-road."
-        },
-        {
-          "q": "Does the driver really speak English?",
-          "a": "Yes — route, timing, meals and hotels are all fine in English. He does not guide at sights; if you want commentary we can add a guide."
-        },
-        {
-          "q": "Can we change the route on the day?",
-          "a": "Change direction or add a stop as long as you stay inside 300 km / 9 hours, at no extra cost. A whole new route needs a day’s notice so the driver can replan."
-        },
-        {
-          "q": "Do we pay extra for the driver’s food and lodging?",
-          "a": "No. On multi-day trips they are already inside the daily rate. He arranges his own — he does not take the room you booked, and he does not join your table."
-        },
-        {
-          "q": "How do we book, and what do you need from us?",
-          "a": "Message us on WhatsApp with your dates, how many of you are travelling and roughly where you want to go. We confirm the car, the driver and the total before you travel."
-        }
-      ],
-      "seoTitle": "Chengdu Private Car with English-Speaking Driver — ¥1,200/Day",
-      "seoDesc": "Private car with an English-speaking driver from Chengdu: 5-seat SUV ¥1,200/day, 7-seat van ¥1,500. Fuel, tolls and insurance included. Book on WhatsApp."
+      "seoTitle": "Private Car & Driver from Chengdu — English-Speaking Driver",
+      "seoDesc": "Private Car & Driver from Chengdu with an English-speaking driver. 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day. Up to 300 km or 9 hours a day. Written quote before you book."
     },
     "tierHead": "Per person",
     "tierLabel": "Option",
@@ -577,24 +471,24 @@
       "home": "Home",
       "trips": "Trips"
     },
-    "indexTitle": "Small-group trips — or a car of your own",
-    "indexSubtitle": "A two-hour city walk, a highland loop, or four days with a nomad family. Or a private car and an English-speaking driver, priced by the day, route up to you. Every small-group trip is led by someone who lives here.",
-    "indexCtaTitle": "Not sure which one fits?",
-    "indexCtaText": "Tell us your dates, your group size and what you want to see — we will match the route, or build a private one around you."
+    "indexTitle": "Private car journeys and small-group trips from Chengdu",
+    "indexSubtitle": "Private Car & Driver is our main service: a private vehicle for your group only, with an English-speaking driver. We also offer a small selection of shared group experiences, offered separately from our private car service.",
+    "indexCtaTitle": "Not sure which option fits?",
+    "indexCtaText": "Tell us your dates, group size and where you would like to go. We will suggest a vehicle, route and written quote — or confirm the details of a small-group experience individually."
   },
   "charter": {
-    "eyebrow": "Private Charter",
-    "title": "One car. Your route.",
-    "lead": "¥1,200 a day for a 5-seat SUV, ¥1,500 for a 7-seat van. The car, an English-speaking driver, fuel, tolls and insurance are all in it; up to 300 km or 9 hours a day with no surcharge.",
-    "priceLabel": "Per car · per day",
-    "note": "Priced per car, not per person. Multi-day trips add up by the day, with the driver’s own food and lodging included.",
+    "eyebrow": "Private Car & Driver",
+    "title": "One private car. Your route.",
+    "lead": "A private vehicle for your group only, with an English-speaking driver. Priced per vehicle, per day from ¥1,200.",
+    "priceLabel": "Per vehicle · per day",
+    "note": "Your written quote confirms the vehicle, driver, inclusions and total before you book.",
     "facts": [
-      "300 km / 9 hours a day",
+      "Up to 300 km or 9 hours per day",
       "English-speaking driver",
-      "Fuel, tolls, insurance",
-      "Hotel pickup in Chengdu"
+      "Private vehicle for your group only",
+      "Pickup and drop-off in downtown Chengdu"
     ],
-    "cta": "How the charter works",
+    "cta": "See Private Car & Driver details",
     "rates": [
       {
         "vehicle": "5-seat SUV",
@@ -608,27 +502,27 @@
       }
     ],
     "barTag": "Private car",
-    "barText": "A car and an English-speaking driver from ¥1,200 a day. Book directly on WhatsApp.",
-    "waCta": "Book on WhatsApp"
+    "barText": "A private car and an English-speaking driver from ¥1,200 a day. Get a quote on WhatsApp.",
+    "waCta": "Get a Quote on WhatsApp"
   },
   "why": {
     "label": "The difference",
     "title": "Why travel with us",
     "item1": {
-      "title": "Small groups",
-      "text": "No crowded buses. No flag-following. Small groups mean real conversations, flexible routes, and access to places large groups can't reach."
+      "title": "A private vehicle, for your group only",
+      "text": "When you book Private Car & Driver, the vehicle and driver are for your group alone. Shared group experiences are separate products, clearly marked as shared."
     },
     "item2": {
-      "title": "Local insight, not scripted tours",
-      "text": "Our guides are from the communities we visit. No rehearsed commentary — just real knowledge shared naturally along the way."
+      "title": "An English-speaking driver",
+      "text": "We arrange a driver who can communicate in English for your booking. Drivers are assigned per trip and confirmed in your written quotation."
     },
     "item3": {
-      "title": "Access to real Tibetan communities",
-      "text": "Years of relationships open doors that tourism hasn't reached. Share tea with families, visit working monasteries, see life as it's lived."
+      "title": "Vehicles from our own fleet and trusted partners",
+      "text": "We arrange vehicles from our own fleet and trusted local partners. The exact vehicle for your trip is confirmed in your written quote."
     },
     "item4": {
-      "title": "Flexible and personal",
-      "text": "Every journey adapts to the group. Weather shifts? We change the route. Someone wants to stay longer at a village? We make it work."
+      "title": "Flexible when roads and weather change",
+      "text": "Mountain roads and plateau weather do not follow a script. We plan realistic days around the daily allowance and adapt when conditions change."
     }
   },
   "gallery": {
@@ -653,9 +547,9 @@
     "title": "The plateau, moving."
   },
   "cta": {
-    "label": "Join us",
-    "title": "Limited spots. Real experiences.",
-    "text": "We keep our groups small to keep the experience real. Plan early to secure your place.",
+    "label": "Plan your trip",
+    "title": "Tell us where you would like to go.",
+    "text": "Send your dates, group size and rough route on WhatsApp. We will reply with a recommended vehicle, a suggested plan and a written quote.",
     "book": "Book Now",
     "contact": "Contact Us"
   },
@@ -666,8 +560,8 @@
     "email": "Send us an email",
     "emailHandle": "info@chengdujourneys.com",
     "phone": "Call us",
-    "pricing": "Published prices, no hidden extras",
-    "pricingNote": "Every route lists its price per person, and every price includes domestic travel-accident insurance: the city walk from US$39, the Western Sichuan loop from US$690, and the nomad camp at US$999 per person for four guests (2 guests US$1,490, 3 guests US$1,240, 5–6 guests US$875). A private car with an English-speaking driver is ¥1,200 per day (5-seat SUV) or ¥1,500 per day (7-seat van). What changes the final figure is group size and hotel level — tell us those two things and we will confirm your exact total.",
+    "pricing": "Published rates, confirmed in writing",
+    "pricingNote": "Private Car & Driver is priced per vehicle, per day: the 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Each day includes up to 300 km or 9 hours, whichever comes first, with pickup and drop-off in downtown Chengdu as confirmed in your quote. The exact vehicle and driver are confirmed in your written quotation. Insurance: Coverage details will be confirmed in your written quotation. Our small-group experiences are separate shared trips with per-person prices; availability, departure dates and prices are confirmed individually. Tell us your dates, group size and which trip or car you have in mind, and we will confirm your exact total in writing before you book.",
     "note": "Tell us your dates, group size and which trip or car you have in mind. We reply personally to confirm availability and the final price before anything is agreed."
   },
   "howItWorks": {
@@ -687,10 +581,13 @@
     "copyright": "© 2026 Chengdu Journeys. All rights reserved."
   },
   "seoPages": {
-    "homeTitle": "Tibet Without the Permit | Tibetan Plateau Tours from Chengdu",
-    "homeDesc": "Tibet without the permit: Kham and Amdo start four hours west of Chengdu. Private groups of 2–8, or a private car with an English-speaking driver from ¥1,200/day.",
-    "bookingTitle": "Book a Chengdu or Western Sichuan Tour - Contact Us",
-    "bookingDesc": "Contact Chengdu Journeys on WhatsApp, by phone or by email to book a Western Sichuan tour, a private car with an English-speaking driver, or a custom itinerary. Prices are published on every trip page; there is no online payment."
+    "homeTitle": "Private Car & Driver in Chengdu | English-Speaking Driver | Chengdu Journeys",
+    "homeDesc": "Private Car & Driver in Chengdu from ¥1,200/day with an English-speaking driver. 5-seat SUV or 7-seat van, fuel and tolls included. Day trips and Western Sichuan road trips.",
+    "bookingTitle": "Book a Private Car & Driver from Chengdu — Contact Us",
+    "bookingDesc": "Contact Chengdu Journeys on WhatsApp, by phone or email to book Private Car & Driver from Chengdu — 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day. Written quote before you book.",
+    "homeOgTitle": "Private Car & Driver in Chengdu — Discover Sichuan, Your Way",
+    "homeOgDesc": "Private Car & Driver from Chengdu with an English-Speaking Driver. Flexible day trips and Western Sichuan road trips from ¥1,200 per vehicle per day.",
+    "homeOgAlt": "Chengdu Journeys — Private Car & Driver from Chengdu with an English-Speaking Driver"
   },
   "faq": {
     "label": "Good to know",
@@ -700,19 +597,19 @@
     "q2": "What is the best time of year for a Western Sichuan tour?",
     "a2": "May to October is the main season, with the clearest skies and warmest days. Late March to April brings apricot and peach blossoms through the river valleys; June to August is greenest with the best grassland conditions; September to October gives the sharpest mountain views and golden larch. Winter trips are possible on lower routes such as Kangding and Danba, with far fewer visitors.",
     "q3": "How do I handle altitude sickness on a Sichuan-Tibet route?",
-    "a3": "We build the itinerary upward gradually - starting at Chengdu (500m), then Kangding (2,560m), then higher passes - so your body acclimatises over several days. We carry oxygen in the vehicle, keep the pace flexible, and avoid abrupt gains above 4,000m. Most travellers adjust within a day or two; tell your guide immediately if you feel unwell and we will adjust the plan.",
-    "q4": "How small are the groups, and can I book a private trip?",
-    "a4": "Our scheduled departures run with 2 to 8 travellers, which keeps us light enough for small guesthouses and quiet monasteries that large coaches cannot reach. If you prefer your own dates and pace we run private departures for solo travellers, couples, families and friend groups all year round.",
-    "q5": "What does a Western Sichuan tour typically cost, and what is included?",
-    "a5": "Every route lists a price per person, and travel-accident insurance is included in the price: the Tibetan walking tour from US$39, the Western Sichuan highland loop from US$690 (3 days) up to US$1,390 (7 days), and the nomad camp from US$999 for a group of four, down to US$875 per person at five or six guests. A standard quote covers the private vehicle and driver, an English-speaking local guide, accommodation, entrance fees to monasteries and scenic areas, and domestic travel-accident insurance including highland rescue. International flights and personal shopping are not included.",
+    "a3": "We plan highland days to gain altitude gradually — starting at Chengdu (500m), then Kangding (2,560m), then higher passes. Most travellers adjust within a day or two; tell us or your driver immediately if you feel unwell and we will adjust the plan.",
+    "q4": "How do groups work, and can I book a private trip?",
+    "a4": "Private Car & Driver is our main service: a private vehicle and driver for your group alone. We also keep a small selection of shared group experiences, offered separately from our private car service. Availability and departure dates are confirmed individually. Tell us which option you are interested in and we will confirm the arrangements.",
+    "q5": "What does a trip cost, and what is included?",
+    "a5": "Private Car & Driver is priced per vehicle, per day: the 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Each day includes up to 300 km or 9 hours, whichever comes first, with pickup and drop-off in downtown Chengdu as confirmed in your quote. Insurance: Coverage details will be confirmed in your written quotation. Our small-group experiences have separate per-person prices, with availability, departure dates and prices confirmed individually.",
     "q6": "Can you accommodate non-English speakers or specific dietary needs?",
-    "a6": "Yes. Our guides speak English, Mandarin and Tibetan, and we also run trips in Spanish and Thai on request. Vegetarian, vegan, halal and gluten-free meals can be arranged along the route - just tell us at the time of booking so we can brief each guesthouse in advance.",
-    "q7": "Can I hire just a car and driver, without joining a tour?",
-    "a7": "Yes. A 5-seat SUV (2–4 guests) is ¥1,200 a day and a 7-seat van (5–6 guests) ¥1,500, with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours a day with no surcharge, and the driver’s food and lodging are covered on multi-day trips. You set the route — send your dates and direction on WhatsApp and we confirm the car."
+    "a6": "We arrange an English-speaking driver for Private Car & Driver bookings. For small-group experiences, language arrangements and dietary requests are confirmed individually — tell us what you need when you enquire.",
+    "q7": "Can I book just a private car and driver, without joining a small-group trip?",
+    "a7": "Yes. Private Car & Driver is our main service: a 5-seat SUV (2–4 guests) is ¥1,200/day and a 7-seat van (5–6 guests) is ¥1,500/day, with an English-speaking driver, fuel and tolls included. Each day includes up to 300 km or 9 hours, whichever comes first. Pickup and drop-off in downtown Chengdu, as confirmed in your quote. Insurance: Coverage details will be confirmed in your written quotation. Any driving beyond the daily allowance is agreed and confirmed in writing before departure. Send your dates, group size and route on WhatsApp and we will confirm your vehicle, driver and written quote."
   },
   "seo": {
-    "tagline": "The Tibetan plateau without the permit — small-group journeys from Chengdu",
-    "description": "The Tibet Autonomous Region needs a permit, a licensed guide and three weeks' notice. Western Sichuan needs a four-hour drive. Small-group journeys into Kham's monasteries, nomad camps and 7,000-metre peaks, from Chengdu."
+    "tagline": "Private Car & Driver from Chengdu with an English-speaking driver",
+    "description": "Private Car & Driver from Chengdu with an English-speaking driver. 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day, up to 300 km or 9 hours per day. Day trips, Western Sichuan road trips and custom journeys, plus separate small-group experiences."
   },
   "guideIndex": {
     "label": "Field notes",
@@ -1604,43 +1501,110 @@
     }
   },
   "about": {
-    "label": "Who we are",
-    "title": "Small journeys, made by people who live here",
-    "subtitle": "Chengdu Journeys runs small-group trips from Chengdu into the Tibetan highlands of Western Sichuan. We are a small team, we keep groups small, and we travel the routes we built.",
-    "factsTitle": "At a glance",
-    "facts": {
-      "founded": "Running since",
-      "groupSize": "Typical group",
-      "routes": "Routes",
-      "languages": "Languages",
-      "base": "Based in"
-    },
-    "storyTitle": "How this started",
-    "story": [
-      "After 39 countries and every kind of travel I could find, one thing kept making the difference: a local guide. Not just someone who gets you there, but someone who gives you the cultural link — who takes you into a place instead of past it.",
-      "So we want to start you in Chengdu and take you into the Tibetan lands — the snow mountains, the grasslands, the monasteries, and the stories behind them."
+    "label": "About",
+    "title": "The team behind Private Car & Driver from Chengdu",
+    "subtitle": "Private Car & Driver is our main service: a private vehicle for your group, with an English-speaking driver, arranged by a small Chengdu-based team.",
+    "lead": "We plan private journeys from Chengdu — a day out, a multi-day road trip into Western Sichuan, or a route of your own. We also keep a small selection of shared group experiences, which are arranged separately.",
+    "heroCta": "Get a Quote on WhatsApp",
+    "heroSecondary": "See Private Car & Driver",
+    "glance": [
+      {
+        "k": "Main service",
+        "v": "Private Car & Driver"
+      },
+      {
+        "k": "Vehicles",
+        "v": "5-seat SUV · 7-seat van"
+      },
+      {
+        "k": "Day rate",
+        "v": "From ¥1,200 per vehicle"
+      },
+      {
+        "k": "Daily allowance",
+        "v": "Up to 300 km or 9 hours"
+      }
     ],
+    "storyTitle": "How this started",
+    "storyHead": "After 39 countries, it came down to the people you travel with.",
+    "intro": [
+      "After travelling through 39 countries, one thing kept making the difference: the people who showed me where I was. Not only getting from one place to the next, but knowing the roads, the timing and the places in between.",
+      "That is why Chengdu Journeys is built around Private Car & Driver. We arrange the vehicle and an English-speaking driver for your group only, then help you plan a day in Chengdu or a longer route into the Tibetan highlands of Western Sichuan."
+    ],
+    "story": [
+      {
+        "title": "From Chengdu into the highlands",
+        "paragraphs": [
+          "Chengdu is where our journeys start, and the Tibetan highlands of Western Sichuan are where many of them end up: snow mountains, grasslands, monasteries and long mountain roads.",
+          "We stayed because of these places. We plan routes we know, with realistic driving days and time to stop."
+        ]
+      },
+      {
+        "title": "A small team, with group trips kept separate",
+        "paragraphs": [
+          "Our main work is private journeys — a private car and driver for your group alone. We also keep a small selection of shared group experiences, each with its own trip arrangements and confirmed individually."
+        ]
+      }
+    ],
+    "services": {
+      "eyebrow": "What we arrange",
+      "title": "How your private journey is put together",
+      "lede": "Every booking is planned around your dates, your group and where you want to go — and confirmed in writing before you travel.",
+      "items": [
+        {
+          "title": "A private vehicle for your group only",
+          "text": "When you book Private Car & Driver, the vehicle and driver are for your group alone. No other passengers are added."
+        },
+        {
+          "title": "An English-speaking driver",
+          "text": "We arrange a driver who can communicate in English for your booking. Drivers are assigned per trip and confirmed in your written quotation."
+        },
+        {
+          "title": "Vehicles from our fleet and partners",
+          "text": "We arrange vehicles from our own fleet and trusted local partners. The exact vehicle for your trip is confirmed in your written quote."
+        },
+        {
+          "title": "Clear daily rates and written quotes",
+          "text": "The 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Each day includes up to 300 km or 9 hours, whichever comes first."
+        }
+      ],
+      "driverLabel": "Your driver's role",
+      "driverStatement": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed.",
+      "groupLabel": "Small groups & professional guides",
+      "groupStatement": "Our small-group experiences have their own trip arrangements. For private journeys, a professional English-speaking guide can be arranged separately on request.",
+      "cta": "See rates & inclusions",
+      "ctaRoutes": "Browse all routes"
+    },
     "valuesTitle": "What we commit to",
+    "valuesHead": "Four things we hold to.",
+    "valuesLede": "Simple standards for every private booking — and the same honesty when a plan is not right for you.",
+    "valuesOrder": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ],
     "values": {
       "v1": {
-        "title": "Small groups, always",
-        "text": "We cap groups so that the pace stays human, the vehicle stays comfortable, and our guides have time for everyone."
+        "title": "Private means private",
+        "text": "A Private Car & Driver booking is for your group only. Shared group experiences are offered separately and clearly marked as shared."
       },
       "v2": {
-        "title": "Guides from the communities we visit",
-        "text": "The people who show you these places live in them. That means real knowledge, real relationships, and money that stays local."
+        "title": "Written terms before you travel",
+        "text": "Your written quote confirms the vehicle, driver, inclusions, daily allowance and total price. Insurance: Coverage details will be confirmed in your written quotation. Cancellation and amendment terms will be confirmed in your written quotation."
       },
       "v3": {
-        "title": "Honest routes and honest prices",
-        "text": "What is included is stated clearly, and what is not, is too. If a route is not right for you, we will say so rather than sell it."
+        "title": "Honest about what a driver is",
+        "text": "Your driver helps with English-language communication and practical assistance on the road. Detailed sightseeing commentary is not guaranteed; a professional English-speaking guide can be arranged separately on request."
       },
       "v4": {
-        "title": "Flexibility when the weather turns",
-        "text": "Passes close and plans change on the plateau. We build slack into itineraries and adapt rather than forcing a schedule."
+        "title": "Flexible when roads and weather change",
+        "text": "Mountain roads and plateau weather do not follow a script. We plan realistic days and adapt the route when conditions change."
       }
     },
     "teamTitle": "The people you will travel with",
-    "teamNote": "The people who actually travel with you — not a network of freelancers we have never met.",
+    "teamHead": "Meet the team",
+    "teamNote": "The people behind Chengdu Journeys — a small Chengdu-based team, not a network of freelancers we have never met.",
     "speaks": "Speaks",
     "team": {
       "yinn": {
@@ -1648,7 +1612,7 @@
         "bio": "Born in Wuhan and educated in Spain. She rides whenever she can and keeps coming back to the Tibetan highlands. Guests know her for monastery visits and the nomad camp."
       },
       "aaron": {
-        "role": "Founder & Lead Guide",
+        "role": "Founder",
         "bio": "Has lived and worked in both Europe and the United States, and stayed in western Sichuan because of the Tibetan highlands. Professional, and genuinely in love with the place. A career without a single bad review — every trip built around the guests."
       }
     },
@@ -1659,10 +1623,11 @@
       "es": "Spanish",
       "fr": "French"
     },
-    "ctaTitle": "Questions before you book?",
-    "ctaText": "Write to us and we will answer honestly, including when a route is not a good fit.",
-    "ctaButton": "Contact us",
-    "viewRoutes": "View routes"
+    "ctaTitle": "Plan your private journey",
+    "ctaHead": "Tell us where you would like to go.",
+    "ctaText": "Send your dates, group size and rough route on WhatsApp. We will reply with a recommended vehicle, a suggested plan and a written quote — or answer any question about how we work.",
+    "ctaWhatsapp": "Get a Quote on WhatsApp",
+    "ctaBooking": "Booking form"
   },
   "reviews": {
     "label": "In their words",
@@ -1681,12 +1646,12 @@
   "seoPagesExtra": {
     "guidesIndexTitle": "Sichuan & Tibet Travel Guides - Altitude, Seasons, Etiquette",
     "guidesIndexDesc": "Practical travel guides for Chengdu, Western Sichuan and the Tibetan plateau. Altitude sickness, best seasons, packing lists, cultural etiquette and transport options.",
-    "aboutTitle": "About Chengdu Journeys - Small-Group Sichuan & Tibet Tours",
-    "aboutDesc": "Meet the small team behind Chengdu Journeys. Small-group journeys from Chengdu into Tibetan Western Sichuan, led by guides from the communities we visit.",
+    "aboutTitle": "About Chengdu Journeys — Private Car & Driver from Chengdu",
+    "aboutDesc": "Meet the Chengdu team behind our Private Car & Driver service. English-speaking drivers, private vehicles from our fleet and partners, routes across Western Sichuan.",
     "reviewsTitle": "Traveller Reviews - Chengdu Journeys Sichuan & Tibet Tours",
     "reviewsDesc": "Read what travellers say about our small-group journeys from Chengdu into the Tibetan highlands of Western Sichuan. Verified guest feedback.",
-    "routesIndexTitle": "Chengdu Small-Group Tours & Private Car with Driver — Western Sichuan",
-    "routesIndexDesc": "Three small-group trips from Chengdu — a Tibetan culture walk, a Western Sichuan highland loop and a nomad family stay — plus a private car with an English-speaking driver from ¥1,200 a day. Book on WhatsApp.",
+    "routesIndexTitle": "Chengdu Private Car & Driver, Day Trips & Western Sichuan Road Trips",
+    "routesIndexDesc": "Private Car & Driver from Chengdu with an English-speaking driver: SUV ¥1,200/day, van ¥1,500/day, up to 300 km or 9 hours per day. Day trips, Western Sichuan road trips and custom journeys, plus separate small-group experiences.",
     "permitPageTitle": "Tibet Without a Permit: What You Can and Cannot Do",
     "permitPageDesc": "The Tibet Autonomous Region needs a permit, a licensed guide and a fixed itinerary. Two of Tibet’s three regions do not. What that means in practice."
   },
@@ -1811,8 +1776,8 @@
   },
   "who": {
     "label": "Who you go with",
-    "title": "Two people, not a call centre.",
-    "lede": "What makes this work is not the itinerary. It is travelling with people who live here, speak the languages, and will change the plan when the mountain asks them to.",
+    "title": "The people behind Chengdu Journeys",
+    "lede": "Chengdu Journeys is run by a small Chengdu-based team. We plan your trip, match your vehicle and driver, and stay reachable on WhatsApp while you travel.",
     "aaronQuote": "I have lived and worked in Europe and the United States, and I stayed here for the highlands. In all these years, no guest has gone home unhappy.",
     "yinnQuote": "Born in Wuhan, educated in Spain. I ride whenever I can, and the rest of the time I go back up. The monastery visits and the nomad camp are mine.",
     "cta": "Meet the team"
@@ -2085,5 +2050,493 @@
   "inquiryBar": {
     "note": "Private tours & cars · Chengdu",
     "cta": "Ask on WhatsApp"
+  },
+  "privateCarHome": {
+    "price": {
+      "eyebrow": "Private Car & Driver",
+      "title": "One private car. One English-speaking driver. Your itinerary.",
+      "lead": "Book a private vehicle and driver for a day or a multi-day road trip from Chengdu. Priced per vehicle, not per person.",
+      "priceLabel": "Per vehicle · per day",
+      "rates": [
+        {
+          "vehicle": "5-seat SUV",
+          "seats": "2–4 guests",
+          "price": "¥1,200"
+        },
+        {
+          "vehicle": "7-seat van",
+          "seats": "5–6 guests",
+          "price": "¥1,500"
+        }
+      ],
+      "includedTitle": "Included",
+      "included": [
+        "Private vehicle with driver for your group only",
+        "English-speaking driver, confirmed in your quote",
+        "Fuel",
+        "Tolls and bridge fees"
+      ],
+      "termsTitle": "Daily allowance & other details",
+      "terms": [
+        "Up to 300 km or 9 hours per day, whichever comes first.",
+        "Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
+        "Insurance: Coverage details will be confirmed in your written quotation."
+      ],
+      "luggage": "Luggage capacity depends on the actual vehicle and the size of your bags. Tell us what you are carrying and we will confirm before quoting.",
+      "note": "Prices are per vehicle, per day. Your written quote confirms your vehicle, driver, inclusions and total before you book. Travelling solo or with extra luggage? Message us and we will recommend the right vehicle.",
+      "cta": "Get a Quote on WhatsApp",
+      "secondary": "See What's Included"
+    },
+    "services": {
+      "eyebrow": "Private car services",
+      "title": "Ways to travel with us",
+      "subtitle": "Private Car & Driver for a day, a multi-day highland road trip, or a journey designed around you.",
+      "cards": [
+        {
+          "title": "Chengdu Private Day Trips",
+          "text": "Dujiangyan, Qingcheng Mountain, the panda base or a slow day in the city — a private car and driver on your timetable.",
+          "cta": "Plan a day trip"
+        },
+        {
+          "title": "Western Sichuan Private Road Trips",
+          "text": "Siguniang Mountain, Tagong, Xinduqiao, Danba and beyond — multi-day routes with a vehicle and driver matched to your group.",
+          "cta": "Plan a multi-day trip"
+        },
+        {
+          "title": "Custom Private Journeys",
+          "text": "Have a route in mind, or none at all? Share your dates, interests and pace, and we'll design a private itinerary around them.",
+          "cta": "Design my journey"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "The difference",
+      "title": "Why travel with Chengdu Journeys",
+      "subtitle": "A private car, a driver who speaks English, and a plan that fits your group.",
+      "items": [
+        {
+          "title": "Private vehicle, never shared",
+          "text": "You book the whole vehicle for your group. No strangers, no shared departures."
+        },
+        {
+          "title": "English-speaking driver",
+          "text": "We arrange a driver who can communicate in English for your booking. Your driver is confirmed in your written quote."
+        },
+        {
+          "title": "Matched to your group",
+          "text": "From our own vehicles to trusted local partner vehicles, we choose the vehicle around your group size, luggage and route, and confirm it before booking."
+        },
+        {
+          "title": "Flexible private itineraries",
+          "text": "Change a stop, linger longer or follow the weather. Within the day's driving allowance, the plan stays yours."
+        },
+        {
+          "title": "Chengdu and Western Sichuan",
+          "text": "Local knowledge of Chengdu's streets, the highland roads and the places between — not limited to one route."
+        },
+        {
+          "title": "Clear quotes before you book",
+          "text": "The vehicle, driver, inclusions and total price are set out in writing before you commit."
+        }
+      ]
+    },
+    "referenceRoutes": {
+      "eyebrow": "Route ideas",
+      "title": "Reference routes from Chengdu",
+      "subtitle": "Examples our private travellers ask for most often. They are ideas, not fixed group tours — every itinerary is adapted to your dates, group and conditions.",
+      "cta": "Ask about this route",
+      "cards": [
+        {
+          "tag": "Idea for 1 day",
+          "title": "Dujiangyan & Qingcheng Mountain",
+          "text": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
+        },
+        {
+          "tag": "Idea for 2–3 days",
+          "title": "Siguniang Mountain",
+          "text": "Four Maidens, alpine valleys and a highland overnight."
+        },
+        {
+          "tag": "Idea for 3–4 days",
+          "title": "Tagong & Xinduqiao",
+          "text": "Grasslands, a golden monastery and the photogenic road between."
+        },
+        {
+          "tag": "Idea for 3–5 days",
+          "title": "Danba",
+          "text": "Tibetan stone towers and deep river valleys on the road west."
+        },
+        {
+          "tag": "Idea for 4+ days",
+          "title": "Western Sichuan multi-day trips",
+          "text": "Combine Siguniang, Tagong, Xinduqiao, Danba and beyond at your own pace."
+        }
+      ]
+    },
+    "smallGroup": {
+      "eyebrow": "Also from Chengdu Journeys",
+      "title": "Small-group & special experiences",
+      "subtitle": "A small selection of shared group experiences, offered separately from our private car service. Availability and departure dates are confirmed individually.",
+      "note": "These are shared trips with per-person prices, separate from Private Car & Driver.",
+      "cta": "See group experiences"
+    },
+    "finalCta": {
+      "label": "Plan your private trip",
+      "title": "Tell us where you want to go.",
+      "text": "Send your dates, group size and rough route on WhatsApp. We'll reply with a recommended vehicle, a suggested itinerary and a written quote.",
+      "primary": "Get a Quote on WhatsApp",
+      "secondary": "See Private Car Details"
+    }
+  },
+  "routesIndexEn": {
+    "hero": {
+      "eyebrow": "Trips & Private Car",
+      "title": "Private car journeys and small-group trips from Chengdu.",
+      "subtitle": "Private Car & Driver is our main service. Choose a private day trip, a Western Sichuan road trip or a custom journey — or join one of our small-group experiences, offered separately from our private car service.",
+      "rate": "Private Car & Driver: 5-seat SUV (2–4 guests) ¥1,200/day · 7-seat van (5–6 guests) ¥1,500/day.",
+      "navLabel": "Jump to a trip type",
+      "nav": [
+        "Chengdu day trips",
+        "Western Sichuan road trips",
+        "Custom journeys",
+        "Small-group experiences"
+      ]
+    },
+    "essentials": {
+      "label": "Private Car & Driver — the essentials",
+      "items": [
+        {
+          "label": "Vehicle & price",
+          "text": "5-seat SUV (2–4 guests) ¥1,200/day · 7-seat van (5–6 guests) ¥1,500/day. The exact vehicle is confirmed in your written quote."
+        },
+        {
+          "label": "Daily allowance",
+          "text": "Up to 300 km or 9 hours per day, whichever comes first."
+        },
+        {
+          "label": "Pickup & drop-off",
+          "text": "Pickup and drop-off in downtown Chengdu, as confirmed in your quote."
+        },
+        {
+          "label": "Included",
+          "text": "Private vehicle with driver for your group only; fuel; tolls and bridge fees."
+        }
+      ],
+      "driver": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed.",
+      "terms": [
+        "We arrange vehicles from our own fleet and trusted local partners.",
+        "Insurance: Coverage details will be confirmed in your written quotation.",
+        "Cancellation and amendment terms will be confirmed in your written quotation.",
+        "Any driving beyond 300 km or 9 hours per day, whichever comes first, must be agreed and confirmed in writing before departure."
+      ]
+    },
+    "dayTrips": {
+      "eyebrow": "Private Car & Driver · Chengdu",
+      "title": "Chengdu Private Day Trips",
+      "subtitle": "A private vehicle and driver for your group only, on your timetable. Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
+      "cta": "Ask about a day trip",
+      "detail": "Private Car & Driver details",
+      "cards": [
+        {
+          "tag": "Idea for 1 day",
+          "title": "Dujiangyan & Qingcheng Mountain",
+          "text": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
+        },
+        {
+          "tag": "Idea for 1 day",
+          "title": "Chengdu Panda Base",
+          "text": "An early start for a quieter visit, with the rest of the day shaped around your pace."
+        },
+        {
+          "tag": "Idea for 1 day",
+          "title": "Chengdu at Your Pace",
+          "text": "Temples, tea houses, local streets and alleys — a private car makes a slow city day easy."
+        }
+      ]
+    },
+    "westernSichuan": {
+      "eyebrow": "Private Car & Driver · Western Sichuan",
+      "title": "Western Sichuan Private Road Trips",
+      "subtitle": "Multi-day private journeys into the highlands, with a vehicle and driver matched to your group. Tell us your dates and pace, and we will propose a route around them.",
+      "cta": "Ask about a multi-day trip",
+      "detail": "Private Car & Driver details",
+      "cards": [
+        {
+          "tag": "Idea for 2–3 days",
+          "title": "Siguniang Mountain",
+          "text": "Four Maidens, alpine valleys and a highland overnight."
+        },
+        {
+          "tag": "Idea for 3–4 days",
+          "title": "Tagong & Xinduqiao",
+          "text": "Grasslands, a golden monastery and the photogenic road between."
+        },
+        {
+          "tag": "Idea for 3–5 days",
+          "title": "Danba",
+          "text": "Tibetan stone towers and deep river valleys on the road west."
+        },
+        {
+          "tag": "Idea for 4+ days",
+          "title": "Longer Western Sichuan Routes",
+          "text": "Combine Siguniang, Tagong, Xinduqiao, Danba and beyond at your own pace."
+        }
+      ]
+    },
+    "custom": {
+      "eyebrow": "Tailored planning",
+      "title": "Custom Private Journeys",
+      "subtitle": "Have a route in mind, or none at all? Share your dates, interests, group size and pace, and we will design a private journey around them.",
+      "points": [
+        "Tell us your travel dates and how many days you have.",
+        "Share your group size, luggage and the places you have in mind.",
+        "We confirm a recommended vehicle, a written quote and the details before you book."
+      ],
+      "cta": "Design a custom journey"
+    },
+    "smallGroup": {
+      "eyebrow": "Shared group trips",
+      "title": "Small-Group Experiences",
+      "subtitle": "A small selection of shared group experiences, offered separately from our private car service. Availability and departure dates are confirmed individually.",
+      "cta": "Ask about small-group experiences"
+    },
+    "finalCta": {
+      "eyebrow": "Still deciding?",
+      "title": "Tell us where you want to go.",
+      "text": "Send your dates, group size and what you want to see. We will help you choose between Private Car & Driver and one of our small-group experiences.",
+      "primary": "Ask on WhatsApp",
+      "secondary": "Book a trip"
+    }
+  },
+  "privateCarFaq": {
+    "label": "Good to know",
+    "title": "Frequently asked questions",
+    "byId": {
+      "bookForForeigners": {
+        "q": "Can foreigners book a private car and driver in Chengdu?",
+        "a": "Yes. Chengdu Journeys arranges Private Car & Driver services for international visitors travelling from Chengdu. You book the vehicle for your group alone, and we help plan where you go."
+      },
+      "private": {
+        "q": "Is the vehicle private, or shared with other travellers?",
+        "a": "Private. When you book Private Car & Driver, the vehicle and driver are for your group only — no other passengers are added. Our shared group experiences are separate products, clearly marked as shared."
+      },
+      "driverEnglish": {
+        "q": "Will our driver speak English?",
+        "a": "We arrange a driver who can communicate in English for your booking. Drivers are assigned per trip, and your driver is confirmed in your written quotation before you travel."
+      },
+      "vehicleChoice": {
+        "q": "How do you choose the vehicle for our trip?",
+        "a": "We look at your group size, the amount and size of luggage, your route and road conditions, and vehicle availability. We then recommend the most suitable vehicle and confirm it before booking."
+      },
+      "dailyPrice": {
+        "q": "What does the daily price include?",
+        "a": "The published daily rate covers the private vehicle with driver, an English-speaking driver, fuel and tolls, and up to 300 km or 9 hours per day, whichever comes first. Pickup and drop-off in downtown Chengdu, as confirmed in your quote. Insurance: Coverage details will be confirmed in your written quotation. Your written quote lists exactly what is included for your trip."
+      },
+      "allowance": {
+        "q": "How far can we travel each day?",
+        "a": "Each charter day includes the standard allowance: up to 300 km or 9 hours per day, whichever comes first. Your route is planned around this allowance; if you are unsure how far your plans are, send us your list and we will tell you what fits."
+      },
+      "exceed": {
+        "q": "What happens if we exceed 300 km or 9 hours?",
+        "a": "Tell us in advance and we will confirm any additional charge before you travel. Extra driving beyond the 300 km or 9 hours per day, whichever comes first, is agreed before departure and written into your quotation — we do not add charges without prior agreement."
+      },
+      "multiDay": {
+        "q": "Can you arrange multi-day trips in Western Sichuan?",
+        "a": "Yes. We arrange multi-day private road trips from Chengdu into Western Sichuan, including Siguniang Mountain, Tagong, Xinduqiao, Danba and longer routes. Tell us your dates and how many days you have, and we will propose a route and vehicle."
+      },
+      "quote": {
+        "q": "How do we get a quote and book?",
+        "a": "Message us on WhatsApp with your dates, number of travellers, number of days and where you would like to go. We will suggest a vehicle and route, send a clear written quote, and once you confirm, your private trip is booked."
+      },
+      "smallGroup": {
+        "q": "Do you only offer Private Car & Driver, or also shared group trips?",
+        "a": "Our main service is Private Car & Driver. We also offer a small selection of shared group experiences, offered separately from our private car service. Availability and departure dates are confirmed individually. Tell us which experience you are interested in and we will confirm dates and prices."
+      },
+      "pricePerVehicle": {
+        "q": "Is the price per vehicle or per person?",
+        "a": "The price is per vehicle, per day. The 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. The exact vehicle for your trip is confirmed in your written quote."
+      },
+      "luggage": {
+        "q": "How much luggage can we bring?",
+        "a": "Luggage capacity depends on the actual vehicle and the size of your bags. Tell us what you are carrying and we will confirm a suitable vehicle before quoting."
+      },
+      "insuranceCancellation": {
+        "q": "What about insurance, cancellation and changes?",
+        "a": "Insurance: Coverage details will be confirmed in your written quotation. Cancellation and amendment terms will be confirmed in your written quotation."
+      },
+      "guide": {
+        "q": "Is the driver also a tour guide?",
+        "a": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed. For private journeys, a professional English-speaking guide can be arranged separately on request."
+      }
+    },
+    "homeOrder": [
+      "bookForForeigners",
+      "private",
+      "driverEnglish",
+      "guide",
+      "vehicleChoice",
+      "dailyPrice",
+      "allowance",
+      "exceed",
+      "multiDay",
+      "quote",
+      "smallGroup"
+    ],
+    "charterOrder": [
+      "bookForForeigners",
+      "private",
+      "pricePerVehicle",
+      "vehicleChoice",
+      "driverEnglish",
+      "guide",
+      "dailyPrice",
+      "allowance",
+      "exceed",
+      "luggage",
+      "multiDay",
+      "insuranceCancellation",
+      "quote",
+      "smallGroup"
+    ]
+  },
+  "privateCharterPage": {
+    "hero": {
+      "eyebrow": "Private Car & Driver · Chengdu",
+      "title": "Private Car & Driver from Chengdu",
+      "subtitle": "A private vehicle for your group only, with an English-speaking driver. Priced per vehicle, per day — from ¥1,200.",
+      "lead": "Book a car and driver for a day in Chengdu, a multi-day road trip into Western Sichuan, or a route of your own. Send your dates, group size and where you want to go; we confirm the vehicle, driver and written quote before you book.",
+      "facts": [
+        {
+          "k": "From",
+          "v": "¥1,200 / day"
+        },
+        {
+          "k": "Vehicle",
+          "v": "Private, for your group only"
+        },
+        {
+          "k": "Driver",
+          "v": "English-speaking driver"
+        },
+        {
+          "k": "Daily allowance",
+          "v": "Up to 300 km or 9 hours"
+        }
+      ],
+      "primaryCta": "Get a Quote on WhatsApp",
+      "secondaryCta": "See rates & inclusions",
+      "figureTag": "Western Sichuan · mountain road",
+      "imageAlt": "A mountain road with hairpin bends in Western Sichuan"
+    },
+    "pricing": {
+      "eyebrow": "Rates & vehicles",
+      "title": "Two vehicle sizes. One clear daily rate.",
+      "subtitle": "Priced per vehicle, per day — not per person. We arrange vehicles from our own fleet and trusted local partners. The exact vehicle for your trip is confirmed in your written quote.",
+      "priceLabel": "Per vehicle · per day",
+      "rates": [
+        {
+          "vehicle": "5-seat SUV",
+          "seats": "2–4 guests",
+          "price": "¥1,200",
+          "unit": "/ day"
+        },
+        {
+          "vehicle": "7-seat van",
+          "seats": "5–6 guests",
+          "price": "¥1,500",
+          "unit": "/ day"
+        }
+      ],
+      "includedTitle": "Included",
+      "included": [
+        "Private vehicle with driver for your group only",
+        "English-speaking driver, confirmed in your quote",
+        "Fuel",
+        "Tolls and bridge fees"
+      ],
+      "termsTitle": "Daily allowance & other details",
+      "terms": [
+        "Up to 300 km or 9 hours per day, whichever comes first.",
+        "Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
+        "Insurance: Coverage details will be confirmed in your written quotation.",
+        "Cancellation and amendment terms will be confirmed in your written quotation."
+      ],
+      "cards": [
+        {
+          "title": "Driving beyond the allowance",
+          "text": "Any driving beyond 300 km or 9 hours per day, whichever comes first, must be agreed and confirmed in writing before departure."
+        },
+        {
+          "title": "Luggage",
+          "text": "Luggage capacity depends on the actual vehicle and the size of your bags. Tell us what you are carrying and we will confirm before quoting."
+        },
+        {
+          "title": "Choosing your vehicle",
+          "text": "Travelling solo or with extra luggage? Message us and we will recommend the right vehicle. The exact vehicle is confirmed in your written quote."
+        }
+      ],
+      "note": "Prices are per vehicle, per day. Your written quote confirms your vehicle, driver, inclusions and total before you book.",
+      "cta": "Get a Quote on WhatsApp"
+    },
+    "driver": {
+      "eyebrow": "Your driver",
+      "title": "An English-speaking driver. A guide on request.",
+      "lead": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed.",
+      "note": "Drivers are assigned per trip and confirmed in your written quotation before you travel.",
+      "guideLabel": "Professional guide",
+      "guideText": "For private journeys, a professional English-speaking guide can be arranged separately on request.",
+      "vehicleLabel": "Vehicles",
+      "vehicleText": "We arrange vehicles from our own fleet and trusted local partners. The exact vehicle for your trip is confirmed in your written quote."
+    },
+    "process": {
+      "eyebrow": "How booking works",
+      "title": "From message to confirmed trip.",
+      "subtitle": "Every private booking is confirmed in writing before you travel.",
+      "steps": [
+        {
+          "title": "Send your dates and route",
+          "text": "Message us on WhatsApp with your travel dates, number of travellers, how many days you have and where you would like to go. Tell us your pickup location too."
+        },
+        {
+          "title": "We recommend a vehicle",
+          "text": "Based on your group size, luggage, route and road conditions, we recommend a suitable vehicle and outline a realistic plan for the days you have."
+        },
+        {
+          "title": "You receive a written quote",
+          "text": "The written quote confirms your vehicle, driver, inclusions, daily allowance, insurance coverage details, cancellation terms and total price."
+        },
+        {
+          "title": "Confirm and travel",
+          "text": "Once you confirm the quote, your private vehicle and driver are booked. Final arrangements are confirmed before you travel."
+        }
+      ],
+      "note": "Any driving beyond 300 km or 9 hours per day, whichever comes first, is agreed before departure and written into your quotation."
+    },
+    "ideas": {
+      "eyebrow": "Where you can go",
+      "title": "A day out, or a road trip west.",
+      "subtitle": "Examples our private travellers ask for most often. They are ideas, not fixed group tours — every itinerary is adapted to your dates, group and conditions.",
+      "cta": "See all routes",
+      "waCta": "Ask about a route on WhatsApp"
+    },
+    "smallGroup": {
+      "eyebrow": "Also from Chengdu Journeys",
+      "title": "Small-group experiences are separate.",
+      "text": "A small selection of shared group experiences, offered separately from our private car service. Availability and departure dates are confirmed individually.",
+      "link": "See small-group experiences"
+    },
+    "faq": {
+      "eyebrow": "Good to know",
+      "title": "Private Car & Driver questions",
+      "subtitle": "Questions shared with our homepage use the same wording here."
+    },
+    "finalCta": {
+      "eyebrow": "Plan your private trip",
+      "title": "Tell us where you want to go.",
+      "text": "Send your dates, group size and rough route on WhatsApp. We will reply with a recommended vehicle, a suggested itinerary and a written quote.",
+      "primary": "Get a Quote on WhatsApp",
+      "secondary": "Booking form",
+      "back": "All trips"
+    }
   }
 }

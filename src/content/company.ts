@@ -182,6 +182,18 @@ export const WA_INQUIRY = {
     `Hi Chengdu Journeys, I'd like to ask about the "${name}" trip. Dates: ___ · Travellers: ___`,
   guide: (title: string) =>
     `Hi Chengdu Journeys, I read your guide "${title}" and have a question. Dates: ___ · Travellers: ___`,
+  /* English-homepage entry points (Phase 1, English only). Kept alongside the
+     older templates so existing locale pages keep their prefilled text. */
+  privateCharter:
+    "Hi Chengdu Journeys, I'd like a quote for Private Car & Driver with an English-speaking driver. Travel dates: ___ · Travellers: ___ · Days: ___ · Pickup location: ___ · Where we'd like to go: ___",
+  dayTrip:
+    "Hi Chengdu Journeys, I'd like a quote for a private day trip from Chengdu. Travel date: ___ · Travellers: ___ · Pickup location: ___ · Places we'd like to visit: ___",
+  westernSichuan:
+    "Hi Chengdu Journeys, I'd like a quote for a Western Sichuan multi-day Private Car & Driver trip. Travel dates: ___ · Travellers: ___ · Days: ___ · Pickup location: ___ · Places we'd like to visit: ___",
+  custom:
+    "Hi Chengdu Journeys, I'd like help designing a custom private journey. Travel dates: ___ · Travellers: ___ · Days: ___ · Pickup location: ___ · Ideas or places we have in mind: ___",
+  smallGroup:
+    "Hi Chengdu Journeys, I'd like to ask about your shared group experiences. Experience: ___ · Dates: ___ · Travellers: ___",
 } as const;
 
 /**
