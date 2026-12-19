@@ -1,9 +1,16 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { guides, getGuide } from '../../../../content/guides';
-import { CONTACT } from '../../../../content/company';
-import { SITE_URL, buildLocalizedAlternates } from '../../../../lib/seo';
+import { locales } from '../../../../i18n';
+import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
+import {
+  SITE_URL,
+  buildLocalizedAlternates,
+  ogImageFor,
+  OG_IMAGE_WIDTH,
+  OG_IMAGE_HEIGHT,
+} from '../../../../lib/seo';
 
 type GuideSection = {
   heading: string;
@@ -15,20 +22,24 @@ type GuideSection = {
 type GuideFaq = { q: string; a: string };
 
 /**
- * Rendered on demand rather than statically prerendered.
- *
- * The parent `[locale]` segment is resolved by middleware, so a static build
- * of this route would have no locale available and `getTranslations` would
- * fall back to request headers — which throws DYNAMIC_SERVER_USAGE. Every
- * other locale-aware page in this app is dynamic for the same reason.
+ * Prerendered at build time: every guide × every locale. Guide copy lives in
+ * `messages/*.json`, so a rebuild is the only thing that can change a page —
+ * no per-request rendering needed. (This used to be `force-dynamic`, which
+ * put a server render and a `no-store` header in front of static content.)
  */
-export const dynamic = 'force-dynamic';
+export function generateStaticParams() {
+  return locales.flatMap((locale) => guides.map((guide) => ({ locale, slug: guide.slug })));
+}
+
+/** Unknown slugs are a real 404, never an on-demand render. */
+export const dynamicParams = false;
 
 export async function generateMetadata({
   params: { locale, slug },
 }: {
   params: { locale: string; slug: string };
 }) {
+  setRequestLocale(locale);
   const guide = getGuide(slug);
   if (!guide) return { title: 'Not Found' };
 
@@ -37,6 +48,7 @@ export async function generateMetadata({
 
   const title = tg(`${slug}.metaTitle` as any);
   const description = tg(`${slug}.metaDesc` as any);
+  const ogImage = ogImageFor(guide.image);
 
   return {
     title,
@@ -53,13 +65,13 @@ export async function generateMetadata({
       type: 'article',
       publishedTime: guide.published,
       modifiedTime: guide.updated,
-      images: [{ url: guide.image, width: 1200, height: 630, alt: tg(`${slug}.title` as any) }],
+      images: [{ url: ogImage, width: OG_IMAGE_WIDTH, height: OG_IMAGE_HEIGHT, alt: tg(`${slug}.title` as any) }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [guide.image],
+      images: [ogImage],
     },
   };
 }
@@ -69,11 +81,18 @@ export default async function GuideArticlePage({
 }: {
   params: { locale: string; slug: string };
 }) {
+  setRequestLocale(locale);
   const guide = getGuide(slug);
   if (!guide) notFound();
 
   const t = await getTranslations({ locale, namespace: 'guideIndex' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
+
+  // The prefilled WhatsApp text is English in every locale; take the guide
+  // title from the English messages so the thread opens with a title the
+  // person answering can recognise.
+  const tgEn = await getTranslations({ locale: 'en', namespace: 'guides' });
+  const askWaHref = whatsappLink(WA_INQUIRY.guide(tgEn(`${slug}.title` as any)));
 
   const title = tg(`${slug}.title` as any);
   const sections = tg.raw(`${slug}.sections`) as unknown as GuideSection[];
@@ -287,7 +306,7 @@ export default async function GuideArticlePage({
             <h2 className="text-lg font-medium tracking-[-0.3px] mb-3">{t('ctaTitle')}</h2>
             <p className="text-sm text-stone-500 leading-relaxed mb-6">{t('ctaText')}</p>
             <a
-              href={CONTACT.whatsapp}
+              href={askWaHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-3 text-xs font-medium tracking-[2px] uppercase rounded-sm border border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white transition-all"

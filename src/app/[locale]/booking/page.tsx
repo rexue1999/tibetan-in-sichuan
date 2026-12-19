@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { locales, defaultLocale } from '../../../i18n';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
@@ -45,6 +45,7 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const tb = await getTranslations({ locale, namespace: 'booking' });
   const tp = await getTranslations({ locale, namespace: 'seoPages' });
 
@@ -74,6 +75,7 @@ export async function generateMetadata({
 }
 
 export default async function BookingPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   const tb = await getTranslations({ locale, namespace: 'booking' });
   const th = await getTranslations({ locale, namespace: 'howItWorks' });
   const tr = await getTranslations({ locale, namespace: 'routes' });
@@ -142,6 +144,11 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
               );
             })}
           </div>
+          {/* States plainly how booking actually works: no form, no online
+              checkout — the visitor messages us and we confirm directly. */}
+          <p className="mt-8 text-center text-sm leading-relaxed text-stone-600 max-w-xl mx-auto">
+            {tb('note')}
+          </p>
           <div className="mt-12 text-center">
             <p className="text-[10px] font-medium tracking-[3px] uppercase text-stone-400 mb-4">
               {tf('follow')}

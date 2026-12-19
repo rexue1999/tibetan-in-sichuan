@@ -149,6 +149,42 @@ export const CONTACT = {
 } as const;
 
 /**
+ * wa.me link with a prefilled message.
+ *
+ * WhatsApp opens the chat with the text already in the composer — the visitor
+ * still presses send, so nothing is sent on their behalf. Passing page context
+ * means the thread says which trip it is about before they type a word.
+ * encodeURIComponent is required for spaces, punctuation and non-ASCII (¥, ·).
+ */
+export function whatsappLink(message?: string): string {
+  return message
+    ? `${CONTACT.whatsapp}?text=${encodeURIComponent(message)}`
+    : CONTACT.whatsapp;
+}
+
+/**
+ * English inquiry templates, one per entry point. Threads are handled in
+ * English, so every locale shares these. The blanks are prompts the visitor
+ * fills in before sending.
+ */
+export const WA_INQUIRY = {
+  general:
+    "Hi Chengdu Journeys, I'd like to ask about a trip to Western Sichuan. Dates: ___ · Travellers: ___",
+  charter:
+    "Hi Chengdu Journeys, I'd like to ask about hiring a private car with an English-speaking driver (5-seat SUV ¥1,200/day or 7-seat van ¥1,500/day). Dates: ___ · Travellers: ___",
+  trips:
+    "Hi Chengdu Journeys, I'm looking at your trips and would like help choosing one. Dates: ___ · Travellers: ___",
+  guides:
+    "Hi Chengdu Journeys, I read your travel guides and have a question. Dates: ___ · Travellers: ___",
+  booking:
+    "Hi Chengdu Journeys, I'd like to ask about booking a trip. Trip: ___ · Dates: ___ · Travellers: ___",
+  route: (name: string) =>
+    `Hi Chengdu Journeys, I'd like to ask about the "${name}" trip. Dates: ___ · Travellers: ___`,
+  guide: (title: string) =>
+    `Hi Chengdu Journeys, I read your guide "${title}" and have a question. Dates: ___ · Travellers: ___`,
+} as const;
+
+/**
  * The ways a visitor can reach us, in the order they should appear. One source
  * of truth for the booking page's contact cards and for any structured data
  * that needs to list them.
@@ -162,7 +198,7 @@ export const contactChannels: {
   /** i18n key under `booking.*` for the card's label. */
   labelKey: ContactChannel;
 }[] = [
-  { key: 'whatsapp', href: CONTACT.whatsapp, external: true, labelKey: 'whatsapp' },
+  { key: 'whatsapp', href: whatsappLink(WA_INQUIRY.booking), external: true, labelKey: 'whatsapp' },
   { key: 'phone', href: CONTACT.phoneTel, external: false, labelKey: 'phone' },
   { key: 'email', href: `mailto:${CONTACT.email}`, external: false, labelKey: 'email' },
 ];

@@ -661,24 +661,23 @@
   },
   "booking": {
     "title": "Reserva tu viaje",
-    "subtitle": "Elige tu experiencia y contáctanos — nosotros nos encargamos del resto.",
+    "subtitle": "Aquí no hay pago en línea: escríbenos por WhatsApp, llámanos o envíanos un correo y confirmamos contigo las fechas, el precio y los siguientes pasos.",
     "whatsapp": "Chatear por WhatsApp",
     "email": "Envíanos un correo",
     "emailHandle": "info@chengdujourneys.com",
     "phone": "Llámanos",
-    "wechat": "Agréganos en WeChat",
-    "wechatId": "WeChat ID: chengdujourneys",
     "pricing": "Precios publicados, sin extras ocultos",
-    "pricingNote": "Cada ruta muestra ahora su precio por persona, y todos los precios incluyen seguro nacional de accidentes de viaje: el paseo urbano desde US$39, la ruta por el oeste de Sichuan desde US$690 y el campamento nómada desde US$875. Lo que cambia el importe final es el tamaño del grupo y la categoría del hotel: indícanos esos dos datos y te confirmamos el total exacto."
+    "pricingNote": "Cada ruta muestra su precio por persona y todos los precios incluyen seguro nacional de accidentes de viaje: el paseo urbano desde US$39, la ruta por el oeste de Sichuan desde US$690 y el campamento nómada a US$999 por persona para 4 personas (2 personas US$1,490, 3 personas US$1,240, 5–6 personas US$875). El coche privado con conductor de habla inglesa cuesta ¥1,200 al día (SUV de 5 plazas) o ¥1,500 al día (furgoneta de 7 plazas). Lo que cambia el importe final es el tamaño del grupo y la categoría del hotel: indícanos esos dos datos y te confirmamos el total exacto.",
+    "note": "Cuéntanos tus fechas, el tamaño del grupo y la ruta o el coche que te interesa. Te respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada."
   },
   "howItWorks": {
     "title": "Cómo funciona",
-    "step1Title": "Elige tu experiencia",
-    "step1Text": "Explora nuestras tres rutas y elige la que más te hable — paseo urbano, carreteras de altura o vida nómada.",
-    "step2Title": "Contáctanos",
-    "step2Text": "Escríbenos por WhatsApp, correo electrónico o WeChat. Indícanos tus fechas preferidas y el tamaño del grupo.",
-    "step3Title": "Confirma y viaja",
-    "step3Text": "Personalizamos los detalles y confirmamos tu reserva. Luego solo preséntate — nosotros nos encargamos del resto."
+    "step1Title": "Elige tu ruta o tu coche",
+    "step1Text": "Consulta las tres rutas y el servicio de coche privado. Cada página indica qué incluye, qué no incluye y el precio de partida.",
+    "step2Title": "Escríbenos",
+    "step2Text": "Contáctanos por WhatsApp, teléfono o correo con tus fechas preferidas, el tamaño del grupo y la ruta que te interesa.",
+    "step3Title": "Confirma con nosotros",
+    "step3Text": "Comprobamos la disponibilidad, te confirmamos el precio final y acordamos los detalles contigo. La reserva queda confirmada cuando ambos estamos de acuerdo."
   },
   "upsell": {
     "text": "Esto es solo el comienzo — muchos de nuestros viajeros continúan hacia las montañas del oeste de Sichuan."
@@ -691,7 +690,7 @@
     "homeTitle": "Tíbet sin permiso | Viajes a la meseta tibetana desde Chengdu",
     "homeDesc": "Sin permiso, sin itinerario fijo y sin grupo organizado. Kham y Amdo empiezan a cuatro horas de Chengdu. Grupos privados de 2 a 8, o coche privado con conductor que habla inglés desde ¥1.200 al día.",
     "bookingTitle": "Reservar un tour por Chengdu o Sichuan Occidental - Contactanos",
-    "bookingDesc": "Reserva un tour en grupo pequeno por Chengdu, el Tibet o el oeste de Sichuan. Escribenos por WhatsApp, correo o WeChat con tus fechas y numero de viajeros y preparamos un itinerario a medida en 24 horas."
+    "bookingDesc": "Contacta con Chengdu Journeys por WhatsApp, teléfono o correo para reservar un tour por Sichuan Occidental, un coche privado con conductor de habla inglesa o un itinerario a medida. Los precios están publicados en cada ruta y no hay pago en línea."
   },
   "faq": {
     "label": "Informacion util",
@@ -2082,5 +2081,9 @@
     "breadcrumb": "Tíbet sin permiso",
     "home": "Inicio",
     "link": "La respuesta completa, con altitudes y tiempos de viaje"
+  },
+  "inquiryBar": {
+    "note": "Tours privados y coches · Chengdu",
+    "cta": "Pregunta por WhatsApp"
   }
 }

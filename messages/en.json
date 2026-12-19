@@ -661,24 +661,23 @@
   },
   "booking": {
     "title": "Book Your Journey",
-    "subtitle": "Choose your experience and reach out — we'll handle the rest.",
+    "subtitle": "There is no online checkout here — message us on WhatsApp, call, or email, and we'll confirm dates, price and next steps with you directly.",
     "whatsapp": "Chat on WhatsApp",
     "email": "Send us an email",
     "emailHandle": "info@chengdujourneys.com",
     "phone": "Call us",
-    "wechat": "Add us on WeChat",
-    "wechatId": "WeChat ID: chengdujourneys",
     "pricing": "Published prices, no hidden extras",
-    "pricingNote": "Every route now lists its price per person, and every price includes domestic travel-accident insurance: the city walk from US$39, the Western Sichuan loop from US$690, and the nomad camp from US$875. What changes the final figure is group size and hotel level — tell us those two things and we will confirm your exact total."
+    "pricingNote": "Every route lists its price per person, and every price includes domestic travel-accident insurance: the city walk from US$39, the Western Sichuan loop from US$690, and the nomad camp at US$999 per person for four guests (2 guests US$1,490, 3 guests US$1,240, 5–6 guests US$875). A private car with an English-speaking driver is ¥1,200 per day (5-seat SUV) or ¥1,500 per day (7-seat van). What changes the final figure is group size and hotel level — tell us those two things and we will confirm your exact total.",
+    "note": "Tell us your dates, group size and which trip or car you have in mind. We reply personally to confirm availability and the final price before anything is agreed."
   },
   "howItWorks": {
     "title": "How it works",
-    "step1Title": "Choose your experience",
-    "step1Text": "Browse our three routes and pick the one that speaks to you — city walk, highland roads, or nomad life.",
-    "step2Title": "Reach out to us",
-    "step2Text": "Message us on WhatsApp, Email, or WeChat. Tell us your preferred dates and group size.",
-    "step3Title": "Confirm & go",
-    "step3Text": "We'll customize the details and confirm your booking. Then just show up — we handle the rest."
+    "step1Title": "Choose your trip or car",
+    "step1Text": "Browse the three routes and the private car service. Each page lists what is included, what is not, and the starting price.",
+    "step2Title": "Message us",
+    "step2Text": "Contact us on WhatsApp, by phone or by email with your preferred dates, group size and the trip you are interested in.",
+    "step3Title": "Confirm directly",
+    "step3Text": "We check availability, confirm the final price and arrange the details with you personally. Your booking is agreed once we have both confirmed the plan."
   },
   "upsell": {
     "text": "This experience is just the beginning — many of our travelers continue into the mountains of Western Sichuan."
@@ -691,7 +690,7 @@
     "homeTitle": "Tibet Without the Permit | Tibetan Plateau Tours from Chengdu",
     "homeDesc": "Tibet without the permit: Kham and Amdo start four hours west of Chengdu. Private groups of 2–8, or a private car with an English-speaking driver from ¥1,200/day.",
     "bookingTitle": "Book a Chengdu or Western Sichuan Tour - Contact Us",
-    "bookingDesc": "Book a small-group Chengdu, Tibet or Western Sichuan tour. Message us on WhatsApp, email or WeChat with your dates and group size and we will build a custom itinerary within 24 hours."
+    "bookingDesc": "Contact Chengdu Journeys on WhatsApp, by phone or by email to book a Western Sichuan tour, a private car with an English-speaking driver, or a custom itinerary. Prices are published on every trip page; there is no online payment."
   },
   "faq": {
     "label": "Good to know",
@@ -2082,5 +2081,9 @@
     "breadcrumb": "Tibet without the permit",
     "home": "Home",
     "link": "The full answer, with altitudes and drive times"
+  },
+  "inquiryBar": {
+    "note": "Private tours & cars · Chengdu",
+    "cta": "Ask on WhatsApp"
   }
 }

@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import RouteCard from './route-card';
 import HeroCarousel, { type HeroSlide } from './hero-carousel';
@@ -9,7 +9,7 @@ import {
   LandSection,
   WhoSection,
 } from './reposition-sections';
-import { buildLocalizedAlternates } from '../../lib/seo';
+import { SITE_URL, ogLocale, alternateOgLocales, buildLocalizedAlternates } from '../../lib/seo';
 import { guides } from '../../content/guides';
 import { publishedReviews, reviewText } from '../../content/reviews';
 import { routes, itineraryRoutes, charterRoute } from '../../content/routes';
@@ -80,6 +80,13 @@ export async function generateMetadata({
   const title = tp('homeTitle');
   const description = tp('homeDesc');
 
+  /*
+    The homepage previously shipped without og:image / og:locale and without a
+    Twitter card, because this object replaced the layout's defaults and only
+    filled three fields. Shared links rendered as a bare text card. Everything
+    the layout sets is now mirrored here, with the same 1200×630 brand image
+    every other page uses (/images/og-image.png).
+  */
   return {
     title,
     description,
@@ -87,14 +94,31 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `/${locale}`,
-      siteName: t('brand'),
+      url: `${SITE_URL}/${locale}`,
+      siteName: 'Chengdu Journeys',
+      locale: ogLocale(locale),
+      alternateLocale: alternateOgLocales(locale),
       type: 'website',
+      images: [
+        {
+          url: '/images/og-image.png',
+          width: 1200,
+          height: 630,
+          alt: 'Chengdu Journeys — small-group trips and private cars from Chengdu into Western Sichuan',
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/images/og-image.png'],
     },
   };
 }
 
 export default async function Home({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'hero' });
   const tr = await getTranslations({ locale, namespace: 'routes' });
   const tg = await getTranslations({ locale, namespace: 'gallery' });

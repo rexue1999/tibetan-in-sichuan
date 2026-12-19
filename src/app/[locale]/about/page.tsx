@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { teamMembers, companyFacts, companyValues, CONTACT } from '../../../content/company';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
@@ -8,6 +8,7 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'seoPagesExtra' });
   const title = t('aboutTitle');
   const description = t('aboutDesc');
@@ -46,6 +47,7 @@ function initials(name: string): string {
 }
 
 export default async function AboutPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'about' });
 
   const story = t.raw('story') as unknown as string[];

@@ -1,11 +1,25 @@
-import { getTranslations, getMessages } from 'next-intl/server';
+import { getTranslations, getMessages, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ItinerarySection from './itinerary-section';
-import { locales, defaultLocale } from '../../../../i18n';
-import { SITE_URL, buildLocalizedAlternates } from '../../../../lib/seo';
-import { CONTACT } from '../../../../content/company';
-import { getRoute } from '../../../../content/routes';
+import { locales } from '../../../../i18n';
+import {
+  SITE_URL,
+  buildLocalizedAlternates,
+  ogImageFor,
+  OG_IMAGE_WIDTH,
+  OG_IMAGE_HEIGHT,
+} from '../../../../lib/seo';
+import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
+import { routes, getRoute } from '../../../../content/routes';
+
+/** Prerender every route page for every locale at build time. */
+export function generateStaticParams() {
+  return locales.flatMap((locale) => routes.map((route) => ({ locale, slug: route.slug })));
+}
+
+/** Unknown slugs are a real 404, never an on-demand render. */
+export const dynamicParams = false;
 
 type RouteLabels = {
   duration: string;
@@ -34,11 +48,12 @@ export async function generateMetadata({
 }: {
   params: { locale: string; slug: string };
 }) {
+  setRequestLocale(locale);
   const route = getRoute(slug);
   if (!route) return { title: 'Not Found' };
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
-  const messages = await getMessages();
+  const messages = await getMessages({ locale });
   const routeData = ((messages as any).routes?.[route.key] ?? {}) as Record<string, unknown>;
   const name = tr(`${route.key}.name` as any);
   const tagline = tr(`${route.key}.tagline` as any);
@@ -56,6 +71,7 @@ export async function generateMetadata({
 
   const title = seoTitle ?? `${name} | ${tagline} - Chengdu Journeys`;
   const path = `/routes/${slug}`;
+  const ogImage = ogImageFor(route.image);
 
   return {
     title,
@@ -69,13 +85,13 @@ export async function generateMetadata({
       siteName: 'Chengdu Journeys',
       locale: locale === 'zh' ? 'zh_CN' : locale === 'es' ? 'es_ES' : locale === 'th' ? 'th_TH' : 'en_US',
       type: 'article',
-      images: [{ url: route.image, width: 1200, height: 630, alt: name }],
+      images: [{ url: ogImage, width: OG_IMAGE_WIDTH, height: OG_IMAGE_HEIGHT, alt: name }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [route.image],
+      images: [ogImage],
     },
     other: {
       'tour:duration': duration,
@@ -88,12 +104,21 @@ export default async function RouteDetail({
 }: {
   params: { locale: string; slug: string };
 }) {
+  setRequestLocale(locale);
   const route = getRoute(slug);
   if (!route) notFound();
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
   const tu = await getTranslations({ locale, namespace: 'upsell' });
-  const messages = await getMessages();
+  const messages = await getMessages({ locale });
+
+  // The prefilled WhatsApp text is English in every locale, so take the route
+  // name from the English messages rather than the reader's locale — a thread
+  // that opens with "the Tibetan Walking Tour" is clearer to the one handling
+  // it than one that opens with the Chinese or Thai name.
+  const trEn = await getTranslations({ locale: 'en', namespace: 'routes' });
+  const waRouteName = trEn(`${route.key}.name` as any);
+  const askWaHref = whatsappLink(WA_INQUIRY.route(waRouteName));
 
   const routeData = (messages as any).routes?.[route.key] || {};
   const pricing = routeData.pricing as string | undefined;
@@ -471,7 +496,7 @@ export default async function RouteDetail({
               {labels.bookTrip} →
             </Link>
             <a
-              href={CONTACT.whatsapp}
+              href={askWaHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border border-[#1F1F1F] text-[#1F1F1F] px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#1F1F1F] hover:text-[#E8E1D9] transition-all"

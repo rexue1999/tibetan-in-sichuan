@@ -1,7 +1,7 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { guides } from '../../../content/guides';
-import { CONTACT } from '../../../content/company';
+import { whatsappLink, WA_INQUIRY } from '../../../content/company';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
 
 export async function generateMetadata({
@@ -9,6 +9,7 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'seoPagesExtra' });
   const g = await getTranslations({ locale, namespace: 'guideIndex' });
 
@@ -43,6 +44,7 @@ export default async function GuidesIndexPage({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'guideIndex' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
 
@@ -144,7 +146,7 @@ export default async function GuidesIndexPage({
           <h2 className="text-xl font-medium tracking-[-0.3px] mb-3">{t('ctaTitle')}</h2>
           <p className="text-sm text-stone-500 leading-relaxed mb-8">{t('ctaText')}</p>
           <a
-            href={CONTACT.whatsapp}
+            href={whatsappLink(WA_INQUIRY.guides)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-3 text-xs font-medium tracking-[2px] uppercase rounded-sm border border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white transition-all"

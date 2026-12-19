@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { charterRoute } from '../../content/routes';
-import { CONTACT } from '../../content/company';
+import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import '../charter.css';
 
 /**
@@ -30,7 +30,7 @@ export default async function CharterStrip({ locale }: { locale: string }) {
         </p>
         <div className="cj-charter-bar-actions">
           <a
-            href={CONTACT.whatsapp}
+            href={whatsappLink(WA_INQUIRY.charter)}
             target="_blank"
             rel="noopener noreferrer"
             className="wa"

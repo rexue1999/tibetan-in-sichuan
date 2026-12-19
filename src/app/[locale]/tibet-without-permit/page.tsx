@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
 
@@ -29,6 +29,7 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'permitPage' });
   const title = t('seo.title');
   const description = t('seo.desc');
@@ -89,6 +90,7 @@ const status: Record<Card['state'], string> = {
 };
 
 export default async function PermitPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'permitPage' });
   // One more door out of this landing page: readers who want their own car
   // and driver rather than a group trip. Reuses the charter's own label so

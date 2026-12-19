@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { charterRoute } from '../../content/routes';
-import { CONTACT } from '../../content/company';
+import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import '../charter.css';
 
 /**
@@ -58,7 +58,7 @@ export default async function CharterBand({ locale }: { locale: string }) {
                 a second page before they can ask. The detail page stays one
                 tap away as the secondary link. */}
             <a
-              href={CONTACT.whatsapp}
+              href={whatsappLink(WA_INQUIRY.charter)}
               target="_blank"
               rel="noopener noreferrer"
               className="cta"

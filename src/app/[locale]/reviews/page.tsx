@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import Image from 'next/image';
 import { publishedReviews, hasRatings, averageRating, reviewText } from '../../../content/reviews';
@@ -9,6 +9,7 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'seoPagesExtra' });
   const title = t('reviewsTitle');
   const description = t('reviewsDesc');
@@ -57,6 +58,7 @@ function Stars({ rating }: { rating: number }) {
 }
 
 export default async function ReviewsPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'reviews' });
   // Route names come from the `routes` namespace so they read in the visitor's
   // own language. A hardcoded English map here showed English route titles on

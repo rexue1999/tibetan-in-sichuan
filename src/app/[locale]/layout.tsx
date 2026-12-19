@@ -1,31 +1,37 @@
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import Image from 'next/image';
-import { locales, defaultLocale } from '../../i18n';
-import { SITE_URL, buildLocalizedAlternates } from '../../lib/seo';
+import { notFound } from 'next/navigation';
+import { locales, type Locale } from '../../i18n';
+import { SITE_URL, OG_LOCALES, buildLocalizedAlternates } from '../../lib/seo';
+import { LOCALE_HTML_LANG } from '../../lib/locale';
 import '../globals.css';
 import '../tokens.css';
 import MobileMenu from './mobile-menu';
+import InquiryBar from './inquiry-bar';
 import { SocialLinks } from '../../components/SocialLinks';
 import { activeSocialLinks, CONTACT } from '../../content/company';
 
-const ogLocales: Record<string, string> = {
-  en: 'en_US',
-  es: 'es_ES',
-  th: 'th_TH',
-  zh: 'zh_CN',
-};
+/*
+  Enumerate the locales at build time so every public page under `[locale]`
+  is prerendered and can be served from the CDN cache. Without this, the
+  dynamic segment has no params to build from and each request renders on the
+  server (the old `Cache-Control: no-store`, ~1.2s TTFB).
+*/
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
 
-const htmlLang: Record<string, string> = {
-  en: 'en',
-  es: 'es',
-  th: 'th',
-  zh: 'zh-CN',
-};
+/*
+  Only the locales generated above are valid. With `dynamicParams = true`
+  (the default) an unknown segment like /llms.txt would still render on
+  demand — the `notFound()` guard below caught it, but as a client-side error
+  shell. `false` rejects it at the router, before any page renders.
+*/
+export const dynamicParams = false;
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }) {
-  const t = await getTranslations({ locale, namespace: 'hero' });
   const ts = await getTranslations({ locale, namespace: 'seo' });
   const tp = await getTranslations({ locale, namespace: 'seoPages' });
 
@@ -41,9 +47,9 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       title,
       description,
       url: `${SITE_URL}/${locale}`,
-      siteName: t('brand'),
-      locale: ogLocales[locale] ?? 'en_US',
-      alternateLocale: locales.filter((loc) => loc !== locale).map((loc) => ogLocales[loc]),
+      siteName: 'Chengdu Journeys',
+      locale: OG_LOCALES[locale] ?? 'en_US',
+      alternateLocale: locales.filter((loc) => loc !== locale).map((loc) => OG_LOCALES[loc]),
       type: 'website',
       images: [{ url: '/images/og-image.png', width: 1200, height: 630 }],
     },
@@ -103,10 +109,22 @@ export default async function LocaleLayout({
   children: React.ReactNode;
   params: { locale: string };
 }) {
-  const messages = await getMessages();
+  const messages = await getMessages({ locale });
   const t = await getTranslations({ locale, namespace: 'nav' });
   const ts = await getTranslations({ locale, namespace: 'seoPages' });
   const tf = await getTranslations({ locale, namespace: 'footer' });
+
+  // Soft-404 guard. Paths that skip the i18n middleware (anything containing a
+  // dot, e.g. /llms.txt or /foo.bar) fall through to this dynamic segment with
+  // the first segment as `locale`; next-intl then silently falls back to `en`
+  // and the homepage renders with HTTP 200. Any segment that is not a real
+  // locale must be a genuine 404 instead.
+  if (!locales.includes(locale as Locale)) notFound();
+
+  // Enables static rendering for every next-intl call made below this point
+  // (getMessages/getTranslations without an explicit locale read request
+  // headers, which would opt the whole subtree into dynamic rendering).
+  setRequestLocale(locale);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -138,13 +156,10 @@ export default async function LocaleLayout({
           email: CONTACT.email,
           availableLanguage: ['English', 'Chinese', 'Thai', 'Spanish', 'Tibetan'],
         },
-        // Profiles that Google can verify as belonging to this organisation.
-        // Only the configured ones are listed, so a null URL never ships an
-        // empty string or a placeholder into the structured data.
-        sameAs: [
-          CONTACT.whatsapp,
-          ...activeSocialLinks().map(({ url }) => url),
-        ],
+        // Only official social profiles belong here. A WhatsApp chat link is a
+        // contact channel, not an identity profile — it is already declared in
+        // `contactPoint` above and was previously polluting `sameAs`.
+        sameAs: activeSocialLinks().map(({ url }) => url),
       },
       {
         '@type': 'TravelAgency',
@@ -326,7 +341,7 @@ export default async function LocaleLayout({
   // It now lives in src/app/[locale]/page.tsx, next to the visible FAQ.
 
   return (
-    <html lang={htmlLang[locale] ?? locale}>
+    <html lang={LOCALE_HTML_LANG[locale] ?? locale}>
       <body className="bg-[#F5F2ED] text-[#1F1F1F] min-h-screen">
         <NextIntlClientProvider messages={messages}>
           <nav className="fixed top-0 w-full z-50 bg-[#F5F2ED]/90 backdrop-blur-md border-b border-black/5 transition-all">
@@ -383,12 +398,15 @@ export default async function LocaleLayout({
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
           />
-          <footer className="bg-[#1F1F1F] py-12 px-6">
+          {/* Bottom padding clears the fixed mobile inquiry bar so the
+              copyright line is never hidden behind it. */}
+          <footer className="bg-[#1F1F1F] pt-12 pb-28 md:pb-12 px-6">
             <div className="max-w-7xl mx-auto flex flex-col items-center gap-6 text-white/50 text-[10px] tracking-[2px] uppercase">
               <SocialLinks tone="dark" label={tf('follow')} />
               <p>{tf('copyright')}</p>
             </div>
           </footer>
+          <InquiryBar />
         </NextIntlClientProvider>
       </body>
     </html>

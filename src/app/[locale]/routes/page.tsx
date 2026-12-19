@@ -1,10 +1,10 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import RouteCard from '../route-card';
 import { routes, itineraryRoutes } from '../../../content/routes';
 import CharterBand from '../charter-band';
-import { CONTACT } from '../../../content/company';
-import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
+import { whatsappLink, WA_INQUIRY } from '../../../content/company';
+import { SITE_URL, ogLocale, buildLocalizedAlternates } from '../../../lib/seo';
 
 /**
  * Routes hub — the index page behind the "Explore All Trips" button.
@@ -15,16 +15,18 @@ import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
  * "Trips" a real page, and gives crawlers a collection point between the
  * homepage and the three route detail pages.
  *
- * Dynamic for the same reason as the other locale-aware pages: the `[locale]`
- * segment is resolved by middleware, so a static build has no locale to read.
+ * Prerendered at build time for each locale (see generateStaticParams in
+ * `[locale]/layout.tsx`). It used to carry `force-dynamic`, which made every
+ * view a server render with `Cache-Control: no-store` even though nothing on
+ * the page depends on the request.
  */
-export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
   params: { locale },
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'seoPagesExtra' });
   const title = t('routesIndexTitle');
   const description = t('routesIndexDesc');
@@ -38,8 +40,7 @@ export async function generateMetadata({
       description,
       url: `${SITE_URL}/${locale}/routes`,
       siteName: 'Chengdu Journeys',
-      locale:
-        locale === 'zh' ? 'zh_CN' : locale === 'es' ? 'es_ES' : locale === 'th' ? 'th_TH' : 'en_US',
+      locale: ogLocale(locale),
       type: 'website',
       images: [{ url: '/images/og-image.png', width: 1200, height: 630 }],
     },
@@ -57,6 +58,7 @@ export default async function RoutesIndexPage({
 }: {
   params: { locale: string };
 }) {
+  setRequestLocale(locale);
   const tr = await getTranslations({ locale, namespace: 'routes' });
 
   const homeLabel =
@@ -129,7 +131,7 @@ export default async function RoutesIndexPage({
           <p className="text-sm text-stone-500 leading-relaxed mb-8">{tr('indexCtaText')}</p>
           <div className="flex gap-4 justify-center flex-wrap">
             <a
-              href={CONTACT.whatsapp}
+              href={whatsappLink(WA_INQUIRY.trips)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-8 py-3 text-xs font-medium tracking-[2px] uppercase rounded-sm border border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white transition-all"
