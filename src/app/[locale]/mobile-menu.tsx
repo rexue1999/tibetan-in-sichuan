@@ -9,7 +9,17 @@ interface NavLink {
   label: string;
 }
 
-export default function MobileMenu({ locale, navLinks }: { locale: string; navLinks: NavLink[] }) {
+export default function MobileMenu({
+  locale,
+  navLinks,
+  homeLabel,
+  bookLabel,
+}: {
+  locale: string;
+  navLinks: NavLink[];
+  homeLabel: string;
+  bookLabel: string;
+}) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
@@ -41,14 +51,14 @@ export default function MobileMenu({ locale, navLinks }: { locale: string; navLi
 
       <div className={`fixed inset-0 z-40 bg-[#F5F2ED] lg:hidden transition-opacity duration-300 ${open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
         <div className="flex flex-col items-center justify-center h-full gap-8 text-lg tracking-[3px] uppercase">
-          <Link href={`/${locale}`} className="text-[#1F1F1F] hover:text-[#8C3B2E] transition-colors">Home</Link>
+          <Link href={`/${locale}`} className="text-[#1F1F1F] hover:text-[#8C3B2E] transition-colors">{homeLabel}</Link>
           {navLinks.map(({ href, label }) => (
             <Link key={href} href={`/${locale}${href}`} className="text-[#1F1F1F] hover:text-[#8C3B2E] transition-colors">
               {label}
             </Link>
           ))}
           <Link href={`/${locale}/booking`} className="mt-4 inline-flex items-center gap-2 bg-[#8C3B2E] text-white px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#1F1F1F] transition-all">
-            Book Now →
+            {bookLabel} →
           </Link>
         </div>
       </div>

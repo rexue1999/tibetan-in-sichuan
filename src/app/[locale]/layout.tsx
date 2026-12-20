@@ -9,6 +9,7 @@ import { LOCALE_HTML_LANG } from '../../lib/locale';
 import '../globals.css';
 import '../tokens.css';
 import MobileMenu from './mobile-menu';
+import LangSwitcher from './lang-switcher';
 import InquiryBar from './inquiry-bar';
 import { SocialLinks } from '../../components/SocialLinks';
 import { activeSocialLinks, CONTACT } from '../../content/company';
@@ -64,31 +65,6 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   };
 }
 
-function LangSwitcher({ locale }: { locale: string }) {
-  return (
-    /*
-      Tighter on phones: the four chips plus the burger have to share the row
-      with the wordmark, and at 320px every pixel counts. `gap-0.5` + `px-1.5`
-      on small screens keeps all four codes tappable without wrapping.
-    */
-    <div className="flex items-center gap-0.5 sm:gap-1 text-[11px] sm:text-xs shrink-0">
-      {locales.map((loc) => (
-        <Link
-          key={loc}
-          href={`/${loc}`}
-          className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
-            loc === locale
-              ? 'bg-[#8C3B2E] text-white'
-              : 'text-stone-400 hover:text-white'
-          }`}
-        >
-          {loc.toUpperCase()}
-        </Link>
-      ))}
-    </div>
-  );
-}
-
 const navLinks = [
   // "Trips" points at the routes hub — a real index page — not at the
   // homepage's #trips anchor, which is invisible to the nav from inner pages.
@@ -113,6 +89,7 @@ export default async function LocaleLayout({
   const t = await getTranslations({ locale, namespace: 'nav' });
   const ts = await getTranslations({ locale, namespace: 'seoPages' });
   const tf = await getTranslations({ locale, namespace: 'footer' });
+  const tc = await getTranslations({ locale, namespace: 'cta' });
 
   // Soft-404 guard. Paths that skip the i18n middleware (anything containing a
   // dot, e.g. /llms.txt or /foo.bar) fall through to this dynamic segment with
@@ -125,6 +102,61 @@ export default async function LocaleLayout({
   // (getMessages/getTranslations without an explicit locale read request
   // headers, which would opt the whole subtree into dynamic rendering).
   setRequestLocale(locale);
+
+  type SchemaMessages = {
+    availableLanguage: string[];
+    areaServed: string[];
+    serviceType: string;
+    serviceArea?: string;
+    charterOffers: {
+      suv: { name: string; description: string };
+      van: { name: string; description: string };
+    };
+    tours: {
+      route1: {
+        name: string;
+        description: string;
+        touristType: string[];
+        itinerary: string[];
+      };
+      route2: { name: string; description: string; touristType: string[] };
+      route3: { name: string; description: string; touristType: string[] };
+    };
+  };
+  const schema = (messages as unknown as { schema?: SchemaMessages }).schema;
+  const offerName = (key: 'suv' | 'van') =>
+    schema?.charterOffers?.[key]?.name ??
+    (locale === 'en'
+      ? key === 'suv'
+        ? 'Private Car & Driver — 5-seat SUV, by the day'
+        : 'Private Car & Driver — 7-seat van, by the day'
+      : key === 'suv'
+        ? 'Private Charter — 5-seat SUV, by the day'
+        : 'Private Charter — 7-seat van, by the day');
+  const offerDescription = (key: 'suv' | 'van') =>
+    schema?.charterOffers?.[key]?.description ??
+    (locale === 'en'
+      ? `${key === 'suv' ? 'A 5-seat SUV for 2–4 guests' : 'A 7-seat van for 5–6 guests'} with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.`
+      : `${key === 'suv' ? 'A 5-seat SUV for 2–4 guests' : 'A 7-seat van for 5–6 guests'} with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.`);
+  const tourOffer = (key: 'route1' | 'route2' | 'route3') => ({
+    name: schema?.tours?.[key]?.name ?? '',
+    description: schema?.tours?.[key]?.description ?? '',
+    touristType: schema?.tours?.[key]?.touristType ?? [],
+  });
+  const areaServed =
+    schema?.areaServed?.length
+      ? schema.areaServed
+      : [
+          'Chengdu',
+          'Western Sichuan',
+          'Ganzi Tibetan Autonomous Prefecture',
+          'Aba Tibetan and Qiang Autonomous Prefecture',
+          'Tibet',
+        ];
+  const availableLanguage =
+    schema?.availableLanguage?.length
+      ? schema.availableLanguage
+      : ['English', 'Chinese', 'Thai', 'Spanish', 'Tibetan'];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -154,7 +186,7 @@ export default async function LocaleLayout({
           contactType: 'customer service',
           telephone: CONTACT.phone,
           email: CONTACT.email,
-          availableLanguage: ['English', 'Chinese', 'Thai', 'Spanish', 'Tibetan'],
+          availableLanguage,
         },
         // Only official social profiles belong here. A WhatsApp chat link is a
         // contact channel, not an identity profile — it is already declared in
@@ -175,33 +207,30 @@ export default async function LocaleLayout({
           addressRegion: 'Sichuan',
           addressCountry: 'CN',
         },
-        areaServed: [
-          { '@type': 'Place', name: 'Chengdu' },
-          { '@type': 'Place', name: 'Western Sichuan' },
-          { '@type': 'Place', name: 'Ganzi Tibetan Autonomous Prefecture' },
-          { '@type': 'Place', name: 'Aba Tibetan and Qiang Autonomous Prefecture' },
-          { '@type': 'Place', name: 'Tibet' },
-        ],
+        areaServed: areaServed.map((name) => ({ '@type': 'Place', name })),
         knowsLanguage: ['en', 'zh', 'th', 'es'],
         makesOffer: [
           {
             '@type': 'Offer',
             itemOffered: {
               '@type': 'TouristTrip',
-              name: 'Chengdu Tibetan Walking Tour',
-              description:
-                'A two-hour introduction to Tibetan culture hidden inside the city - temples, tea houses, and living traditions.',
+              ...tourOffer('route1'),
               url: `${SITE_URL}/${locale}/routes/tibetan-walk-chengdu`,
-              touristType: ['Cultural travellers', 'Solo travellers', 'Couples'],
               itinerary: {
                 '@type': 'ItemList',
-                numberOfItems: 4,
-                itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'Meet & Greet' },
-                  { '@type': 'ListItem', position: 2, name: 'Tibetan Quarter Walk' },
-                  { '@type': 'ListItem', position: 3, name: 'Tibetan Tea & Snacks' },
-                  { '@type': 'ListItem', position: 4, name: 'Tibetan Guozhuang Dance' },
-                ],
+                numberOfItems: schema?.tours?.route1?.itinerary?.length ?? 4,
+                itemListElement: (
+                  schema?.tours?.route1?.itinerary ?? [
+                    'Meet & Greet',
+                    'Tibetan Quarter Walk',
+                    'Tibetan Tea & Snacks',
+                    'Tibetan Guozhuang Dance',
+                  ]
+                ).map((name, i) => ({
+                  '@type': 'ListItem',
+                  position: i + 1,
+                  name,
+                })),
               },
             },
             price: '39',
@@ -212,11 +241,8 @@ export default async function LocaleLayout({
             '@type': 'Offer',
             itemOffered: {
               '@type': 'TouristTrip',
-              name: 'Highland Roads & Temple Views',
-              description:
-                'Explore highland roads, ancient temples, and mountain panoramas across the Tibetan plateau eastern edge, from Kangding to Tagong and Xinduqiao.',
+              ...tourOffer('route2'),
               url: `${SITE_URL}/${locale}/routes/go-west-go-tibet`,
-              touristType: ['Adventure travellers', 'Photographers', 'Small groups'],
             },
             price: '690',
             priceCurrency: 'USD',
@@ -235,17 +261,14 @@ export default async function LocaleLayout({
             '@type': 'Offer',
             itemOffered: {
               '@type': 'TouristTrip',
-              name: 'Nomad Between Earth & Sky',
-              description:
-                'A four-day nomadic homestay on the Zoige-Hongyuan grasslands: yak milking, butter tea, black tent camping and plateau horse riding.',
+              ...tourOffer('route3'),
               url: `${SITE_URL}/${locale}/routes/tibetan-nomad`,
-              touristType: ['Culture seekers', 'Families', 'Small groups'],
             },
             price: '999',
             priceCurrency: 'USD',
             availability: 'https://schema.org/InStock',
             // The camp is a fixed-cost stay, so the per-person rate falls as
-            // the group grows. Entry price shown on the page matches `price`;
+            // the group grows. Entry price shown on the page matches price;
             // the full ladder is declared here so the markup does not
             // contradict the tiers listed on the route page.
             priceSpecification: {
@@ -259,30 +282,19 @@ export default async function LocaleLayout({
           {
             /*
               The charter is a Service, not a TouristTrip: there is no fixed
-              itinerary and the price does not move with group size. Declaring
-              it per person would misprice it to anyone reading the markup.
-
-              Two offers, not one aggregate: the SUV and the van are different
-              vehicles at different prices, and an AggregateOffer would have
-              collapsed that back into a range that says nothing about which
-              car you get. `unitText: DAY` is the part that matters — this is
-              the only product on the site priced by the day rather than by the
-              trip.
+              itinerary and the price does not move with group size. Two offers,
+              not one aggregate: the SUV and the van are different vehicles at
+              different prices. unitText: DAY because this is the only
+              product on the site priced by the day rather than by the trip.
             */
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              serviceType: 'Private car with driver',
-              name:
-                locale === 'en'
-                  ? 'Private Car & Driver — 5-seat SUV, by the day'
-                  : 'Private Charter — 5-seat SUV, by the day',
-              description:
-                locale === 'en'
-                  ? 'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.'
-                  : 'A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
+              serviceType: schema?.serviceType ?? 'Private car with driver',
+              name: offerName('suv'),
+              description: offerDescription('suv'),
               url: `${SITE_URL}/${locale}/routes/private-charter`,
-              areaServed: { '@type': 'Place', name: 'Sichuan' },
+              areaServed: { '@type': 'Place', name: schema?.serviceArea ?? 'Sichuan' },
             },
             price: '1200',
             priceCurrency: 'CNY',
@@ -303,17 +315,11 @@ export default async function LocaleLayout({
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',
-              serviceType: 'Private car with driver',
-              name:
-                locale === 'en'
-                  ? 'Private Car & Driver — 7-seat van, by the day'
-                  : 'Private Charter — 7-seat van, by the day',
-              description:
-                locale === 'en'
-                  ? 'A 7-seat van for 5–6 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.'
-                  : 'A 7-seat van for 5–6 guests with an English-speaking driver, fuel, tolls and insurance included. Up to 300 km or 9 hours per day across western Sichuan. Driver’s food and lodging included on multi-day trips.',
+              serviceType: schema?.serviceType ?? 'Private car with driver',
+              name: offerName('van'),
+              description: offerDescription('van'),
               url: `${SITE_URL}/${locale}/routes/private-charter`,
-              areaServed: { '@type': 'Place', name: 'Sichuan' },
+              areaServed: { '@type': 'Place', name: schema?.serviceArea ?? 'Sichuan' },
             },
             price: '1500',
             priceCurrency: 'CNY',
@@ -373,7 +379,7 @@ export default async function LocaleLayout({
               >
                 <Image
                   src="/icon.svg"
-                  alt="Chengdu Journeys — Sichuan & Tibet small-group tours"
+                  alt="Chengdu Journeys"
                   width={36}
                   height={36}
                   className="hidden xs:block sm:block w-7 h-7 sm:w-9 sm:h-9 shrink-0"
@@ -400,7 +406,12 @@ export default async function LocaleLayout({
                 ))}
               </div>
               <LangSwitcher locale={locale} />
-              <MobileMenu locale={locale} navLinks={navLinks.map(({ href, key }) => ({ href: `${href}`, label: t(key) }))} />
+              <MobileMenu
+                locale={locale}
+                navLinks={navLinks.map(({ href, key }) => ({ href: `${href}`, label: t(key) }))}
+                homeLabel={t('home')}
+                bookLabel={tc('book')}
+              />
             </div>
           </nav>
           <main>{children}</main>
