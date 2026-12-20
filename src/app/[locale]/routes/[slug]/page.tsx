@@ -77,16 +77,17 @@ export async function generateMetadata({
   return {
     title,
     description,
-    // English metadata uses the confirmed "Private Car & Driver" naming.
-    // Other locales keep the shared, locale-independent keyword list.
-    keywords:
-      locale === 'en'
-        ? route.keywords.map((k) => {
+    // The English metadata keeps the confirmed "Private Car & Driver" naming.
+    // Other locales do not emit the English keyword list.
+    ...(locale === 'en'
+      ? {
+          keywords: route.keywords.map((k) => {
             if (k === 'Chengdu private car hire') return 'Chengdu private car and driver';
             if (k === 'Chengdu charter van English driver') return 'Chengdu private van with English-speaking driver';
             return k;
-          })
-        : route.keywords,
+          }),
+        }
+      : {}),
     alternates: buildLocalizedAlternates(locale, path),
     openGraph: {
       title,
@@ -120,10 +121,10 @@ export default async function RouteDetail({
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
 
-  // English Private Charter is a dedicated landing page (locale === 'en').
-  // Handled before the generic template reads route4 itinerary/FAQ fields,
-  // which are no longer present in en.json. zh/es/th keep the template below.
-  if (locale === 'en' && route.kind === 'charter') {
+  // Private Charter is a dedicated landing page for every locale. Handled
+  // before the generic template reads route4 itinerary/FAQ fields, which are
+  // no longer present in the locale files.
+  if (route.kind === 'charter') {
     const breadcrumbJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
