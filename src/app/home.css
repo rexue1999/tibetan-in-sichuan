@@ -980,3 +980,13 @@
     font-size: 32px;
   }
 }
+
+/* Below 640px the layout is single-column. `keep-all` makes a CJK headline
+   without punctuation unbreakable, which overflows the narrow column (e.g.
+   "你来这一趟是为了什么" at 320px). Restore normal wrapping only on phones. */
+@media (max-width: 640px) {
+  .cj-display {
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+}

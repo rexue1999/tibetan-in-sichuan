@@ -60,6 +60,7 @@ export async function generateMetadata({
 type Card = {
   cn: string;
   rom: string;
+  local: string;
   where: string;
   status: string;
   state: 'closed' | 'open' | 'split';
@@ -192,8 +193,14 @@ export default async function PermitPage({ params: { locale } }: { params: { loc
               <article key={c.rom}>
                 <span aria-hidden className="block h-[2px] w-full mb-7" style={{ background: rule[c.state] }} />
                 <h3 className="text-2xl font-light">
-                  <span className="mr-2">{c.cn}</span>
-                  <span className="text-stone-400 text-base">{c.rom}</span>
+                  <span className="mr-2">{locale === 'zh' ? c.cn : c.local}</span>
+                  <span className="text-stone-400 text-base">
+                    {locale === 'zh'
+                      ? c.rom
+                      : locale === 'th'
+                        ? `${c.rom} · ${c.cn}`
+                        : `(${c.cn})`}
+                  </span>
                 </h3>
                 <p className="text-[11px] tracking-[1.5px] uppercase text-stone-400 mt-2">{c.where}</p>
                 <p className="text-sm leading-relaxed text-stone-600 mt-5">{c.text}</p>

@@ -21,6 +21,7 @@ type LandItem = { name: string; meta: string; text: string };
 type RegionCard = {
   cn: string;
   rom: string;
+  local: string;
   where: string;
   text: string;
   status: string;
@@ -64,8 +65,14 @@ export async function ThreeRegionsSection({ locale }: { locale: string }) {
                   {c.status}
                 </span>
                 <div className="cj-name">
-                  <div className="cn">{c.cn}</div>
-                  <div className="en">{c.rom}</div>
+                  <div className="cn">{locale === 'zh' ? c.cn : c.local}</div>
+                  <div className="en">
+                    {locale === 'zh'
+                      ? c.rom
+                      : locale === 'th'
+                        ? `${c.rom} · ${c.cn}`
+                        : `(${c.cn})`}
+                  </div>
                 </div>
               </div>
               <p className="text-[10px] tracking-[0.18em] uppercase text-[#8C3B2E] mt-4 mb-2">

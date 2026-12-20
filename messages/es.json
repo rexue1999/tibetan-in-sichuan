@@ -8,7 +8,7 @@
     "guides": "Guías",
     "about": "Nosotros",
     "reviews": "Opiniones",
-    "three": "Tres Tíbet",
+    "three": "Las tres regiones del Tíbet",
     "privateTrips": "Viajes privados",
     "westernSichuan": "Sichuan Occidental",
     "smallGroups": "Grupos pequeños",
@@ -20,7 +20,7 @@
     "footerNav": "Más",
     "subnav": {
       "charter": {
-        "label": "Chárter privado",
+        "label": "Auto privado con chofer",
         "desc": "SUV de 5 asientos o van de 7, por día"
       },
       "chengdu": {
@@ -58,11 +58,11 @@
     "kicker": "Auto privado con chofer · Chengdu",
     "title": "Descubran Sichuan, <em>a su manera.</em>",
     "subtitle": "Auto privado con chofer desde Chengdu, con chofer de habla inglesa.",
-    "lead": "Un vehículo privado solo para ustedes, un chofer de habla inglesa y un itinerario diseñado en torno a su grupo. Recorran Chengdu, las montañas de Sichuan Occidental y los caminos entre ambos, a su propio ritmo.",
+    "lead": "Un auto privado solo para ustedes, un chofer de habla inglesa y un itinerario diseñado en torno a su grupo. Recorran Chengdu, las montañas de Sichuan Occidental y los caminos entre ambos, a su propio ritmo.",
     "primaryCta": "Obtener cotización privada gratis",
-    "secondaryCta": "Conocer el servicio de auto privado",
+    "secondaryCta": "Conocer el servicio de auto privado con chofer",
     "pills": [
-      "Solo vehículo privado",
+      "Solo auto privado con chofer",
       "Chofer de habla inglesa",
       "Desde ¥1,200 / día"
     ],
@@ -88,10 +88,10 @@
     "route1": {
       "name": "Tour tibetano a pie por Chengdu",
       "tagline": "Cultura tibetana oculta dentro de la ciudad",
-      "duration": "2 Horas · En la ciudad",
+      "duration": "2 horas · En la ciudad",
       "tier": "Inicial",
       "pricing": "US$39 / persona",
-      "meetingPoint": "Estación de metro Gaoshengqiao, Salida G",
+      "meetingPoint": "Estación de metro Gaoshengqiao, salida G",
       "meetingTime": "5:00 PM",
       "description": "Una introducción de dos horas a la cultura tibetana oculta dentro de la ciudad — templos, casas de té y tradiciones vivas que la mayoría de los visitantes nunca encuentran.",
       "highlights": [
@@ -172,11 +172,11 @@
     },
     "route2": {
       "name": "Carreteras de altura y vistas de templos",
-      "tagline": "Escapa de la ciudad hacia las tierras altas de Sichuan",
-      "duration": "3–7 Días · Tierras altas de Sichuan",
+      "tagline": "Escapen de la ciudad hacia las tierras altas de Sichuan",
+      "duration": "3–7 días · Tierras altas de Sichuan",
       "tier": "Popular",
       "pricing": "Desde US$690 / persona",
-      "description": "Escapa de la ciudad y explora carreteras de altura, templos antiguos y panorámicas de montaña en el borde oriental de la meseta tibetana.",
+      "description": "Escapen de la ciudad y exploren carreteras de altura, templos antiguos y panorámicas de montaña en el borde oriental de la meseta tibetana.",
       "highlights": [
         "Ciudad puerta de Kangding",
         "Praderas de Tagong",
@@ -301,7 +301,7 @@
         }
       },
       "includes": [
-        "Vehículo privado y chofer experimentado en altura",
+        "Auto privado con chofer experimentado en altura",
         "Guía de habla inglesa durante todo el recorrido",
         "Todas las entradas a monasterios y zonas escénicas",
         "Alojamiento según el itinerario elegido",
@@ -324,7 +324,7 @@
         },
         {
           "q": "¿Cómo están las carreteras?",
-          "a": "Las vías principales están asfaltadas y en buen estado. La carretera provincial 434 y algunos tramos de pueblo son más estrechos y con más curvas, pero se transitan bien en vehículo privado. Tras lluvias fuertes puede haber cortes breves por desprendimientos; vigilamos y desviamos si hace falta."
+          "a": "Las vías principales están asfaltadas y en buen estado. La carretera provincial 434 y algunos tramos de pueblo son más estrechos y con más curvas, pero se transitan bien en un auto privado con chofer. Tras lluvias fuertes puede haber cortes breves por desprendimientos; vigilamos y desviamos si hace falta."
         },
         {
           "q": "¿Se puede personalizar la ruta?",
@@ -369,7 +369,7 @@
       ]
     },
     "route3": {
-      "name": "Nómada Entre Cielo y Tierra · 3% Familia Nómada",
+      "name": "Nómada entre cielo y tierra · 3% familia nómada",
       "tagline": "Conviértanse en auténticos nómadas a 3.600 m en las praderas del Río Amarillo",
       "duration": "4 días · Meseta noroeste de Sichuan (fechas flexibles)",
       "tier": "Exclusivo",
@@ -389,7 +389,7 @@
       ],
       "itineraries": {
         "4": {
-          "label": "Nómada Entre Cielo y Tierra (itinerario de 4 días)",
+          "label": "Nómada entre cielo y tierra (itinerario de 4 días)",
           "days": [
             {
               "title": "Chengdu → Campamento nómada en NW Sichuan",
@@ -429,7 +429,7 @@
       "excludes": [
         "Transporte de ida y vuelta a Chengdu (asesoramos sobre vuelos y trenes)",
         "Bebidas alcohólicas y compras personales",
-        "Propinas para el personal del campamento y conductores (opcionales)"
+        "Propinas para el personal del campamento y choferes (opcionales)"
       ],
       "faq": [
         {
@@ -480,12 +480,12 @@
           "note": "La mejor relación por persona"
         }
       ],
-      "seoTitle": "Nómada Entre Cielo y Tierra — 4 días en el campamento tibetano",
+      "seoTitle": "Nómada entre cielo y tierra — 4 días en el campamento tibetano",
       "seoDesc": "Vivan 4 días con una familia nómada tibetana en las praderas del Río Amarillo. Tienda negra de yak, ordeño, cabalgata y música. Grupo de 2 a 6, desde US$999."
     },
     "route4": {
       "name": "Auto privado con chofer desde Chengdu",
-      "tagline": "Un vehículo privado, un chofer de habla inglesa, su ruta",
+      "tagline": "Un auto privado, un chofer de habla inglesa, su ruta",
       "duration": "Desde 1 día · precio por vehículo y día",
       "tier": "Chárter",
       "seoTitle": "Auto privado con chofer en Chengdu — chofer de habla inglesa",
@@ -520,20 +520,20 @@
       "relatedCta": "Explorar"
     },
     "indexTitle": "Viajes en auto privado con chofer y experiencias separadas en grupo pequeño desde Chengdu",
-    "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un vehículo privado y un chofer de habla inglesa solo para su grupo. También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",
+    "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un auto privado y un chofer de habla inglesa solo para su grupo. También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",
     "indexCtaTitle": "¿No están seguros de qué opción les conviene?",
     "indexCtaText": "Cuéntennos sus fechas, tamaño del grupo y adónde quieren ir. Les sugeriremos un vehículo, una ruta y una cotización por escrito, o confirmaremos los detalles de una experiencia en grupo pequeño caso por caso."
   },
   "charter": {
     "eyebrow": "Auto privado con chofer",
-    "title": "Un auto privado. Su ruta.",
-    "lead": "Un vehículo privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día desde ¥1,200.",
+    "title": "Un auto privado con chofer. Su ruta.",
+    "lead": "Un auto privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día desde ¥1,200.",
     "priceLabel": "Por vehículo · por día",
     "note": "Su cotización por escrito confirma el vehículo, el chofer, lo incluido y el total antes de reservar.",
     "facts": [
       "Hasta 300 km o 9 horas por día",
       "Chofer de habla inglesa",
-      "Vehículo privado solo para su grupo",
+      "Auto privado con chofer solo para su grupo",
       "Recogida y regreso en el centro de Chengdu"
     ],
     "cta": "Ver detalles del auto privado con chofer",
@@ -549,7 +549,7 @@
         "price": "¥1,500"
       }
     ],
-    "barTag": "Auto privado",
+    "barTag": "Auto privado con chofer",
     "barText": "Un auto privado con chofer de habla inglesa desde ¥1,200 al día. Obtenga una cotización por WhatsApp.",
     "waCta": "Obtener cotización por WhatsApp"
   },
@@ -566,7 +566,7 @@
     },
     "item3": {
       "title": "Acceso a comunidades tibetanas reales",
-      "text": "Años de relaciones abren puertas que el turismo no ha alcanzado. Comparte té con familias, visita monasterios activos, ve la vida tal como se vive."
+      "text": "Años de relaciones abren puertas que el turismo no ha alcanzado. Compartan té con familias, visiten monasterios activos, vean la vida tal como se vive."
     },
     "item4": {
       "title": "Flexible y personal",
@@ -595,11 +595,11 @@
     "title": "La meseta, en movimiento."
   },
   "cta": {
-    "label": "Únete a nosotros",
+    "label": "Únanse a nosotros",
     "title": "Plazas limitadas. Experiencias reales.",
-    "text": "Mantenemos los grupos pequeños para que la experiencia sea auténtica. Planifica con antelación para asegurar tu plaza.",
+    "text": "Mantenemos los grupos pequeños para que la experiencia sea auténtica. Reserven con tiempo para asegurar su lugar.",
     "book": "Reservar ahora",
-    "contact": "Contáctanos"
+    "contact": "Contáctenos"
   },
   "booking": {
     "title": "Reserve su viaje",
@@ -610,12 +610,12 @@
     "phone": "Llámenos",
     "pricing": "Tarifas publicadas, confirmadas por escrito",
     "pricingNote": "El auto privado con chofer se cobra por vehículo y por día: el SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso en el centro de Chengdu según se confirme en su cotización. El vehículo y el chofer exactos se confirman en su cotización por escrito. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Nuestras experiencias en grupo pequeño son viajes compartidos separados con precio por persona; la disponibilidad, las fechas de salida y los precios se confirman caso por caso. Cuéntennos sus fechas, tamaño del grupo y qué viaje o auto tienen en mente, y confirmaremos su total exacto por escrito antes de reservar.",
-    "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el coche que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada."
+    "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el auto que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada."
   },
   "howItWorks": {
     "title": "Cómo funciona",
-    "step1Title": "Elijan su ruta o su coche",
-    "step1Text": "Consulten las tres rutas y el servicio de coche privado. Cada página indica qué incluye, qué no incluye y el precio de partida.",
+    "step1Title": "Elijan su ruta o su auto",
+    "step1Text": "Consulten las tres rutas y el servicio de auto privado con chofer. Cada página indica qué incluye, qué no incluye y el precio de partida.",
     "step2Title": "Escríbanos",
     "step2Text": "Contáctenos por WhatsApp, teléfono o correo con sus fechas preferidas, el tamaño del grupo y la ruta que les interesa.",
     "step3Title": "Confirme con nosotros",
@@ -647,7 +647,7 @@
     "q3": "¿Cómo manejan el mal de altura en una ruta Sichuan-Tíbet?",
     "a3": "Planificamos los días de altura para ganar altitud gradualmente: empezamos en Chengdu (500 m), luego Kangding (2,560 m), y después los pasos más altos. La mayoría de los viajeros se adapta en uno o dos días; si se sienten mal, dígaselo de inmediato a su chofer y ajustaremos el plan.",
     "q4": "¿Cómo funcionan los grupos y puedo reservar un viaje privado?",
-    "a4": "El auto privado con chofer es nuestro servicio principal: un vehículo privado y un chofer solo para su grupo. También mantenemos una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado. La disponibilidad y las fechas de salida se confirman caso por caso. Dígannos qué opción les interesa y confirmaremos los arreglos.",
+    "a4": "El auto privado con chofer es nuestro servicio principal: un auto privado y un chofer solo para su grupo. También mantenemos una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado con chofer. La disponibilidad y las fechas de salida se confirman caso por caso. Dígannos qué opción les interesa y confirmaremos los arreglos.",
     "q5": "¿Cuánto cuesta un viaje y qué incluye?",
     "a5": "El auto privado con chofer se cobra por vehículo y por día: el SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso en el centro de Chengdu según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Nuestras experiencias en grupo pequeño tienen precios separados por persona, con disponibilidad, fechas de salida y precios confirmados caso por caso.",
     "q6": "¿Pueden atender a personas que no hablan inglés o necesidades alimentarias especiales?",
@@ -669,9 +669,9 @@
     "back": "Todas las guías",
     "toc": "En esta guía",
     "relatedTitle": "Seguir leyendo",
-    "ctaTitle": "¿Tienes una pregunta que no respondemos aquí?",
-    "ctaText": "Escríbenos por WhatsApp y te responderá una persona real, normalmente en pocas horas.",
-    "ctaButton": "Preguntar por WhatsApp",
+    "ctaTitle": "¿Tiene alguna pregunta que no hayamos respondido aquí?",
+    "ctaText": "Escríbanos por WhatsApp y le responderá una persona real, normalmente en pocas horas.",
+    "ctaButton": "Consúltenos",
     "published": "Publicado"
   },
   "guides": {
@@ -685,7 +685,7 @@
           "heading": "La versión corta",
           "body": [
             "Casi todo el que viaja al altiplano de Sichuan pasa en algún momento por encima de los 3.000 metros. La mayoría siente síntomas leves durante un día y luego está bien. Unos pocos se ponen realmente mal, y el único remedio fiable es perder altura.",
-            "El hábito más útil es ganar altura despacio. Chengdu está a unos 500 m. Kangding ya está a 2.560 m. Es un salto de dos kilómetros en un solo día de coche, y es donde mucha gente lo nota por primera vez."
+            "El hábito más útil es ganar altura despacio. Chengdu está a unos 500 m. Kangding ya está a 2.560 m. Es un salto de dos kilómetros en un solo día de viaje en auto, y es donde mucha gente lo nota por primera vez."
           ]
         },
         {
@@ -977,7 +977,7 @@
         {
           "heading": "Equipo práctico",
           "body": [
-            "Una batería portátil. Los trayectos largos y las noches frías agotan el móvil, y los enchufes en casas rurales son escasos.",
+            "Una batería portátil. Los trayectos largos y las noches frías agotan el celular, y los enchufes en casas rurales son escasos.",
             "Un adaptador universal. China usa enchufes tipo A, C e I a 220 V.",
             "Una linterna frontal o pequeña para casas de huéspedes y salidas tempranas.",
             "Pañuelos y gel desinfectante. Muchos baños rurales no tienen papel ni agua corriente.",
@@ -1052,7 +1052,7 @@
         {
           "heading": "Cómo lo resolvemos nosotros",
           "body": [
-            "En nuestros viajes conducimos, con vehículo y conductor que conocen la ruta. Eso significa parar cuando la luz es buena, ajustar cuando llega el mal tiempo y marcar el ritmo de ascenso a propósito en lugar de por horario.",
+            "En nuestros viajes conducimos, con vehículo y chofer que conocen la ruta. Eso significa parar cuando la luz es buena, ajustar cuando llega el mal tiempo y marcar el ritmo de ascenso a propósito en lugar de por horario.",
             "A quienes llegan de fuera les sugerimos normalmente una noche en Chengdu primero. Cuesta un día, resetea el reloj biológico y hace que empieces la subida descansado en lugar de con jet lag."
           ]
         }
@@ -1250,7 +1250,7 @@
           "heading": "Lo que sí necesitas para el oeste de Sichuan",
           "body": [
             "Un pasaporte válido con al menos seis meses de vigencia y un visado chino vigente, o entrada sin visado si tu nacionalidad cumple los requisitos.",
-            "Lleva el pasaporte contigo durante el viaje. Zonas escénicas, algunos hoteles y varios controles en las prefecturas de Ganzi y Aba pueden pedir verlo. Guarda una foto del pasaporte y del visado en el móvil por si acaso.",
+            "Lleva el pasaporte contigo durante el viaje. Zonas escénicas, algunos hoteles y varios controles en las prefecturas de Ganzi y Aba pueden pedir verlo. Guarda una foto del pasaporte y del visado en el celular por si acaso.",
             "Esa es toda la lista. No hay ningún permiso adicional que solicitar, ni trámite de agencia, ni tamaño mínimo de grupo para el oeste de Sichuan."
           ]
         },
@@ -1282,7 +1282,7 @@
         },
         {
           "q": "¿Puedo viajar de forma independiente por el oeste de Sichuan?",
-          "a": "Sí. A diferencia de la Región Autónoma del Tíbet, el oeste de Sichuan no exige a los visitantes extranjeros unirse a un tour organizado. Puedes viajar por libre, contratar un conductor o unirte a un grupo pequeño: es enteramente tu elección."
+          "a": "Sí. A diferencia de la Región Autónoma del Tíbet, el oeste de Sichuan no exige a los visitantes extranjeros unirse a un tour organizado. Puedes viajar por libre, contratar un chofer o unirte a un grupo pequeño: es enteramente tu elección."
         },
         {
           "q": "¿Y si quiero continuar desde Sichuan hacia la Región Autónoma del Tíbet?",
@@ -1294,7 +1294,7 @@
         },
         {
           "q": "¿Debo llevar el pasaporte en el oeste de Sichuan?",
-          "a": "Sí, llévalo. Zonas escénicas, algunos hoteles y diversos controles en las prefecturas de Ganzi y Aba pueden pedir verlo. Guarda una foto del pasaporte y del visado en el móvil como respaldo."
+          "a": "Sí, llévalo. Zonas escénicas, algunos hoteles y diversos controles en las prefecturas de Ganzi y Aba pueden pedir verlo. Guarda una foto del pasaporte y del visado en el celular como respaldo."
         }
       ]
     },
@@ -1375,7 +1375,7 @@
       "title": "Conducir por la G318 — la carretera Sichuan–Tíbet explicada",
       "excerpt": "La G318 es la carretera más famosa de China: 2.100 km de Chengdu a Lhasa, por puertos por encima de los 4.000 m. Esta es la parte que conducimos de verdad, y lo que ha cambiado desde que llegaron los túneles.",
       "metaTitle": "Guía de la carretera G318 Sichuan–Tíbet — Ruta, Puertos, Altitud",
-      "metaDesc": "La G318 de Chengdu hacia el Tíbet: los puertos clave y sus altitudes, cómo ha cambiado la carretera con los nuevos túneles, cuándo ir y si conducir o contratar conductor.",
+      "metaDesc": "La G318 de Chengdu hacia el Tíbet: los puertos clave y sus altitudes, cómo ha cambiado la carretera con los nuevos túneles, cuándo ir y si conducir o contratar un chofer.",
       "sections": [
         {
           "heading": "La carretera en un párrafo",
@@ -1443,14 +1443,14 @@
           "heading": "Cómo ha cambiado la carretera",
           "body": [
             "La G318 de hoy no es la de los viejos relatos de viaje. Una serie de túneles — Erlangshan, Goloshan, Jianziwan y otros — ya evita los puertos más altos, de modo que una ruta que antes subía por cada cresta ahora se sumerge bajo varias de ellas.",
-            "En su mayoría es una buena noticia: más rápido, más seguro y abierto más meses del año. El coste es que algunos miradores famosos quedan ahora en la vieja carretera abandonada sobre la boca del túnel. Si una vista te importa, pide a tu conductor que tome la carretera antigua del puerto donde aún existe: varias siguen siendo transitables con buen tiempo."
+            "En su mayoría es una buena noticia: más rápido, más seguro y abierto más meses del año. El coste es que algunos miradores famosos quedan ahora en la vieja carretera abandonada sobre la boca del túnel. Si una vista te importa, pide a tu chofer que tome la carretera antigua del puerto donde aún existe: varias siguen siendo transitables con buen tiempo."
           ]
         },
         {
-          "heading": "¿Conducir tú o contratar conductor?",
+          "heading": "¿Conducir tú o contratar un chofer?",
           "body": [
             "Conducir la G318 por tu cuenta como extranjero exige un permiso reconocido en China, un alquiler registrado y un seguro que de verdad cubra carreteras de montaña. Conducir no es difícil — la carretera está asfaltada en todo su recorrido — pero es larga, alta y con mucho camión, y un pinchazo a 4.700 m es un problema distinto a uno cerca de un pueblo.",
-            "Lo que hacemos es poner al volante a un conductor que conoce la carretera, la altitud y las paradas, y mantener el itinerario flexible. No es una frase comercial: es el intercambio honesto en una carretera cuyo sentido es mirarla, no gestionarla."
+            "Lo que hacemos es poner al volante a un chofer que conoce la carretera, la altitud y las paradas, y mantener el itinerario flexible. No es una frase comercial: es el intercambio honesto en una carretera cuyo sentido es mirarla, no gestionarla."
           ]
         },
         {
@@ -1500,14 +1500,14 @@
           "heading": "Cómo funciona el acceso ahora",
           "body": [
             "El acceso es solo con reserva, y el sistema es estricto. Hay que reservar por el mini-programa oficial de WeChat (喇荣沟进沟预约), que libera cupos con tres días de antelación a las 18:00; el cupo diario ronda las 1.200–3.200 personas y las fechas altas se agotan en minutos.",
-            "No se permiten coches privados. Se sube en autobús desde el centro de Luoruo Town o de Seda, y la visita dura un turno cronometrado de 60–90 minutos, con un depósito reembolsable por una pulsera de localización. Solo el mandala y el mirador oeste están abiertos al público: los barrios de monjes y monjas y las salas de enseñanza están terminantemente prohibidos, y los drones están vetados."
+            "No se permiten autos privados. Se sube en autobús desde el centro de Luoruo Town o de Seda, y la visita dura un turno cronometrado de 60–90 minutos, con un depósito reembolsable por una pulsera de localización. Solo el mandala y el mirador oeste están abiertos al público: los barrios de monjes y monjas y las salas de enseñanza están terminantemente prohibidos, y los drones están vetados."
           ]
         },
         {
           "heading": "La parte que importa a los viajeros extranjeros",
           "body": [
             "Esta es la versión honesta. El sistema de reserva exige actualmente un documento de identidad chino (身份证) para registrarse, y los visitantes extranjeros en general no son admitidos en las zonas de visita bajo las normas vigentes durante 2026.",
-            "No es un tema de permiso para el Tíbet — Seda está en Sichuan — sino una norma de acceso específica de la academia. Ha cambiado antes y puede cambiar de nuevo, así que antes de comprometerte a los ~600 km en coche desde Chengdu, consulta la situación actual con nosotros o con un operador local. Si no se puede entrar, no planees el viaje en torno a eso."
+            "No es un tema de permiso para el Tíbet — Seda está en Sichuan — sino una norma de acceso específica de la academia. Ha cambiado antes y puede cambiar de nuevo, así que antes de comprometerte a los ~600 km en auto desde Chengdu, consulta la situación actual con nosotros o con un operador local. Si no se puede entrar, no planees el viaje en torno a eso."
           ]
         },
         {
@@ -1551,7 +1551,7 @@
   "about": {
     "label": "Quiénes somos",
     "title": "El equipo detrás del auto privado con chofer desde Chengdu",
-    "subtitle": "El auto privado con chofer es nuestro servicio principal: un vehículo privado para su grupo, con un chofer de habla inglesa, organizado por un pequeño equipo con base en Chengdu.",
+    "subtitle": "El auto privado con chofer es nuestro servicio principal: un auto privado para su grupo, con un chofer de habla inglesa, organizado por un pequeño equipo con base en Chengdu.",
     "lead": "Planificamos viajes privados desde Chengdu: una excursión de un día, un viaje por carretera de varios días por Sichuan Occidental o una ruta diseñada por ustedes. También ofrecemos una pequeña selección de experiencias compartidas en grupo, que se organizan por separado.",
     "heroCta": "Obtener cotización por WhatsApp",
     "heroSecondary": "Ver auto privado con chofer",
@@ -1600,7 +1600,7 @@
       "lede": "Cada reserva se planifica en torno a sus fechas, su grupo y adónde quieren ir, y se confirma por escrito antes de viajar.",
       "items": [
         {
-          "title": "Un vehículo privado solo para su grupo",
+          "title": "Un auto privado con chofer solo para su grupo",
           "text": "Cuando reservan el auto privado con chofer, el vehículo y el chofer son solo para su grupo. No se agregan otros pasajeros."
         },
         {
@@ -1682,13 +1682,13 @@
     "label": "En sus palabras",
     "title": "Lo que dicen nuestros viajeros",
     "subtitle": "Comentarios de huéspedes que han viajado con nosotros, compartidos con su permiso.",
-    "empty": "Las reseñas aparecerán aquí a medida que nos lleguen. Mientras tanto, escríbenos y te pondremos en contacto con huéspedes anteriores.",
+    "empty": "Las reseñas aparecerán aquí a medida que nos lleguen. Mientras tanto, escríbanos y les pondremos en contacto con huéspedes anteriores.",
     "emptyCta": "Pedir referencias",
     "verified": "Viajero verificado",
     "routeLabel": "Ruta",
     "readMore": "Ver todas las reseñas",
     "homeTitle": "Lo que dicen los viajeros",
-    "homeEmpty": "Estamos recopilando reseñas de huéspedes recientes: pregúntanos y compartiremos referencias directamente.",
+    "homeEmpty": "Estamos recopilando reseñas de huéspedes recientes: pregúntenos y compartiremos referencias directamente.",
     "general": "Comentario general",
     "viewScreenshot": "Abrir el mensaje original"
   },
@@ -1750,7 +1750,7 @@
       },
       {
         "k": "Guía",
-        "tar": "Guía oficial obligatorio",
+        "tar": "Guía oficial obligatoria",
         "kham": "Opcional: el nuestro, o ninguno"
       },
       {
@@ -1765,8 +1765,8 @@
       },
       {
         "k": "Cómo llegar",
-        "tar": "Vuelo a un hub chino y luego Lhasa, o 21 h de tren",
-        "kham": "4-5 h en coche desde Chengdu, o 1 h en avión"
+        "tar": "Vuelo a una ciudad de conexión en China y luego Lhasa, o 21 h de tren",
+        "kham": "4-5 h en auto desde Chengdu, o 1 h en avión"
       },
       {
         "k": "Altitud",
@@ -1819,7 +1819,7 @@
       {
         "name": "Thangka, dos días",
         "meta": "Tagong · taller",
-        "text": "Moler el mineral, ligarlo, trazar la línea, rellenar el color y solo entonces el rostro. Dos días te enseñan por qué un rostro lleva cuatro."
+        "text": "Moler el mineral, ligarlo, trazar la línea, rellenar el color y solo entonces el rostro. Dos días les enseñan por qué un rostro lleva cuatro."
       }
     ]
   },
@@ -1842,7 +1842,8 @@
         "where": "Lhasa · Shigatse · Lhoka · Ngari",
         "text": "El Tíbet de las postales: el Potala, el Jokhang, Tashilhunpo y los grandes monasterios del valle central. El tibetano clásico se escribe en su dialecto. Es la única de las tres regiones que queda entera dentro de la Región Autónoma del Tíbet, y por tanto la única entera detrás del permiso.",
         "status": "Permiso obligatorio",
-        "state": "closed"
+        "state": "closed",
+        "local": "Ü-Tsang"
       },
       {
         "cn": "安多",
@@ -1850,7 +1851,8 @@
         "where": "Qinghai · Gannan · norte de Aba",
         "text": "El noreste: las praderas de Qinghai, Gannan en Gansu y los condados del norte de Aba, en Sichuan. Tierra de caballos y sede de Labrang y Kumbum, los dos grandes monasterios del noreste. Casi toda está fuera de la Región Autónoma: el permiso del Tíbet no se aplica, aunque unos pocos condados occidentales piden un permiso local aparte.",
         "status": "Sin permiso del Tíbet",
-        "state": "open"
+        "state": "open",
+        "local": "Amdo"
       },
       {
         "cn": "康巴",
@@ -1858,7 +1860,8 @@
         "where": "Garzê · Chamdo · Diqing · Yushu",
         "text": "El sureste: gargantas de río, bosque y las antiguas rutas comerciales hacia China. La prefectura de Garzê es su corazón —Kangding, Tagong, Dêgê, Litang, Sêrtar— y los valles rgyalrong de Danba y Xiaojin suelen contarse con ella. Kham es la que queda partida: Chamdo está dentro de la Región Autónoma y necesita permiso; Garzê, a cuatro horas de Chengdu, no.",
         "status": "Chamdo sí, Garzê no",
-        "state": "split"
+        "state": "split",
+        "local": "Kham"
       }
     ],
     "punch": "El permiso sigue una frontera provincial. La cultura, no.",
@@ -1877,7 +1880,7 @@
     "answer": {
       "label": "En tres líneas",
       "items": [
-        "La Región Autónoma —Lhasa, Shigatse, Ngari— exige el Permiso de Viaje al Tíbet. Solo lo tramita una agencia registrada en Lhasa, con 15 a 30 días de antelación, y el original en papel tiene que estar en tu mano antes de embarcar.",
+        "La Región Autónoma —Lhasa, Shigatse, Ngari— exige el Permiso de Viaje al Tíbet. Solo lo tramita una agencia registrada en Lhasa, con 15 a 30 días de antelación, y el original en papel tiene que estar en su mano antes de embarcar.",
         "Los tibetanos viven en tres regiones: Ü-Tsang, Kham y Amdo. Solo Ü-Tsang está dentro de la Región Autónoma; Kham se extiende por Sichuan, Yunnan, Qinghai y el propio Chamdo.",
         "El Kham y el Amdo de Sichuan no necesitan ningún permiso: pasaporte y visado chino vigente. Ahí es donde viajamos."
       ]
@@ -1893,7 +1896,8 @@
           "where": "Lhasa · Shigatse · Shannan · Ngari",
           "status": "Requiere permiso",
           "state": "closed",
-          "text": "El Tíbet de las postales, y la única región que queda entera dentro de la Región Autónoma."
+          "text": "El Tíbet de las postales, y la única región que queda entera dentro de la Región Autónoma.",
+          "local": "Ü-Tsang"
         },
         {
           "cn": "康巴",
@@ -1901,7 +1905,8 @@
           "where": "Garzê · Chamdo · Diqing · Yushu",
           "status": "Partido por la frontera",
           "state": "split",
-          "text": "Un mismo pueblo, cortado en dos por una línea provincial. Chamdo está dentro de la Región Autónoma y necesita permiso; Garzê está en Sichuan y no."
+          "text": "Un mismo pueblo, cortado en dos por una línea provincial. Chamdo está dentro de la Región Autónoma y necesita permiso; Garzê está en Sichuan y no.",
+          "local": "Kham"
         },
         {
           "cn": "安多",
@@ -1909,7 +1914,8 @@
           "where": "Qinghai · Gansu · norte de Ngawa",
           "status": "Abierto",
           "state": "open",
-          "text": "El noreste de la meseta: tierra de caballos, con Labrang y Kumbum."
+          "text": "El noreste de la meseta: tierra de caballos, con Labrang y Kumbum.",
+          "local": "Amdo"
         }
       ]
     },
@@ -1920,12 +1926,12 @@
         {
           "n": "01",
           "title": "El permiso",
-          "text": "Lo tramita una agencia registrada en Lhasa, en tu nombre. No lo pides tú, ni tu hotel, ni al llegar. Quince a treinta días es lo normal; diez es posible y es una apuesta."
+          "text": "Lo tramita una agencia registrada en Lhasa, en su nombre. No lo piden ustedes, ni su hotel, ni al llegar. Quince a treinta días es lo normal; diez es posible y es una apuesta."
         },
         {
           "n": "02",
           "title": "El original en papel",
-          "text": "Es un documento físico. Tiene que estar en tu mano antes de facturar el vuelo o el tren: normalmente significa enviarlo por mensajería a tu hotel en Chengdu o Xining."
+          "text": "Es un documento físico. Tiene que estar en su mano antes de facturar el vuelo o el tren: normalmente significa enviarlo por mensajería a su hotel en Chengdu o Xining."
         },
         {
           "n": "03",
@@ -2005,7 +2011,7 @@
         },
         {
           "k": "Guía",
-          "tar": "Guía oficial obligatorio",
+          "tar": "Guía oficial obligatoria",
           "kham": "Opcional: el nuestro, o ninguno"
         },
         {
@@ -2037,7 +2043,7 @@
         {
           "n": "1",
           "title": "Volar a Chengdu",
-          "text": "Chengdu está a 500 m. Duerme ahí, cena ahí, deja que la primera noche sea fácil."
+          "text": "Chengdu está a 500 m. Duerman ahí, cenen ahí, dejen que la primera noche sea fácil."
         },
         {
           "n": "2",
@@ -2051,7 +2057,7 @@
         },
         {
           "n": "4",
-          "title": "Lleva el pasaporte encima",
+          "title": "Lleven el pasaporte encima",
           "text": "Los hoteles registran a los huéspedes extranjeros ante la policía, y no todas las casas de huéspedes de un pueblo remoto tienen licencia para hacerlo. Reservamos las que sí."
         }
       ]
@@ -2074,7 +2080,7 @@
         },
         {
           "q": "¿Puedo conducir yo en el oeste de Sichuan?",
-          "a": "China no reconoce el permiso internacional de conducir, así que un carné extranjero no vale aquí. En la práctica se viaja con chófer y la ruta la deciden ustedes. En la Región Autónoma ni eso está permitido."
+          "a": "China no reconoce el permiso internacional de conducir, así que un carné extranjero no vale aquí. En la práctica se viaja con chofer y la ruta la deciden ustedes. En la Región Autónoma ni eso está permitido."
         },
         {
           "q": "¿Se puede entrar por la G318?",
@@ -2087,24 +2093,24 @@
       ]
     },
     "cta": {
-      "title": "Si quieres ir, empecemos por las fechas.",
-      "text": "Grupos privados de dos a ocho, tus fechas y una ruta que se ajusta a cómo llevas la altitud.",
+      "title": "Si quieren ir, empecemos por las fechas.",
+      "text": "Grupos privados de dos a ocho, sus fechas y una ruta que se ajusta a cómo llevan la altitud.",
       "primary": "Ver las rutas",
-      "secondary": "Escríbenos"
+      "secondary": "Escríbanos"
     },
     "breadcrumb": "Tíbet sin permiso",
     "home": "Inicio",
     "link": "La respuesta completa, con altitudes y tiempos de viaje"
   },
   "inquiryBar": {
-    "note": "Tours privados y coches · Chengdu",
-    "cta": "Pregunta por WhatsApp"
+    "note": "Tours privados y autos con chofer · Chengdu",
+    "cta": "Consúltenos"
   },
   "privateCarHome": {
     "price": {
       "eyebrow": "Auto privado con chofer",
       "title": "Un auto privado. Un chofer de habla inglesa. Su itinerario.",
-      "lead": "Reserven un vehículo privado con chofer para un día o para un viaje de varios días desde Chengdu. El precio es por vehículo, no por persona.",
+      "lead": "Reserven un auto privado con chofer para un día o para un viaje de varios días desde Chengdu. El precio es por vehículo, no por persona.",
       "priceLabel": "Por vehículo · por día",
       "rates": [
         {
@@ -2120,7 +2126,7 @@
       ],
       "includedTitle": "Incluido",
       "included": [
-        "Vehículo privado con chofer solo para su grupo",
+        "Auto privado con chofer solo para su grupo",
         "Chofer de habla inglesa, confirmado en su cotización",
         "Combustible",
         "Peajes y tarifas de puentes"
@@ -2137,7 +2143,7 @@
       "secondary": "Ver qué está incluido"
     },
     "services": {
-      "eyebrow": "Servicios de auto privado",
+      "eyebrow": "Servicios de auto privado con chofer",
       "title": "Formas de viajar con nosotros",
       "subtitle": "Auto privado con chofer para un día, un viaje de varios días por las tierras altas o un recorrido diseñado para ustedes.",
       "cards": [
@@ -2164,7 +2170,7 @@
       "subtitle": "Un auto privado, un chofer que habla inglés y un plan que se ajusta a su grupo.",
       "items": [
         {
-          "title": "Vehículo privado, nunca compartido",
+          "title": "Auto privado con chofer, nunca compartido",
           "text": "Reservan el vehículo completo para su grupo. Sin desconocidos ni salidas compartidas."
         },
         {
@@ -2225,7 +2231,7 @@
     "smallGroup": {
       "eyebrow": "También de Chengdu Journeys",
       "title": "Experiencias en grupo pequeño y especiales",
-      "subtitle": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado. La disponibilidad y las fechas de salida se confirman caso por caso.",
+      "subtitle": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado con chofer. La disponibilidad y las fechas de salida se confirman caso por caso.",
       "note": "Son viajes compartidos con precio por persona, separados del auto privado con chofer.",
       "cta": "Ver experiencias en grupo"
     },
@@ -2234,7 +2240,7 @@
       "title": "Cuéntennos adónde quieren ir.",
       "text": "Envíen sus fechas, tamaño del grupo y ruta aproximada por WhatsApp. Les responderemos con un vehículo recomendado, un itinerario sugerido y una cotización por escrito.",
       "primary": "Obtener cotización por WhatsApp",
-      "secondary": "Ver detalles del auto privado"
+      "secondary": "Ver detalles del auto privado con chofer"
     }
   },
   "privateCarFaq": {
@@ -2259,11 +2265,11 @@
       },
       "dailyPrice": {
         "q": "¿Qué incluye el precio diario?",
-        "a": "La tarifa diaria publicada cubre el vehículo privado con chofer, un chofer de habla inglesa, combustible y peajes, y hasta 300 km o 9 horas por día, lo que ocurra primero. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Su cotización por escrito detalla exactamente qué incluye su viaje."
+        "a": "La tarifa diaria publicada cubre el auto privado con chofer, un chofer de habla inglesa, combustible y peajes, y hasta 300 km o 9 horas por día, lo que ocurra primero. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Su cotización por escrito detalla exactamente qué incluye su viaje."
       },
       "allowance": {
         "q": "¿Cuánto podemos recorrer cada día?",
-        "a": "Cada día de chárter incluye el límite estándar: hasta 300 km o 9 horas por día, lo que ocurra primero. Su ruta se planifica dentro de ese límite; si no están seguros de cuánto abarcan sus planes, envíennos su lista y les diremos qué cabe."
+        "a": "Cada día de nuestro servicio de auto privado con chofer incluye el límite estándar: hasta 300 km o 9 horas por día, lo que ocurra primero. Su ruta se planifica dentro de ese límite; si no están seguros de cuánto abarcan sus planes, envíennos su lista y les diremos qué cabe."
       },
       "exceed": {
         "q": "¿Qué pasa si superamos los 300 km o las 9 horas?",
@@ -2279,7 +2285,7 @@
       },
       "smallGroup": {
         "q": "¿Ofrecen solo auto privado con chofer o también viajes compartidos en grupo?",
-        "a": "Nuestro servicio principal es el auto privado con chofer. También ofrecemos una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado. La disponibilidad y las fechas de salida se confirman caso por caso. Dígannos qué experiencia les interesa y confirmaremos fechas y precios."
+        "a": "Nuestro servicio principal es el auto privado con chofer. También ofrecemos una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado con chofer. La disponibilidad y las fechas de salida se confirman caso por caso. Dígannos qué experiencia les interesa y confirmaremos fechas y precios."
       },
       "pricePerVehicle": {
         "q": "¿El precio es por vehículo o por persona?",
@@ -2332,7 +2338,7 @@
     "hero": {
       "eyebrow": "Auto privado con chofer · Chengdu",
       "title": "Auto privado con chofer desde Chengdu",
-      "subtitle": "Un vehículo privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día, desde ¥1,200.",
+      "subtitle": "Un auto privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día, desde ¥1,200.",
       "lead": "Reserven un auto con chofer para un día en Chengdu, un viaje de varios días por Sichuan Occidental o una ruta propia. Envíen sus fechas, tamaño del grupo y adónde quieren ir; confirmamos el vehículo, el chofer y la cotización por escrito antes de reservar.",
       "facts": [
         {
@@ -2378,7 +2384,7 @@
       ],
       "includedTitle": "Incluido",
       "included": [
-        "Vehículo privado con chofer solo para su grupo",
+        "Auto privado con chofer solo para su grupo",
         "Chofer de habla inglesa, confirmado en su cotización",
         "Combustible",
         "Peajes y tarifas de puentes"
@@ -2436,7 +2442,7 @@
         },
         {
           "title": "Confirmen y viajen",
-          "text": "Cuando confirman la cotización, su vehículo privado y su chofer quedan reservados. Los arreglos finales se confirman antes de viajar."
+          "text": "Cuando confirman la cotización, su auto privado y su chofer quedan reservados. Los arreglos finales se confirman antes de viajar."
         }
       ],
       "note": "Cualquier recorrido que supere los 300 km o las 9 horas por día, lo que ocurra primero, se acuerda antes de la salida y se incluye en su cotización por escrito."
@@ -2451,7 +2457,7 @@
     "smallGroup": {
       "eyebrow": "También de Chengdu Journeys",
       "title": "Las experiencias en grupo pequeño van por separado.",
-      "text": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado. La disponibilidad y las fechas de salida se confirman caso por caso.",
+      "text": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado con chofer. La disponibilidad y las fechas de salida se confirman caso por caso.",
       "link": "Ver experiencias en grupo pequeño"
     },
     "faq": {
@@ -2470,9 +2476,9 @@
   },
   "routesIndexEn": {
     "hero": {
-      "eyebrow": "Viajes y auto privado",
-      "title": "Viajes en auto privado y experiencias en grupo pequeño desde Chengdu.",
-      "subtitle": "El auto privado con chofer es nuestro servicio principal. Elijan una excursión privada de un día, un viaje por Sichuan Occidental o un recorrido a medida, o participen en una de nuestras experiencias en grupo pequeño, ofrecidas aparte de nuestro servicio de auto privado.",
+      "eyebrow": "Viajes y auto privado con chofer",
+      "title": "Viajes en auto privado con chofer y experiencias en grupo pequeño desde Chengdu.",
+      "subtitle": "El auto privado con chofer es nuestro servicio principal. Elijan una excursión privada de un día, un viaje por Sichuan Occidental o un recorrido a medida, o participen en una de nuestras experiencias en grupo pequeño, ofrecidas aparte de nuestro servicio de auto privado con chofer.",
       "rate": "Auto privado con chofer: SUV de 5 asientos (2–4 personas) ¥1,200/día · van de 7 asientos (5–6 personas) ¥1,500/día.",
       "navLabel": "Ir a un tipo de viaje",
       "nav": [
@@ -2499,7 +2505,7 @@
         },
         {
           "label": "Incluido",
-          "text": "Vehículo privado con chofer solo para su grupo; combustible; peajes y tarifas de puentes."
+          "text": "Auto privado con chofer solo para su grupo; combustible; peajes y tarifas de puentes."
         }
       ],
       "driver": "Su chofer le ofrece comunicación en inglés y asistencia práctica durante el viaje. Un chofer no es automáticamente un guía turístico profesional, por lo que no se garantiza un comentario detallado de los sitios.",
@@ -2513,7 +2519,7 @@
     "dayTrips": {
       "eyebrow": "Auto privado con chofer · Chengdu",
       "title": "Excursiones privadas de un día desde Chengdu",
-      "subtitle": "Un vehículo privado y un chofer solo para su grupo, a su ritmo. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización.",
+      "subtitle": "Un auto privado y un chofer solo para su grupo, a su ritmo. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización.",
       "cta": "Consultar una excursión de un día",
       "detail": "Detalles del auto privado con chofer",
       "cards": [
@@ -2530,7 +2536,7 @@
         {
           "tag": "Idea para 1 día",
           "title": "Chengdu a su ritmo",
-          "text": "Templos, casas de té, calles y callejones locales: un auto privado hace fácil un día tranquilo en la ciudad."
+          "text": "Templos, casas de té, calles y callejones locales: un auto privado con chofer hace fácil un día tranquilo en la ciudad."
         }
       ]
     },
@@ -2577,7 +2583,7 @@
     "smallGroup": {
       "eyebrow": "Viajes compartidos en grupo",
       "title": "Experiencias en grupo pequeño",
-      "subtitle": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado. La disponibilidad y las fechas de salida se confirman caso por caso.",
+      "subtitle": "Una pequeña selección de experiencias compartidas en grupo, ofrecidas aparte de nuestro servicio de auto privado con chofer. La disponibilidad y las fechas de salida se confirman caso por caso.",
       "cta": "Consultar experiencias en grupo pequeño"
     },
     "finalCta": {

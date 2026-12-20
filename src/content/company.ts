@@ -60,7 +60,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: 'yinn',
-    name: 'Yinn（小颖）',
+    name: 'Yinn (小颖)',
     // Role and bio live in messages/*.json under about.team.yinn.
     i18nKey: 'yinn',
     role: 'Local Guide · Tibetan Highlands',

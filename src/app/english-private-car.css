@@ -439,3 +439,11 @@
     justify-content: center;
   }
 }
+
+/* Keep-all CJK titles cannot wrap at narrow widths (see home.css). */
+@media (max-width: 640px) {
+  .cj-en-price-copy h2 {
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+}

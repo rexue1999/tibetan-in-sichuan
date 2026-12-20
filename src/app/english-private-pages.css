@@ -1756,3 +1756,12 @@
     width: 100%;
   }
 }
+
+/* Keep-all CJK titles cannot wrap at narrow widths (see home.css). */
+@media (max-width: 640px) {
+  .cj-en-r-display,
+  .cj-en-ab-display {
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+}
