@@ -479,7 +479,9 @@
           "price": "US$875 / person",
           "note": "Best value per person"
         }
-      ]
+      ],
+      "seoTitle": "Nomad Between Earth & Sky — 4-Day Tibetan Camp | Chengdu Journeys",
+      "seoDesc": "Spend 4 days with a Tibetan nomad family on the Yellow River grasslands. Black yak-hair tent, yak milking, horse riding. 2–6 guests, from US$999."
     },
     "route4": {
       "name": "Private Car & Driver from Chengdu",
@@ -512,7 +514,10 @@
       "hotel": "Accommodation",
       "cancellation": "Cancellation policy",
       "home": "Home",
-      "trips": "Trips"
+      "trips": "Trips",
+      "relatedEyebrow": "More ways to travel",
+      "relatedTitle": "Related Experiences",
+      "relatedCta": "Explore"
     },
     "indexTitle": "Private car journeys and small-group trips from Chengdu",
     "indexSubtitle": "Private Car & Driver is our main service: a private vehicle for your group only, with an English-speaking driver. We also offer a small selection of shared group experiences, offered separately from our private car service.",

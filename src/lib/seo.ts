@@ -9,9 +9,9 @@ export const SITE_NAME = 'Chengdu Journeys';
  * Next.js expects the `languages` keys to be lower-case hreflang codes.
  * Values must be absolute URLs or root-relative paths (never empty strings).
  *
- * Note: `x-default` intentionally points at the bare root path rather than the
- * default-locale path. Google treats a duplicate target (x-default === en) as a
- * conflicting annotation, so x-default must be a distinct URL that exists.
+ * Note: `x-default` points at the default-locale page (`/en/...`). The bare
+ * non-locale paths are 307 redirects, and hreflang targets should resolve
+ * directly to a 200 canonical page.
  */
 export function buildLocalizedAlternates(locale: string, path: string) {
   const languages: Record<string, string> = {};
@@ -19,7 +19,7 @@ export function buildLocalizedAlternates(locale: string, path: string) {
   for (const loc of locales) {
     languages[loc] = `/${loc}${path}`;
   }
-  languages['x-default'] = path === '' ? '/' : path;
+  languages['x-default'] = `/${defaultLocale}${path}`;
 
   return {
     canonical: `/${locale}${path}`,

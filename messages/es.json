@@ -479,7 +479,9 @@
           "price": "US$875 / persona",
           "note": "La mejor relación por persona"
         }
-      ]
+      ],
+      "seoTitle": "Nómada Entre Cielo y Tierra — 4 días en el campamento tibetano",
+      "seoDesc": "Vivan 4 días con una familia nómada tibetana en las praderas del Río Amarillo. Tienda negra de yak, ordeño, cabalgata y música. Grupo de 2 a 6, desde US$999."
     },
     "route4": {
       "name": "Auto privado con chofer desde Chengdu",
@@ -512,7 +514,10 @@
       "hotel": "Alojamiento",
       "cancellation": "Política de cancelación",
       "home": "Inicio",
-      "trips": "Viajes"
+      "trips": "Viajes",
+      "relatedEyebrow": "Más formas de viajar",
+      "relatedTitle": "Experiencias relacionadas",
+      "relatedCta": "Explorar"
     },
     "indexTitle": "Viajes en auto privado con chofer y experiencias separadas en grupo pequeño desde Chengdu",
     "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un vehículo privado y un chofer de habla inglesa solo para su grupo. También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",

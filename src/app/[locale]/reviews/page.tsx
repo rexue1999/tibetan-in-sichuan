@@ -97,40 +97,46 @@ export default async function ReviewsPage({ params: { locale } }: { params: { lo
 
   // Review schema is only emitted once real reviews exist. Publishing
   // AggregateRating with no underlying reviews is a structured-data violation.
+  //
+  // The TravelAgency entity is declared once in the locale layout with
+  // `@id = ${SITE_URL}/${locale}/#agency`. This page must reference that
+  // entity instead of defining a second TravelAgency node (and must not reuse
+  // the Organization `@id` for it).
+  const agencyId = `${SITE_URL}/${locale}/#agency`;
+  const reviewGraph: Record<string, unknown>[] = publishedReviews.map((r) => ({
+    '@type': 'Review',
+    itemReviewed: { '@id': agencyId },
+    author: { '@type': 'Person', name: r.name },
+    datePublished: r.dateISO,
+    ...(typeof r.rating === 'number'
+      ? {
+          reviewRating: {
+            '@type': 'Rating',
+            ratingValue: r.rating,
+            bestRating: 5,
+            worstRating: 1,
+          },
+        }
+      : {}),
+    reviewBody: reviewText(r, 'en'),
+  }));
+  if (publishedReviews.length > 0 && hasRatings && avg !== null) {
+    reviewGraph.push({
+      '@id': agencyId,
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: avg,
+        reviewCount: publishedReviews.filter((r) => typeof r.rating === 'number').length,
+        bestRating: 5,
+        worstRating: 1,
+      },
+    });
+  }
   const reviewJsonLd =
     publishedReviews.length > 0
       ? {
           '@context': 'https://schema.org',
-          '@type': 'TravelAgency',
-          '@id': `${SITE_URL}/#organization`,
-          name: 'Chengdu Journeys',
-          ...(hasRatings && avg !== null
-            ? {
-                aggregateRating: {
-                  '@type': 'AggregateRating',
-                  ratingValue: avg,
-                  reviewCount: publishedReviews.filter((r) => typeof r.rating === 'number').length,
-                  bestRating: 5,
-                  worstRating: 1,
-                },
-              }
-            : {}),
-          review: publishedReviews.map((r) => ({
-            '@type': 'Review',
-            author: { '@type': 'Person', name: r.name },
-            datePublished: r.dateISO,
-            ...(typeof r.rating === 'number'
-              ? {
-                  reviewRating: {
-                    '@type': 'Rating',
-                    ratingValue: r.rating,
-                    bestRating: 5,
-                    worstRating: 1,
-                  },
-                }
-              : {}),
-            reviewBody: reviewText(r, 'en'),
-          })),
+          '@graph': reviewGraph,
         }
       : null;
 

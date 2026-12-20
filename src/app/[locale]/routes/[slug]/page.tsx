@@ -42,6 +42,9 @@ type RouteLabels = {
   groupSize: string;
   hotel: string;
   cancellation: string;
+  relatedEyebrow: string;
+  relatedTitle: string;
+  relatedCta: string;
 };
 
 export async function generateMetadata({
@@ -228,11 +231,18 @@ export default async function RouteDetail({
     groupSize: tr('labels.groupSize' as any),
     hotel: tr('labels.hotel' as any),
     cancellation: tr('labels.cancellation' as any),
+    relatedEyebrow: tr('labels.relatedEyebrow' as any),
+    relatedTitle: tr('labels.relatedTitle' as any),
+    relatedCta: tr('labels.relatedCta' as any),
   };
 
   const homeLabel = tr('labels.home' as any);
   const tripsLabel = tr('labels.trips' as any);
   const routeName = tr(`${route.key}.name` as any);
+
+  // The other two small-group routes plus the private charter, used by the
+  // Related Experiences block below.
+  const relatedRoutes = routes.filter((r) => r.slug !== slug);
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -528,6 +538,43 @@ export default async function RouteDetail({
             </div>
           </div>
         )}
+
+        {/* Related Experiences — the other two small-group trips and the
+            private charter, in the visitor's own language. Kept short so it
+            adds contextual links without repeating the navigation. */}
+        <aside
+          className="mt-16 pt-12 border-t border-black/5"
+          aria-labelledby="related-experiences-title"
+        >
+          <p className="text-[10px] font-semibold tracking-[3px] uppercase text-[#8C3B2E] mb-3">
+            {labels.relatedEyebrow}
+          </p>
+          <h2
+            id="related-experiences-title"
+            className="text-xl font-medium text-[#1F1F1F] mb-6"
+          >
+            {labels.relatedTitle}
+          </h2>
+          <div className="grid sm:grid-cols-3 gap-4">
+            {relatedRoutes.map((related) => (
+              <Link
+                key={related.slug}
+                href={`/${locale}/routes/${related.slug}`}
+                className="group flex flex-col bg-[#F5F2ED] rounded-sm p-5 border border-black/5 hover:border-[#8C3B2E]/40 transition-colors"
+              >
+                <span className="block text-[10px] font-semibold tracking-[2px] uppercase text-[#8C3B2E] mb-2">
+                  {tr(`${related.key}.duration` as any)}
+                </span>
+                <span className="block text-base font-medium leading-snug text-[#1F1F1F] group-hover:text-[#8C3B2E] transition-colors">
+                  {tr(`${related.key}.name` as any)}
+                </span>
+                <span className="mt-auto pt-4 text-[10px] font-semibold tracking-[2px] uppercase text-stone-500">
+                  {labels.relatedCta} →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </aside>
 
         {/* CTA */}
         <div className="mt-16 flex flex-col items-center gap-6">
