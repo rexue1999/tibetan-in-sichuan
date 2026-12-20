@@ -1,6 +1,6 @@
 import { locales, defaultLocale } from '../i18n';
 
-export const SITE_URL = 'https://chengdujourneys.com';
+export const SITE_URL = 'https://www.chengdujourneys.com';
 export const SITE_NAME = 'Chengdu Journeys';
 
 /**

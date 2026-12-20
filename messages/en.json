@@ -1627,7 +1627,8 @@
     "ctaHead": "Tell us where you would like to go.",
     "ctaText": "Send your dates, group size and rough route on WhatsApp. We will reply with a recommended vehicle, a suggested plan and a written quote — or answer any question about how we work.",
     "ctaWhatsapp": "Get a Quote on WhatsApp",
-    "ctaBooking": "Booking form"
+    "ctaBooking": "Booking form",
+    "home": "Home"
   },
   "reviews": {
     "label": "In their words",
@@ -2537,6 +2538,69 @@
       "primary": "Get a Quote on WhatsApp",
       "secondary": "Booking form",
       "back": "All trips"
+    }
+  },
+  "schema": {
+    "availableLanguage": [
+      "English",
+      "Chinese",
+      "Thai",
+      "Spanish",
+      "Tibetan"
+    ],
+    "areaServed": [
+      "Chengdu",
+      "Western Sichuan",
+      "Ganzi Tibetan Autonomous Prefecture",
+      "Aba Tibetan and Qiang Autonomous Prefecture",
+      "Tibet"
+    ],
+    "serviceType": "Private car with driver",
+    "serviceArea": "Sichuan",
+    "charterOffers": {
+      "suv": {
+        "name": "Private Car & Driver — 5-seat SUV, by the day",
+        "description": "A 5-seat SUV for 2–4 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation."
+      },
+      "van": {
+        "name": "Private Car & Driver — 7-seat van, by the day",
+        "description": "A 7-seat van for 5–6 guests with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation."
+      }
+    },
+    "tours": {
+      "route1": {
+        "name": "Chengdu Tibetan Walking Tour",
+        "description": "A two-hour introduction to Tibetan culture hidden inside the city - temples, tea houses, and living traditions.",
+        "touristType": [
+          "Cultural travellers",
+          "Solo travellers",
+          "Couples"
+        ],
+        "itinerary": [
+          "Meet & Greet",
+          "Tibetan Quarter Walk",
+          "Tibetan Tea & Snacks",
+          "Tibetan Guozhuang Dance"
+        ]
+      },
+      "route2": {
+        "name": "Highland Roads & Temple Views",
+        "description": "Explore highland roads, ancient temples, and mountain panoramas across the Tibetan plateau eastern edge, from Kangding to Tagong and Xinduqiao.",
+        "touristType": [
+          "Adventure travellers",
+          "Photographers",
+          "Small groups"
+        ]
+      },
+      "route3": {
+        "name": "Nomad Between Earth & Sky",
+        "description": "A four-day nomadic homestay on the Zoige-Hongyuan grasslands: yak milking, butter tea, black tent camping and plateau horse riding.",
+        "touristType": [
+          "Culture seekers",
+          "Families",
+          "Small groups"
+        ]
+      }
     }
   }
 }

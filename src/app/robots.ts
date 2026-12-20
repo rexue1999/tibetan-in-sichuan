@@ -1,6 +1,5 @@
 import { locales, defaultLocale } from '../i18n';
-
-const SITE_URL = 'https://chengdujourneys.com';
+import { SITE_URL } from '../lib/seo';
 
 export default function robots() {
   // IMPORTANT: never disallow /_next/ (or any static asset dir).

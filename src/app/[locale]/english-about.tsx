@@ -55,7 +55,7 @@ export default async function EnglishAbout({ locale }: { locale: string }) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/${locale}` },
+      { '@type': 'ListItem', position: 1, name: t('home'), item: `${SITE_URL}/${locale}` },
       {
         '@type': 'ListItem',
         position: 2,
