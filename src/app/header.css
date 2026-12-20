@@ -1,0 +1,651 @@
+/* ============================================================================
+   Site header + mobile navigation drawer.
+   Warm-white bar, dark text, centred primary navigation, compact language
+   dropdown and a single dark quote CTA. Shared by all four locales.
+   ========================================================================= */
+
+.cj-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  height: 64px;
+  background: rgba(250, 248, 244, 0.97);
+  border-bottom: 1px solid rgba(31, 31, 31, 0.08);
+}
+
+.cj-header-bar {
+  position: relative;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 1320px;
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 32px;
+  font-family: 'Helvetica Neue', Inter, system-ui, -apple-system, 'PingFang SC',
+    'Microsoft YaHei', 'Noto Sans Thai', sans-serif;
+}
+
+/* ── Brand ─────────────────────────────────────────────────────────────── */
+.cj-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+.cj-brand-mark {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+}
+
+.cj-brand-word {
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* ── Desktop primary nav ───────────────────────────────────────────────── */
+.cj-desktop-nav {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .cj-desktop-nav {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(16px, 2vw, 32px);
+    height: 100%;
+    transform: translateX(-50%);
+  }
+}
+
+.cj-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.cj-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 1px;
+  border: 0;
+  background: none;
+  color: #35312b;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.035em;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.cj-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 3px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.22s ease;
+}
+
+.cj-nav-link:hover,
+.cj-nav-link:focus-visible,
+.cj-nav-item.is-open > .cj-nav-link,
+.cj-nav-link.is-active {
+  color: #111;
+}
+
+.cj-nav-link:hover::after,
+.cj-nav-link:focus-visible::after,
+.cj-nav-item.is-open > .cj-nav-link::after,
+.cj-nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.cj-nav-chevron {
+  width: 9px;
+  height: 6px;
+  flex: 0 0 auto;
+  opacity: 0.5;
+  transition: transform 0.22s ease;
+}
+
+.cj-nav-item.is-open .cj-nav-chevron {
+  transform: rotate(180deg);
+}
+
+/* ── Desktop dropdown ──────────────────────────────────────────────────── */
+.cj-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 60;
+  padding-top: 6px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s linear 0.18s;
+}
+
+.cj-nav-item.is-open .cj-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0s;
+}
+
+.cj-dropdown-panel {
+  width: max-content;
+  min-width: 232px;
+  max-width: 320px;
+  padding: 8px;
+  background: #fcfbf8;
+  border: 1px solid rgba(31, 31, 31, 0.09);
+  border-radius: 4px;
+  box-shadow:
+    0 24px 48px -24px rgba(20, 18, 14, 0.28),
+    0 2px 6px rgba(20, 18, 14, 0.04);
+}
+
+.cj-dropdown-link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 3px;
+  color: #1f1f1f;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.cj-dropdown-link:hover,
+.cj-dropdown-link:focus-visible {
+  background: #f2eee7;
+}
+
+.cj-dropdown-title {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.cj-dropdown-desc {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #7e766a;
+}
+
+/* ── Right-hand group: language, quote, burger ─────────────────────────── */
+.cj-header-right {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 6px;
+}
+
+@media (min-width: 1024px) {
+  .cj-header-right {
+    gap: 14px;
+  }
+}
+
+.cj-lang {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cj-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 36px;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+  color: #3a362f;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.cj-lang-btn:hover,
+.cj-lang-btn[aria-expanded='true'] {
+  color: #111;
+}
+
+.cj-lang-chevron {
+  width: 8px;
+  height: 5px;
+  opacity: 0.55;
+  transition: transform 0.2s ease;
+}
+
+.cj-lang-btn[aria-expanded='true'] .cj-lang-chevron {
+  transform: rotate(180deg);
+}
+
+.cj-lang-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 70;
+  min-width: 152px;
+  padding: 6px;
+  background: #fcfbf8;
+  border: 1px solid rgba(31, 31, 31, 0.09);
+  border-radius: 4px;
+  box-shadow:
+    0 24px 48px -24px rgba(20, 18, 14, 0.28),
+    0 2px 6px rgba(20, 18, 14, 0.04);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-4px);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0s linear 0.16s;
+}
+
+.cj-lang-panel.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0s;
+}
+
+.cj-lang-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 3px;
+  color: #2d2a25;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.cj-lang-option:hover,
+.cj-lang-option:focus-visible,
+.cj-lang-option.is-current {
+  background: #f2eee7;
+}
+
+.cj-lang-code {
+  width: 24px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #1f1f1f;
+}
+
+.cj-lang-name {
+  font-size: 12px;
+  color: #6f675c;
+}
+
+.cj-header-quote {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .cj-header-quote {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    padding: 0 17px;
+    border-radius: 2px;
+    background: #1f1f1f;
+    color: #faf8f4;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+
+  .cj-header-quote:hover,
+  .cj-header-quote:focus-visible {
+    background: #000;
+  }
+}
+
+/* ── Mobile burger + drawer ────────────────────────────────────────────── */
+.cj-burger {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  margin-right: -6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1f1f1f;
+  cursor: pointer;
+}
+
+.cj-burger span {
+  display: block;
+  width: 20px;
+  height: 1.5px;
+  border-radius: 1px;
+  background: currentColor;
+  transition: transform 0.24s ease, opacity 0.2s ease;
+}
+
+.cj-burger.is-open span:nth-child(1) {
+  transform: translateY(3.25px) rotate(45deg);
+}
+
+.cj-burger.is-open span:nth-child(2) {
+  transform: translateY(-3.25px) rotate(-45deg);
+}
+
+@media (min-width: 1024px) {
+  .cj-burger {
+    display: none;
+  }
+}
+
+.cj-drawer-scrim {
+  position: fixed;
+  inset: 64px 0 0 0;
+  z-index: 38;
+  background: rgba(18, 16, 13, 0.34);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.cj-drawer-scrim.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cj-mobile-drawer {
+  position: fixed;
+  top: 64px;
+  right: 0;
+  bottom: 0;
+  z-index: 39;
+  display: flex;
+  flex-direction: column;
+  width: min(88vw, 400px);
+  background: #f9f7f3;
+  border-left: 1px solid rgba(31, 31, 31, 0.08);
+  box-shadow: -24px 0 56px -24px rgba(15, 14, 12, 0.3);
+  visibility: hidden;
+  transform: translateX(102%);
+  transition: transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), visibility 0s linear 0.3s;
+  font-family: 'Helvetica Neue', Inter, system-ui, -apple-system, 'PingFang SC',
+    'Microsoft YaHei', 'Noto Sans Thai', sans-serif;
+}
+
+.cj-mobile-drawer.is-open {
+  visibility: visible;
+  transform: translateX(0);
+  transition: transform 0.3s cubic-bezier(0.22, 0.61, 0.36, 1), visibility 0s;
+}
+
+@media (min-width: 1024px) {
+  .cj-mobile-drawer,
+  .cj-drawer-scrim {
+    display: none;
+  }
+}
+
+.cj-mobile-nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px 24px 20px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cj-m-group {
+  border-bottom: 1px solid rgba(31, 31, 31, 0.09);
+}
+
+.cj-m-top-link,
+.cj-m-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 17px 0;
+  border: 0;
+  background: none;
+  color: #1f1f1f;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  line-height: 1.4;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cj-m-chevron {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 6px;
+  opacity: 0.5;
+  transition: transform 0.22s ease;
+}
+
+.cj-m-group.is-open .cj-m-chevron {
+  transform: rotate(180deg);
+}
+
+.cj-m-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+
+.cj-m-group.is-open .cj-m-panel {
+  grid-template-rows: 1fr;
+}
+
+.cj-m-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cj-m-sublist {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-left: 2px;
+  padding: 2px 0 14px 13px;
+  border-left: 1px solid rgba(31, 31, 31, 0.14);
+}
+
+.cj-m-sublink {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 0 8px 13px;
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+.cj-m-sublink-title {
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.cj-m-sublink-desc {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #80776b;
+}
+
+.cj-mobile-footer {
+  flex-shrink: 0;
+  padding: 16px 24px calc(20px + env(safe-area-inset-bottom, 0px));
+  background: #f9f7f3;
+  border-top: 1px solid rgba(31, 31, 31, 0.08);
+}
+
+.cj-drawer-quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 15px 18px;
+  border-radius: 2px;
+  background: #1f1f1f;
+  color: #faf8f4;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cj-drawer-quote:hover,
+.cj-drawer-quote:focus-visible {
+  background: #000;
+}
+
+
+/* Slightly tighter desktop nav between the breakpoint and wide screens so
+   Spanish, the longest locale, still clears the brand and the quote CTA. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .cj-desktop-nav {
+    gap: 14px;
+  }
+
+  .cj-nav-link {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+
+  .cj-header-right {
+    gap: 10px;
+  }
+
+  .cj-header-quote {
+    padding: 0 14px;
+    font-size: 12px;
+  }
+}
+
+
+/* Slightly tighter desktop nav between the breakpoint and wide screens so
+   Spanish, the longest locale, still clears the brand and the quote CTA. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .cj-desktop-nav {
+    gap: 14px;
+  }
+
+  .cj-nav-link {
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+
+  .cj-header-right {
+    gap: 10px;
+  }
+
+  .cj-header-quote {
+    padding: 0 14px;
+    font-size: 12px;
+  }
+}
+
+/* ── Brand sizing on narrow screens ────────────────────────────────────── */
+@media (max-width: 1023px) {
+  .cj-header-bar {
+    gap: 10px;
+    padding: 0 18px;
+  }
+}
+
+@media (max-width: 639px) {
+  .cj-brand {
+    gap: 8px;
+  }
+
+  .cj-brand-mark {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cj-brand-word {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+  }
+}
+
+@media (max-width: 359px) {
+  .cj-brand-mark {
+    display: none;
+  }
+
+  .cj-brand-word {
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+  }
+}
+
+/* ── Focus visibility ──────────────────────────────────────────────────── */
+.cj-brand:focus-visible,
+.cj-nav-link:focus-visible,
+.cj-dropdown-link:focus-visible,
+.cj-lang-btn:focus-visible,
+.cj-lang-option:focus-visible,
+.cj-header-quote:focus-visible,
+.cj-burger:focus-visible,
+.cj-m-top-link:focus-visible,
+.cj-m-trigger:focus-visible,
+.cj-m-sublink:focus-visible,
+.cj-drawer-quote:focus-visible {
+  outline: 2px solid rgba(31, 31, 31, 0.55);
+  outline-offset: 3px;
+}

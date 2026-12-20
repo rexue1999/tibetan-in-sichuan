@@ -8,7 +8,50 @@
     "guides": "Guides",
     "about": "About",
     "reviews": "Reviews",
-    "three": "Three Tibets"
+    "three": "Three Tibets",
+    "privateTrips": "Private Trips",
+    "westernSichuan": "Western Sichuan",
+    "smallGroups": "Small Groups",
+    "quote": "Get a Quote",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "menu": "Menu",
+    "language": "Language",
+    "footerNav": "More",
+    "subnav": {
+      "charter": {
+        "label": "Private Charter",
+        "desc": "5-seat SUV or 7-seat van, by the day"
+      },
+      "chengdu": {
+        "label": "Chengdu Private Trips",
+        "desc": "Private day trips from Chengdu"
+      },
+      "custom": {
+        "label": "Custom Journeys",
+        "desc": "A private route designed around you"
+      },
+      "westOverview": {
+        "label": "Western Sichuan Road Trips",
+        "desc": "Multi-day routes: Siguniang, Tagong, Xinduqiao and Danba"
+      },
+      "westHighland": {
+        "label": "Highland Roads & Temple Views"
+      },
+      "westNomad": {
+        "label": "Nomad Between Earth & Sky"
+      },
+      "smallWalk": {
+        "label": "Tibetan Walking Tour"
+      },
+      "smallHighland": {
+        "label": "Highland Roads & Temple Views"
+      },
+      "smallNomad": {
+        "label": "Nomad Between Earth & Sky"
+      }
+    },
+    "mainNav": "Main navigation"
   },
   "hero": {
     "brand": "CHENGDU JOURNEYS",

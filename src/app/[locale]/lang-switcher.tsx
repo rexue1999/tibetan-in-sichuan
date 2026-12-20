@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { locales } from '../../i18n';
@@ -14,16 +15,26 @@ const KNOWN_ROOTS = new Set([
   'tibet-without-permit',
 ]);
 
+const LANG_NAMES: Record<string, string> = {
+  en: 'English',
+  es: 'Español',
+  th: 'ไทย',
+  zh: '中文',
+};
+
 /**
- * Language switcher that keeps the visitor on the same page when the target
- * locale has that page. Every page root and route/guide slug is generated for
- * all four locales, so the current path can be kept as-is; an unknown path
- * falls back to the target locale's homepage.
+ * Compact language dropdown.
+ *
+ * Shows the current language code and opens a small menu with all four
+ * locales. It keeps the current path when the target locale has that page
+ * and otherwise falls back to the target locale's homepage.
  *
  * Client component: reading the pathname on the server would require request
  * headers and opt every page out of static rendering.
  */
-export default function LangSwitcher({ locale }: { locale: string }) {
+export default function LangSwitcher({ locale, label }: { locale: string; label: string }) {
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname() || `/${locale}`;
   const parts = pathname.split('/');
   // Drop the leading empty segment and the current locale segment.
@@ -31,29 +42,69 @@ export default function LangSwitcher({ locale }: { locale: string }) {
   const first = rest.split('/')[0];
   const keepPath = Boolean(rest) && KNOWN_ROOTS.has(first);
 
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (event: PointerEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(event.target as Node)) {
+        setOpen(false);
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      document.removeEventListener('keydown', onKeyDown);
+    };
+  }, [open]);
+
   return (
-    /*
-      Tighter on phones: the four chips plus the burger have to share the row
-      with the wordmark, and at 320px every pixel counts. `gap-0.5` + `px-1.5`
-      on small screens keeps all four codes tappable without wrapping.
-    */
-    <div className="flex items-center gap-0.5 sm:gap-1 text-[11px] sm:text-xs shrink-0">
-      {locales.map((loc) => {
-        const href = keepPath ? `/${loc}/${rest}` : `/${loc}`;
-        return (
-          <Link
-            key={loc}
-            href={href}
-            className={`px-1.5 sm:px-2 py-1 rounded transition-colors ${
-              loc === locale
-                ? 'bg-[#8C3B2E] text-white'
-                : 'text-stone-400 hover:text-white'
-            }`}
-          >
-            {loc.toUpperCase()}
-          </Link>
-        );
-      })}
+    <div className="cj-lang" ref={wrapRef}>
+      <button
+        type="button"
+        className="cj-lang-btn"
+        aria-label={`${label}: ${LANG_NAMES[locale] ?? locale}`}
+        aria-haspopup="menu"
+        aria-expanded={open}
+        onClick={() => setOpen((value) => !value)}
+      >
+        <span className="cj-lang-current">{locale.toUpperCase()}</span>
+        <svg className="cj-lang-chevron" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+          <path
+            d="M1 1L5 5L9 1"
+            stroke="currentColor"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+
+      <div className={`cj-lang-panel${open ? ' is-open' : ''}`} role="menu" aria-label={label}>
+        {locales.map((loc) => {
+          const href = keepPath ? `/${loc}/${rest}` : `/${loc}`;
+          return (
+            <Link
+              key={loc}
+              href={href}
+              role="menuitem"
+              tabIndex={open ? 0 : -1}
+              aria-current={loc === locale ? 'true' : undefined}
+              className={`cj-lang-option${loc === locale ? ' is-current' : ''}`}
+              onClick={() => setOpen(false)}
+            >
+              <span className="cj-lang-code">{loc.toUpperCase()}</span>
+              <span className="cj-lang-name">{LANG_NAMES[loc] ?? loc}</span>
+            </Link>
+          );
+        })}
+      </div>
     </div>
   );
 }

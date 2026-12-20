@@ -1,67 +1,171 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import type { NavItem } from './nav-types';
 
-interface NavLink {
-  href: string;
-  label: string;
-}
-
+/**
+ * Mobile navigation drawer.
+ *
+ * The button stays in the header's right group (next to the language
+ * dropdown). The drawer opens from the right below the header, lists the
+ * same four primary sections as desktop, lets each dropdown expand/collapse
+ * in place, and ends with the single Get a Quote CTA.
+ */
 export default function MobileMenu({
   locale,
-  navLinks,
-  homeLabel,
-  bookLabel,
+  items,
+  quoteHref,
+  quoteLabel,
+  openLabel,
+  closeLabel,
+  menuLabel,
 }: {
   locale: string;
-  navLinks: NavLink[];
-  homeLabel: string;
-  bookLabel: string;
+  items: NavItem[];
+  quoteHref: string;
+  quoteLabel: string;
+  openLabel: string;
+  closeLabel: string;
+  menuLabel: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [expanded, setExpanded] = useState<string | null>(null);
   const pathname = usePathname();
 
   useEffect(() => {
     setOpen(false);
+    setExpanded(null);
   }, [pathname]);
 
   useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    if (!open) return;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setOpen(false);
+        setExpanded(null);
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', onKeyDown);
+    };
   }, [open]);
+
+  const close = () => {
+    setOpen(false);
+    setExpanded(null);
+  };
 
   return (
     <>
-      {/*
-        `lg:hidden`, matching the inline nav which now starts at `lg`. If this
-        stayed `md:hidden` there would be a 768-1023px dead zone with no way to
-        reach the routes at all.
-      */}
       <button
-        onClick={() => setOpen(!open)}
-        className="lg:hidden flex flex-col gap-1 p-2 relative z-50"
-        aria-label={open ? 'Close menu' : 'Open menu'}
+        type="button"
+        className={`cj-burger${open ? ' is-open' : ''}`}
+        onClick={() => {
+          setOpen((value) => !value);
+          setExpanded(null);
+        }}
+        aria-label={open ? closeLabel : openLabel}
+        aria-expanded={open}
+        aria-controls="cj-mobile-drawer"
       >
-        <span className={`block w-5 h-px bg-[#1F1F1F] transition-all ${open ? 'rotate-45 translate-y-[3px]' : ''}`} />
-        <span className={`block w-5 h-px bg-[#1F1F1F] transition-all ${open ? 'opacity-0' : ''}`} />
-        <span className={`block w-5 h-px bg-[#1F1F1F] transition-all ${open ? '-rotate-45 -translate-y-[3px]' : ''}`} />
+        <span />
+        <span />
       </button>
 
-      <div className={`fixed inset-0 z-40 bg-[#F5F2ED] lg:hidden transition-opacity duration-300 ${open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
-        <div className="flex flex-col items-center justify-center h-full gap-8 text-lg tracking-[3px] uppercase">
-          <Link href={`/${locale}`} className="text-[#1F1F1F] hover:text-[#8C3B2E] transition-colors">{homeLabel}</Link>
-          {navLinks.map(({ href, label }) => (
-            <Link key={href} href={`/${locale}${href}`} className="text-[#1F1F1F] hover:text-[#8C3B2E] transition-colors">
-              {label}
-            </Link>
-          ))}
-          <Link href={`/${locale}/booking`} className="mt-4 inline-flex items-center gap-2 bg-[#8C3B2E] text-white px-8 py-4 text-xs font-medium tracking-[2px] uppercase hover:bg-[#1F1F1F] transition-all">
-            {bookLabel} →
-          </Link>
+      <div
+        className={`cj-drawer-scrim${open ? ' is-open' : ''}`}
+        onClick={close}
+        aria-hidden="true"
+      />
+
+      <aside
+        id="cj-mobile-drawer"
+        className={`cj-mobile-drawer${open ? ' is-open' : ''}`}
+        aria-hidden={!open}
+      >
+        <nav className="cj-mobile-nav" aria-label={menuLabel}>
+          {items.map((item) => {
+            if (!item.children?.length) {
+              return (
+                <div key={item.id} className="cj-m-group">
+                  <Link
+                    href={`/${locale}${item.href ?? '/'}`}
+                    className="cj-m-top-link"
+                    onClick={close}
+                  >
+                    {item.label}
+                  </Link>
+                </div>
+              );
+            }
+
+            const isExpanded = expanded === item.id;
+            const panelId = `cj-m-panel-${item.id}`;
+            return (
+              <div
+                key={item.id}
+                className={`cj-m-group${isExpanded ? ' is-open' : ''}`}
+              >
+                <button
+                  type="button"
+                  className="cj-m-trigger"
+                  aria-expanded={isExpanded}
+                  aria-controls={panelId}
+                  onClick={() => setExpanded(isExpanded ? null : item.id)}
+                >
+                  <span>{item.label}</span>
+                  <svg className="cj-m-chevron" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+                    <path
+                      d="M1 1L5 5L9 1"
+                      stroke="currentColor"
+                      strokeWidth="1.2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+                <div id={panelId} className="cj-m-panel">
+                  <div className="cj-m-panel-inner">
+                    <div className="cj-m-sublist">
+                      {item.children.map((child) => (
+                        <Link
+                          key={`${child.href}-${child.label}`}
+                          href={`/${locale}${child.href}`}
+                          className="cj-m-sublink"
+                          onClick={close}
+                        >
+                          <span className="cj-m-sublink-title">{child.label}</span>
+                          {child.description ? (
+                            <span className="cj-m-sublink-desc">{child.description}</span>
+                          ) : null}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </nav>
+
+        <div className="cj-mobile-footer">
+          <a
+            href={quoteHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cj-drawer-quote"
+            onClick={close}
+          >
+            {quoteLabel}
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
-      </div>
+      </aside>
     </>
   );
 }

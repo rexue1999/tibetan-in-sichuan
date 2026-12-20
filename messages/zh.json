@@ -8,7 +8,50 @@
     "guides": "旅行指南",
     "about": "关于我们",
     "reviews": "客人评价",
-    "three": "三个藏区"
+    "three": "三个藏区",
+    "privateTrips": "私人行程",
+    "westernSichuan": "川西",
+    "smallGroups": "小团",
+    "quote": "获取报价",
+    "menuOpen": "打开菜单",
+    "menuClose": "关闭菜单",
+    "menu": "菜单",
+    "language": "语言",
+    "footerNav": "更多",
+    "subnav": {
+      "charter": {
+        "label": "私人包车",
+        "desc": "5 座 SUV 或 7 座商务车，按天包车"
+      },
+      "chengdu": {
+        "label": "成都私人一日游",
+        "desc": "成都出发的私人一日行程"
+      },
+      "custom": {
+        "label": "定制行程",
+        "desc": "按你的日期、人数和兴趣规划"
+      },
+      "westOverview": {
+        "label": "川西多日包车",
+        "desc": "四姑娘山、塔公、新都桥、丹巴等路线"
+      },
+      "westHighland": {
+        "label": "高原公路与寺庙风光"
+      },
+      "westNomad": {
+        "label": "游牧天地间"
+      },
+      "smallWalk": {
+        "label": "成都藏文化漫步"
+      },
+      "smallHighland": {
+        "label": "高原公路与寺庙风光"
+      },
+      "smallNomad": {
+        "label": "游牧天地间"
+      }
+    },
+    "mainNav": "主导航"
   },
   "hero": {
     "brand": "成都旅程",

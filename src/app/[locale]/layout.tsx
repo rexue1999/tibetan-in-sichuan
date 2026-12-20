@@ -8,11 +8,14 @@ import { SITE_URL, OG_LOCALES, buildLocalizedAlternates } from '../../lib/seo';
 import { LOCALE_HTML_LANG } from '../../lib/locale';
 import '../globals.css';
 import '../tokens.css';
+import '../header.css';
 import MobileMenu from './mobile-menu';
 import LangSwitcher from './lang-switcher';
+import DesktopNav from './desktop-nav';
+import type { NavItem } from './nav-types';
 import InquiryBar from './inquiry-bar';
 import { SocialLinks } from '../../components/SocialLinks';
-import { activeSocialLinks, CONTACT } from '../../content/company';
+import { activeSocialLinks, CONTACT, whatsappLink, WA_INQUIRY } from '../../content/company';
 
 /*
   Enumerate the locales at build time so every public page under `[locale]`
@@ -65,18 +68,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   };
 }
 
-const navLinks = [
-  // "Trips" points at the routes hub — a real index page — not at the
-  // homepage's #trips anchor, which is invisible to the nav from inner pages.
-  { href: '/routes', key: 'trips' },
-  // The three-region block is the argument the whole site rests on, so it gets
-  // a top-level entry rather than sitting buried below the fold.
-  { href: '/#three', key: 'three' },
-  { href: '/guides', key: 'guides' },
-  { href: '/about', key: 'about' },
-  { href: '/reviews', key: 'reviews' },
-  { href: '/booking', key: 'contact' },
-] as const;
+
 
 export default async function LocaleLayout({
   children,
@@ -86,10 +78,10 @@ export default async function LocaleLayout({
   params: { locale: string };
 }) {
   const messages = await getMessages({ locale });
-  const t = await getTranslations({ locale, namespace: 'nav' });
+  const tn = await getTranslations({ locale, namespace: 'nav' });
+  const troutes = await getTranslations({ locale, namespace: 'routes' });
   const ts = await getTranslations({ locale, namespace: 'seoPages' });
   const tf = await getTranslations({ locale, namespace: 'footer' });
-  const tc = await getTranslations({ locale, namespace: 'cta' });
 
   // Soft-404 guard. Paths that skip the i18n middleware (anything containing a
   // dot, e.g. /llms.txt or /foo.bar) fall through to this dynamic segment with
@@ -356,64 +348,115 @@ export default async function LocaleLayout({
   // Emitting it layout-wide also collided with the per-route FAQPage blocks.
   // It now lives in src/app/[locale]/page.tsx, next to the visible FAQ.
 
+  const navItems: NavItem[] = [
+    {
+      id: 'private-trips',
+      label: tn('privateTrips'),
+      children: [
+        {
+          label: tn('subnav.charter.label'),
+          description: tn('subnav.charter.desc'),
+          href: '/routes/private-charter',
+        },
+        {
+          label: tn('subnav.chengdu.label'),
+          description: tn('subnav.chengdu.desc'),
+          href: '/routes#day-trips',
+        },
+        {
+          label: tn('subnav.custom.label'),
+          description: tn('subnav.custom.desc'),
+          href: '/routes#custom',
+        },
+      ],
+    },
+    {
+      id: 'western-sichuan',
+      label: tn('westernSichuan'),
+      children: [
+        {
+          label: tn('subnav.westOverview.label'),
+          description: tn('subnav.westOverview.desc'),
+          href: '/routes#western-sichuan',
+        },
+        {
+          label: tn('subnav.westHighland.label'),
+          description: troutes('route2.duration'),
+          href: '/routes/go-west-go-tibet',
+        },
+        {
+          label: tn('subnav.westNomad.label'),
+          description: troutes('route3.duration'),
+          href: '/routes/tibetan-nomad',
+        },
+      ],
+    },
+    {
+      id: 'small-groups',
+      label: tn('smallGroups'),
+      children: [
+        {
+          label: tn('subnav.smallWalk.label'),
+          description: troutes('route1.duration'),
+          href: '/routes/tibetan-walk-chengdu',
+        },
+        {
+          label: tn('subnav.smallHighland.label'),
+          description: troutes('route2.duration'),
+          href: '/routes/go-west-go-tibet',
+        },
+        {
+          label: tn('subnav.smallNomad.label'),
+          description: troutes('route3.duration'),
+          href: '/routes/tibetan-nomad',
+        },
+      ],
+    },
+    { id: 'about', label: tn('about'), href: '/about' },
+  ];
+  const quoteHref = whatsappLink(WA_INQUIRY.general);
+
   return (
     <html lang={LOCALE_HTML_LANG[locale] ?? locale}>
       <body className="bg-[#F5F2ED] text-[#1F1F1F] min-h-screen">
         <NextIntlClientProvider messages={messages}>
-          <nav className="fixed top-0 w-full z-50 bg-[#F5F2ED]/90 backdrop-blur-md border-b border-black/5 transition-all">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-              {/*
-                The wordmark needs ~245px on one line at text-lg / tracking-[4px].
-                Below 540px there is not that much room, so it used to wrap to two
-                lines and the second line ran underneath the language switcher.
-                `whitespace-nowrap` stops the wrap; the responsive font size and
-                letter-spacing bring the required width down to roughly:
-                  phone   text-[11px] tracking-[1.5px] -> ~118px
-                  sm      text-sm     tracking-[2.5px] -> ~165px
-                  md+     text-lg     tracking-[4px]   -> ~245px
-                The icon also hides on the narrowest screens to free up width.
-              */}
-              <Link
-                href={`/${locale}`}
-                className="flex items-center gap-2 sm:gap-3 text-[#1F1F1F] shrink-0 min-w-0"
-              >
+          <header className="cj-header">
+            <div className="cj-header-bar">
+              <Link href={`/${locale}`} className="cj-brand">
                 <Image
                   src="/icon.svg"
-                  alt="Chengdu Journeys"
-                  width={36}
-                  height={36}
-                  className="hidden xs:block sm:block w-7 h-7 sm:w-9 sm:h-9 shrink-0"
+                  alt=""
+                  width={30}
+                  height={30}
+                  className="cj-brand-mark"
                 />
-                <span className="text-[11px] xs:text-xs sm:text-sm md:text-lg font-light tracking-[1.5px] xs:tracking-[2px] sm:tracking-[2.5px] md:tracking-[4px] whitespace-nowrap">
-                  CHENGDU JOURNEYS
-                </span>
+                <span className="cj-brand-word">CHENGDU JOURNEYS</span>
               </Link>
-              {/*
-                Inline nav starts at `lg`, not `md`. At 768-1023px the wordmark
-                (~245px) + six nav links + four language chips cannot all fit,
-                which is what pushed the wordmark onto a second line on tablets.
-                Below `lg` the burger menu carries the links instead.
 
-                The gap is 16px at `lg` and opens up at `xl`: with the sixth
-                entry ("Three Tibets") the Spanish labels overflowed the row by
-                15px at exactly 1024, and Spanish is the longest of the four.
-              */}
-              <div className="hidden lg:flex items-center gap-4 xl:gap-8 text-xs tracking-[2px] uppercase">
-                {navLinks.map(({ href, key }) => (
-                  <Link key={key} href={`/${locale}${href}`} className="text-stone-500 hover:text-[#8C3B2E] transition-colors whitespace-nowrap">
-                    {t(key)}
-                  </Link>
-                ))}
+              <DesktopNav locale={locale} items={navItems} label={tn('mainNav')} />
+
+              <div className="cj-header-right">
+                <LangSwitcher locale={locale} label={tn('language')} />
+                <a
+                  href={quoteHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cj-header-quote"
+                >
+                  {tn('quote')}
+                </a>
+                <MobileMenu
+                  locale={locale}
+                  items={navItems}
+                  quoteHref={quoteHref}
+                  quoteLabel={tn('quote')}
+                  openLabel={tn('menuOpen')}
+                  closeLabel={tn('menuClose')}
+                  menuLabel={tn('menu')}
+                />
               </div>
-              <LangSwitcher locale={locale} />
-              <MobileMenu
-                locale={locale}
-                navLinks={navLinks.map(({ href, key }) => ({ href: `${href}`, label: t(key) }))}
-                homeLabel={t('home')}
-                bookLabel={tc('book')}
-              />
             </div>
-          </nav>
+          </header>
           <main>{children}</main>
           <script
             type="application/ld+json"
@@ -423,6 +466,23 @@ export default async function LocaleLayout({
               copyright line is never hidden behind it. */}
           <footer className="bg-[#1F1F1F] pt-12 pb-28 md:pb-12 px-6">
             <div className="max-w-7xl mx-auto flex flex-col items-center gap-6 text-white/50 text-[10px] tracking-[2px] uppercase">
+              <nav
+                aria-label={tn('footerNav')}
+                className="flex flex-wrap justify-center gap-x-7 gap-y-3 text-[11px] tracking-[1.5px]"
+              >
+                <Link href={`/${locale}/#three`} className="text-white/60 hover:text-white transition-colors">
+                  {tn('three')}
+                </Link>
+                <Link href={`/${locale}/guides`} className="text-white/60 hover:text-white transition-colors">
+                  {tn('guides')}
+                </Link>
+                <Link href={`/${locale}/reviews`} className="text-white/60 hover:text-white transition-colors">
+                  {tn('reviews')}
+                </Link>
+                <Link href={`/${locale}/booking`} className="text-white/60 hover:text-white transition-colors">
+                  {tn('contact')}
+                </Link>
+              </nav>
               <SocialLinks tone="dark" label={tf('follow')} />
               <p>{tf('copyright')}</p>
             </div>

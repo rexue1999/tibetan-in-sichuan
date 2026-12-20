@@ -8,7 +8,50 @@
     "guides": "Guías",
     "about": "Nosotros",
     "reviews": "Opiniones",
-    "three": "Tres Tíbet"
+    "three": "Tres Tíbet",
+    "privateTrips": "Viajes privados",
+    "westernSichuan": "Sichuan Occidental",
+    "smallGroups": "Grupos pequeños",
+    "quote": "Solicitar cotización",
+    "menuOpen": "Abrir menú",
+    "menuClose": "Cerrar menú",
+    "menu": "Menú",
+    "language": "Idioma",
+    "footerNav": "Más",
+    "subnav": {
+      "charter": {
+        "label": "Chárter privado",
+        "desc": "SUV de 5 asientos o van de 7, por día"
+      },
+      "chengdu": {
+        "label": "Excursiones privadas de un día",
+        "desc": "Salidas privadas desde Chengdu"
+      },
+      "custom": {
+        "label": "Viajes a medida",
+        "desc": "Un recorrido privado diseñado a su medida"
+      },
+      "westOverview": {
+        "label": "Viajes por Sichuan Occidental",
+        "desc": "Rutas de varios días: Siguniang, Tagong, Xinduqiao y Danba"
+      },
+      "westHighland": {
+        "label": "Carreteras de altura y templos"
+      },
+      "westNomad": {
+        "label": "Nómada entre cielo y tierra"
+      },
+      "smallWalk": {
+        "label": "Tour tibetano a pie"
+      },
+      "smallHighland": {
+        "label": "Carreteras de altura y templos"
+      },
+      "smallNomad": {
+        "label": "Nómada entre cielo y tierra"
+      }
+    },
+    "mainNav": "Navegación principal"
   },
   "hero": {
     "brand": "CHENGDU JOURNEYS",
