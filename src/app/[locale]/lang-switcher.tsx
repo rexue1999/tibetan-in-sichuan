@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { locales } from '../../i18n';
+import { isGuideInLocale } from '../../content/guides';
 
 /** Top-level page roots that exist in every locale. */
 const KNOWN_ROOTS = new Set([
@@ -41,6 +42,11 @@ export default function LangSwitcher({ locale, label }: { locale: string; label:
   const rest = parts.slice(2).join('/');
   const first = rest.split('/')[0];
   const keepPath = Boolean(rest) && KNOWN_ROOTS.has(first);
+
+  // Guide articles are not published in every locale (the three Phase 2
+  // guides are English-only). Switching language on such an article falls
+  // back to the guides hub instead of linking to a URL that would 404.
+  const guideSlug = first === 'guides' && rest.split('/').length === 2 ? rest.split('/')[1] : null;
 
   useEffect(() => {
     setOpen(false);
@@ -88,7 +94,11 @@ export default function LangSwitcher({ locale, label }: { locale: string; label:
 
       <div className={`cj-lang-panel${open ? ' is-open' : ''}`} role="menu" aria-label={label}>
         {locales.map((loc) => {
-          const href = keepPath ? `/${loc}/${rest}` : `/${loc}`;
+          const href = keepPath
+            ? guideSlug && !isGuideInLocale(guideSlug, loc)
+              ? `/${loc}/guides`
+              : `/${loc}/${rest}`
+            : `/${loc}`;
           return (
             <Link
               key={loc}

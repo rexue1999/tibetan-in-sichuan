@@ -377,7 +377,7 @@
       "deposit": "Depósito $199 (consultar fechas)",
       "meetingPoint": "Centro de Chengdu (detalles antes de la salida)",
       "meetingTime": "Se confirma antes de la salida",
-      "phone": "136 2569 8844",
+      "phone": "+86 136 2569 8844",
       "description": "Aventúrense en las praderas de Zoige-Hongyuan (N33°21′ E102°10′, altitud 3.500–3.600 m) — hogar del campamento nómada Orenda y del 3% mundial que aún vive como nómada. Ordeñen yaks al amanecer, batan té de mantequilla, duerman en una tienda negra de pelo de yak y cabalguen por la primera gran curva del Río Amarillo. Con vehículos de expedición Bliss Mobil 4×4. Como se ha visto en CCTV y Discovery Channel.",
       "highlights": [
         "Estancia con familia nómada · Ordeño de yaks · Té de mantequilla",
@@ -627,7 +627,8 @@
   },
   "footer": {
     "follow": "Síguenos",
-    "copyright": "© 2026 Chengdu Journeys. Todos los derechos reservados."
+    "copyright": "© 2026 Chengdu Journeys. Todos los derechos reservados.",
+    "base": "Chengdu, Sichuan, China"
   },
   "seoPages": {
     "homeTitle": "Auto privado con chofer en Chengdu | Chofer de habla inglesa | Chengdu Journeys",
@@ -673,7 +674,8 @@
     "ctaTitle": "¿Tiene alguna pregunta que no hayamos respondido aquí?",
     "ctaText": "Escríbanos por WhatsApp y le responderá una persona real, normalmente en pocas horas.",
     "ctaButton": "Consúltenos",
-    "published": "Publicado"
+    "published": "Publicado",
+    "byline": "Por"
   },
   "guides": {
     "altitude-sickness": {
@@ -2266,7 +2268,7 @@
       },
       "dailyPrice": {
         "q": "¿Qué incluye el precio diario?",
-        "a": "La tarifa diaria publicada cubre el auto privado con chofer, un chofer de habla inglesa, combustible y peajes, y hasta 300 km o 9 horas por día, lo que ocurra primero. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Su cotización por escrito detalla exactamente qué incluye su viaje."
+        "a": "La tarifa diaria publicada cubre el auto privado con chofer, un chofer de habla inglesa, combustible y peajes, y hasta 300 km o 9 horas por día, lo que ocurra primero. Recogida y regreso en el hotel, en el centro de Chengdu, según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Su cotización por escrito detalla exactamente qué incluye su viaje."
       },
       "allowance": {
         "q": "¿Cuánto podemos recorrer cada día?",
@@ -2315,6 +2317,18 @@
       "privateDriver": {
         "q": "¿Puedo contratar un chofer privado en Chengdu por un día?",
         "a": "Sí. Un chofer privado en Chengdu incluye un auto privado solo para su grupo: el SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas. Están incluidos el combustible, los peajes y hasta 300 km o 9 horas por día, lo que llegue primero. Envíenos sus fechas y le confirmaremos el vehículo y una cotización por escrito."
+      },
+      "included": {
+        "q": "¿Qué incluye el precio del auto privado con chofer?",
+        "a": "La tarifa diaria publicada incluye el vehículo privado solo para su grupo, un chofer de habla inglesa confirmado para su reserva, combustible, peajes y puentes, hasta 300 km o 9 horas por día (lo que ocurra primero), y recogida y regreso en su hotel del centro de Chengdu según se confirme en su cotización. No se incluyen hoteles, comidas, entradas, guía profesional, comidas y alojamiento del chofer, ni traslados desde el aeropuerto o la estación de tren, salvo que su cotización por escrito indique lo contrario."
+      },
+      "airportTransfer": {
+        "q": "¿Pueden organizar traslados desde el aeropuerto o la estación de tren?",
+        "a": "Los traslados desde el aeropuerto o la estación de tren no forman parte del servicio estándar. Envíenos los datos de su vuelo o tren y le confirmaremos si podemos organizar el traslado y el precio en su cotización por escrito."
+      },
+      "sedaLarungGar": {
+        "q": "¿Pueden organizar un viaje a Seda y Larung Gar?",
+        "a": "Sí. Podemos organizar el auto privado con chofer para un viaje por carretera a Seda y Larung Gar desde Chengdu, normalmente de cuatro a cinco días. El acceso a Larung Gar depende del sistema de reservas de la propia academia y actualmente está muy restringido para visitantes internacionales, así que revisaremos las normas vigentes con usted antes de que confirme. Nuestra guía de Seda y Larung Gar explica las reglas de acceso y la ruta."
       }
     },
     "homeOrder": [
@@ -2338,13 +2352,16 @@
       "driverEnglish",
       "guide",
       "dailyPrice",
+      "included",
       "allowance",
       "exceed",
       "luggage",
       "multiDay",
       "siguniang",
       "tagong",
+      "sedaLarungGar",
       "privateDriver",
+      "airportTransfer",
       "insuranceCancellation",
       "quote",
       "smallGroup"
@@ -2372,6 +2389,14 @@
         {
           "k": "Límite diario",
           "v": "Hasta 300 km o 9 horas"
+        },
+        {
+          "k": "Incluido",
+          "v": "Combustible, peajes y puentes"
+        },
+        {
+          "k": "Recogida",
+          "v": "Hotel en el centro de Chengdu"
         }
       ],
       "primaryCta": "Obtener cotización por WhatsApp",
@@ -2408,9 +2433,10 @@
       "termsTitle": "Límite diario y otros detalles",
       "terms": [
         "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
-        "Recogida y regreso en el centro de Chengdu, según se confirme en su cotización.",
+        "Recogida y regreso en el hotel, en el centro de Chengdu, según se confirme en su cotización.",
         "Seguro: los detalles de cobertura se confirmarán en su cotización por escrito.",
-        "Las condiciones de cancelación y cambios se confirmarán en su cotización por escrito."
+        "Las condiciones de cancelación y cambios se confirmarán en su cotización por escrito.",
+        "No incluido salvo que su cotización por escrito indique lo contrario: hoteles, comidas, entradas, guía profesional, comidas y alojamiento del chofer, y traslados desde el aeropuerto o la estación de tren."
       ],
       "cards": [
         {
@@ -2479,7 +2505,8 @@
     "faq": {
       "eyebrow": "Bueno saber",
       "title": "Preguntas sobre el auto privado con chofer",
-      "subtitle": "Las preguntas compartidas con la página de inicio usan aquí la misma redacción."
+      "subtitle": "Las preguntas compartidas con la página de inicio usan aquí la misma redacción.",
+      "sedaLink": "¿Planea un viaje a Seda / Larung Gar? Lea la guía de Seda y Larung Gar"
     },
     "finalCta": {
       "eyebrow": "Planifiquen su viaje privado",
@@ -2758,7 +2785,17 @@
       },
       "tibetan-culture-etiquette": {
         "text": "Gran parte de lo que describe esta guía se disfruta más con alguien que conoce el barrio. Nuestro tour tibetano a pie por Chengdu pasa dos horas en Wuhouci con un guía local: templos, una casa de té y bocadillos tibetanos."
+      },
+      "best-7-day-sichuan-itinerary": {
+        "text": "Siete días son suficientes para recorrer bien las tierras altas. Un auto privado con chofer le permite mantener las dos noches en Zhonglu y Siguniang y parar donde mejor esté la luz."
+      },
+      "sichuan-5-day-private-tour-cost": {
+        "text": "Si prefiere la tarifa de auto con chofer en lugar de un paquete completo, la página de charter privado detalla las tarifas diarias, lo que incluyen y cómo pedir una cotización por escrito."
+      },
+      "sichuan-without-renting-a-car": {
+        "text": "Si prefiere usar trenes y autobuses para los tramos largos, un auto privado con chofer puede cubrir solo los días de montaña en los que las paradas importan."
       }
-    }
+    },
+    "westernSichuanCta": "Viajes personalizados por Sichuan Occidental"
   }
 }

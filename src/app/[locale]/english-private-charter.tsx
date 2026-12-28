@@ -396,6 +396,15 @@ export default async function EnglishPrivateCharter({
               </details>
             ))}
           </dl>
+
+          <p style={{ marginTop: 22 }}>
+            <Link
+              href={`/${locale}/guides/serta-larung-gar-guide`}
+              className="cj-en-r-link"
+            >
+              {t('faq.sedaLink')} <span aria-hidden>→</span>
+            </Link>
+          </p>
         </div>
       </section>
 

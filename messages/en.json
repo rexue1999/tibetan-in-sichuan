@@ -377,7 +377,7 @@
       "deposit": "Deposit $199 (inquire for dates)",
       "meetingPoint": "Downtown Chengdu (details before departure)",
       "meetingTime": "Confirmed before departure",
-      "phone": "136 2569 8844",
+      "phone": "+86 136 2569 8844",
       "description": "Venture deep into the Zoige-Hongyuan grasslands (N33°21′ E102°10′, altitude 3,500–3,600m) — home to the Orenda nomadic camp and the global 3% who still live as nomads. Milk yaks at dawn, churn butter tea, sleep in a black yak-hair tent, and ride across the Yellow River's first great bend. Supported by Bliss Mobil 4×4 expedition vehicles. As featured on CCTV and Discovery Channel.",
       "highlights": [
         "Nomadic Family Homestay · Yak Milking · Butter Tea",
@@ -627,7 +627,8 @@
   },
   "footer": {
     "follow": "Follow us",
-    "copyright": "© 2026 Chengdu Journeys. All rights reserved."
+    "copyright": "© 2026 Chengdu Journeys. All rights reserved.",
+    "base": "Chengdu, Sichuan, China"
   },
   "seoPages": {
     "homeTitle": "Chengdu Journeys | Private Tours & Small-Group Trips in Sichuan",
@@ -673,7 +674,8 @@
     "ctaTitle": "Have a question we have not answered?",
     "ctaText": "Message us on WhatsApp and a real person will reply — usually within a few hours.",
     "ctaButton": "Ask us on WhatsApp",
-    "published": "Published"
+    "published": "Published",
+    "byline": "By"
   },
   "guides": {
     "altitude-sickness": {
@@ -1505,11 +1507,55 @@
           ]
         },
         {
-          "heading": "The part that matters for foreign travellers",
+          "heading": "Can foreigners visit Larung Gar?",
           "body": [
-            "Here is the honest version. The reservation system currently requires a Chinese ID card (身份证) to register, and international visitors are generally not admitted to the viewing areas under the rules in force through 2026.",
-            "This is not a Tibet-permit issue — Seda is in Sichuan — it is an access rule specific to the academy. It has changed before and may change again, so before you commit to the roughly 600 km drive from Chengdu, check the current position with us or a local operator. If entry is not possible, do not plan a trip around it."
+            "Direct answer: generally no. Under the rules in force as of 28 December 2026, the reservation system requires a Chinese ID card (身份证) to register, and international visitors are not admitted to the viewing areas.",
+            "This is not a Tibet-permit issue — Seda is in Sichuan — it is an access rule specific to the academy. It has changed before and may change again, so before you commit to the roughly 600 km drive from Chengdu, check the current position with us or a local operator. If entry is not possible, do not plan a trip around it.",
+            "Access rules checked on 28 December 2026. Always confirm again shortly before travel."
           ]
+        },
+        {
+          "heading": "How do I arrange transportation to Larung Gar from Chengdu?",
+          "body": [
+            "Direct answer: by private car and driver, or by long-distance bus to Seda, then a shuttle bus up to the academy. What you cannot do is drive your own car up to Larung Gar — private cars are not allowed up, and visitors take a shuttle from the Luoruo Town centre or the Seda town centre.",
+            "From Chengdu the road runs about 600 km north-west via Wenchuan, Ma'erkang and Wengda — roughly ten to twelve hours of driving, best split over two days with a night in Ma'erkang (2,600 m) to start adapting to the altitude. We can arrange a private car and driver for the round trip, usually over four to five days, with stops along the way; the private charter page sets out the daily rate and what it includes.",
+            "There is also a direct long-distance bus from Chengdu's Chadianzi station, but it is a long day and the road is better broken up. Whichever way you travel, transport does not change the access rules: the academy's reservation system decides who can enter."
+          ]
+        },
+        {
+          "heading": "What is the best way to explore Seda from Chengdu?",
+          "body": [
+            "For most travellers the best way is a private car and driver over four to five days: you set the pace, stop where the light is good, sleep in Ma’erkang on the way up, and have someone who knows the road and the current access rules. The table below compares the realistic options."
+          ],
+          "table": {
+            "headers": [
+              "Option",
+              "Best for",
+              "What to expect"
+            ],
+            "rows": [
+              [
+                "Private car and driver",
+                "Flexibility",
+                "Your own pace and stops; English-speaking driver; 4–5 days; from ¥1,200 a day for the vehicle"
+              ],
+              [
+                "Shared van or small group tour",
+                "Lower cost per person",
+                "Fixed departures, usually a Chinese-speaking driver-guide, less flexibility; confirm group size and language"
+              ],
+              [
+                "Long-distance bus",
+                "Budget travel",
+                "Cheapest; a long day from Chengdu; fixed schedule; local transfers at Seda"
+              ],
+              [
+                "Self-drive",
+                "—",
+                "Not straightforward for foreign visitors: you need a Chinese licence or a temporary permit, and private cars cannot drive up to Larung Gar"
+              ]
+            ]
+          }
         },
         {
           "heading": "What you can still see around Seda",
@@ -1545,6 +1591,538 @@
         {
           "q": "Is the drive to Seda worth it if I cannot enter?",
           "a": "Yes, for the region — the G317 route and the grasslands around Seda are genuinely worth seeing. But be honest with yourself that the famous red-houses view may not be accessible to you, and plan around that."
+        },
+        {
+          "q": "How do I get from Chengdu to Larung Gar?",
+          "a": "By road: about 600 km north-west of Chengdu, roughly 10–12 hours’ driving, best split over two days with a night in Ma'erkang (2,600 m). A private car and driver can be arranged for the round trip, usually over 4–5 days, or there is a direct long-distance bus from Chengdu's Chadianzi station. Private cars cannot drive up to the academy; visitors take a shuttle from Luoruo or Seda town."
+        },
+        {
+          "q": "Can I drive to Larung Gar myself?",
+          "a": "No. Private cars are not allowed up to the academy; visitors take a shuttle bus from the Luoruo Town centre or the Seda town centre. Self-drive is also not straightforward for foreign visitors in China, who need a Chinese licence or a temporary permit."
+        },
+        {
+          "q": "What is the best way to explore Seda from Chengdu?",
+          "a": "For flexibility, a private car and driver over four to five days; for lower cost per person, a shared van or small group tour; for the lowest cost, a long-distance bus from Chengdu. None of them changes the academy’s access rules — check the current position before you commit."
+        }
+      ]
+    },
+    "best-7-day-sichuan-itinerary": {
+      "title": "The best 7-day Sichuan itinerary from Chengdu",
+      "excerpt": "A 7-day loop from Chengdu through Kangding, Xinduqiao, Tagong, Danba and Siguniang Mountain is the best-balanced first highland trip: it adds two nights in Zhonglu Tibetan Village and a full day in Shuangqiao Valley without turning every day into a long drive. Here is the day-by-day route, where to sleep, how high you go, and how to adjust for season and road conditions.",
+      "metaTitle": "Best 7-Day Sichuan Itinerary from Chengdu (2026)",
+      "metaDesc": "Day-by-day 7-day Sichuan itinerary from Chengdu: Kangding, Xinduqiao, Tagong, Danba, Zhonglu and Siguniang Mountain, with altitudes, seasons and transport.",
+      "sections": [
+        {
+          "heading": "The route at a glance",
+          "body": [
+            "This is the Grand Panorama loop: seven days, six nights, and a clockwise circuit from Chengdu into the Ganzi highlands and back through the Siguniang mountains. It is the longest of our western Sichuan itineraries, and the one we recommend when you want time in the villages rather than a new hotel every night.",
+            "Two places get two nights: Zhonglu Tibetan Village in Danba county, and Siguniangshan Town at the foot of the Four Girls’ Mountains. Everything else is a single night, and the longest driving days are the first and the last."
+          ],
+          "table": {
+            "headers": [
+              "Day",
+              "Overnight",
+              "Altitude",
+              "Main drive"
+            ],
+            "rows": [
+              [
+                "1",
+                "Kangding",
+                "2,560 m",
+                "Chengdu → Kangding via the Yakang Expressway and Erlang Mountain Tunnel"
+              ],
+              [
+                "2",
+                "Xinduqiao",
+                "3,460 m",
+                "Kangding → S434 → Muya Monastery → Yala Snow Mountain viewpoint → Xinduqiao"
+              ],
+              [
+                "3",
+                "Danba",
+                "1,900 m",
+                "Tagong Grasslands → Bamei → Moshi Park → Yak Valley → Danba"
+              ],
+              [
+                "4",
+                "Zhonglu Village",
+                "2,100 m",
+                "Full day in Zhonglu: watchtowers, viewpoint hike, Tibetan family visit"
+              ],
+              [
+                "5",
+                "Siguniangshan Town",
+                "3,200 m",
+                "Jiaju Tibetan Village → Maobiliang Pass → Siguniang Mountain"
+              ],
+              [
+                "6",
+                "Siguniangshan Town",
+                "3,200 m",
+                "Full day in Shuangqiao Valley"
+              ],
+              [
+                "7",
+                "—",
+                "—",
+                "Siguniang Mountain → Balang Mountain Tunnel → Wolong → Chengdu"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Day 1 — Chengdu to Kangding",
+          "body": [
+            "Leave Chengdu in the afternoon, cross the Erlang Mountain Tunnel on the Yakang Expressway and reach Kangding, the capital of Ganzi Prefecture, by evening. The drive is roughly five to seven hours depending on traffic leaving the city, so an early-afternoon start is comfortable.",
+            "Kangding sits at 2,560 m — high enough to notice, low enough to sleep well. Spend the evening walking along the Zheduo River, where prayer flags, pilgrims and the first real sense of the plateau make it clear you have left the Sichuan basin behind.",
+            "If you are prone to altitude symptoms, this is the night to take it easy: drink water, skip alcohol and go to bed early. Our guide to altitude sickness explains why a gradual start matters."
+          ]
+        },
+        {
+          "heading": "Day 2 — S434, Muya Monastery and Yala Snow Mountain to Xinduqiao",
+          "body": [
+            "Today you take Provincial Road 434 north instead of the busier G318. It is quieter, more scenic and built for exactly this kind of day: golden-roofed Muya Monastery with snow peaks behind it, then the Yala Snow Mountain viewpoint, then Xinduqiao by dusk.",
+            "Xinduqiao sits at 3,460 m and is known as “photographer’s paradise” for the way late light falls across Tibetan villages and poplar groves. It is the highest overnight of the trip — a good test of how you are adapting, and a reason to keep the evening slow."
+          ]
+        },
+        {
+          "heading": "Day 3 — Tagong Grasslands, Bamei and Moshi Park to Danba",
+          "body": [
+            "A morning on the Tagong Grasslands, where the Muya Golden Pagoda and Yala Snow Mountain share one frame. Tagong sits at about 3,700 m, so you will spend several hours at a height you have not slept at — walk slowly, and keep the camera work unhurried.",
+            "Continue through Bamei to Moshi Park, a field of grey mylonite stone forests that looks more like another planet than a Chinese park. In the afternoon the road drops through the Yak Valley, a corridor of natural bonsai and river bends, down to Danba.",
+            "Danba county town sits around 1,900 m — noticeably lower and warmer than Tagong, which makes this a genuinely restful night after two days at altitude."
+          ]
+        },
+        {
+          "heading": "Day 4 — Zhonglu Tibetan Village, full day",
+          "body": [
+            "Zhonglu is a thousand-year-old Gyalrong settlement of stone watchtowers, terraced fields and pear trees that blossom in spring. With a full day here you can see it properly: watchtowers rising out of morning mist, the hike to the No. 1 viewpoint for the panorama, a Tibetan family visit with butter tea and stories of Gyalrong history, and sunset from the top of the tallest ancient watchtower.",
+            "Zhonglu sits around 2,100 m. It is the slow day of the itinerary by design — after three days of moving, one day on foot in one village is what makes the second half of the loop enjoyable."
+          ]
+        },
+        {
+          "heading": "Day 5 — Jiaju Tibetan Village to Siguniang Mountain",
+          "body": [
+            "In the morning visit Jiaju Tibetan Village, where stone houses cascade down a mountainside in bands of white, ochre and red, often described as one of China’s most beautiful villages. Then drive to Siguniang Mountain and stop at Maobiliang Pass for the classic panorama of all four peaks — the Four Girls’ Mountains — lined up across the horizon.",
+            "Overnight in Siguniangshan Town at around 3,200 m. It is a working trailhead town, small enough to walk across, with guesthouses and restaurants that cater to hikers and climbers."
+          ]
+        },
+        {
+          "heading": "Day 6 — Shuangqiao Valley, full day",
+          "body": [
+            "Shuangqiao Valley is the most accessible of Siguniang’s three valleys: a shuttle bus runs deep into the valley from Renshenguo Meadow to Redwood Forest, and the scenery unfolds mile after mile — snow peaks, glaciers, alpine forest, meadows and lakes.",
+            "There are optional light hikes at Bonsai Beach or beneath Budala Peak, but the valley works even if you do nothing more than step off the bus at each stop. Having a full day means you can wait for the light instead of rushing back for a long drive."
+          ]
+        },
+        {
+          "heading": "Day 7 — Siguniang Mountain back to Chengdu",
+          "body": [
+            "If the weather allows, catch one last look at Siguniang’s golden sunrise, then head back to Chengdu through the Balang Mountain Tunnel and the Wolong Nature Reserve, arriving in the afternoon. It is a half-day drive by the standards of the week, which makes it a gentle landing."
+          ]
+        },
+        {
+          "heading": "Altitude and pacing",
+          "body": [
+            "Overnight altitudes on this route range from around 1,900 m in Danba to 3,460 m in Xinduqiao, with Tagong (about 3,700 m) visited by day. That is a sensible progression: you gain height slowly, drop to Danba for a night, and only return to 3,200 m at Siguniang late in the trip.",
+            "You do not cross Zheduo Pass (4,298 m) on the 7-day loop — that is the high point of the shorter 3-day classic route — but you still spend a full day above 3,500 m at Xinduqiao and Tagong.",
+            "Vehicles on our western Sichuan trips carry oxygen and a basic first-aid kit. If you have heart or lung conditions, talk to your doctor before booking; our altitude guide covers symptoms, medication and what to do if someone in your group feels unwell."
+          ]
+        },
+        {
+          "heading": "When to go, and what can change",
+          "body": [
+            "The window we recommend is late May to early October, when the passes are usually clear and the grasslands are green. From mid-October the valleys turn gold and the larch forests are at their best; winter is quieter and cheaper, but some high passes can close after snow.",
+            "Mountain weather changes fast. Summer rain can bring landslides on the Balang Mountain and G317 corridors, and a single closure can add hours. We plan each day with slack and adjust on the road rather than promising a fixed timetable. Check current road conditions before you travel, and treat any itinerary — including this one — as a plan rather than a guarantee."
+          ]
+        },
+        {
+          "heading": "Which legs suit a private car, and which suit buses",
+          "body": [
+            "This loop was designed for a private car and driver. That is not a sales pitch — it is about how the sights are distributed. The S434, the Yala viewpoint, Moshi Park and Maobiliang Pass are all stops on a road, not towns with bus stations, and the villages around Danba are reached by local taxis or a car that waits for you.",
+            "If you are travelling independently and only want a car for part of the trip, our guide to exploring Sichuan without renting a car breaks down the train-and-bus alternatives leg by leg."
+          ],
+          "table": {
+            "headers": [
+              "Leg",
+              "Best option",
+              "What to expect"
+            ],
+            "rows": [
+              [
+                "Chengdu → Kangding",
+                "Private car or bus",
+                "Car 5–7 hours door to door; bus from Chadianzi or Xinnanmen, 5–7 hours"
+              ],
+              [
+                "Kangding → Xinduqiao via S434",
+                "Private car",
+                "Stops at Muya Monastery and the Yala viewpoint; buses pass but do not stop for sightseeing"
+              ],
+              [
+                "Xinduqiao → Tagong → Bamei → Danba",
+                "Private car",
+                "A full day of stops; local buses and shared vans link some towns, but slowly and infrequently"
+              ],
+              [
+                "Danba → Zhonglu and Jiaju",
+                "Local taxi or car",
+                "Local taxis and shared vans run from Danba town; a private car waits for you"
+              ],
+              [
+                "Siguniangshan → Chengdu",
+                "Bus or private car",
+                "Direct bus, roughly 4–5 hours; private car about 4 hours via the Balang Tunnel"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Where to stay",
+          "body": [
+            "Kangding, Xinduqiao and Siguniangshan Town all have a good range of locally rated boutique hotels and Tibetan guesthouses. Danba and Zhonglu are more rural: expect family-run guesthouses with simple rooms, shared or private bathrooms depending on the property, and dinners cooked by the family.",
+            "We book twin-share rooms as standard and can quote higher-category hotels on request. If you are travelling in a group and want single rooms, say so when you ask for a quote — room configuration changes the price."
+          ]
+        },
+        {
+          "heading": "What it costs",
+          "body": [
+            "The full 7-day Grand Panorama itinerary is priced from US$1,390 per person based on two travellers sharing, including the private vehicle and highland driver, an English-speaking guide throughout, entrance fees, six nights’ accommodation, oxygen, a first-aid kit and bottled water. Meals not listed in the itinerary are extra — budget roughly 60–120 CNY per day — as are optional activities and gratuities.",
+            "If you would rather book only a car and driver, the published rate is ¥1,200 per day for a 5-seat SUV (2–4 guests) or ¥1,500 per day for a 7-seat van (5–6 guests), including fuel, tolls, bridge fees and up to 300 km or 9 hours per day. Our guide to what a 5-day private tour in Sichuan costs explains how the two ways of booking compare.",
+            "Whatever you choose, the written quote is the document that defines what is included. Insurance and cancellation terms are confirmed there."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is 7 days enough to see Sichuan?",
+          "a": "Seven days is enough for a proper highland loop from Chengdu — Kangding, Xinduqiao, Tagong, Danba and Siguniang Mountain — with two nights in Zhonglu and a full day in Shuangqiao Valley. It is not enough to add Yading or Seda without turning the trip into a long-distance driving exercise."
+        },
+        {
+          "q": "Do I need a permit for this 7-day route?",
+          "a": "No. Every stop on this route is in Sichuan, so a valid China visa is enough. A Tibet Travel Permit is only needed if you continue into the Tibet Autonomous Region."
+        },
+        {
+          "q": "What is the highest altitude on the 7-day itinerary?",
+          "a": "You stay between about 1,900 m (Danba) and 3,460 m (Xinduqiao), and spend a day at Tagong (about 3,700 m). The 7-day loop does not cross Zheduo Pass (4,298 m) — that is the high point of the shorter 3-day classic route."
+        },
+        {
+          "q": "Can I do this route by public transport?",
+          "a": "In principle yes, but not with the same stops. Buses link Chengdu with Kangding and Siguniangshan, and local buses and shared vans connect some of the towns, but they do not stop at the S434 viewpoints, Moshi Park or Maobiliang Pass, and services are infrequent. Most travellers use buses for the main legs and a car and driver for the highland section."
+        },
+        {
+          "q": "What is the best time of year for this loop?",
+          "a": "Late May to early October for clear passes and green grasslands; mid-October onwards for autumn colour. Winter is quieter, but some passes can close after snow."
+        },
+        {
+          "q": "How much does the 7-day private tour cost?",
+          "a": "From US$1,390 per person based on two sharing, including vehicle and driver, an English-speaking guide, entrance fees, six nights’ accommodation, oxygen and water. Meals, optional activities and gratuities are extra. Our guide to 5-day private tour costs explains the components."
+        }
+      ]
+    },
+    "sichuan-5-day-private-tour-cost": {
+      "title": "How much does a 5-day private tour in Sichuan cost?",
+      "excerpt": "A 5-day private tour in Sichuan starts at US$1,050 per person based on two travellers sharing, covering vehicle and highland driver, an English-speaking guide, entrance fees, four nights’ accommodation, oxygen and water. Hiring only a private car and driver costs ¥1,200 a day for a 5-seat SUV (2–4 guests) or ¥1,500 a day for a 7-seat van (5–6 guests), including fuel, tolls and up to 300 km or 9 hours a day.",
+      "metaTitle": "5-Day Private Tour in Sichuan: What It Costs (2026)",
+      "metaDesc": "What a 5-day private tour in Sichuan costs: car-and-driver rates from ¥1,200 a day, full-package prices from US$1,050 per person, and what each includes.",
+      "sections": [
+        {
+          "heading": "The short answer: two different prices",
+          "body": [
+            "There are two ways to book a 5-day trip in Sichuan, and they produce two different numbers. One is a private car and driver, priced per vehicle per day. The other is a full private tour package, priced per person and including the guide, tickets, hotels and support.",
+            "Neither is a trick and neither is “the real price” — they cover different things. The table below puts them side by side."
+          ],
+          "table": {
+            "headers": [
+              "What you book",
+              "Price",
+              "What the price covers"
+            ],
+            "rows": [
+              [
+                "Private car and driver — 5-seat SUV",
+                "¥1,200 / day",
+                "Vehicle for your group only (2–4 guests), English-speaking driver, fuel, tolls and bridge fees, up to 300 km or 9 hours per day"
+              ],
+              [
+                "Private car and driver — 7-seat van",
+                "¥1,500 / day",
+                "Same as above, for 5–6 guests"
+              ],
+              [
+                "5-day private tour package — In-Depth",
+                "From US$1,050 / person",
+                "Vehicle and highland driver, English-speaking guide throughout, entrance fees, four nights’ accommodation, oxygen and first-aid kit, bottled water (based on 2 sharing)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What the car-and-driver rate includes",
+          "body": [
+            "The published daily rate is deliberately simple. For ¥1,200 a day you get a 5-seat SUV for 2–4 guests; for ¥1,500 a day, a 7-seat van for 5–6 guests. The vehicle is yours for the day, with an English-speaking driver assigned and confirmed for your booking — not a shared shuttle and not a different driver each morning.",
+            "Included: the private vehicle, the driver, fuel, tolls and bridge fees, and a daily allowance of up to 300 km or 9 hours, whichever comes first. Pickup and drop-off are at your hotel in downtown Chengdu, as confirmed in your quote.",
+            "A note on the driver: an English-speaking driver is not a professional tour guide. They drive, translate the practicalities and know the road; they do not lead guided visits. A professional English-speaking guide can be arranged separately, subject to availability and an extra cost confirmed in your quote."
+          ]
+        },
+        {
+          "heading": "What the car-and-driver rate does not include",
+          "body": [
+            "None of these are hidden — they are simply outside a per-vehicle day rate. If you want them covered, either ask for a written quote that adds them or book the full package, which includes most of them."
+          ],
+          "list": [
+            "Hotels and meals",
+            "Entrance tickets and scenic-area shuttle buses",
+            "A professional guide",
+            "Driver meals and accommodation",
+            "Airport or railway station transfers",
+            "Anything beyond 300 km or 9 hours in a day — the extra is confirmed in your written quote before you travel",
+            "Insurance and cancellation terms, which are confirmed in your written quote"
+          ]
+        },
+        {
+          "heading": "What the full 5-day package includes",
+          "body": [
+            "The 5-day In-Depth itinerary — Chengdu, Kangding, Xinduqiao, Tagong, Bamei, Moshi Park, Danba, Zhonglu and Siguniang Mountain — is priced from US$1,050 per person based on two travellers sharing."
+          ],
+          "list": [
+            "Private vehicle and experienced highland driver",
+            "English-speaking guide throughout",
+            "All monastery and scenic-area entrance fees",
+            "Overnight accommodation as per the itinerary — locally rated boutique hotels and Tibetan guesthouses, twin share; higher categories available on request",
+            "Oxygen supply and a basic first-aid kit in the vehicle",
+            "Bottled water throughout the journey"
+          ]
+        },
+        {
+          "heading": "What the full 5-day package does not include",
+          "body": [
+            "Not included: meals not listed in the itinerary (budget roughly 60–120 CNY per day), horse riding, boat trips and other optional activities, and gratuities (optional). Flights or trains to Chengdu, travel insurance and personal spending are yours to arrange.",
+            "The package runs for 2–8 guests. Longer itineraries cost less per day: 3 days from US$690, 4 days from US$850, 5 days from US$1,050 and 7 days from US$1,390 per person, based on two sharing."
+          ]
+        },
+        {
+          "heading": "What changes the total",
+          "body": [
+            "Number of travellers. The car-and-driver rate is per vehicle, so the per-person cost falls as the group grows: ¥1,200 a day shared by four is ¥300 each, while ¥1,500 a day for a 7-seat van split six ways is ¥250 each. The package rate is per person based on two sharing, and larger groups are quoted individually.",
+            "Guide or no guide. A driver handles transport; a guide adds commentary, monastery context and on-the-ground interpretation. The package includes a guide; the car-and-driver rate does not.",
+            "Hotel category. The package uses locally rated boutique hotels and Tibetan guesthouses in twin share. Upgrades are available on request and change the price.",
+            "Season and dates. Holiday periods are busier and hotels fill earlier. Ask for a quote for your exact dates rather than relying on a low-season figure.",
+            "Length. The per-day cost drops on longer itineraries because the fixed costs — vehicle, driver, fuel — spread over more days.",
+            "Entrance fees and shuttles. These are included in the package and excluded from the car-and-driver rate. Some scenic areas charge separate shuttle and cart fees, which can add up over a 5-day route."
+          ]
+        },
+        {
+          "heading": "A worked example: 5 days, two travellers",
+          "body": [
+            "Car and driver only: five days of a 5-seat SUV is 5 × ¥1,200 = ¥6,000 per vehicle. Split between two people, that is ¥3,000 each before hotels, meals, tickets or a guide.",
+            "Full package: five days at US$1,050 per person is US$2,100 for two, including four nights’ accommodation, a guide throughout, entrance fees, oxygen and water.",
+            "Which is better value depends on what you would otherwise book. The car-and-driver rate is for travellers who want to choose their own hotels and stops and pay for tickets as they go. The package is for travellers who want one price, one guide and the logistics handled. We are happy to quote either — or a mix, such as a car and driver with a guide for specific days.",
+            "Remember the daily allowance: on the car-and-driver rate, a day over 300 km or 9 hours costs extra, and the rate is confirmed in writing before you travel."
+          ]
+        },
+        {
+          "heading": "How to compare quotes",
+          "body": [
+            "A quote that answers these questions is easy to compare with another. A quote that answers none of them is not."
+          ],
+          "list": [
+            "Is the price per vehicle or per person?",
+            "How many kilometres or hours are included each day, and what does extra cost?",
+            "Is the driver also a guide, or is a guide extra?",
+            "Are entrance fees and scenic-area shuttle buses included?",
+            "What standard of hotel, and is the room twin share or private?",
+            "Are meals included, and how much should I budget for the rest?",
+            "Are airport or railway station transfers included?",
+            "What are the insurance and cancellation terms — in writing?",
+            "Does the quote include driver meals and accommodation, or are they added later?"
+          ]
+        },
+        {
+          "heading": "How to get a written quote",
+          "body": [
+            "Message us on WhatsApp (+86 136 2569 8844) or email info@chengdujourneys.com with your dates, the number of travellers, whether you want the car-and-driver rate or the full package, and any hotel preferences. We will reply with a written quote that lists exactly what is included, the insurance details and the cancellation and amendment terms.",
+            "If you are still choosing a route, our 7-day Sichuan itinerary and our guide to exploring Sichuan without renting a car may help you decide how much driving you want."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does a private car with driver in Chengdu cost?",
+          "a": "The published rate is ¥1,200 per day for a 5-seat SUV (2–4 guests) or ¥1,500 per day for a 7-seat van (5–6 guests), including fuel, tolls and bridge fees and up to 300 km or 9 hours per day. Longer trips and extra kilometres are confirmed in your written quote."
+        },
+        {
+          "q": "Is a private tour in Sichuan expensive?",
+          "a": "It depends on how you book. A car and driver split between four people works out at ¥300 per person per day; a full 5-day package with guide, hotels and tickets starts at US$1,050 per person based on two sharing. Compare what each includes rather than the headline number."
+        },
+        {
+          "q": "What is not included in the car-and-driver rate?",
+          "a": "Hotels, meals, entrance tickets, a professional guide, driver meals and accommodation, airport or railway station transfers, anything over 300 km or 9 hours a day, and insurance and cancellation terms, which are confirmed in your written quote."
+        },
+        {
+          "q": "Do I need a guide or is a driver enough?",
+          "a": "A driver is enough if you want transport, stops and someone who handles the road and practicalities in English. A professional English-speaking guide adds commentary, context and interpretation at monasteries and villages, and can be arranged separately subject to availability and cost."
+        },
+        {
+          "q": "How much should I budget for meals?",
+          "a": "Around 60–120 CNY per person per day for meals not listed in the itinerary. Meals included in a package are specified in the itinerary."
+        },
+        {
+          "q": "Are entrance tickets included?",
+          "a": "In the full package, yes — all monastery and scenic-area entrance fees are included. With the car-and-driver rate, tickets and scenic-area shuttle buses are not included."
+        },
+        {
+          "q": "How do I get a written quote?",
+          "a": "Message us on WhatsApp at +86 136 2569 8844 or email info@chengdujourneys.com with your dates, group size and preferred route. We reply with a written quote listing what is included, insurance details and cancellation terms."
+        }
+      ]
+    },
+    "sichuan-without-renting-a-car": {
+      "title": "How to explore Sichuan without renting a car",
+      "excerpt": "You can see a lot of Sichuan without driving: intercity trains from Chengdu, long-distance buses from Chadianzi and Xinnanmen stations, and a private car and driver for the highland legs where buses are slow or scarce. This guide shows where public transport works well, where it stops working, and how to combine the two for a realistic trip.",
+      "metaTitle": "Sichuan Without Renting a Car: Trains, Buses, Drivers",
+      "metaDesc": "How to explore Sichuan without a car: trains from Chengdu to Ya’an and Jiuzhaigou, buses to Kangding and Siguniangshan, and when a private driver helps.",
+      "sections": [
+        {
+          "heading": "The short answer",
+          "body": [
+            "Sichuan’s public transport is better than most visitors expect on the Chengdu plain and along the main road corridors, and weaker than they hope in the highlands. Trains reach Ya’an, Leshan, Emeishan, Songpan and Jiuzhaigou; buses reach Kangding, Tagong, Litang, Siguniangshan and Danba. What neither does is stop at the viewpoints and villages that make the highlands worth visiting.",
+            "So the workable formula is: trains for the east, buses for the long legs, and a private car and driver for the highland days where the stops matter. You do not need to rent a car — and for a foreign visitor, renting one is the least convenient option anyway."
+          ]
+        },
+        {
+          "heading": "Where trains make sense",
+          "body": [
+            "Chengdu has several railway stations and a growing high-speed network. For a car-free trip, the useful lines are the Chengdu–Ya’an intercity railway, the Chengdu–Jiuzhaigou line through Songpan, and the line south to Leshan and Emeishan."
+          ],
+          "table": {
+            "headers": [
+              "Destination",
+              "Journey time",
+              "Station in Chengdu",
+              "Second class"
+            ],
+            "rows": [
+              [
+                "Ya’an",
+                "About 1 hour (fastest under 1 hour)",
+                "Chengdu West, South or East",
+                "¥52–66"
+              ],
+              [
+                "Huanglongjiuzhai (for Jiuzhaigou and Huanglong)",
+                "About 1 hour 40 minutes",
+                "Chengdu East",
+                "¥128–180"
+              ],
+              [
+                "Songpan",
+                "About 1 hour 30 minutes",
+                "Chengdu East",
+                "Check 12306"
+              ],
+              [
+                "Leshan",
+                "About 1 hour",
+                "Chengdu East or South",
+                "Check 12306"
+              ],
+              [
+                "Kangding",
+                "No passenger train yet",
+                "—",
+                "—"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Train travel: two things to know",
+          "body": [
+            "First, there is no passenger train to Kangding, Tagong, Danba or Siguniangshan: the Ya’an–Kangding section of the Sichuan–Tibet railway is still under construction, so check 12306 for the current position before you plan around it. Second, stations outside Chengdu are small, and onward buses or shuttles are not always waiting at the door — allow time.",
+            "For Jiuzhaigou and Huanglong, the train to Huanglongjiuzhai station is the fastest way in, and shuttle buses meet the trains for the last stretch to the parks."
+          ]
+        },
+        {
+          "heading": "Where buses work — and where they stop",
+          "body": [
+            "Chengdu’s long-distance bus stations are the other half of the public transport system. Chadianzi and Xinnanmen run regular services to Kangding, and onward services reach Tagong and Litang. From Chadianzi there are also direct buses to Siguniangshan Town, roughly four to five hours, and buses toward Xiaojin and Danba.",
+            "This is where the system’s limits show. Mountain roads average perhaps 40–50 km/h, buses leave in the morning and arrive in the afternoon, and there is usually one useful departure a day rather than a choice. Buses stop in towns, not at the Yala Snow Mountain viewpoint, Moshi Park or Maobiliang Pass. And the last stretch to a village like Zhonglu or Jiaju is a local taxi or shared van from Danba town.",
+            "Services and timetables change with the season. Confirm departures at the station counter or on the official Sichuan bus booking site (scqckypw.com) a day or two ahead, and bring your passport."
+          ]
+        },
+        {
+          "heading": "When a private car and driver is the better tool",
+          "body": [
+            "A private car and driver makes sense for specific jobs rather than the whole trip: a day or two of highland sightseeing where the stops are the point; getting from one town to another on a day when the bus would eat the whole day; groups of three to six, where the per-vehicle rate compares well with multiple bus tickets and taxis; and days when you want to leave early, wait for light or change plans because of weather.",
+            "The published rate is ¥1,200 per day for a 5-seat SUV (2–4 guests) or ¥1,500 per day for a 7-seat van (5–6 guests), including the vehicle, an English-speaking driver, fuel, tolls and bridge fees, and up to 300 km or 9 hours per day. Split between four people, the SUV works out at ¥300 each per day.",
+            "You can book a car for part of a trip without booking the rest. Tell us which legs you want covered and we will quote those days."
+          ]
+        },
+        {
+          "heading": "A realistic car-free route: 8 days without a driver",
+          "body": [
+            "This is a plan that works using public transport and local taxis, with no private car booked in advance. It is slower than a private tour and you will see fewer stops, but it is a genuine trip rather than a compromise.",
+            "Days 1–2: Chengdu. Walk the Tibetan quarter, eat well, adjust to the time zone.",
+            "Days 3–4: bus from Chadianzi to Siguniangshan Town (four to five hours), then a local taxi or the park shuttle to Shuangqiao Valley for a full day.",
+            "Days 5–6: bus or shared van to Xiaojin and on to Danba; local taxi to Zhonglu or Jiaju for a night in a guesthouse. Confirm return transport with your host when you arrive — this is the part of the route where services are thinnest.",
+            "Days 7–8: bus or shared van from Danba toward Kangding (confirm the schedule locally), a night in Kangding, then the long-distance bus back to Chengdu.",
+            "If you want to add Tagong or Xinduqiao, add two or three days and expect to rely on local shared vans or a locally hired car for the day — there is no convenient public route that stops at the sights."
+          ]
+        },
+        {
+          "heading": "Buying tickets and travelling as a foreign visitor",
+          "body": [
+            "Train tickets. China Railway’s 12306 English website and app accept valid foreign passports. You need to complete identity verification first: the system can verify automatically from the details you enter, or you can upload a photo of your passport’s information page, or take your passport to a station ticket counter. Once verified, you can buy tickets online and pay with a Chinese or foreign bank card or a mobile payment app. At the gate, use the same passport you booked with.",
+            "Bus tickets. Buy at the station counter with your passport. Some online bus platforms need a Chinese mobile number to register; if you do not have one, ask your hotel to help or buy at the counter a day ahead.",
+            "Hotels. Bring your passport — hotels in China register foreign guests and will ask for it at check-in. Smaller guesthouses in remote towns are not always registered to host foreign visitors, so confirm before you book: message the property directly or book through a platform that lets you filter for foreign-guest acceptance."
+          ]
+        },
+        {
+          "heading": "What public transport cannot do",
+          "body": [
+            "It is worth being clear about the gaps before you plan around buses and trains."
+          ],
+          "list": [
+            "There is no passenger train to Kangding, Tagong, Xinduqiao, Danba or Siguniangshan — only to Ya’an and along the Jiuzhaigou line.",
+            "Highland buses are daytime services, often one or two a day, and they do not stop for photos or viewpoints.",
+            "Villages such as Zhonglu and Jiaju are reached by local taxi or shared van from the nearest town.",
+            "Larung Gar (Seda) is a special case: there is a long-distance bus, but access to the academy is controlled by its own reservation system and is currently very restricted for international visitors. Read our Seda guide before planning around it.",
+            "Some mountain roads close or slow to a crawl after snow or landslides; always have a buffer day."
+          ]
+        },
+        {
+          "heading": "Combining the two: a simple rule",
+          "body": [
+            "Use trains where they exist — Chengdu to Ya’an, Chengdu to Jiuzhaigou, Chengdu to Leshan. Use buses for the long, fixed legs — Chengdu to Kangding, Chengdu to Siguniangshan. Use a private car and driver for the days where the stops are the point — the S434, Tagong, the villages around Danba, the high passes.",
+            "That way you get the independence of public transport and the reach of a car only where it actually changes what you can see."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I visit Sichuan without a car?",
+          "a": "Yes. Trains from Chengdu reach Ya’an, Leshan, Songpan and Jiuzhaigou, and long-distance buses reach Kangding, Tagong, Litang, Siguniangshan and Danba. For viewpoints and villages off the bus routes, use local taxis or book a private car and driver for those days."
+        },
+        {
+          "q": "Is there a train from Chengdu to Kangding?",
+          "a": "No passenger train yet. The Ya’an–Kangding section of the Sichuan–Tibet railway is under construction. Trains run from Chengdu to Ya’an in about an hour, and buses from Chadianzi or Xinnanmen take roughly five to seven hours to Kangding."
+        },
+        {
+          "q": "Can foreigners buy train tickets in China?",
+          "a": "Yes. Register on the 12306 English website or app with your passport, complete identity verification, and buy online. You can also buy at a station ticket counter. Use the same passport at the gate."
+        },
+        {
+          "q": "How do I get to Siguniang Mountain without a car?",
+          "a": "Direct buses run from Chengdu’s Chadianzi station to Siguniangshan Town, taking roughly four to five hours (around ¥110–120). Book at the station or on the official Sichuan bus site scqckypw.com. Local taxis and the park shuttle cover the last stretch to Shuangqiao Valley."
+        },
+        {
+          "q": "Do I need a private driver in Sichuan?",
+          "a": "Not for the whole trip. A driver is most useful for highland days where the stops are the point — the S434 viewpoints, Tagong, Moshi Park, Maobiliang Pass and the villages around Danba — or for groups of three to six sharing a vehicle."
+        },
+        {
+          "q": "Can I get to Seda by public transport?",
+          "a": "There is a long-distance bus from Chengdu’s Chadianzi station to Seda, but it is a long road trip (roughly 10–12 hours), best broken up. Note that Larung Gar’s own reservation system currently makes the academy very restricted for international visitors; check our Seda guide before you commit."
         }
       ]
     }
@@ -2386,7 +2964,7 @@
       },
       "dailyPrice": {
         "q": "What does the daily price include?",
-        "a": "The published daily rate covers the private vehicle with driver, an English-speaking driver, fuel and tolls, and up to 300 km or 9 hours per day, whichever comes first. Pickup and drop-off in downtown Chengdu, as confirmed in your quote. Insurance: Coverage details will be confirmed in your written quotation. Your written quote lists exactly what is included for your trip."
+        "a": "The published daily rate covers the private vehicle with driver, an English-speaking driver, fuel and tolls, and up to 300 km or 9 hours per day, whichever comes first. Hotel pickup and drop-off in downtown Chengdu, as confirmed in your quote. Insurance: Coverage details will be confirmed in your written quotation. Your written quote lists exactly what is included for your trip."
       },
       "allowance": {
         "q": "How far can we travel each day?",
@@ -2435,6 +3013,18 @@
       "privateDriver": {
         "q": "Can I hire a private driver in Chengdu for a day?",
         "a": "Yes. A private driver in Chengdu comes with a private car for your group only: the 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Fuel, tolls and up to 300 km or 9 hours per day are included, whichever comes first. Send your dates and we will confirm the vehicle and a written quote."
+      },
+      "included": {
+        "q": "What is included in the private charter price?",
+        "a": "The published daily rate includes the private vehicle for your group only, an English-speaking driver confirmed for your booking, fuel, tolls and bridge fees, up to 300 km or 9 hours per day (whichever comes first), and hotel pickup and drop-off in downtown Chengdu as confirmed in your quote. Hotels, meals, entrance tickets, a professional guide, driver meals and accommodation, and airport or railway station transfers are not included unless your written quote says otherwise."
+      },
+      "airportTransfer": {
+        "q": "Can you arrange airport or railway station transfers?",
+        "a": "Airport and railway station pickups are not part of the standard charter. Send us your flight or train details and we will confirm whether we can arrange the transfer and the price in your written quote."
+      },
+      "sedaLarungGar": {
+        "q": "Can you arrange a trip to Seda and Larung Gar?",
+        "a": "Yes — we can arrange the private car and driver for a Seda and Larung Gar road trip from Chengdu, usually over four to five days. Access to Larung Gar itself is controlled by the academy's reservation system and is currently very restricted for international visitors, so we will check the current rules with you before you commit. Our Seda and Larung Gar guide explains the access rules and the route."
       }
     },
     "homeOrder": [
@@ -2458,13 +3048,16 @@
       "driverEnglish",
       "guide",
       "dailyPrice",
+      "included",
       "allowance",
       "exceed",
       "luggage",
       "multiDay",
       "siguniang",
       "tagong",
+      "sedaLarungGar",
       "privateDriver",
+      "airportTransfer",
       "insuranceCancellation",
       "quote",
       "smallGroup"
@@ -2492,6 +3085,14 @@
         {
           "k": "Daily allowance",
           "v": "Up to 300 km or 9 hours"
+        },
+        {
+          "k": "Included",
+          "v": "Fuel, tolls & bridge fees"
+        },
+        {
+          "k": "Pickup",
+          "v": "Downtown Chengdu hotel"
         }
       ],
       "primaryCta": "Get a Quote on WhatsApp",
@@ -2528,9 +3129,10 @@
       "termsTitle": "Daily allowance & other details",
       "terms": [
         "Up to 300 km or 9 hours per day, whichever comes first.",
-        "Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
+        "Hotel pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
         "Insurance: Coverage details will be confirmed in your written quotation.",
-        "Cancellation and amendment terms will be confirmed in your written quotation."
+        "Cancellation and amendment terms will be confirmed in your written quotation.",
+        "Not included unless your written quote says otherwise: hotels, meals, entrance tickets, a professional guide, driver meals and accommodation, and airport or railway station transfers."
       ],
       "cards": [
         {
@@ -2599,7 +3201,8 @@
     "faq": {
       "eyebrow": "Good to know",
       "title": "Private Car & Driver questions",
-      "subtitle": "Questions shared with our homepage use the same wording here."
+      "subtitle": "Questions shared with our homepage use the same wording here.",
+      "sedaLink": "Planning a Seda / Larung Gar trip? Read the Seda & Larung Gar guide"
     },
     "finalCta": {
       "eyebrow": "Plan your private trip",
@@ -2758,7 +3361,17 @@
       },
       "tibetan-culture-etiquette": {
         "text": "Much of what this guide describes is easier to see with someone who knows the quarter. Our Chengdu Tibetan Walking Tour spends two hours in Wuhouci with a local guide — temples, a tea house and Tibetan snacks."
+      },
+      "best-7-day-sichuan-itinerary": {
+        "text": "Seven days is long enough to loop the highlands properly. A private car and driver lets you keep the two-night stays in Zhonglu and Siguniang and still stop wherever the light is good."
+      },
+      "sichuan-5-day-private-tour-cost": {
+        "text": "If you want the car-and-driver rate rather than a full package, the private charter page lists the daily rates, what they include and how to get a written quote."
+      },
+      "sichuan-without-renting-a-car": {
+        "text": "If you would rather use trains and buses for the long legs, a private car and driver can cover just the highland days where the stops matter."
       }
-    }
+    },
+    "westernSichuanCta": "Custom Western Sichuan trips"
   }
 }

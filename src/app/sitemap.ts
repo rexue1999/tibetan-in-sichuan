@@ -1,6 +1,6 @@
 import { locales } from '../i18n';
 import { SITE_URL } from '../lib/seo';
-import { guideSlugs } from '../content/guides';
+import { guidesForLocale } from '../content/guides';
 import { publishedReviews } from '../content/reviews';
 import { routes as allRoutes } from '../content/routes';
 
@@ -50,11 +50,12 @@ const ABOUT_UPDATED = '2026-12-20';
 const LANDING_UPDATED = '2026-12-20';
 
 /**
- * Guides hub: only the Spanish CTA strings changed on 2026-12-20; the hub
- * template and the other locales were last touched when the guides launched.
+ * Guides hub: only the Spanish CTA strings changed on 2026-12-20; the English
+ * hub gained the three Phase 2 guides on 2026-12-28. The zh/th hubs were last
+ * touched when the guides launched.
  */
 const GUIDES_HUB_UPDATED: Record<string, string> = {
-  en: '2026-10-19',
+  en: '2026-12-28',
   es: '2026-12-20',
   zh: '2026-10-19',
   th: '2026-10-19',
@@ -128,9 +129,9 @@ export default function sitemap() {
       changeFrequency: 'weekly',
       priority: 0.8,
     });
-    for (const slug of guideSlugs) {
+    for (const guide of guidesForLocale(locale)) {
       entries.push({
-        url: `${SITE_URL}/${locale}/guides/${slug}`,
+        url: `${SITE_URL}/${locale}/guides/${guide.slug}`,
         lastModified: new Date(GUIDE_UPDATED),
         changeFrequency: 'monthly',
         priority: 0.75,

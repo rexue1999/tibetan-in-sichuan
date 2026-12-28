@@ -484,6 +484,7 @@ export default async function LocaleLayout({
                 </Link>
               </nav>
               <SocialLinks tone="dark" label={tf('follow')} />
+              <p>{tf('base')}</p>
               <p>{tf('copyright')}</p>
             </div>
           </footer>

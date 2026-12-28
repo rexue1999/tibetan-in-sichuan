@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
-import { guides } from '../../../content/guides';
+import { guidesForLocale } from '../../../content/guides';
 import { whatsappLink, WA_INQUIRY } from '../../../content/company';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
 
@@ -48,6 +48,10 @@ export default async function GuidesIndexPage({
   const t = await getTranslations({ locale, namespace: 'guideIndex' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
 
+  // Only guides that exist in this locale: the three Phase 2 guides are
+  // English-only, so Spanish/Thai/Chinese hubs must not link to them.
+  const localeGuides = guidesForLocale(locale);
+
   // Breadcrumb schema for the hub page.
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -72,7 +76,7 @@ export default async function GuidesIndexPage({
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    itemListElement: guides.map((guide, i) => ({
+    itemListElement: localeGuides.map((guide, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       url: `${SITE_URL}/${locale}/guides/${guide.slug}`,
@@ -99,7 +103,7 @@ export default async function GuidesIndexPage({
       <section className="py-20 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
           <div className="grid gap-10 md:gap-12">
-            {guides.map((guide) => (
+            {localeGuides.map((guide) => (
               <article key={guide.slug} className="grid md:grid-cols-[280px_1fr] gap-6 items-start">
                 <Link
                   href={`/${locale}/guides/${guide.slug}`}

@@ -1,12 +1,13 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { guides, getGuide, type GuideSlug } from '../../../../content/guides';
+import { guidesForLocale, getGuide, isGuideInLocale, type GuideSlug } from '../../../../content/guides';
 import { locales } from '../../../../i18n';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
 import {
   SITE_URL,
   buildLocalizedAlternates,
+  buildSingleLocaleAlternates,
   ogImageFor,
   OG_IMAGE_WIDTH,
   OG_IMAGE_HEIGHT,
@@ -41,16 +42,22 @@ const TRIP_LINK: Record<GuideSlug, 'charter' | 'walk'> = {
   'altitude-sickness': 'charter',
   'what-to-pack': 'charter',
   'tibetan-culture-etiquette': 'walk',
+  'best-7-day-sichuan-itinerary': 'charter',
+  'sichuan-5-day-private-tour-cost': 'charter',
+  'sichuan-without-renting-a-car': 'charter',
 };
 
 /**
- * Prerendered at build time: every guide × every locale. Guide copy lives in
- * `messages/*.json`, so a rebuild is the only thing that can change a page —
- * no per-request rendering needed. (This used to be `force-dynamic`, which
- * put a server render and a `no-store` header in front of static content.)
+ * Prerendered at build time: every guide × every locale it is published in.
+ * Guide copy lives in `messages/*.json`, so a rebuild is the only thing that
+ * can change a page — no per-request rendering needed. (This used to be
+ * `force-dynamic`, which put a server render and a `no-store` header in front
+ * of static content.)
  */
 export function generateStaticParams() {
-  return locales.flatMap((locale) => guides.map((guide) => ({ locale, slug: guide.slug })));
+  return locales.flatMap((locale) =>
+    guidesForLocale(locale).map((guide) => ({ locale, slug: guide.slug })),
+  );
 }
 
 /** Unknown slugs are a real 404, never an on-demand render. */
@@ -63,7 +70,11 @@ export async function generateMetadata({
 }) {
   setRequestLocale(locale);
   const guide = getGuide(slug);
-  if (!guide) return { title: 'Not Found' };
+  if (!guide || !isGuideInLocale(slug, locale)) return { title: 'Not Found' };
+
+  // English-only guides (the Phase 2 articles) must not advertise hreflang
+  // alternates that 404 in the other three locales.
+  const singleLocale = Boolean(guide.locales && guide.locales.length === 1);
 
   const tg = await getTranslations({ locale, namespace: 'guides' });
   const path = `/guides/${slug}`;
@@ -77,7 +88,9 @@ export async function generateMetadata({
     description,
     // The keyword list is written in English; only the English page emits it.
     ...(locale === 'en' ? { keywords: guide.keywords } : {}),
-    alternates: buildLocalizedAlternates(locale, path),
+    alternates: singleLocale
+      ? buildSingleLocaleAlternates(locale, path)
+      : buildLocalizedAlternates(locale, path),
     openGraph: {
       title,
       description,
@@ -106,7 +119,7 @@ export default async function GuideArticlePage({
 }) {
   setRequestLocale(locale);
   const guide = getGuide(slug);
-  if (!guide) notFound();
+  if (!guide || !isGuideInLocale(slug, locale)) notFound();
 
   const t = await getTranslations({ locale, namespace: 'guideIndex' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
@@ -124,8 +137,11 @@ export default async function GuideArticlePage({
   const faq = tg.raw(`${slug}.faq`) as unknown as GuideFaq[] | undefined;
   const url = `${SITE_URL}/${locale}/guides/${slug}`;
 
-  // Other guides, excluding the one being read.
-  const related = guides.filter((g) => g.slug !== slug).slice(0, 3);
+  // Other guides, excluding the one being read. Locale-aware so a
+  // Spanish/Thai/Chinese page never links to an English-only article.
+  const related = guidesForLocale(locale)
+    .filter((g) => g.slug !== slug)
+    .slice(0, 3);
 
   // Contextual next step: the service this article naturally leads to, in the
   // reader's language (labels come from the route's own name in messages).
@@ -215,6 +231,10 @@ export default async function GuideArticlePage({
             <span className="w-px h-3 bg-stone-200" />
             <span>
               {guide.minutes} {t('minutes')}
+            </span>
+            <span className="w-px h-3 bg-stone-200" />
+            <span>
+              {t('byline')} Chengdu Journeys Editorial Team
             </span>
           </div>
 
@@ -332,6 +352,14 @@ export default async function GuideArticlePage({
               >
                 {tripLabel} <span aria-hidden>→</span>
               </Link>
+              {slug === 'serta-larung-gar-guide' ? (
+                <Link
+                  href={`/${locale}/routes#western-sichuan`}
+                  className="inline-flex items-center gap-2 text-xs font-medium tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
+                >
+                  {ttl('westernSichuanCta')} <span aria-hidden>→</span>
+                </Link>
+              ) : null}
               <Link
                 href={`/${locale}/routes`}
                 className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"

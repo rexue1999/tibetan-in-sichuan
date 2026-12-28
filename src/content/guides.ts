@@ -12,6 +12,8 @@
  * every locale file.
  */
 
+import type { Locale } from '../i18n';
+
 export type GuideSlug =
   | 'yading-guide'
   | 'g318-highway-guide'
@@ -22,7 +24,10 @@ export type GuideSlug =
   | 'what-to-pack'
   | 'chengdu-to-tibet-transport'
   | 'first-time-tibet-travel'
-  | 'tibet-permit-explained';
+  | 'tibet-permit-explained'
+  | 'best-7-day-sichuan-itinerary'
+  | 'sichuan-5-day-private-tour-cost'
+  | 'sichuan-without-renting-a-car';
 
 export type GuideMeta = {
   slug: GuideSlug;
@@ -40,6 +45,12 @@ export type GuideMeta = {
   updated: string;
   /** Rough reading time in minutes, computed from copy length. */
   minutes: number;
+  /**
+   * Locales this guide is published in. Omitted = all four locales.
+   * The three Phase 2 guides are English-only; the other locale hubs and
+   * sitemaps omit them instead of linking to a page that does not exist.
+   */
+  locales?: readonly Locale[];
   keywords: string[];
 };
 
@@ -77,7 +88,7 @@ export const guides: GuideMeta[] = [
     image: '/images/serta-mandala.jpg',
     published: '2026-10-19',
     updated: '2026-12-28',
-    minutes: 6,
+    minutes: 8,
     keywords: [
       'Seda Larung Gar visit',
       'Larung Gar reservation',
@@ -184,10 +195,66 @@ export const guides: GuideMeta[] = [
       'Kangding Tagong permit',
     ],
   },
+  {
+    slug: 'best-7-day-sichuan-itinerary',
+    image: '/images/highland-trip.jpg?v=2',
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    minutes: 9,
+    locales: ['en'],
+    keywords: [
+      '7 day Sichuan itinerary',
+      'Sichuan itinerary from Chengdu',
+      'Western Sichuan 7 day road trip',
+      'Chengdu Siguniang Danba Tagong itinerary',
+      'Sichuan highland itinerary',
+    ],
+  },
+  {
+    slug: 'sichuan-5-day-private-tour-cost',
+    image: '/images/g318-hairpins.jpg?v=2',
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    minutes: 8,
+    locales: ['en'],
+    keywords: [
+      '5 day private tour Sichuan cost',
+      'Sichuan private tour price',
+      'Chengdu private driver cost',
+      'Sichuan car with driver price',
+      'how much is a private tour in Sichuan',
+    ],
+  },
+  {
+    slug: 'sichuan-without-renting-a-car',
+    image: '/images/tagong.jpg?v=2',
+    published: '2026-12-28',
+    updated: '2026-12-28',
+    minutes: 8,
+    locales: ['en'],
+    keywords: [
+      'Sichuan without renting a car',
+      'Sichuan public transport',
+      'Chengdu to Kangding bus',
+      'Sichuan train travel',
+      'Western Sichuan private driver',
+    ],
+  },
 ];
 
 export const guideSlugs = guides.map((g) => g.slug);
 
 export function getGuide(slug: string): GuideMeta | undefined {
   return guides.find((g) => g.slug === slug);
+}
+
+/** Guides published in a given locale. */
+export function guidesForLocale(locale: string): GuideMeta[] {
+  return guides.filter((g) => !g.locales || g.locales.includes(locale as Locale));
+}
+
+/** Whether a guide exists in a given locale. */
+export function isGuideInLocale(slug: string, locale: string): boolean {
+  const guide = getGuide(slug);
+  return Boolean(guide && (!guide.locales || guide.locales.includes(locale as Locale)));
 }

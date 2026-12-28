@@ -27,6 +27,23 @@ export function buildLocalizedAlternates(locale: string, path: string) {
   };
 }
 
+/**
+ * Alternates for a page that exists in one locale only (currently the
+ * English-only Phase 2 guides). Emitting the other locales would point
+ * crawlers at URLs that 404, so the canonical, `en` and `x-default` all point
+ * at the same English URL.
+ */
+export function buildSingleLocaleAlternates(locale: string, path: string) {
+  const url = `/${locale}${path}`;
+  return {
+    canonical: url,
+    languages: {
+      [locale]: url,
+      'x-default': url,
+    },
+  };
+}
+
 /** Locale → Open Graph locale code. One map so every page emits the same value. */
 export const OG_LOCALES: Record<string, string> = {
   en: 'en_US',
