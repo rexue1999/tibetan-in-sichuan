@@ -4,6 +4,10 @@ const withIntl = withNextIntl('./src/i18n.ts');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    // Native module used by the internal ops desk database client; keep it external to the bundle.
+    serverComponentsExternalPackages: ['@libsql/client', 'libsql'],
+  },
   images: {
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [640, 768, 1024, 1280, 1536],
@@ -50,6 +54,19 @@ const nextConfig = {
     };
   },
   headers: async () => [
+    {
+      /*
+        Internal Operations Desk (/ops). Never indexed, never cached by shared
+        proxies: pages are authenticated and carry client personal data.
+      */
+      source: '/ops/:path*',
+      headers: [
+        { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive, nosnippet, noimageindex' },
+        { key: 'Cache-Control', value: 'private, no-store, max-age=0' },
+        { key: 'Referrer-Policy', value: 'no-referrer' },
+        { key: 'X-Frame-Options', value: 'DENY' },
+      ],
+    },
     {
       source: '/images/:path*',
       headers: [

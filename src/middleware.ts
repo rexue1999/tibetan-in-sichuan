@@ -13,5 +13,7 @@ export default createMiddleware({
 });
 
 export const config = {
-  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)'],
+  // `/ops` is the internal operations desk: it is not localized and must not be
+  // rewritten by next-intl (otherwise /ops would redirect to /en/ops).
+  matcher: ['/((?!api|ops|_next|_vercel|.*\\..*).*)'],
 };

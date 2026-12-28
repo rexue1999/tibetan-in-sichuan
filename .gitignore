@@ -38,6 +38,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# ops desk local database and backups (contains client personal data — never commit)
+/data/
+
+# local workbuddy notes and test harnesses (not part of the site)
+/.workbuddy/
+
 # local verification artefacts (screenshots from scripts/shots-*.mjs)
 /rp-*.png
 /crop-*.png
