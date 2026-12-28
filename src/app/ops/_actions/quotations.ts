@@ -114,7 +114,7 @@ export async function setQuotationStatusAction(fd: FormData) {
         uid(),
         client.id,
         client.status,
-        `Quotation sent (${q.currency} ${q.total ?? '—'})`,
+        `已发报价（${q.currency} ${q.total ?? '—'}）`,
         user.id,
         now,
       ]);
@@ -123,7 +123,7 @@ export async function setQuotationStatusAction(fd: FormData) {
     await run(`UPDATE ops_clients SET next_follow_up_at=?, last_contact_at=?, updated_at=? WHERE id=?`, [dueFromDate(addDays(todaySH(), 3)), now, now, q.client_id]);
     await run(
       `INSERT INTO ops_interactions (id, client_id, type, summary, body, occurred_at, created_by, created_at) VALUES (?, ?, 'quotation_sent', ?, ?, ?, ?, ?)`,
-      [uid(), q.client_id, 'Quotation sent', `${q.destination || ''} · ${q.currency} ${q.total ?? '—'} · valid until ${q.valid_until || '—'}`, now, user.id, now],
+      [uid(), q.client_id, '已发报价', `${q.destination || ''} · ${q.currency} ${q.total ?? '—'} · valid until ${q.valid_until || '—'}`, now, user.id, now],
     );
     await logAudit(user.id, 'quotation.sent', 'quotation', id, `${q.currency} ${q.total ?? '—'}`);
   } else {

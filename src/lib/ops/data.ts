@@ -435,30 +435,30 @@ export async function syncAutoTasks(): Promise<void> {
       await ensureAutoTask({
         key: `inquiry_reply:${c.id}`,
         type: 'inquiry_reply',
-        title: `Reply to new inquiry — ${c.name}`,
+        title: `新询盘待回复 — ${c.name}`,
         clientId: c.id,
         dueAt: new Date(new Date(c.created_at).getTime() + 4 * 3600000).toISOString(),
         priority: 'high',
         assignedTo: c.assigned_to,
-        note: 'First reply to a new inquiry — aim for within 4 hours.',
+        note: '新询盘首次回复 — 建议 4 小时内完成。',
       });
     }
     if (c.status === 'awaiting_information') {
       await ensureAutoTask({
         key: `info_needed:${c.id}`,
         type: 'info_needed',
-        title: `Collect missing information — ${c.name}`,
+        title: `信息待补充 — ${c.name}`,
         clientId: c.id,
         dueAt: dueFromDate(addDays(shanghaiDate(c.updated_at), 2)),
         assignedTo: c.assigned_to,
-        note: 'Check the required fields checklist in Help / SOP.',
+        note: '请按操作手册的必备字段清单核对。',
       });
     }
     if (c.status === 'qualified' || c.status === 'planning') {
       await ensureAutoTask({
         key: `quote_prepare:${c.id}`,
         type: 'quote_prepare',
-        title: `Prepare quotation — ${c.name}`,
+        title: `报价待发送 — ${c.name}`,
         clientId: c.id,
         dueAt: dueFromDate(addDays(shanghaiDate(c.updated_at), 1)),
         assignedTo: c.assigned_to,
@@ -472,7 +472,7 @@ export async function syncAutoTasks(): Promise<void> {
     await ensureAutoTask({
       key: `quote_followup:${q.id}`,
       type: 'quote_followup',
-      title: `Follow up on quotation — ${c?.name ?? 'Client'}`,
+      title: `报价待跟进 — ${c?.name ?? '客户'}`,
       clientId: q.client_id,
       dueAt: dueFromDate(addDays(shanghaiDate(q.sent_at || q.created_at), 3)),
       assignedTo: c?.assigned_to ?? null,
@@ -486,13 +486,13 @@ export async function syncAutoTasks(): Promise<void> {
       await ensureAutoTask({
         key: `order_confirm:${o.id}`,
         type: 'order_confirm',
-        title: `Confirm order details — ${c?.name ?? 'Client'}`,
+        title: `订单资料待确认 — ${c?.name ?? '客户'}`,
         clientId: o.client_id,
         orderId: o.id,
         dueAt: dueFromDate(addDays(shanghaiDate(o.created_at), 1)),
         priority: 'high',
         assignedTo: c?.assigned_to ?? null,
-        note: 'Vehicle, driver, guide (if any), party size, payment status, pre-trip checklist.',
+        note: '车辆、司机、导游（如有）、人数、付款状态、出行前待办。',
       });
     }
     if (o.status === 'cancelled') continue;
@@ -503,12 +503,12 @@ export async function syncAutoTasks(): Promise<void> {
         await ensureAutoTask({
           key: `pretrip:${o.id}`,
           type: 'pretrip_reminder',
-          title: `Pre-trip reminder — ${c?.name ?? 'Client'} (${o.trip_start_date})`,
+          title: `出行前提醒 — ${c?.name ?? '客户'}（${o.trip_start_date}）`,
           clientId: o.client_id,
           orderId: o.id,
           dueAt: dueFromDate(dueDate < today ? today : dueDate),
           assignedTo: c?.assigned_to ?? null,
-          note: 'Send pre-trip reminder, confirm pickup details and driver contact.',
+          note: '发送出行前提醒，确认接人细节与司机联系方式。',
         });
       }
     }
@@ -516,24 +516,24 @@ export async function syncAutoTasks(): Promise<void> {
       await ensureAutoTask({
         key: `posttrip:${o.id}`,
         type: 'posttrip_followup',
-        title: `Post-trip thank-you — ${c?.name ?? 'Client'}`,
+        title: `行程结束回访 — ${c?.name ?? '客户'}`,
         clientId: o.client_id,
         orderId: o.id,
         dueAt: dueFromDate(o.trip_end_date),
         assignedTo: c?.assigned_to ?? null,
-        note: 'Day of trip end: thank the guest only. Do NOT ask for a review yet.',
+        note: '行程结束当天：只表达感谢，暂不邀请评价。',
       });
       const review = await ensureReviewForOrder(o, null);
       if (review && review.status === 'scheduled') {
         await ensureAutoTask({
           key: `review_invite:${review.id}`,
           type: 'review_invite',
-          title: `Send review invitation — ${c?.name ?? 'Client'}`,
+          title: `评价邀请 — ${c?.name ?? '客户'}`,
           clientId: o.client_id,
           orderId: o.id,
           dueAt: dueFromDate(addDays(o.trip_end_date, 7)),
           assignedTo: c?.assigned_to ?? null,
-          note: 'Day 7 after trip end. One invitation only; OTA guests use the OTA review flow.',
+          note: '行程结束第 7 天。仅发一次邀请；OTA 客户使用 OTA 自身评价机制。',
         });
       }
     }
@@ -548,7 +548,7 @@ export async function syncAutoTasks(): Promise<void> {
       await ensureAutoTask({
         key: `review_invite:${r.id}`,
         type: 'review_invite',
-        title: `Send review invitation — ${c?.name ?? 'Client'}`,
+        title: `评价邀请 — ${c?.name ?? '客户'}`,
         clientId: r.client_id,
         orderId: r.order_id,
         dueAt: dueFromDate(dueDate),
@@ -559,12 +559,12 @@ export async function syncAutoTasks(): Promise<void> {
       await ensureAutoTask({
         key: `review_reminder:${r.id}`,
         type: 'review_reminder',
-        title: `One-time review reminder — ${c?.name ?? 'Client'}`,
+        title: `评价提醒 — ${c?.name ?? '客户'}`,
         clientId: r.client_id,
         orderId: r.order_id,
         dueAt: dueFromDate(r.reminder_due_at),
         assignedTo: c?.assigned_to ?? null,
-        note: 'Only if there is no review and no decline. Never more than two contacts in total.',
+        note: '仅在无评价且未拒绝时发送；总共最多联系两次。',
       });
       if (r.reminder_due_at <= today) {
         await run(`UPDATE ops_reviews SET status = 'reminder_due', updated_at = ? WHERE id = ? AND status = 'invitation_sent'`, [

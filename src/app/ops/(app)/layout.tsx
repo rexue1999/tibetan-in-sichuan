@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { requireUser } from '@/lib/ops/auth';
 import { isDbConfigured } from '@/lib/ops/db';
-import { can } from '@/lib/ops/constants';
+import { can, ROLES } from '@/lib/ops/constants';
 import { logoutAction } from '../_actions/auth';
 import { OpsNav } from '../_components/sidebar';
 
@@ -31,10 +31,10 @@ export default async function OpsAppLayout({ children }: { children: React.React
         <div className="mb-4 flex items-center justify-between gap-3 lg:mb-6 lg:block">
           <Link href="/ops" className="block">
             <span className="block text-[10px] font-semibold uppercase tracking-[3px] text-[#C9A18F]">Chengdu Journeys</span>
-            <span className="mt-0.5 block text-base font-semibold tracking-tight text-white">Operations Desk</span>
+            <span className="mt-0.5 block text-base font-semibold tracking-tight text-white">运营工作台</span>
           </Link>
           <div className="text-right text-xs text-stone-400 lg:hidden">
-            {user.name} · {user.role}
+            {user.name} · {ROLES.find((r) => r.value === user.role)?.label || user.role}
           </div>
         </div>
         <OpsNav items={items} />
@@ -42,11 +42,11 @@ export default async function OpsAppLayout({ children }: { children: React.React
           <div className="rounded-lg bg-white/5 px-3 py-2.5">
             <p className="truncate text-sm font-medium text-white">{user.name}</p>
             <p className="truncate text-[11px] text-stone-400">
-              {user.role} · {user.email}
+              {ROLES.find((r) => r.value === user.role)?.label || user.role} · {user.email}
             </p>
             <form action={logoutAction} className="mt-2">
               <button type="submit" className="text-xs font-medium text-[#E3B7A6] hover:text-white">
-                Sign out
+                退出登录
               </button>
             </form>
           </div>
@@ -55,10 +55,10 @@ export default async function OpsAppLayout({ children }: { children: React.React
       <div className="flex min-w-0 flex-1 flex-col">
         <main className="mx-auto w-full max-w-[1400px] flex-1 p-4 sm:p-6 lg:p-8">{children}</main>
         <footer className="flex items-center justify-between px-4 pb-5 text-[11px] text-stone-400 sm:px-6 lg:px-8">
-          <span>Internal operations system · client data is confidential</span>
+          <span>内部运营系统 · 客户资料严格保密</span>
           <form action={logoutAction} className="lg:hidden">
             <button type="submit" className="font-medium text-stone-600 underline">
-              Sign out ({user.name})
+              退出登录（{user.name}）
             </button>
           </form>
         </footer>

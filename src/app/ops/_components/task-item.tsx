@@ -23,7 +23,7 @@ export function TaskItem({
         <form action={toggleTaskAction} className="pt-0.5">
           <input type="hidden" name="id" value={task.id} />
           <input type="hidden" name="returnTo" value={returnTo} />
-          <button type="submit" title="Mark as done" className="mt-0.5 flex h-4 w-4 items-center justify-center rounded border border-stone-400 text-[10px] text-transparent hover:border-[#8C3B2E] hover:text-[#8C3B2E]">
+          <button type="submit" title="标记完成" className="mt-0.5 flex h-4 w-4 items-center justify-center rounded border border-stone-400 text-[10px] text-transparent hover:border-[#8C3B2E] hover:text-[#8C3B2E]">
             ✓
           </button>
         </form>
@@ -34,11 +34,11 @@ export function TaskItem({
         <div className="flex flex-wrap items-center gap-1.5">
           <span className={`text-sm font-medium ${open ? 'text-stone-900' : 'text-stone-400 line-through'}`}>{task.title}</span>
           <Badge tone={prio?.tone}>{prio?.label || task.priority}</Badge>
-          {task.status === 'cancelled' ? <Badge tone="gray">Cancelled</Badge> : null}
+          {task.status === 'cancelled' ? <Badge tone="gray">已取消</Badge> : null}
         </div>
         <p className="mt-0.5 text-xs text-stone-500">
           {type.label}
-          {task.due_at ? ` · due ${fmtDateTime(task.due_at)}` : ''}
+          {task.due_at ? ` · 截止 ${fmtDateTime(task.due_at)}` : ''}
           {showClient && task.client_id && task.client_name ? (
             <>
               {' · '}
@@ -56,7 +56,7 @@ export function TaskItem({
           <input type="hidden" name="id" value={task.id} />
           <input type="hidden" name="returnTo" value={returnTo} />
           <button type="submit" className={btnSmall + ' text-stone-400'}>
-            Reopen
+            重新打开
           </button>
         </form>
       ) : null}

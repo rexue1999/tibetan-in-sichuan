@@ -23,30 +23,30 @@ export type BrowserClient = {
 };
 
 const VAR_LABELS: Record<string, string> = {
-  client_name: 'Client name',
-  destination: 'Destination',
-  travel_dates: 'Travel dates',
-  party_size: 'Party size',
-  total_price: 'Total price',
-  currency: 'Currency',
-  valid_until: 'Quotation valid until',
-  vehicle: 'Vehicle',
-  guide_name: 'Guide name',
-  driver_name: 'Driver name',
-  driver_phone: 'Driver phone',
-  meeting_point: 'Meeting / pickup point',
-  missing_info: 'Missing information',
-  review_link: 'Review link',
-  staff_name: 'Your name',
-  amount_paid: 'Amount paid',
-  amount_due: 'Amount due',
-  condition: 'Weather / road condition',
-  original_plan: 'Original plan',
-  new_plan: 'New plan',
-  follow_up_date: 'Follow-up date',
-  finding: 'Finding (complaint)',
-  resolution: 'Resolution',
-  resolution_timeline: 'Resolution timeline',
+  client_name: '客户姓名',
+  destination: '目的地',
+  travel_dates: '出行日期',
+  party_size: '人数',
+  total_price: '总价',
+  currency: '币种',
+  valid_until: '报价有效期',
+  vehicle: '车辆',
+  guide_name: '导游姓名',
+  driver_name: '司机姓名',
+  driver_phone: '司机电话',
+  meeting_point: '集合 / 接人地点',
+  missing_info: '待补充信息',
+  review_link: '评价链接',
+  staff_name: '你的姓名',
+  amount_paid: '已收金额',
+  amount_due: '待收金额',
+  condition: '天气 / 路况',
+  original_plan: '原计划',
+  new_plan: '新计划',
+  follow_up_date: '跟进日期',
+  finding: '投诉核实结果',
+  resolution: '解决方案',
+  resolution_timeline: '解决时限',
 };
 
 function extractVars(text: string): string[] {
@@ -137,24 +137,24 @@ export function TemplateBrowser({
       <section className="rounded-xl border border-stone-200 bg-white p-4 shadow-sm">
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <label>
-            <span className={labelCls}>Search templates</span>
-            <input value={q} onChange={(e) => setQ(e.target.value)} className={inputCls} placeholder="e.g. quotation, review, airport" />
+            <span className={labelCls}>搜索模板</span>
+            <input value={q} onChange={(e) => setQ(e.target.value)} className={inputCls} placeholder="例如：报价、评价、接送机" />
           </label>
           <label>
-            <span className={labelCls}>Category</span>
+            <span className={labelCls}>分类</span>
             <select value={category} onChange={(e) => setCategory(e.target.value)} className={inputCls}>
-              <option value="all">All categories</option>
+              <option value="all">全部分类</option>
               {TEMPLATE_CATEGORIES.map((c) => (
                 <option key={c.value} value={c.value}>
-                  {c.label} · {c.labelZh}
+                  {c.label}
                 </option>
               ))}
             </select>
           </label>
           <label>
-            <span className={labelCls}>Language</span>
+            <span className={labelCls}>语言</span>
             <select value={lang} onChange={(e) => setLang(e.target.value)} className={inputCls}>
-              <option value="all">All languages</option>
+              <option value="all">全部语言</option>
               {TEMPLATE_LANGUAGES.map((l) => (
                 <option key={l.value} value={l.value}>
                   {l.label}
@@ -163,9 +163,9 @@ export function TemplateBrowser({
             </select>
           </label>
           <label>
-            <span className={labelCls}>Fill from client (optional)</span>
+            <span className={labelCls}>从客户档案自动带入（可选）</span>
             <select value={clientId} onChange={(e) => selectClient(e.target.value)} className={inputCls}>
-              <option value="">— Select a client —</option>
+              <option value="">— 选择客户 —</option>
               {clients.map((c) => (
                 <option key={c.id} value={c.id}>
                   {c.name}
@@ -177,7 +177,7 @@ export function TemplateBrowser({
 
         <details className="mt-3">
           <summary className="cursor-pointer text-xs font-medium text-stone-600">
-            Variables ({allVars.length}) — filled automatically where possible, edit as needed
+            变量（{allVars.length} 个）— 能自动带入的已填好，其余请手动补充
           </summary>
           <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {allVars.map((key) => (
@@ -193,16 +193,16 @@ export function TemplateBrowser({
             ))}
           </div>
           <p className="mt-2 text-[11px] text-stone-400">
-            Any variable left empty stays visible as <code>{'{{variable}}'}</code> so you fill it before sending. Nothing is sent automatically — copy, review, then send from your own email / WhatsApp.
+            留空的变量会保留 <code>{'{{variable}}'}</code> 原样提示，发送前请补齐。系统绝不自动发送——请复制后自行检查，再从邮件 / WhatsApp 发送。
           </p>
         </details>
 
         {canManage ? (
           <details className="mt-3">
-            <summary className="cursor-pointer text-sm font-medium text-[#8C3B2E]">+ New template</summary>
+            <summary className="cursor-pointer text-sm font-medium text-[#8C3B2E]">+ 新建模板</summary>
             <form action={saveTemplateAction} className="mt-3 grid gap-3 rounded-lg bg-stone-50 p-3 sm:grid-cols-3">
               <label>
-                <span className={labelCls}>Category</span>
+                <span className={labelCls}>分类</span>
                 <select name="category" className={inputCls} defaultValue="A">
                   {TEMPLATE_CATEGORIES.map((c) => (
                     <option key={c.value} value={c.value}>
@@ -212,29 +212,29 @@ export function TemplateBrowser({
                 </select>
               </label>
               <label>
-                <span className={labelCls}>Language</span>
+                <span className={labelCls}>语言</span>
                 <select name="language" className={inputCls} defaultValue="en">
-                  <option value="en">English</option>
+                  <option value="en">英文</option>
                   <option value="zh">中文</option>
-                  <option value="es">Español</option>
-                  <option value="th">ไทย</option>
+                  <option value="es">西班牙语</option>
+                  <option value="th">泰语</option>
                 </select>
               </label>
               <label>
-                <span className={labelCls}>Name *</span>
+                <span className={labelCls}>名称 *</span>
                 <input name="name" required className={inputCls} />
               </label>
               <label className="sm:col-span-3">
-                <span className={labelCls}>Subject</span>
+                <span className={labelCls}>主题</span>
                 <input name="subject" className={inputCls} />
               </label>
               <label className="sm:col-span-3">
-                <span className={labelCls}>Body * (use {'{{client_name}}'} etc.)</span>
+                <span className={labelCls}>正文 *（可使用 {'{{client_name}}'} 等变量）</span>
                 <textarea name="body" rows={4} required className={inputCls} />
               </label>
               <div className="sm:col-span-3">
                 <button type="submit" className={btnPrimary}>
-                  Save template
+                  保存模板
                 </button>
               </div>
             </form>
@@ -242,15 +242,15 @@ export function TemplateBrowser({
         ) : null}
       </section>
 
-      <div className="flex items-center justify-between text-xs text-stone-500">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500">
         <span>
-          Showing <strong>{filtered.length}</strong> of {templates.length} templates
+          显示 <strong>{filtered.length}</strong> / {templates.length} 条模板
         </span>
-        <span>Copy → review → send manually. No automatic sending.</span>
+        <span>复制 → 检查 → 手动发送，绝不自动发送。</span>
       </div>
 
       {filtered.length === 0 ? (
-        <p className="rounded-lg border border-dashed border-stone-300 bg-white px-4 py-6 text-center text-sm text-stone-500">No templates match your search.</p>
+        <p className="rounded-lg border border-dashed border-stone-300 bg-white px-4 py-6 text-center text-sm text-stone-500">没有匹配的模板。</p>
       ) : (
         <div className="grid gap-4 xl:grid-cols-2">
           {filtered.map((t) => {
@@ -267,22 +267,22 @@ export function TemplateBrowser({
                   </div>
                   <div className="flex items-center gap-1.5">
                     <button type="button" onClick={() => copy(t)} className={copied === t.id ? btnPrimary : btnSecondary}>
-                      {copied === t.id ? 'Copied ✓' : 'Copy message'}
+                      {copied === t.id ? '已复制 ✓' : '复制消息'}
                     </button>
                   </div>
                 </header>
-                {subject ? <p className="mb-1.5 text-xs font-medium text-stone-600">Subject: {subject}</p> : null}
+                {subject ? <p className="mb-1.5 text-xs font-medium text-stone-600">主题：{subject}</p> : null}
                 <pre className="max-h-72 flex-1 overflow-auto whitespace-pre-wrap rounded-lg bg-stone-50 p-3 font-sans text-[13px] leading-relaxed text-stone-800">{body}</pre>
                 <p className="mt-2 text-[11px] text-stone-400">
-                  Variables: {usedVars(t).map((v) => VAR_LABELS[v] || v).join(', ')}
+                  变量：{usedVars(t).map((v) => VAR_LABELS[v] || v).join('、')}
                 </p>
                 {canManage ? (
                   <details className="mt-2">
-                    <summary className="cursor-pointer text-xs text-stone-500 hover:text-stone-800">Edit template</summary>
+                    <summary className="cursor-pointer text-xs text-stone-500 hover:text-stone-800">编辑模板</summary>
                     <form action={saveTemplateAction} className="mt-2 grid gap-2 rounded-lg bg-stone-50 p-3 sm:grid-cols-3">
                       <input type="hidden" name="id" value={t.id} />
                       <label>
-                        <span className={labelCls}>Category</span>
+                        <span className={labelCls}>分类</span>
                         <select name="category" className={inputCls} defaultValue={t.category}>
                           {TEMPLATE_CATEGORIES.map((c) => (
                             <option key={c.value} value={c.value}>
@@ -292,29 +292,29 @@ export function TemplateBrowser({
                         </select>
                       </label>
                       <label>
-                        <span className={labelCls}>Language</span>
+                        <span className={labelCls}>语言</span>
                         <select name="language" className={inputCls} defaultValue={t.language}>
-                          <option value="en">English</option>
+                          <option value="en">英文</option>
                           <option value="zh">中文</option>
-                          <option value="es">Español</option>
-                          <option value="th">ไทย</option>
+                          <option value="es">西班牙语</option>
+                          <option value="th">泰语</option>
                         </select>
                       </label>
                       <label>
-                        <span className={labelCls}>Name</span>
+                        <span className={labelCls}>名称</span>
                         <input name="name" defaultValue={t.name} className={inputCls} />
                       </label>
                       <label className="sm:col-span-3">
-                        <span className={labelCls}>Subject</span>
+                        <span className={labelCls}>主题</span>
                         <input name="subject" defaultValue={t.subject || ''} className={inputCls} />
                       </label>
                       <label className="sm:col-span-3">
-                        <span className={labelCls}>Body</span>
+                        <span className={labelCls}>正文</span>
                         <textarea name="body" rows={6} defaultValue={t.body} className={inputCls} />
                       </label>
                       <div className="sm:col-span-3">
                         <button type="submit" className={btnSmall}>
-                          Save changes
+                          保存修改
                         </button>
                       </div>
                     </form>

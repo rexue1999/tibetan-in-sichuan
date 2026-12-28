@@ -40,7 +40,7 @@ export async function markInvitationSentAction(fd: FormData) {
   );
   await run(
     `INSERT INTO ops_interactions (id, client_id, type, summary, body, occurred_at, created_by, created_at) VALUES (?, ?, 'review_invitation', ?, ?, ?, ?, ?)`,
-    [uid(), review.client_id, 'Review invitation sent', `Channel: ${channel}. One reminder allowed after 7 days if no review and no decline.`, now, user.id, now],
+    [uid(), review.client_id, '已发评价邀请', `渠道：${channel}。满 7 天且无评价未拒绝时允许发送一次提醒。`, now, user.id, now],
   );
   await closeAutoTask(`review_invite:${id}`, user.id);
   await logAudit(user.id, 'review.invitation_sent', 'review', id, channel);
@@ -62,7 +62,7 @@ export async function markReminderSentAction(fd: FormData) {
   await run(`UPDATE ops_reviews SET status='invitation_sent', reminded_at=?, updated_at=? WHERE id=?`, [today, now, id]);
   await run(
     `INSERT INTO ops_interactions (id, client_id, type, summary, body, occurred_at, created_by, created_at) VALUES (?, ?, 'review_invitation', ?, ?, ?, ?, ?)`,
-    [uid(), review.client_id, 'One-time review reminder sent', 'This was the second and final contact about reviews.', now, user.id, now],
+    [uid(), review.client_id, '已发一次性评价提醒', '这是关于评价的最后一次（第二次）联系。', now, user.id, now],
   );
   await closeAutoTask(`review_reminder:${id}`, user.id);
   await logAudit(user.id, 'review.reminder_sent', 'review', id, null);
@@ -83,11 +83,11 @@ export async function markReviewReceivedAction(fd: FormData) {
   );
   await run(
     `INSERT INTO ops_interactions (id, client_id, type, summary, body, occurred_at, created_by, created_at) VALUES (?, ?, 'review_received', ?, ?, ?, ?, ?)`,
-    [uid(), review.client_id, 'Review received', `Platform: ${sn(fd, 'platform') || '—'} · Rating: ${sn(fd, 'rating') || '—'}`, now, user.id, now],
+    [uid(), review.client_id, '收到评价', `平台：${sn(fd, 'platform') || '—'} · 评分：${sn(fd, 'rating') || '—'}`, now, user.id, now],
   );
   await cancelAutoTask(`review_invite:${id}`, user.id);
   await cancelAutoTask(`review_reminder:${id}`, user.id);
-  await logAudit(user.id, 'review.received', 'review', id, `rating ${sn(fd, 'rating') || '—'}`);
+  await logAudit(user.id, 'review.received', 'review', id, `评分 ${sn(fd, 'rating') || '—'}`);
   redirect(back);
 }
 
@@ -101,7 +101,7 @@ export async function markReviewDeclinedAction(fd: FormData) {
   await run(`UPDATE ops_reviews SET status='declined', updated_at=? WHERE id=?`, [now, id]);
   await cancelAutoTask(`review_invite:${id}`, user.id);
   await cancelAutoTask(`review_reminder:${id}`, user.id);
-  await logAudit(user.id, 'review.declined', 'review', id, 'Stop all review contact');
+  await logAudit(user.id, 'review.declined', 'review', id, '停止全部评价联系');
   redirect(back);
 }
 

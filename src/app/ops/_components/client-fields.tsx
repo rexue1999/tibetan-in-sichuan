@@ -1,4 +1,4 @@
-import { CONTACT_CHANNELS, PREFERRED_LANGUAGES } from '@/lib/ops/constants';
+import { CONTACT_CHANNELS, PREFERRED_LANGUAGES, ROLES } from '@/lib/ops/constants';
 import { dateOf } from '@/lib/ops/time';
 import type { ClientRow } from '@/lib/ops/data';
 import { Field, inputCls } from './ui';
@@ -12,13 +12,13 @@ export function ClientFields({
 }) {
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      <Field label="Client name *">
+      <Field label="客户姓名 *">
         <input name="name" required defaultValue={client?.name || ''} className={inputCls} />
       </Field>
-      <Field label="Country or region">
-        <input name="country" defaultValue={client?.country || ''} className={inputCls} placeholder="e.g. United States" />
+      <Field label="国家或地区">
+        <input name="country" defaultValue={client?.country || ''} className={inputCls} placeholder="例如：美国" />
       </Field>
-      <Field label="Contact channel">
+      <Field label="联系渠道">
         <select name="contact_channel" defaultValue={client?.contact_channel || ''} className={inputCls}>
           <option value="">—</option>
           {CONTACT_CHANNELS.map((c) => (
@@ -28,13 +28,13 @@ export function ClientFields({
           ))}
         </select>
       </Field>
-      <Field label="Email">
+      <Field label="邮箱">
         <input name="email" type="email" defaultValue={client?.email || ''} className={inputCls} />
       </Field>
-      <Field label="Phone / WhatsApp">
+      <Field label="电话 / WhatsApp">
         <input name="phone" defaultValue={client?.phone || ''} className={inputCls} placeholder="+1 ..." />
       </Field>
-      <Field label="Preferred language">
+      <Field label="首选语言">
         <select name="preferred_language" defaultValue={client?.preferred_language || ''} className={inputCls}>
           <option value="">—</option>
           {PREFERRED_LANGUAGES.map((l) => (
@@ -44,48 +44,48 @@ export function ClientFields({
           ))}
         </select>
       </Field>
-      <Field label="Party size">
+      <Field label="人数">
         <input name="party_size" type="number" min={1} defaultValue={client?.party_size ?? ''} className={inputCls} />
       </Field>
-      <Field label="Travel dates" hint="Free text, e.g. 2027-05-10 to 2027-05-16 or May 2027">
+      <Field label="出行日期" hint="自由填写，例如 2027-05-10 至 2027-05-16 或 2027 年 5 月">
         <input name="travel_dates" defaultValue={client?.travel_dates || ''} className={inputCls} />
       </Field>
-      <Field label="Days">
+      <Field label="天数">
         <input name="days" type="number" min={1} defaultValue={client?.days ?? ''} className={inputCls} />
       </Field>
-      <Field label="Destinations">
-        <input name="destinations" defaultValue={client?.destinations || ''} className={inputCls} placeholder="e.g. Siguniang, Danba, Tagong" />
+      <Field label="目的地">
+        <input name="destinations" defaultValue={client?.destinations || ''} className={inputCls} placeholder="例如：四姑娘山、丹巴、塔公" />
       </Field>
-      <Field label="Budget range">
-        <input name="budget_range" defaultValue={client?.budget_range || ''} className={inputCls} placeholder="e.g. US$1,200–1,500 pp" />
+      <Field label="预算范围">
+        <input name="budget_range" defaultValue={client?.budget_range || ''} className={inputCls} placeholder="例如：人均 US$1,200–1,500" />
       </Field>
-      <Field label="Source">
-        <input name="source" defaultValue={client?.source || ''} className={inputCls} placeholder="Website, referral, Instagram…" />
+      <Field label="客户来源">
+        <input name="source" defaultValue={client?.source || ''} className={inputCls} placeholder="官网、转介绍、Instagram…" />
       </Field>
       <div className="sm:col-span-2">
-        <Field label="Travel preferences">
-          <textarea name="preferences" rows={2} defaultValue={client?.preferences || ''} className={inputCls} placeholder="Pace, interests, hotel style, photography, food…" />
+        <Field label="旅行偏好">
+          <textarea name="preferences" rows={2} defaultValue={client?.preferences || ''} className={inputCls} placeholder="节奏、兴趣、住宿风格、摄影、美食…" />
         </Field>
       </div>
-      <Field label="Special needs">
-        <textarea name="special_needs" rows={2} defaultValue={client?.special_needs || ''} className={inputCls} placeholder="Altitude, mobility, dietary, children…" />
+      <Field label="特殊需求">
+        <textarea name="special_needs" rows={2} defaultValue={client?.special_needs || ''} className={inputCls} placeholder="高原反应、行动不便、饮食、儿童…" />
       </Field>
-      <Field label="Next follow-up date">
+      <Field label="下次跟进日期">
         <input name="next_follow_up_at" type="date" defaultValue={client?.next_follow_up_at ? dateOf(client.next_follow_up_at) : ''} className={inputCls} />
       </Field>
       {assignOptions ? (
-        <Field label="Client owner (负责人)">
+        <Field label="客户负责人">
           <select name="assigned_to" defaultValue={client?.assigned_to || ''} className={inputCls}>
             {assignOptions.map((u) => (
               <option key={u.id} value={u.id}>
-                {u.name} ({u.role})
+                {u.name}（{ROLES.find((r) => r.value === u.role)?.label || u.role}）
               </option>
             ))}
           </select>
         </Field>
       ) : null}
       <div className="sm:col-span-2 lg:col-span-3">
-        <Field label="Notes / requirements summary">
+        <Field label="备注 / 需求摘要">
           <textarea name="notes" rows={2} defaultValue={client?.notes || ''} className={inputCls} />
         </Field>
       </div>

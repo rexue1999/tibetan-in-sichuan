@@ -81,7 +81,7 @@ export async function createOrderAction(fd: FormData) {
   await ensureAutoTask({
     key: `order_confirm:${id}`,
     type: 'order_confirm',
-    title: `Confirm order details — ${client.name}`,
+    title: `订单资料待确认 — ${client.name}`,
     clientId,
     orderId: id,
     dueAt: dueFromDate(addDays(todaySH(), 1)),
@@ -181,6 +181,6 @@ export async function createOrderFromQuotationAction(fd: FormData) {
       now,
     ]);
   }
-  await logAudit(user.id, 'order.create_from_quotation', 'order', id, `quotation ${q.id}`);
+  await logAudit(user.id, 'order.create_from_quotation', 'order', id, `关联报价 ${q.id}`);
   redirect(`/ops/clients/${q.client_id}?order=1#orders`);
 }

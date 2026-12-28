@@ -39,7 +39,7 @@ export async function updateUserAction(fd: FormData) {
   }
   await run(`UPDATE ops_users SET role=?, is_active=? WHERE id=?`, [role, active, id]);
   if (active === 0) await run(`DELETE FROM ops_sessions WHERE user_id=?`, [id]);
-  await logAudit(user.id, 'user.update', 'user', id, `role=${role}; active=${active}`);
+  await logAudit(user.id, 'user.update', 'user', id, `角色=${role}；启用=${active}`);
   redirect('/ops/team?saved=1');
 }
 

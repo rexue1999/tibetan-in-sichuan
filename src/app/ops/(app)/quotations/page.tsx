@@ -6,7 +6,7 @@ import { QUOTATION_STATUSES, can } from '@/lib/ops/constants';
 import { fmtDate } from '@/lib/ops/time';
 import { Badge, Card, Empty, PageHeader, btnSecondary } from '../../_components/ui';
 
-export const metadata = { title: 'Quotations' };
+export const metadata = { title: '报价 · 运营工作台' };
 export const dynamic = 'force-dynamic';
 
 const TONE: Record<string, string> = { draft: 'gray', sent: 'indigo', accepted: 'green', declined: 'red', expired: 'gray' };
@@ -21,12 +21,12 @@ export default async function QuotationsPage({ searchParams }: { searchParams: {
   return (
     <>
       <PageHeader
-        title="Quotations"
-        subtitle="All quotations across clients · 报价记录（在客户详情页创建与修改）"
+        title="报价记录"
+        subtitle="全部客户报价（在客户详情页创建与修改）"
         actions={
           <div className="flex flex-wrap gap-1.5">
             <Link href="/ops/quotations" className={!searchParams.status ? 'rounded-lg bg-[#8C3B2E] px-3 py-1.5 text-sm font-medium text-white' : btnSecondary}>
-              All ({all.length})
+              全部 ({all.length})
             </Link>
             {QUOTATION_STATUSES.map((s) => (
               <Link
@@ -42,19 +42,19 @@ export default async function QuotationsPage({ searchParams }: { searchParams: {
       />
       <Card>
         {rows.length === 0 ? (
-          <Empty>No quotations in this view.</Empty>
+          <Empty>该视图下没有报价。</Empty>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[820px] text-left text-sm">
               <thead>
                 <tr className="border-b border-stone-200 text-[11px] uppercase tracking-wide text-stone-500">
-                  <th className="py-2 pr-3 font-medium">Client</th>
-                  <th className="py-2 pr-3 font-medium">Product / destination</th>
-                  <th className="py-2 pr-3 font-medium">Vehicle · days</th>
-                  <th className="py-2 pr-3 font-medium">Total</th>
-                  <th className="py-2 pr-3 font-medium">Status</th>
-                  <th className="py-2 pr-3 font-medium">Sent</th>
-                  <th className="py-2 pr-3 font-medium">Valid until</th>
+                  <th className="py-2 pr-3 font-medium">客户</th>
+                  <th className="py-2 pr-3 font-medium">产品 / 目的地</th>
+                  <th className="py-2 pr-3 font-medium">车辆 · 天数</th>
+                  <th className="py-2 pr-3 font-medium">总价</th>
+                  <th className="py-2 pr-3 font-medium">状态</th>
+                  <th className="py-2 pr-3 font-medium">发送日期</th>
+                  <th className="py-2 pr-3 font-medium">有效期至</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-100">
@@ -62,7 +62,7 @@ export default async function QuotationsPage({ searchParams }: { searchParams: {
                   <tr key={q.id} className="hover:bg-stone-50">
                     <td className="py-2.5 pr-3">
                       <Link href={`/ops/clients/${q.client_id}#quotations`} className="font-medium text-stone-900 hover:text-[#8C3B2E]">
-                        {q.client_name || 'Client'}
+                        {q.client_name || '客户'}
                       </Link>
                     </td>
                     <td className="py-2.5 pr-3 text-xs text-stone-600">

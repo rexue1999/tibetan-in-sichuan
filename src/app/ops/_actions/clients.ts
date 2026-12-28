@@ -49,18 +49,18 @@ export async function createClientAction(fd: FormData) {
   );
   await run(
     `INSERT INTO ops_interactions (id, client_id, type, summary, body, occurred_at, created_by, created_at) VALUES (?, ?, 'inquiry_received', ?, ?, ?, ?, ?)`,
-    [uid(), id, 'New inquiry received', sn(fd, 'notes'), now, user.id, now],
+    [uid(), id, '收到询问', sn(fd, 'notes'), now, user.id, now],
   );
   await logAudit(user.id, 'client.create', 'client', id, name);
   await ensureAutoTask({
     key: `inquiry_reply:${id}`,
     type: 'inquiry_reply',
-    title: `Reply to new inquiry — ${name}`,
+    title: `新询盘待回复 — ${name}`,
     clientId: id,
     dueAt: new Date(Date.now() + 4 * 3600000).toISOString(),
     priority: 'high',
     assignedTo: assigned,
-    note: 'First reply to a new inquiry — aim for within 4 hours.',
+    note: '新询盘首次回复 — 建议 4 小时内完成。',
   });
   redirect(`/ops/clients/${id}?created=1`);
 }
@@ -161,6 +161,6 @@ export async function setFollowUpAction(fd: FormData) {
   if (!client) redirect('/ops/clients?error=notfound');
   const date = s(fd, 'next_follow_up_at');
   await run(`UPDATE ops_clients SET next_follow_up_at=?, updated_at=? WHERE id=?`, [fromDateInput(date), new Date().toISOString(), id]);
-  await logAudit(user.id, 'client.followup_set', 'client', id, date || 'cleared');
+  await logAudit(user.id, 'client.followup_set', 'client', id, date || '已清空');
   redirect(`/ops/clients/${id}?saved=1`);
 }

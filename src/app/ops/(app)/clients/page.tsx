@@ -5,7 +5,7 @@ import { CLIENT_STATUSES, clientStatusMeta, can } from '@/lib/ops/constants';
 import { fmtDate, todaySH, dateOf } from '@/lib/ops/time';
 import { Badge, Card, Empty, PageHeader, btnPrimary, btnSecondary, inputCls, labelCls } from '../../_components/ui';
 
-export const metadata = { title: 'Clients' };
+export const metadata = { title: '客户 · 运营工作台' };
 export const dynamic = 'force-dynamic';
 
 export default async function ClientsPage({
@@ -24,16 +24,16 @@ export default async function ClientsPage({
   return (
     <>
       <PageHeader
-        title="Clients"
+        title="客户列表"
         subtitle={
           user.role === 'staff'
-            ? 'Showing only clients assigned to you · 仅显示分配给你的客户'
-            : `${clients.length} client${clients.length === 1 ? '' : 's'} shown · 客户列表`
+            ? '仅显示分配给你的客户'
+            : `共显示 ${clients.length} 位客户`
         }
         actions={
           can(user.role, 'clients.create') ? (
             <Link href="/ops/clients/new" className={btnPrimary}>
-              + New client
+              + 新建客户
             </Link>
           ) : null
         }
@@ -42,13 +42,13 @@ export default async function ClientsPage({
       <Card className="mb-5">
         <form method="get" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           <label className="block lg:col-span-2">
-            <span className={labelCls}>Search name, email, phone, destination, country</span>
-            <input name="q" defaultValue={searchParams.q || ''} className={inputCls} placeholder="e.g. Sarah, Tagong, Germany" />
+            <span className={labelCls}>搜索姓名、邮箱、电话、目的地、国家</span>
+            <input name="q" defaultValue={searchParams.q || ''} className={inputCls} placeholder="例如：Sarah、塔公、德国" />
           </label>
           <label className="block">
-            <span className={labelCls}>Status</span>
+            <span className={labelCls}>状态</span>
             <select name="status" defaultValue={searchParams.status || ''} className={inputCls}>
-              <option value="">All statuses</option>
+              <option value="">全部状态</option>
               {CLIENT_STATUSES.map((s) => (
                 <option key={s.value} value={s.value}>
                   {s.label}
@@ -58,9 +58,9 @@ export default async function ClientsPage({
           </label>
           {user.role !== 'staff' ? (
             <label className="block">
-              <span className={labelCls}>Owner</span>
+              <span className={labelCls}>负责人</span>
               <select name="assigned" defaultValue={searchParams.assigned || ''} className={inputCls}>
-                <option value="">Anyone</option>
+                <option value="">全部员工</option>
                 {Array.from(users.entries()).map(([id, u]) => (
                   <option key={id} value={id}>
                     {u.name}
@@ -72,24 +72,24 @@ export default async function ClientsPage({
             <div className="hidden lg:block" />
           )}
           <label className="block">
-            <span className={labelCls}>Sort</span>
+            <span className={labelCls}>排序</span>
             <select name="sort" defaultValue={searchParams.sort || 'created'} className={inputCls}>
-              <option value="created">Newest first</option>
-              <option value="updated">Recently updated</option>
-              <option value="followup">Next follow-up</option>
-              <option value="status">Status</option>
-              <option value="name">Name A–Z</option>
+              <option value="created">最新创建</option>
+              <option value="updated">最近更新</option>
+              <option value="followup">下次跟进</option>
+              <option value="status">按状态</option>
+              <option value="name">姓名 A–Z</option>
             </select>
           </label>
           <div className="flex items-end gap-2 lg:col-span-5">
             <button type="submit" className={btnPrimary}>
-              Apply filters
+              筛选
             </button>
             <Link href="/ops/clients" className={btnSecondary}>
-              Reset
+              重置
             </Link>
             <span className="ml-auto hidden text-xs text-stone-400 sm:block">
-              {staff ? `Signed in: ${staff.name}` : ''}
+              {staff ? `当前登录：${staff.name}` : ''}
             </span>
           </div>
         </form>
@@ -97,18 +97,18 @@ export default async function ClientsPage({
 
       <Card>
         {clients.length === 0 ? (
-          <Empty>No clients match these filters.</Empty>
+          <Empty>没有符合筛选条件的客户。</Empty>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[860px] text-left text-sm">
               <thead>
                 <tr className="border-b border-stone-200 text-[11px] uppercase tracking-wide text-stone-500">
-                  <th className="py-2 pr-3 font-medium">Client</th>
-                  <th className="py-2 pr-3 font-medium">Status</th>
-                  <th className="py-2 pr-3 font-medium">Trip</th>
-                  <th className="py-2 pr-3 font-medium">Owner</th>
-                  <th className="py-2 pr-3 font-medium">Last contact</th>
-                  <th className="py-2 pr-3 font-medium">Next follow-up</th>
+                  <th className="py-2 pr-3 font-medium">客户</th>
+                  <th className="py-2 pr-3 font-medium">状态</th>
+                  <th className="py-2 pr-3 font-medium">行程</th>
+                  <th className="py-2 pr-3 font-medium">负责人</th>
+                  <th className="py-2 pr-3 font-medium">最近联系</th>
+                  <th className="py-2 pr-3 font-medium">下次跟进</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-100">
@@ -131,10 +131,10 @@ export default async function ClientsPage({
                       <td className="py-2.5 pr-3 text-xs text-stone-600">
                         <p>{c.destinations || '—'}</p>
                         <p className="text-stone-400">
-                          {[c.travel_dates, c.party_size ? `${c.party_size} pax` : null, c.days ? `${c.days}d` : null].filter(Boolean).join(' · ') || ''}
+                          {[c.travel_dates, c.party_size ? `${c.party_size} 人` : null, c.days ? `${c.days} 天` : null].filter(Boolean).join(' · ') || ''}
                         </p>
                       </td>
-                      <td className="py-2.5 pr-3 text-xs text-stone-600">{c.assignee_name || 'Unassigned'}</td>
+                      <td className="py-2.5 pr-3 text-xs text-stone-600">{c.assignee_name || '未分配'}</td>
                       <td className="py-2.5 pr-3 text-xs text-stone-600">{fmtDate(c.last_contact_at)}</td>
                       <td className={`py-2.5 pr-3 text-xs ${overdue ? 'font-semibold text-red-600' : 'text-stone-600'}`}>
                         {fmtDate(c.next_follow_up_at)}

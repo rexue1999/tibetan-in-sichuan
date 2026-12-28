@@ -19,8 +19,8 @@ export function OpsNav({ items }: { items: NavItem[] }) {
               active ? 'bg-white/10 font-semibold text-white' : 'text-stone-300 hover:bg-white/5 hover:text-white'
             }`}
           >
-            <span>{item.label}</span>
-            <span className="hidden text-[10px] text-stone-500 lg:inline">{item.zh}</span>
+            <span>{item.zh}</span>
+            <span className="hidden text-[10px] text-stone-500 lg:inline">{item.label}</span>
           </Link>
         );
       })}

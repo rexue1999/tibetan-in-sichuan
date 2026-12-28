@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import { requireUser } from '@/lib/ops/auth';
 import { listClients, listTasks, getUserMap, syncAutoTasks } from '@/lib/ops/data';
-import { can } from '@/lib/ops/constants';
+import { can, TASK_PRIORITIES } from '@/lib/ops/constants';
 import { dateOf, todaySH } from '@/lib/ops/time';
 import { createTaskAction } from '../../_actions/tasks';
 import { TaskItem } from '../../_components/task-item';
 import { Card, Empty, PageHeader, btnPrimary, btnSecondary, inputCls, labelCls } from '../../_components/ui';
 
-export const metadata = { title: 'Tasks' };
+export const metadata = { title: '任务与提醒 · 运营工作台' };
 export const dynamic = 'force-dynamic';
 
 export default async function TasksPage({
@@ -44,27 +44,27 @@ export default async function TasksPage({
   return (
     <>
       <PageHeader
-        title="Tasks & reminders"
-        subtitle="Automatic internal tasks (Asia/Shanghai) plus manual follow-ups · 任务与提醒"
+        title="任务与提醒"
+        subtitle="自动生成的内部任务（Asia/Shanghai 时区）及手动跟进"
         actions={
           <div className="flex flex-wrap gap-1.5">
-            {tab('open', `Open (${status === 'open' ? open.length : '…'})`)}
-            {tab('done', 'Done')}
-            {tab('cancelled', 'Cancelled')}
-            {tab('all', 'All')}
+            {tab('open', `未完成 (${status === 'open' ? open.length : '…'})`)}
+            {tab('done', '已完成')}
+            {tab('cancelled', '已取消')}
+            {tab('all', '全部')}
           </div>
         }
       />
 
-      <Card className="mb-5" title="Add a task">
+      <Card className="mb-5" title="新增任务">
         <form action={createTaskAction} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
           <input type="hidden" name="returnTo" value={`/ops/tasks?status=${status}`} />
           <label className="lg:col-span-2">
-            <span className={labelCls}>Task *</span>
-            <input name="title" required className={inputCls} placeholder="e.g. Call client about deposit" />
+            <span className={labelCls}>任务内容 *</span>
+            <input name="title" required className={inputCls} placeholder="例如：致电客户确认定金" />
           </label>
           <label>
-            <span className={labelCls}>Client (optional)</span>
+            <span className={labelCls}>关联客户（可选）</span>
             <select name="client_id" className={inputCls} defaultValue="">
               <option value="">—</option>
               {clients.map((c) => (
@@ -75,20 +75,22 @@ export default async function TasksPage({
             </select>
           </label>
           <label>
-            <span className={labelCls}>Due date</span>
+            <span className={labelCls}>截止日期</span>
             <input name="due_date" type="date" defaultValue={today} className={inputCls} />
           </label>
           <label>
-            <span className={labelCls}>Priority</span>
+            <span className={labelCls}>优先级</span>
             <select name="priority" className={inputCls} defaultValue="normal">
-              <option value="high">High</option>
-              <option value="normal">Normal</option>
-              <option value="low">Low</option>
+              {TASK_PRIORITIES.map((p) => (
+                <option key={p.value} value={p.value}>
+                  {p.label}
+                </option>
+              ))}
             </select>
           </label>
           {canAssign ? (
             <label>
-              <span className={labelCls}>Assign to</span>
+              <span className={labelCls}>指派给</span>
               <select name="assigned_to" className={inputCls} defaultValue={user.id}>
                 {assignOptions.map((u) => (
                   <option key={u.id} value={u.id}>
@@ -99,12 +101,12 @@ export default async function TasksPage({
             </label>
           ) : null}
           <label className="lg:col-span-5">
-            <span className={labelCls}>Note</span>
+            <span className={labelCls}>备注</span>
             <input name="note" className={inputCls} />
           </label>
           <div className="flex items-end">
             <button type="submit" className={btnPrimary}>
-              Add task
+              添加任务
             </button>
           </div>
         </form>
@@ -112,7 +114,7 @@ export default async function TasksPage({
 
       {status === 'open' ? (
         <div className="grid gap-5 xl:grid-cols-3">
-          <Card title={`Overdue (${overdue.length}) · 逾期`}>
+          <Card title={`逾期 (${overdue.length})`}>
             {overdue.length ? (
               <ul className="divide-y divide-stone-100">
                 {overdue.map((t) => (
@@ -120,10 +122,10 @@ export default async function TasksPage({
                 ))}
               </ul>
             ) : (
-              <Empty>No overdue tasks.</Empty>
+              <Empty>暂无逾期任务。</Empty>
             )}
           </Card>
-          <Card title={`Due today (${dueToday.length}) · 今日`}>
+          <Card title={`今日到期 (${dueToday.length})`}>
             {dueToday.length ? (
               <ul className="divide-y divide-stone-100">
                 {dueToday.map((t) => (
@@ -131,10 +133,10 @@ export default async function TasksPage({
                 ))}
               </ul>
             ) : (
-              <Empty>Nothing due today.</Empty>
+              <Empty>今天没有到期任务。</Empty>
             )}
           </Card>
-          <Card title={`Upcoming (${later.length}) · 之后`}>
+          <Card title={`之后 (${later.length})`}>
             {later.length ? (
               <ul className="divide-y divide-stone-100">
                 {later.map((t) => (
@@ -142,12 +144,12 @@ export default async function TasksPage({
                 ))}
               </ul>
             ) : (
-              <Empty>No upcoming tasks.</Empty>
+              <Empty>暂无后续任务。</Empty>
             )}
           </Card>
         </div>
       ) : (
-        <Card title={`${tasks.length} task${tasks.length === 1 ? '' : 's'}`}>
+        <Card title={`共 ${tasks.length} 项任务`}>
           {tasks.length ? (
             <ul className="divide-y divide-stone-100">
               {tasks.map((t) => (
@@ -155,7 +157,7 @@ export default async function TasksPage({
               ))}
             </ul>
           ) : (
-            <Empty>No tasks in this view.</Empty>
+            <Empty>该视图下没有任务。</Empty>
           )}
         </Card>
       )}

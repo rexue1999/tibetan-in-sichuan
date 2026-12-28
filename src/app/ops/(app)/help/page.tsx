@@ -3,7 +3,7 @@ import { requireUser } from '@/lib/ops/auth';
 import { SOP_SECTIONS } from '@/lib/ops/sop';
 import { Card, PageHeader, btnPrimary, btnSecondary } from '../../_components/ui';
 
-export const metadata = { title: 'Help / SOP' };
+export const metadata = { title: '操作手册 / SOP' };
 export const dynamic = 'force-dynamic';
 
 function List({ title, items, tone }: { title: string; items: string[]; tone: string }) {
@@ -21,27 +21,27 @@ function List({ title, items, tone }: { title: string; items: string[]; tone: st
 
 export default async function HelpPage({ searchParams }: { searchParams: { lang?: string } }) {
   await requireUser();
-  const zh = searchParams.lang === 'zh';
+  const zh = searchParams.lang !== 'en';
 
   return (
     <>
       <PageHeader
-        title="Help / SOP"
-        subtitle="Standard operating manual for daily work · 运营操作手册（12 项）"
+        title="操作手册 / SOP"
+        subtitle="日常运营标准操作流程（12 项）"
         actions={
           <div className="flex gap-1.5">
-            <Link href="/ops/help" className={!zh ? btnPrimary : btnSecondary}>
-              English first
-            </Link>
-            <Link href="/ops/help?lang=zh" className={zh ? btnPrimary : btnSecondary}>
+            <Link href="/ops/help" className={zh ? btnPrimary : btnSecondary}>
               中文优先
+            </Link>
+            <Link href="/ops/help?lang=en" className={!zh ? btnPrimary : btnSecondary}>
+              英文优先
             </Link>
           </div>
         }
       />
 
       <div className="mb-5 rounded-xl border border-stone-200 bg-white p-4 text-sm text-stone-600 shadow-sm">
-        <strong className="text-stone-900">Golden rules:</strong> reply fast · one owner per client · never guess prices or availability — quote in writing and let the client confirm · payment status is manual only · nothing is sent automatically · review invitations follow the SOP strictly (day 7, one reminder, stop on decline) · no invented reviews, no rewards, no aggregateRating · staff escalate complaints, discounts and safety issues to the Owner/Manager.
+        <strong className="text-stone-900">核心准则：</strong>快速回复 · 每位客户固定一位负责人 · 不臆测价格或车位，一律书面报价并由客户确认 · 付款状态仅人工修改 · 绝不自动发送客户消息 · 评价邀请严格按 SOP 执行（第 7 天首次邀请、最多一次提醒、拒绝立即停止）· 不购买/编造/代写评价、不以奖励换评价、不添加 aggregateRating · 投诉、折扣与安全事项须上报负责人/经理。
       </div>
 
       <nav className="mb-5 flex flex-wrap gap-1.5">

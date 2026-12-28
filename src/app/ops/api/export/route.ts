@@ -47,7 +47,7 @@ export async function GET(request: Request) {
     const table = TABLES[entity];
     if (!table || entity === 'users') return new Response('Unknown or disallowed entity', { status: 400 });
     const rows = await all<Record<string, unknown>>(`SELECT * FROM ${table} ORDER BY rowid ASC`);
-    await logAudit(user.id, 'export.csv', entity, null, `${rows.length} rows`);
+    await logAudit(user.id, 'export.csv', entity, null, `${rows.length} 行`);
     return new Response(toCsv(rows), {
       status: 200,
       headers: {
@@ -67,7 +67,7 @@ export async function GET(request: Request) {
       dump[name] = await all(`SELECT * FROM ${table}`);
     }
   }
-  await logAudit(user.id, 'export.json', 'backup', null, `tables: ${Object.keys(dump).length}`);
+  await logAudit(user.id, 'export.json', 'backup', null, `数据表：${Object.keys(dump).length} 张`);
   return new Response(JSON.stringify({ exportedAt: new Date().toISOString(), exportedBy: user.email, version: 1, tables: dump }, null, 2), {
     status: 200,
     headers: {

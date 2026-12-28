@@ -8,7 +8,7 @@ import { updateSettingsAction } from '../../_actions/admin';
 import { Card, Notice, PageHeader, btnPrimary, btnSecondary, inputCls, labelCls } from '../../_components/ui';
 import { fmtDateTime } from '@/lib/ops/time';
 
-export const metadata = { title: 'Settings & export' };
+export const metadata = { title: '设置、导出与审计 · 运营工作台' };
 export const dynamic = 'force-dynamic';
 
 const CSV_ENTITIES = ['clients', 'interactions', 'status_history', 'quotations', 'orders', 'tasks', 'reviews', 'templates', 'audit_log'];
@@ -25,24 +25,24 @@ export default async function SettingsPage({ searchParams }: { searchParams: { s
   ]);
 
   const fields: { key: string; label: string; hint?: string }[] = [
-    { key: 'ref_rate_suv', label: 'Reference rate — 5-seat SUV (per day)', hint: 'Suggestion only in the quotation form; staff must confirm and can edit.' },
-    { key: 'ref_rate_van', label: 'Reference rate — 7-seat van (per day)' },
-    { key: 'ref_currency', label: 'Default currency' },
-    { key: 'ref_allowance', label: 'Daily allowance text' },
-    { key: 'ref_included', label: 'Included items text' },
-    { key: 'company_name', label: 'Company name' },
+    { key: 'ref_rate_suv', label: '参考价 — 5 座 SUV（每天）', hint: '仅作报价表单建议，员工必须核对并可人工修改。' },
+    { key: 'ref_rate_van', label: '参考价 — 7 座商务车（每天）' },
+    { key: 'ref_currency', label: '默认币种' },
+    { key: 'ref_allowance', label: '每日里程/时长说明（英文报价文本）' },
+    { key: 'ref_included', label: '包含项目说明（英文报价文本）' },
+    { key: 'company_name', label: '公司名称' },
     { key: 'company_whatsapp', label: 'WhatsApp' },
-    { key: 'company_email', label: 'Email' },
-    { key: 'company_website', label: 'Website' },
+    { key: 'company_email', label: '邮箱' },
+    { key: 'company_website', label: '官网' },
   ];
 
   return (
     <>
-      <PageHeader title="Settings, export & audit" subtitle="Owner only · 价格参考配置、数据备份与操作日志" />
-      {searchParams.saved ? <Notice tone="green">Settings saved.</Notice> : null}
+      <PageHeader title="设置、导出与审计" subtitle="仅限负责人 · 参考价配置、数据备份与操作日志" />
+      {searchParams.saved ? <Notice tone="green">设置已保存。</Notice> : null}
 
       <div className="grid gap-5 xl:grid-cols-2">
-        <Card title="Reference prices & company details">
+        <Card title="参考价与公司信息">
           <form action={updateSettingsAction} className="grid gap-3 sm:grid-cols-2">
             {fields.map((f) => (
               <label key={f.key} className={f.key === 'ref_allowance' || f.key === 'ref_included' ? 'sm:col-span-2' : ''}>
@@ -53,21 +53,21 @@ export default async function SettingsPage({ searchParams }: { searchParams: { s
             ))}
             <div className="sm:col-span-2">
               <button type="submit" className={btnPrimary}>
-                Save settings
+                保存设置
               </button>
             </div>
           </form>
-          <p className="mt-3 text-xs text-stone-400">Changing these values never edits the public website. Public prices and policies stay exactly as they are until a code change is approved separately.</p>
+          <p className="mt-3 text-xs text-stone-400">修改这里不会改动公开网站。公开价格与政策保持不变，除非另行批准代码变更。</p>
         </Card>
 
         <div className="space-y-5">
-          <Card title="Backup & export">
+          <Card title="备份与导出">
             <p className="text-sm text-stone-600">
-              Download a full backup or a single table as CSV. Exports contain client personal data — store them securely and delete when no longer needed.
+              下载完整 JSON 备份或单表 CSV。导出文件含客户个人资料，请妥善保管并在不再需要时删除。
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <a href="/ops/api/export?type=json" className={btnPrimary}>
-                Download full JSON backup
+                下载完整 JSON 备份
               </a>
               {CSV_ENTITIES.map((e) => (
                 <a key={e} href={`/ops/api/export?type=csv&entity=${e}`} className={btnSecondary}>
@@ -76,37 +76,36 @@ export default async function SettingsPage({ searchParams }: { searchParams: { s
               ))}
             </div>
             <p className="mt-3 text-xs text-stone-500">
-              Local SQLite file: <code className="rounded bg-stone-100 px-1">data/ops.db</code>. Quick file backup on the server:{' '}
-              <code className="rounded bg-stone-100 px-1">npm run ops:backup</code> (copies to <code className="rounded bg-stone-100 px-1">data/backups/</code>). Hosted libSQL: use the JSON backup above.
+              本地 SQLite 文件：<code className="rounded bg-stone-100 px-1">data/ops.db</code>。服务器本地快速备份：<code className="rounded bg-stone-100 px-1">npm run ops:backup</code>（复制到 <code className="rounded bg-stone-100 px-1">data/backups/</code>）。托管 libSQL 请使用上方 JSON 备份。
             </p>
           </Card>
 
-          <Card title="Security notes">
+          <Card title="安全说明">
             <ul className="list-disc space-y-1 pl-5 text-sm text-stone-600">
-              <li>All /ops pages require a server-side session; staff only see clients assigned to them.</li>
-              <li>Passwords are stored as scrypt hashes; session tokens are stored hashed and expire after 7 days.</li>
-              <li>/ops is excluded from robots and sitemap and sends <code>X-Robots-Tag: noindex</code>.</li>
-              <li>Client data is never written to public pages, JSON-LD or localStorage.</li>
-              <li>Nothing is sent to clients automatically — templates are copied manually.</li>
-              <li>Order payment status is changed manually only.</li>
+              <li>所有 /ops 页面均需服务端会话；员工仅能看到分配给自己的客户。</li>
+              <li>密码以 scrypt 哈希保存；会话令牌仅存哈希且 7 天后过期。</li>
+              <li>/ops 已从 robots 与 sitemap 排除，并发送 <code>X-Robots-Tag: noindex</code>。</li>
+              <li>客户数据绝不写入公开页面、JSON-LD 或 localStorage。</li>
+              <li>绝不自动给客户发消息——模板需人工复制检查后发送。</li>
+              <li>订单付款状态只能人工修改。</li>
             </ul>
           </Card>
         </div>
       </div>
 
-      <Card className="mt-5" title="Audit log (latest 100)">
+      <Card className="mt-5" title="操作日志（最新 100 条）">
         {audit.length === 0 ? (
-          <p className="text-sm text-stone-500">No entries yet.</p>
+          <p className="text-sm text-stone-500">暂无记录。</p>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[760px] text-left text-xs">
               <thead>
                 <tr className="border-b border-stone-200 text-[11px] uppercase tracking-wide text-stone-500">
-                  <th className="py-2 pr-3 font-medium">Time (Asia/Shanghai)</th>
-                  <th className="py-2 pr-3 font-medium">User</th>
-                  <th className="py-2 pr-3 font-medium">Action</th>
-                  <th className="py-2 pr-3 font-medium">Entity</th>
-                  <th className="py-2 pr-3 font-medium">Detail</th>
+                  <th className="py-2 pr-3 font-medium">时间（Asia/Shanghai）</th>
+                  <th className="py-2 pr-3 font-medium">操作人</th>
+                  <th className="py-2 pr-3 font-medium">动作</th>
+                  <th className="py-2 pr-3 font-medium">对象</th>
+                  <th className="py-2 pr-3 font-medium">详情</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-100">
@@ -124,11 +123,11 @@ export default async function SettingsPage({ searchParams }: { searchParams: { s
           </div>
         )}
         <p className="mt-2 text-xs text-stone-400">
-          Audit log records logins, client/status changes, quotation/order/review actions, team changes, settings and exports.
+          操作日志记录登录、客户与状态变更、报价/订单/评价操作、员工变更、设置修改与数据导出。
         </p>
       </Card>
       <p className="mt-4 text-xs text-stone-400">
-        <Link href="/ops/help" className="underline">Open Help / SOP →</Link>
+        <Link href="/ops/help" className="underline">打开操作手册 / SOP →</Link>
       </p>
     </>
   );

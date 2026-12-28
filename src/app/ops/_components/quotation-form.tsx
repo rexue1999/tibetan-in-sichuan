@@ -32,19 +32,19 @@ export function QuotationForm({
     <form action={createQuotationAction} className="space-y-4 rounded-lg border border-stone-200 bg-stone-50 p-4">
       <input type="hidden" name="client_id" value={clientId} />
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <Field label="Product">
-          <input name="product" className={inputCls} placeholder="e.g. Private Charter / 5-Day Private Tour" />
+        <Field label="产品">
+          <input name="product" className={inputCls} placeholder="例如：包车 / 5 日私家团" />
         </Field>
-        <Field label="Destination">
+        <Field label="目的地">
           <input name="destination" defaultValue={defaults.destination || ''} className={inputCls} />
         </Field>
-        <Field label="Travel date">
+        <Field label="出行日期">
           <input name="travel_date" type="date" className={inputCls} />
         </Field>
-        <Field label="Party size">
+        <Field label="人数">
           <input name="party_size" type="number" min={1} defaultValue={defaults.party_size ?? ''} className={inputCls} />
         </Field>
-        <Field label="Vehicle type" hint="Reference rates are suggestions only — edit any number.">
+        <Field label="车辆类型" hint="参考价仅作建议，所有金额均可人工修改。">
           <select
             name="vehicle_type"
             value={vehicle}
@@ -67,7 +67,7 @@ export function QuotationForm({
             ))}
           </select>
         </Field>
-        <Field label="Days">
+        <Field label="天数">
           <input
             name="days"
             type="number"
@@ -81,7 +81,7 @@ export function QuotationForm({
             className={inputCls}
           />
         </Field>
-        <Field label="Daily rate">
+        <Field label="每日费用">
           <input
             name="daily_rate"
             type="number"
@@ -95,7 +95,7 @@ export function QuotationForm({
             className={inputCls}
           />
         </Field>
-        <Field label="Currency">
+        <Field label="币种">
           <select name="currency" value={currency} onChange={(e) => setCurrency(e.target.value)} className={inputCls}>
             <option value="CNY">CNY ¥</option>
             <option value="USD">USD $</option>
@@ -103,37 +103,37 @@ export function QuotationForm({
           </select>
         </Field>
         <div className="sm:col-span-2">
-          <Field label="Extra items (description)">
-            <input name="extras" className={inputCls} placeholder="e.g. Guide day, extra transfer, child seat…" />
+          <Field label="额外项目（说明）">
+            <input name="extras" className={inputCls} placeholder="例如：导游一天、额外接送、儿童座椅…" />
           </Field>
         </div>
-        <Field label="Total (editable)" hint={`Reference: SUV ¥${settings.ref_rate_suv}/day, van ¥${settings.ref_rate_van}/day.`}>
+        <Field label="总价（可人工修改）" hint={`参考价：SUV ¥${settings.ref_rate_suv}/天，商务车 ¥${settings.ref_rate_van}/天。`}>
           <input name="total" type="number" step="0.01" value={total} onChange={(e) => setTotal(e.target.value)} className={inputCls} />
         </Field>
-        <Field label="Quotation valid until">
+        <Field label="报价有效期至">
           <input name="valid_until" type="date" className={inputCls} />
         </Field>
         <div className="sm:col-span-2 lg:col-span-4">
-          <Field label="Included items (shown in the written quote)">
+          <Field label="包含项目（写入书面报价）">
             <textarea name="inclusions" rows={2} defaultValue={defaultInclusions} className={inputCls} />
           </Field>
         </div>
         <div className="sm:col-span-2 lg:col-span-4">
-          <Field label="Not included">
+          <Field label="不包含项目">
             <textarea name="exclusions" rows={2} defaultValue={defaultExclusions} className={inputCls} />
           </Field>
         </div>
         <div className="sm:col-span-2 lg:col-span-4">
-          <Field label="Internal notes">
+          <Field label="内部备注">
             <input name="notes" className={inputCls} />
           </Field>
         </div>
       </div>
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         <button type="submit" className={btnPrimary}>
-          Save draft quotation
+          保存报价草稿
         </button>
-        <span className="text-xs text-stone-500">Saved as Draft. Review it, then mark as Sent from the quotation list.</span>
+        <span className="text-xs text-stone-500">保存为草稿；核对后在报价列表中点「标记已发送」。</span>
       </div>
     </form>
   );

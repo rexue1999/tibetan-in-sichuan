@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { requireUser } from '@/lib/ops/auth';
 import { getOrders, getQuotations, getReviews, listClients, listTasks, syncAutoTasks } from '@/lib/ops/data';
-import { clientStatusMeta } from '@/lib/ops/constants';
+import { clientStatusMeta, ROLES } from '@/lib/ops/constants';
 import { dateOf, daysBetween, fmtDate, todaySH } from '@/lib/ops/time';
 import { Badge, Card, Empty, PageHeader, btnPrimary } from '../_components/ui';
 import { TaskItem } from '../_components/task-item';
 
-export const metadata = { title: 'Dashboard' };
+export const metadata = { title: '首页 · 运营工作台' };
 export const dynamic = 'force-dynamic';
 
 export default async function OpsDashboardPage() {
@@ -42,33 +42,33 @@ export default async function OpsDashboardPage() {
   const reviewsDue = scoped(reviews).filter((r) => ['scheduled', 'reminder_due'].includes(r.status));
 
   const stats = [
-    { label: 'Due today', zh: '今日待办', value: dueToday.length, tone: 'text-stone-900' },
-    { label: 'Overdue tasks', zh: '逾期任务', value: overdue.length, tone: overdue.length ? 'text-red-600' : 'text-stone-900' },
-    { label: 'New inquiries', zh: '新询盘', value: newInquiries.length, tone: 'text-blue-700' },
-    { label: 'Awaiting quotation', zh: '待报价', value: awaitingQuote.length, tone: 'text-teal-700' },
-    { label: 'Follow-ups', zh: '待跟进', value: followUp.length, tone: 'text-indigo-700' },
-    { label: 'Upcoming trips (30d)', zh: '即将出行', value: upcomingTrips.length, tone: 'text-emerald-700' },
-    { label: 'Reviews due', zh: '待邀请评价', value: reviewsDue.length, tone: 'text-amber-700' },
+    { zh: '今日待办', label: 'Due today', value: dueToday.length, tone: 'text-stone-900' },
+    { zh: '逾期任务', label: 'Overdue tasks', value: overdue.length, tone: overdue.length ? 'text-red-600' : 'text-stone-900' },
+    { zh: '新询盘', label: 'New inquiries', value: newInquiries.length, tone: 'text-blue-700' },
+    { zh: '待报价', label: 'Awaiting quotation', value: awaitingQuote.length, tone: 'text-teal-700' },
+    { zh: '待跟进', label: 'Follow-ups', value: followUp.length, tone: 'text-indigo-700' },
+    { zh: '即将出行（30 天）', label: 'Upcoming trips', value: upcomingTrips.length, tone: 'text-emerald-700' },
+    { zh: '待邀请评价', label: 'Reviews due', value: reviewsDue.length, tone: 'text-amber-700' },
   ];
 
   return (
     <>
       <PageHeader
-        title="Dashboard"
-        subtitle={`Today is ${today} (Asia/Shanghai) · signed in as ${user.name} (${user.role})`}
+        title="工作台首页"
+        subtitle={`今天 ${today}（Asia/Shanghai）· 当前登录：${user.name}（${ROLES.find((r) => r.value === user.role)?.label || user.role}）`}
         actions={
           <Link href="/ops/clients/new" className={btnPrimary}>
-            + New client
+            + 新建客户
           </Link>
         }
       />
 
       <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-7">
         {stats.map((s) => (
-          <div key={s.label} className="rounded-xl border border-stone-200 bg-white px-4 py-3 shadow-sm">
+          <div key={s.zh} className="rounded-xl border border-stone-200 bg-white px-4 py-3 shadow-sm">
             <p className={`text-2xl font-semibold tabular-nums ${s.tone}`}>{s.value}</p>
-            <p className="mt-0.5 text-xs font-medium text-stone-700">{s.label}</p>
-            <p className="text-[11px] text-stone-400">{s.zh}</p>
+            <p className="mt-0.5 text-xs font-medium text-stone-700">{s.zh}</p>
+            <p className="text-[11px] text-stone-400">{s.label}</p>
           </div>
         ))}
       </div>
@@ -77,7 +77,7 @@ export default async function OpsDashboardPage() {
         <Card
           title={
             <span>
-              Overdue tasks <span className="ml-1 font-normal text-stone-400">逾期任务</span>
+              逾期任务 <span className="ml-1 font-normal text-stone-400">Overdue tasks</span>
             </span>
           }
         >
@@ -88,14 +88,14 @@ export default async function OpsDashboardPage() {
               ))}
             </ul>
           ) : (
-            <Empty>No overdue tasks.</Empty>
+            <Empty>暂无逾期任务。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Due today <span className="ml-1 font-normal text-stone-400">今日待办</span>
+              今日待办 <span className="ml-1 font-normal text-stone-400">Due today</span>
             </span>
           }
         >
@@ -106,14 +106,14 @@ export default async function OpsDashboardPage() {
               ))}
             </ul>
           ) : (
-            <Empty>Nothing due today.</Empty>
+            <Empty>今天没有到期任务。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              New inquiries <span className="ml-1 font-normal text-stone-400">新询盘</span>
+              新询盘 <span className="ml-1 font-normal text-stone-400">New inquiries</span>
             </span>
           }
         >
@@ -126,7 +126,7 @@ export default async function OpsDashboardPage() {
                       {c.name}
                     </Link>
                     <p className="truncate text-xs text-stone-500">
-                      {[c.country, c.destinations, c.party_size ? `${c.party_size} pax` : null].filter(Boolean).join(' · ') || '—'}
+                      {[c.country, c.destinations, c.party_size ? `${c.party_size} 人` : null].filter(Boolean).join(' · ') || '—'}
                     </p>
                   </div>
                   <Badge tone="blue">{clientStatusMeta(c.status).label}</Badge>
@@ -134,14 +134,14 @@ export default async function OpsDashboardPage() {
               ))}
             </ul>
           ) : (
-            <Empty>No new inquiries waiting.</Empty>
+            <Empty>没有待处理的新询盘。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Awaiting quotation <span className="ml-1 font-normal text-stone-400">待报价</span>
+              待报价 <span className="ml-1 font-normal text-stone-400">Awaiting quotation</span>
             </span>
           }
         >
@@ -153,7 +153,7 @@ export default async function OpsDashboardPage() {
                     <Link href={`/ops/clients/${c.id}#quotations`} className="text-sm font-medium text-stone-900 hover:text-[#8C3B2E]">
                       {c.name}
                     </Link>
-                    <p className="truncate text-xs text-stone-500">{[c.destinations, c.travel_dates, c.days ? `${c.days} days` : null].filter(Boolean).join(' · ') || '—'}</p>
+                    <p className="truncate text-xs text-stone-500">{[c.destinations, c.travel_dates, c.days ? `${c.days} 天` : null].filter(Boolean).join(' · ') || '—'}</p>
                   </div>
                   <Badge tone="teal">{clientStatusMeta(c.status).label}</Badge>
                 </li>
@@ -162,25 +162,25 @@ export default async function OpsDashboardPage() {
                 <li key={q.id} className="flex items-center justify-between gap-2 py-2">
                   <div className="min-w-0">
                     <Link href={`/ops/clients/${q.client_id}#quotations`} className="text-sm font-medium text-stone-900 hover:text-[#8C3B2E]">
-                      {q.client_name || 'Client'}
+                      {q.client_name || '客户'}
                     </Link>
                     <p className="truncate text-xs text-stone-500">
-                      Draft quotation · {q.destination || '—'} · {q.currency} {q.total ?? '—'}
+                      报价草稿 · {q.destination || '—'} · {q.currency} {q.total ?? '—'}
                     </p>
                   </div>
-                  <Badge tone="gray">Draft</Badge>
+                  <Badge tone="gray">草稿</Badge>
                 </li>
               ))}
             </ul>
           ) : (
-            <Empty>No quotations waiting to be prepared or sent.</Empty>
+            <Empty>没有待制作或待发送的报价。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Follow-ups <span className="ml-1 font-normal text-stone-400">待跟进</span>
+              待跟进 <span className="ml-1 font-normal text-stone-400">Follow-ups</span>
             </span>
           }
         >
@@ -193,7 +193,7 @@ export default async function OpsDashboardPage() {
                       {c.name}
                     </Link>
                     <p className="text-xs text-stone-500">
-                      Next follow-up: {c.next_follow_up_at ? fmtDate(c.next_follow_up_at) : 'not set'}
+                      下次跟进：{c.next_follow_up_at ? fmtDate(c.next_follow_up_at) : '未设置'}
                     </p>
                   </div>
                   <Badge tone="indigo">{clientStatusMeta(c.status).label}</Badge>
@@ -201,14 +201,14 @@ export default async function OpsDashboardPage() {
               ))}
             </ul>
           ) : (
-            <Empty>No follow-ups due.</Empty>
+            <Empty>暂无待跟进客户。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Upcoming trips <span className="ml-1 font-normal text-stone-400">即将出行订单</span>
+              即将出行订单 <span className="ml-1 font-normal text-stone-400">Upcoming trips</span>
             </span>
           }
         >
@@ -218,25 +218,25 @@ export default async function OpsDashboardPage() {
                 <li key={o.id} className="flex items-center justify-between gap-2 py-2">
                   <div className="min-w-0">
                     <Link href={`/ops/clients/${o.client_id}#orders`} className="text-sm font-medium text-stone-900 hover:text-[#8C3B2E]">
-                      {o.client_name || 'Client'}
+                      {o.client_name || '客户'}
                     </Link>
                     <p className="truncate text-xs text-stone-500">
-                      {o.trip_start_date} → {o.trip_end_date || '—'} · {o.vehicle || 'vehicle TBC'} · {o.party_size || '—'} pax
+                      {o.trip_start_date} → {o.trip_end_date || '—'} · {o.vehicle || '车辆待确认'} · {o.party_size || '—'} 人
                     </p>
                   </div>
-                  <Badge tone="green">{daysBetween(today, o.trip_start_date || today)}d</Badge>
+                  <Badge tone="green">{daysBetween(today, o.trip_start_date || today)} 天后</Badge>
                 </li>
               ))}
             </ul>
           ) : (
-            <Empty>No trips starting in the next 30 days.</Empty>
+            <Empty>未来 30 天没有即将出行的订单。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Review invitations due <span className="ml-1 font-normal text-stone-400">待邀请评价</span>
+              待邀请评价 <span className="ml-1 font-normal text-stone-400">Review invitations due</span>
             </span>
           }
         >
@@ -246,25 +246,25 @@ export default async function OpsDashboardPage() {
                 <li key={r.id} className="flex items-center justify-between gap-2 py-2">
                   <div className="min-w-0">
                     <Link href={`/ops/clients/${r.client_id}#reviews`} className="text-sm font-medium text-stone-900 hover:text-[#8C3B2E]">
-                      {r.client_name || 'Client'}
+                      {r.client_name || '客户'}
                     </Link>
                     <p className="text-xs text-stone-500">
-                      {r.status === 'reminder_due' ? 'One-time reminder due' : 'First invitation'} · trip ended {r.trip_end_date || '—'}
+                      {r.status === 'reminder_due' ? '待发一次性提醒' : '待发首次邀请'} · 行程结束 {r.trip_end_date || '—'}
                     </p>
                   </div>
-                  <Badge tone={r.status === 'reminder_due' ? 'amber' : 'blue'}>{r.status === 'reminder_due' ? 'Reminder Due' : 'Scheduled'}</Badge>
+                  <Badge tone={r.status === 'reminder_due' ? 'amber' : 'blue'}>{r.status === 'reminder_due' ? '待发提醒' : '待邀请'}</Badge>
                 </li>
               ))}
             </ul>
           ) : (
-            <Empty>No review invitations waiting.</Empty>
+            <Empty>没有待邀请的评价。</Empty>
           )}
         </Card>
 
         <Card
           title={
             <span>
-              Upcoming tasks <span className="ml-1 font-normal text-stone-400">之后的任务</span>
+              之后的任务 <span className="ml-1 font-normal text-stone-400">Upcoming tasks</span>
             </span>
           }
         >
@@ -275,11 +275,11 @@ export default async function OpsDashboardPage() {
               ))}
             </ul>
           ) : (
-            <Empty>No upcoming tasks.</Empty>
+            <Empty>暂无后续任务。</Empty>
           )}
           <p className="mt-3 text-right text-xs">
             <Link href="/ops/tasks" className="font-medium text-[#8C3B2E] hover:underline">
-              All tasks →
+              查看全部任务 →
             </Link>
           </p>
         </Card>
