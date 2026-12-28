@@ -488,8 +488,8 @@
       "tagline": "Un auto privado, un chofer de habla inglesa, su ruta",
       "duration": "Desde 1 día · precio por vehículo y día",
       "tier": "Chárter",
-      "seoTitle": "Auto privado con chofer en Chengdu — chofer de habla inglesa",
-      "seoDesc": "Auto privado con chofer de habla inglesa desde Chengdu. SUV de 5 asientos ¥1,200/día, van de 7 asientos ¥1,500/día. Hasta 300 km o 9 horas por día. Cotización por escrito antes de reservar."
+      "seoTitle": "Auto privado con chofer en Chengdu — chofer privado de habla inglesa | Chengdu Journeys",
+      "seoDesc": "Auto privado con chofer en Chengdu y chofer privado de habla inglesa para su grupo. SUV de 5 asientos ¥1,200/día, van de 7 asientos ¥1,500/día. Hasta 300 km o 9 horas por día. Rutas a Siguniang, Tagong y Sichuan Occidental. Cotización por escrito antes de reservar."
     },
     "tierHead": "Precio por persona",
     "tierLabel": "Opción",
@@ -610,7 +610,8 @@
     "phone": "Llámenos",
     "pricing": "Tarifas publicadas, confirmadas por escrito",
     "pricingNote": "El auto privado con chofer se cobra por vehículo y por día: el SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso en el centro de Chengdu según se confirme en su cotización. El vehículo y el chofer exactos se confirman en su cotización por escrito. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Nuestras experiencias en grupo pequeño son viajes compartidos separados con precio por persona; la disponibilidad, las fechas de salida y los precios se confirman caso por caso. Cuéntennos sus fechas, tamaño del grupo y qué viaje o auto tienen en mente, y confirmaremos su total exacto por escrito antes de reservar.",
-    "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el auto que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada."
+    "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el auto que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada.",
+    "charterLink": "Ver tarifas y vehículos del auto privado"
   },
   "howItWorks": {
     "title": "Cómo funciona",
@@ -2302,6 +2303,18 @@
       "guide": {
         "q": "¿El chofer también es guía turístico?",
         "a": "Su chofer le ofrece comunicación en inglés y asistencia práctica durante el viaje. Un chofer no es automáticamente un guía turístico profesional, por lo que no se garantiza un comentario detallado de los sitios. Para viajes privados, se puede contratar aparte un guía profesional de habla inglesa a pedido."
+      },
+      "siguniang": {
+        "q": "¿Pueden organizar un tour privado de Chengdu al monte Siguniang?",
+        "a": "Sí. Organizamos viajes privados con chofer desde Chengdu al monte Siguniang en dos o tres días, con una noche en el altiplano, en Rilong. El SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas; cada día incluye hasta 300 km o 9 horas, lo que llegue primero. Cuéntenos sus fechas y le enviaremos una cotización por escrito."
+      },
+      "tagong": {
+        "q": "¿Puedo reservar un chofer privado de Chengdu a Tagong?",
+        "a": "Sí. Tagong y Xinduqiao suelen visitarse en tres o cuatro días desde Chengdu, por el paso de Zheduo y vía Kangding. Esta parte de Sichuan no requiere Permiso de Viaje al Tíbet: lleven su pasaporte y la visa china. Su chofer ofrece comunicación en inglés y asistencia práctica; un guía profesional puede organizarse aparte si lo solicitan."
+      },
+      "privateDriver": {
+        "q": "¿Puedo contratar un chofer privado en Chengdu por un día?",
+        "a": "Sí. Un chofer privado en Chengdu incluye un auto privado solo para su grupo: el SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas y la van de 7 asientos ¥1,500/día para 5–6 personas. Están incluidos el combustible, los peajes y hasta 300 km o 9 horas por día, lo que llegue primero. Envíenos sus fechas y le confirmaremos el vehículo y una cotización por escrito."
       }
     },
     "homeOrder": [
@@ -2329,6 +2342,9 @@
       "exceed",
       "luggage",
       "multiDay",
+      "siguniang",
+      "tagong",
+      "privateDriver",
       "insuranceCancellation",
       "quote",
       "smallGroup"
@@ -2337,9 +2353,9 @@
   "privateCharterPage": {
     "hero": {
       "eyebrow": "Auto privado con chofer · Chengdu",
-      "title": "Auto privado con chofer desde Chengdu",
+      "title": "Chofer privado en Chengdu, en un auto solo para su grupo.",
       "subtitle": "Un auto privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día, desde ¥1,200.",
-      "lead": "Reserven un auto con chofer para un día en Chengdu, un viaje de varios días por Sichuan Occidental o una ruta propia. Envíen sus fechas, tamaño del grupo y adónde quieren ir; confirmamos el vehículo, el chofer y la cotización por escrito antes de reservar.",
+      "lead": "Reserve un chofer privado en Chengdu para un día, un viaje de varios días por Sichuan Occidental o una ruta propia. Cuéntenos sus fechas, el tamaño del grupo y adónde quiere ir; confirmamos el vehículo, el chofer y la cotización por escrito antes de reservar.",
       "facts": [
         {
           "k": "Desde",
@@ -2472,6 +2488,58 @@
       "primary": "Obtener cotización por WhatsApp",
       "secondary": "Formulario de reserva",
       "back": "Todos los viajes"
+    },
+    "routes": {
+      "eyebrow": "Dos rutas en detalle",
+      "title": "Chengdu–Siguniang y Chengdu–Tagong.",
+      "subtitle": "Las dos rutas de varios días que más nos consultan nuestros viajeros privados. Se planifican según sus fechas, su ritmo y el límite diario: no son salidas grupales fijas.",
+      "siguniang": {
+        "tag": "2–3 días · Sichuan Occidental",
+        "title": "Tour privado de Chengdu al monte Siguniang",
+        "lead": "Un auto privado con chofer de Chengdu a las Cuatro Damas —Shuangqiaogou, el valle de Changping y el mirador de Maobiliang— a su ritmo. La mayoría le dedica dos o tres días, con una noche en el altiplano, en Rilong, al pie de las montañas.",
+        "days": [
+          {
+            "label": "Día 1",
+            "text": "De Chengdu a Rilong, unas cuatro horas hacia el oeste. Pueden parar en la base de pandas de Wolong o tomarlo con calma y alojarse al pie de las montañas."
+          },
+          {
+            "label": "Día 2",
+            "text": "Un día completo en Siguniang. Elijan Shuangqiaogou para una mañana tranquila en el valle, o Changping si prefieren una caminata más larga con las Cuatro Damas arriba."
+          },
+          {
+            "label": "Día 3",
+            "text": "Una mañana más tranquila en los valles y una parada fotográfica en Maobiliang al volver a Chengdu."
+          }
+        ],
+        "note": "La excursión de un día es posible pero larga: el viaje de ida y vuelta desde Chengdu suele superar los 300 km del límite diario, así que cualquier kilometraje extra se acuerda y se confirma por escrito en su cotización. El SUV de 5 asientos cuesta ¥1,200/día para 2–4 personas; la van de 7 asientos, ¥1,500/día para 5–6 personas."
+      },
+      "tagong": {
+        "tag": "3–4 días · Sichuan Occidental",
+        "title": "Chofer privado de Chengdu a Tagong",
+        "lead": "Un chofer privado desde Chengdu por el paso de Zheduo hasta Kangding, Xinduqiao y la pradera de Tagong, con los tejados dorados del monasterio de Tagong y la carretera que los fotógrafos llaman la mejor de Sichuan.",
+        "days": [
+          {
+            "label": "Día 1",
+            "text": "De Chengdu a Kangding por el paso de Zheduo (4,298 m), con la primera noche en el altiplano, en Kangding."
+          },
+          {
+            "label": "Día 2",
+            "text": "De Kangding a Xinduqiao y Tagong. Tiempo en el monasterio y en la pradera, con parada para el atardecer si el clima lo permite."
+          },
+          {
+            "label": "Día 3",
+            "text": "Tagong y Xinduqiao con calma, o continuación hacia Litang y más allá en una ruta más larga."
+          },
+          {
+            "label": "Día 4",
+            "text": "Regreso a Chengdu, o extiendan el viaje con Danba o Siguniang."
+          }
+        ],
+        "note": "Sichuan Occidental, incluidos Tagong y Xinduqiao, no requiere Permiso de Viaje al Tíbet; lleven su pasaporte y la visa china. Su chofer ofrece comunicación en inglés y asistencia práctica, no comentarios de guía turístico; un guía profesional puede organizarse aparte si lo solicitan."
+      },
+      "guidesTitle": "Lecturas antes de salir",
+      "guidesSubtitle": "Notas prácticas de nuestras guías de viaje que acompañan estas rutas.",
+      "westernLink": "Ver ideas de rutas por Sichuan Occidental"
     }
   },
   "routesIndexEn": {
@@ -2654,6 +2722,42 @@
           "Familias",
           "Grupos pequeños"
         ]
+      }
+    }
+  },
+  "guideTripLinks": {
+    "eyebrow": "Planifique este viaje",
+    "routesCta": "Ver todas las rutas",
+    "items": {
+      "serta-larung-gar-guide": {
+        "text": "Seda queda al final de un largo camino hacia el oeste. La mayoría de los viajeros la conoce en varios días en auto privado, con un chofer que conoce los pasos altos y las reglas de acceso vigentes."
+      },
+      "g318-highway-guide": {
+        "text": "El tramo de la G318 en Sichuan es largo, alto y se disfruta mejor a su propio ritmo. Un auto privado con chofer le permite parar por los pasos, el clima y las fotos."
+      },
+      "chengdu-to-tibet-transport": {
+        "text": "Si prefiere no combinar autobuses y minivans compartidas, un auto privado con chofer desde Chengdu cubre el mismo camino con su propio horario y sus propias paradas."
+      },
+      "tibet-permit-explained": {
+        "text": "Viajar en auto privado por Sichuan Occidental no necesita permiso del Tíbet. Un auto privado con chofer es una forma sencilla de ver Kangding, Tagong y Danba sin un itinerario grupal."
+      },
+      "best-time-to-visit": {
+        "text": "Una vez elegida la temporada, el siguiente paso es cómo viajar. Un auto privado con chofer le permite moverse con el clima y la luz."
+      },
+      "yading-guide": {
+        "text": "Yading está lejos de Chengdu. Un auto privado con chofer convierte el trayecto en un viaje de varios días por carretera, con paradas a su ritmo."
+      },
+      "first-time-tibet-travel": {
+        "text": "Para un primer viaje al altiplano, un auto privado con chofer mantiene el ritmo flexible mientras se adapta a la altitud."
+      },
+      "altitude-sickness": {
+        "text": "Cómo viaje influye en cómo se aclimata. Un auto privado con chofer le permite marcar un ritmo más suave en los primeros días de altura."
+      },
+      "what-to-pack": {
+        "text": "En auto privado, sus maletas viajan con usted. Si lleva capas extra o equipo de cámara, un vehículo solo para su grupo facilita la lista de equipaje."
+      },
+      "tibetan-culture-etiquette": {
+        "text": "Gran parte de lo que describe esta guía se disfruta más con alguien que conoce el barrio. Nuestro tour tibetano a pie por Chengdu pasa dos horas en Wuhouci con un guía local: templos, una casa de té y bocadillos tibetanos."
       }
     }
   }

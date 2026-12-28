@@ -20,7 +20,7 @@
     "footerNav": "More",
     "subnav": {
       "charter": {
-        "label": "Private Charter",
+        "label": "Private Car & Driver",
         "desc": "5-seat SUV or 7-seat van, by the day"
       },
       "chengdu": {
@@ -488,8 +488,8 @@
       "tagline": "A private vehicle, an English-speaking driver, your route",
       "duration": "From 1 day · priced per vehicle, per day",
       "tier": "Charter",
-      "seoTitle": "Private Car & Driver from Chengdu — English-Speaking Driver",
-      "seoDesc": "Private Car & Driver from Chengdu with an English-speaking driver. 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day. Up to 300 km or 9 hours a day. Written quote before you book."
+      "seoTitle": "Private Driver in Chengdu | Chengdu Private Car with Driver — Chengdu Journeys",
+      "seoDesc": "Private driver in Chengdu with a private car and English-speaking driver. 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day, up to 300 km or 9 hours a day. Siguniang, Tagong and Western Sichuan routes. Written quote before you book."
     },
     "tierHead": "Per person",
     "tierLabel": "Option",
@@ -610,7 +610,8 @@
     "phone": "Call us",
     "pricing": "Published rates, confirmed in writing",
     "pricingNote": "Private Car & Driver is priced per vehicle, per day: the 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Each day includes up to 300 km or 9 hours, whichever comes first, with pickup and drop-off in downtown Chengdu as confirmed in your quote. The exact vehicle and driver are confirmed in your written quotation. Insurance: Coverage details will be confirmed in your written quotation. Our small-group experiences are separate shared trips with per-person prices; availability, departure dates and prices are confirmed individually. Tell us your dates, group size and which trip or car you have in mind, and we will confirm your exact total in writing before you book.",
-    "note": "Tell us your dates, group size and which trip or car you have in mind. We reply personally to confirm availability and the final price before anything is agreed."
+    "note": "Tell us your dates, group size and which trip or car you have in mind. We reply personally to confirm availability and the final price before anything is agreed.",
+    "charterLink": "See private car rates & vehicles"
   },
   "howItWorks": {
     "title": "How it works",
@@ -629,13 +630,13 @@
     "copyright": "© 2026 Chengdu Journeys. All rights reserved."
   },
   "seoPages": {
-    "homeTitle": "Private Car & Driver in Chengdu | English-Speaking Driver | Chengdu Journeys",
-    "homeDesc": "Private Car & Driver in Chengdu from ¥1,200/day with an English-speaking driver. 5-seat SUV or 7-seat van, fuel and tolls included. Day trips and Western Sichuan road trips.",
+    "homeTitle": "Chengdu Journeys | Private Tours & Small-Group Trips in Sichuan",
+    "homeDesc": "Chengdu Journeys plans private tours and small-group journeys from Chengdu into Western Sichuan — English-speaking drivers, clear day rates and a written quote before you book.",
     "bookingTitle": "Book a Private Car & Driver from Chengdu — Contact Us",
     "bookingDesc": "Contact Chengdu Journeys on WhatsApp, by phone or email to book Private Car & Driver from Chengdu — 5-seat SUV ¥1,200/day, 7-seat van ¥1,500/day. Written quote before you book.",
-    "homeOgTitle": "Private Car & Driver in Chengdu — Discover Sichuan, Your Way",
-    "homeOgDesc": "Private Car & Driver from Chengdu with an English-Speaking Driver. Flexible day trips and Western Sichuan road trips from ¥1,200 per vehicle per day.",
-    "homeOgAlt": "Chengdu Journeys — Private Car & Driver from Chengdu with an English-Speaking Driver"
+    "homeOgTitle": "Chengdu Journeys — Private Tours & Small-Group Trips in Sichuan",
+    "homeOgDesc": "Private tours from Chengdu into Western Sichuan, plus a small selection of small-group journeys. English-speaking drivers, clear day rates, written quotes.",
+    "homeOgAlt": "Chengdu Journeys — private tours and small-group trips from Chengdu into Western Sichuan"
   },
   "faq": {
     "label": "Good to know",
@@ -1699,8 +1700,8 @@
     "aboutDesc": "Meet the Chengdu team behind our Private Car & Driver service. English-speaking drivers, private vehicles from our fleet and partners, routes across Western Sichuan.",
     "reviewsTitle": "Traveller Reviews - Chengdu Journeys Sichuan & Tibet Tours",
     "reviewsDesc": "Read what travellers say about our small-group journeys from Chengdu into the Tibetan highlands of Western Sichuan. Verified guest feedback.",
-    "routesIndexTitle": "Chengdu Private Car & Driver, Day Trips & Western Sichuan Road Trips",
-    "routesIndexDesc": "Private Car & Driver from Chengdu with an English-speaking driver: SUV ¥1,200/day, van ¥1,500/day, up to 300 km or 9 hours per day. Day trips, Western Sichuan road trips and custom journeys, plus separate small-group experiences.",
+    "routesIndexTitle": "Chengdu Private Tours & Western Sichuan Private Tours | Chengdu Journeys",
+    "routesIndexDesc": "Private tours from Chengdu with an English-speaking driver: private day trips, Western Sichuan private tours and custom journeys. SUV ¥1,200/day, van ¥1,500/day, up to 300 km or 9 hours per day. Small-group trips are offered separately.",
     "permitPageTitle": "Tibet Without a Permit: What You Can and Cannot Do",
     "permitPageDesc": "The Tibet Autonomous Region needs a permit, a licensed guide and a fixed itinerary. Two of Tibet’s three regions do not. What that means in practice."
   },
@@ -2246,8 +2247,8 @@
   "routesIndexEn": {
     "hero": {
       "eyebrow": "Trips & Private Car",
-      "title": "Private car journeys and small-group trips from Chengdu.",
-      "subtitle": "Private Car & Driver is our main service. Choose a private day trip, a Western Sichuan road trip or a custom journey — or join one of our small-group experiences, offered separately from our private car service.",
+      "title": "Private tours, car journeys and small-group trips from Chengdu.",
+      "subtitle": "Private Car & Driver is our main service. Choose a private day trip, a Western Sichuan private tour or a custom journey — or join one of our small-group experiences, offered separately from our private car service.",
       "rate": "Private Car & Driver: 5-seat SUV (2–4 guests) ¥1,200/day · 7-seat van (5–6 guests) ¥1,500/day.",
       "navLabel": "Jump to a trip type",
       "nav": [
@@ -2311,8 +2312,8 @@
     },
     "westernSichuan": {
       "eyebrow": "Private Car & Driver · Western Sichuan",
-      "title": "Western Sichuan Private Road Trips",
-      "subtitle": "Multi-day private journeys into the highlands, with a vehicle and driver matched to your group. Tell us your dates and pace, and we will propose a route around them.",
+      "title": "Western Sichuan Private Tours",
+      "subtitle": "A Western Sichuan private tour is a multi-day journey into the highlands, with a vehicle and driver matched to your group. Tell us your dates and pace, and we will propose a route around them.",
       "cta": "Ask about a multi-day trip",
       "detail": "Private Car & Driver details",
       "cards": [
@@ -2422,6 +2423,18 @@
       "guide": {
         "q": "Is the driver also a tour guide?",
         "a": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed. For private journeys, a professional English-speaking guide can be arranged separately on request."
+      },
+      "siguniang": {
+        "q": "Can you arrange a Chengdu to Siguniang Mountain private tour?",
+        "a": "Yes. We plan private car and driver trips from Chengdu to Siguniang Mountain over two or three days, with a highland overnight in Rilong. The 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests, each day including up to 300 km or 9 hours, whichever comes first. Tell us your dates and we will send a written quote."
+      },
+      "tagong": {
+        "q": "Can I book a Chengdu to Tagong private driver?",
+        "a": "Yes. Tagong and Xinduqiao are usually visited over three or four days from Chengdu, over Zheduo Pass and via Kangding. No Tibet Travel Permit is needed for this part of Sichuan — bring your passport and Chinese visa. Your driver provides English-language communication and practical assistance; a professional guide can be arranged separately on request."
+      },
+      "privateDriver": {
+        "q": "Can I hire a private driver in Chengdu for a day?",
+        "a": "Yes. A private driver in Chengdu comes with a private car for your group only: the 5-seat SUV is ¥1,200/day for 2–4 guests and the 7-seat van is ¥1,500/day for 5–6 guests. Fuel, tolls and up to 300 km or 9 hours per day are included, whichever comes first. Send your dates and we will confirm the vehicle and a written quote."
       }
     },
     "homeOrder": [
@@ -2449,6 +2462,9 @@
       "exceed",
       "luggage",
       "multiDay",
+      "siguniang",
+      "tagong",
+      "privateDriver",
       "insuranceCancellation",
       "quote",
       "smallGroup"
@@ -2457,9 +2473,9 @@
   "privateCharterPage": {
     "hero": {
       "eyebrow": "Private Car & Driver · Chengdu",
-      "title": "Private Car & Driver from Chengdu",
-      "subtitle": "A private vehicle for your group only, with an English-speaking driver. Priced per vehicle, per day — from ¥1,200.",
-      "lead": "Book a car and driver for a day in Chengdu, a multi-day road trip into Western Sichuan, or a route of your own. Send your dates, group size and where you want to go; we confirm the vehicle, driver and written quote before you book.",
+      "title": "Private driver in Chengdu, in a car of your own.",
+      "subtitle": "A private car with driver for your group only, with an English-speaking driver. Priced per vehicle, per day — from ¥1,200.",
+      "lead": "Hire a private driver in Chengdu for a day, plan a multi-day road trip into Western Sichuan, or follow a route of your own. Send your dates, group size and where you want to go; we confirm the vehicle, driver and written quote before you book.",
       "facts": [
         {
           "k": "From",
@@ -2592,6 +2608,58 @@
       "primary": "Get a Quote on WhatsApp",
       "secondary": "Booking form",
       "back": "All trips"
+    },
+    "routes": {
+      "eyebrow": "Two routes in detail",
+      "title": "Chengdu to Siguniang Mountain, and Chengdu to Tagong.",
+      "subtitle": "The two multi-day routes our private travellers ask about most. Both are planned around your dates, pace and the daily allowance — they are not fixed group departures.",
+      "siguniang": {
+        "tag": "2–3 days · Western Sichuan",
+        "title": "Chengdu to Siguniang Mountain private tour",
+        "lead": "A private car with driver from Chengdu to the Four Maidens range — Shuangqiaogou, Changping Valley and the Maobiliang viewpoint — at your own pace. Most travellers give it two or three days, with a highland overnight in Rilong at the foot of the peaks.",
+        "days": [
+          {
+            "label": "Day 1",
+            "text": "Chengdu to Rilong, about four hours west. Stop at the Wolong panda base on the way, or take the drive slowly and settle into your hotel below the mountains."
+          },
+          {
+            "label": "Day 2",
+            "text": "A full day in Siguniang. Choose Shuangqiaogou for an easy morning in the valley, or Changping Valley if you want a longer walk with the Four Maidens overhead."
+          },
+          {
+            "label": "Day 3",
+            "text": "A slower morning in the valleys, then a photo stop at Maobiliang on the way back to Chengdu."
+          }
+        ],
+        "note": "A day trip is possible but long: the round trip from Chengdu usually exceeds the 300 km daily allowance, so any extra driving is agreed and confirmed in writing in your quote. The 5-seat SUV is ¥1,200/day for 2–4 guests; the 7-seat van is ¥1,500/day for 5–6 guests."
+      },
+      "tagong": {
+        "tag": "3–4 days · Western Sichuan",
+        "title": "Chengdu to Tagong private driver",
+        "lead": "A private driver from Chengdu over Zheduo Pass to Kangding, Xinduqiao and the Tagong grassland — the golden roofs of Tagong Monastery, and the road photographers call the best in Sichuan.",
+        "days": [
+          {
+            "label": "Day 1",
+            "text": "Chengdu to Kangding over Zheduo Pass (4,298 m), with your first highland night in Kangding."
+          },
+          {
+            "label": "Day 2",
+            "text": "Kangding to Xinduqiao and Tagong. Time at Tagong Monastery and on the grassland, with a sunset stop if the weather allows."
+          },
+          {
+            "label": "Day 3",
+            "text": "Tagong and Xinduqiao at an easy pace — or continue toward Litang and beyond on a longer route."
+          },
+          {
+            "label": "Day 4",
+            "text": "Return to Chengdu, or extend the journey with Danba or Siguniang."
+          }
+        ],
+        "note": "Western Sichuan, including Tagong and Xinduqiao, does not require a Tibet Travel Permit; bring your passport and Chinese visa. Your driver provides English-language communication and practical assistance, not guided sightseeing commentary — a professional guide can be arranged separately on request."
+      },
+      "guidesTitle": "Read before you go",
+      "guidesSubtitle": "Field notes from our own guides that pair with these routes.",
+      "westernLink": "See Western Sichuan route ideas"
     }
   },
   "schema": {
@@ -2654,6 +2722,42 @@
           "Families",
           "Small groups"
         ]
+      }
+    }
+  },
+  "guideTripLinks": {
+    "eyebrow": "Plan this trip",
+    "routesCta": "See all routes",
+    "items": {
+      "serta-larung-gar-guide": {
+        "text": "Seda sits at the end of a long road west. Most travellers see it over several days by private car, with a driver who knows the high passes and the current access rules."
+      },
+      "g318-highway-guide": {
+        "text": "The G318 section in Sichuan is long, high and best taken at your own pace. A private car and driver lets you stop for the passes, the weather and the photographs."
+      },
+      "chengdu-to-tibet-transport": {
+        "text": "If you would rather not juggle buses and shared vans, a private car and driver from Chengdu covers the same road on your own schedule and stops."
+      },
+      "tibet-permit-explained": {
+        "text": "Travelling by private car within Western Sichuan needs no Tibet permit. A private car and driver is a simple way to see Kangding, Tagong and Danba without a group itinerary."
+      },
+      "best-time-to-visit": {
+        "text": "Once you have picked your season, the next step is how you travel. A private car and driver lets you move with the weather and the light."
+      },
+      "yading-guide": {
+        "text": "Yading is a long way from Chengdu. A private car and driver turns the journey into a multi-day road trip, with stops on the way at your own pace."
+      },
+      "first-time-tibet-travel": {
+        "text": "For a first journey into the plateau, a private car and driver keeps the pace flexible while you adjust to the altitude."
+      },
+      "altitude-sickness": {
+        "text": "How you travel affects how you acclimatise. A private car and driver lets you set an easier pace on the first high days."
+      },
+      "what-to-pack": {
+        "text": "Travelling by private car means your bags stay with you. If you are bringing extra layers or camera gear, a vehicle for your group only makes the packing list easier."
+      },
+      "tibetan-culture-etiquette": {
+        "text": "Much of what this guide describes is easier to see with someone who knows the quarter. Our Chengdu Tibetan Walking Tour spends two hours in Wuhouci with a local guide — temples, a tea house and Tibetan snacks."
       }
     }
   }

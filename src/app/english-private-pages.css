@@ -1003,6 +1003,152 @@
   color: var(--muted);
 }
 
+/* ── DETAILED ROUTES (Siguniang / Tagong) ─────────────────────────────── */
+.cj-en-pc-routes {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 88px 0;
+}
+
+.cj-en-pc-routes .cj-en-r-head {
+  margin-bottom: 36px;
+}
+
+.cj-en-pc-route-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.cj-en-pc-route {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 30px 28px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  scroll-margin-top: 84px;
+}
+
+.cj-en-pc-route .tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-pc-route-title {
+  margin-top: 12px;
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+}
+
+.cj-en-pc-route-lead {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+
+.cj-en-pc-route-days {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.cj-en-pc-route-days li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-en-pc-route-days .day {
+  padding-top: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-pc-route-days p {
+  font-size: 13px;
+  line-height: 1.68;
+  color: var(--ink);
+}
+
+.cj-en-pc-route-note {
+  margin-top: 16px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-en-pc-guides {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 24px 48px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.cj-en-pc-guides .subhead {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-pc-guides-sub {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-en-pc-guide-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cj-en-pc-guide-links li {
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-en-pc-guide-links li:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.cj-en-pc-guide-links a {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 12px 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.cj-en-pc-guide-links a:hover {
+  color: var(--brick);
+}
+
+.cj-en-pc-guide-links a span {
+  flex: 0 0 auto;
+  color: var(--brick);
+}
+
 /* ── SMALL-GROUP NOTE + FAQ ────────────────────────────────────────────── */
 .cj-en-pc-faqsec {
   background: var(--paper);
@@ -1164,7 +1310,8 @@
   .cj-en-pc-pricing,
   .cj-en-pc-driver,
   .cj-en-pc-process,
-  .cj-en-pc-ideas {
+  .cj-en-pc-ideas,
+  .cj-en-pc-routes {
     padding: 64px 0;
   }
   .cj-en-pc-faqsec {
@@ -1177,8 +1324,16 @@
     font-size: 16.5px;
   }
   .cj-en-pc-steps,
-  .cj-en-pc-ideas-grid {
+  .cj-en-pc-ideas-grid,
+  .cj-en-pc-route-grid {
     grid-template-columns: 1fr;
+  }
+  .cj-en-pc-routes .cj-en-r-head {
+    margin-bottom: 28px;
+  }
+  .cj-en-pc-guides {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
   .cj-en-pc-sg {
     align-items: flex-start;
@@ -1212,6 +1367,13 @@
   .cj-en-pc-steps li {
     min-height: 0;
     padding: 20px 18px 18px;
+  }
+  .cj-en-pc-route {
+    padding: 22px 18px 20px;
+  }
+  .cj-en-pc-route-days li {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 10px;
   }
 }
 

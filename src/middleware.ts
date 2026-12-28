@@ -5,6 +5,11 @@ export default createMiddleware({
   locales,
   defaultLocale,
   localePrefix: 'always',
+  // hreflang lives in the HTML metadata (buildLocalizedAlternates in
+  // src/lib/seo.ts), where x-default points at /en/... . next-intl's default
+  // Link header emits a second, conflicting set whose x-default points at the
+  // unprefixed path (a 307 redirect). One source of truth only.
+  alternateLinks: false,
 });
 
 export const config = {

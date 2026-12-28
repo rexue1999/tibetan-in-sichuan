@@ -5,20 +5,65 @@ import { publishedReviews } from '../content/reviews';
 import { routes as allRoutes } from '../content/routes';
 
 /**
- * Content revision date. Bump this when route copy or page content changes so
- * crawlers see a meaningful lastmod instead of a timestamp that shifts on every
- * deploy (which Google learns to ignore).
+ * Content revision dates, per page type and locale.
+ *
+ * A lastmod should tell crawlers when the page actually changed. The dates
+ * below come from the commit history, not from a single "bump everything"
+ * constant:
+ *
+ *  - 2026-12-20  four-language refresh (6ffe8c1, 68e1ffb, 09571fb, 10aa259,
+ *                c14efd3) rewrote copy across home, routes, charter, guides,
+ *                about, permit, reviews and booking.
+ *  - 2026-12-28  SEO Phase 2 implementation: home / routes hub metadata and
+ *                hero (EN), charter page sections + FAQ (all locales), guide
+ *                pages (planning module, all locales), booking link.
+ *
+ * Pages that did not change in a locale keep their older date instead of
+ * inheriting a neighbour's timestamp.
  */
-const CONTENT_UPDATED = new Date('2026-12-15');
+const HOME_UPDATED: Record<string, string> = {
+  en: '2026-12-28',
+  es: '2026-12-20',
+  zh: '2026-12-20',
+  th: '2026-12-20',
+};
 
-/** Guide articles were added on this date. */
-const GUIDES_UPDATED = new Date('2026-10-19');
+const ROUTES_HUB_UPDATED: Record<string, string> = {
+  en: '2026-12-28',
+  es: '2026-12-20',
+  zh: '2026-12-20',
+  th: '2026-12-20',
+};
+
+/** Charter page gained the Siguniang / Tagong sections in every locale. */
+const CHARTER_UPDATED = '2026-12-28';
+
+/** Small-group route pages: copy refreshed on 2026-12-20, untouched since. */
+const ROUTE_UPDATED = '2026-12-20';
+
+/** Booking page gained the link to the charter page in every locale. */
+const BOOKING_UPDATED = '2026-12-28';
+
+const ABOUT_UPDATED = '2026-12-20';
+
+/** /tibet-without-permit. */
+const LANDING_UPDATED = '2026-12-20';
 
 /**
- * /tibet-without-permit. Dated separately so the landing page can be re-crawled
- * after a copy change without pretending every route page changed as well.
+ * Guides hub: only the Spanish CTA strings changed on 2026-12-20; the hub
+ * template and the other locales were last touched when the guides launched.
  */
-const LANDING_UPDATED = new Date('2026-10-30');
+const GUIDES_HUB_UPDATED: Record<string, string> = {
+  en: '2026-10-19',
+  es: '2026-12-20',
+  zh: '2026-10-19',
+  th: '2026-10-19',
+};
+
+/** Every guide page gained the contextual "Plan this trip" module. */
+const GUIDE_UPDATED = '2026-12-28';
+
+const REVIEWS_UPDATED = '2026-12-20';
 
 export default function sitemap() {
   const entries: {
@@ -31,19 +76,19 @@ export default function sitemap() {
   for (const locale of locales) {
     entries.push({
       url: `${SITE_URL}/${locale}`,
-      lastModified: CONTENT_UPDATED,
+      lastModified: new Date(HOME_UPDATED[locale] ?? '2026-12-20'),
       changeFrequency: 'weekly',
       priority: 1,
     });
     entries.push({
       url: `${SITE_URL}/${locale}/booking`,
-      lastModified: CONTENT_UPDATED,
+      lastModified: new Date(BOOKING_UPDATED),
       changeFrequency: 'monthly',
       priority: 0.7,
     });
     entries.push({
       url: `${SITE_URL}/${locale}/about`,
-      lastModified: GUIDES_UPDATED,
+      lastModified: new Date(ABOUT_UPDATED),
       changeFrequency: 'monthly',
       priority: 0.6,
     });
@@ -51,7 +96,7 @@ export default function sitemap() {
     // Routes hub + individual route pages.
     entries.push({
       url: `${SITE_URL}/${locale}/routes`,
-      lastModified: CONTENT_UPDATED,
+      lastModified: new Date(ROUTES_HUB_UPDATED[locale] ?? '2026-12-20'),
       changeFrequency: 'weekly',
       priority: 0.8,
     });
@@ -61,14 +106,14 @@ export default function sitemap() {
     // than to convert someone who already knows the brand.
     entries.push({
       url: `${SITE_URL}/${locale}/tibet-without-permit`,
-      lastModified: LANDING_UPDATED,
+      lastModified: new Date(LANDING_UPDATED),
       changeFrequency: 'monthly',
       priority: 0.9,
     });
     for (const route of allRoutes) {
       entries.push({
         url: `${SITE_URL}/${locale}/routes/${route.slug}`,
-        lastModified: CONTENT_UPDATED,
+        lastModified: new Date(route.kind === 'charter' ? CHARTER_UPDATED : ROUTE_UPDATED),
         changeFrequency: 'monthly',
         priority: route.priority,
       });
@@ -79,14 +124,14 @@ export default function sitemap() {
     // than generic pages.
     entries.push({
       url: `${SITE_URL}/${locale}/guides`,
-      lastModified: GUIDES_UPDATED,
+      lastModified: new Date(GUIDES_HUB_UPDATED[locale] ?? '2026-10-19'),
       changeFrequency: 'weekly',
       priority: 0.8,
     });
     for (const slug of guideSlugs) {
       entries.push({
         url: `${SITE_URL}/${locale}/guides/${slug}`,
-        lastModified: GUIDES_UPDATED,
+        lastModified: new Date(GUIDE_UPDATED),
         changeFrequency: 'monthly',
         priority: 0.75,
       });
@@ -96,7 +141,7 @@ export default function sitemap() {
     if (publishedReviews.length > 0) {
       entries.push({
         url: `${SITE_URL}/${locale}/reviews`,
-        lastModified: GUIDES_UPDATED,
+        lastModified: new Date(REVIEWS_UPDATED),
         changeFrequency: 'monthly',
         priority: 0.6,
       });

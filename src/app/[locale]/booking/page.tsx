@@ -181,12 +181,22 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
         <div className="max-w-xl mx-auto">
           <h2 className="text-lg font-medium tracking-[-0.3px] mb-3">{tb('pricing')}</h2>
           <p className="text-sm text-stone-500 leading-relaxed mb-8">{tb('pricingNote')}</p>
-          <Link
-            href={`/${locale}/routes`}
-            className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"
-          >
-            ← {tr('ctaAll')}
-          </Link>
+          {/* Two ways on from the booking page: the charter service this page
+              most often answers questions about, and the full trip list. */}
+          <div className="flex flex-col items-center gap-3">
+            <Link
+              href={`/${locale}/routes/private-charter`}
+              className="inline-flex items-center gap-2 text-xs font-medium tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
+            >
+              {tb('charterLink')} <span aria-hidden>→</span>
+            </Link>
+            <Link
+              href={`/${locale}/routes`}
+              className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"
+            >
+              ← {tr('ctaAll')}
+            </Link>
+          </div>
         </div>
       </section>
     </>

@@ -12,6 +12,24 @@ const nextConfig = {
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
   /*
+    `/` is a permanent redirect to the English homepage, not a temporary one.
+
+    The page component at src/app/page.tsx also calls permanentRedirect(), but
+    next-intl's middleware answers `/` with its own 307 before the page is ever
+    rendered. next.config redirects run ahead of middleware, so this is the
+    rule that actually decides the status code; the page keeps its 308 as a
+    fallback if the config entry is ever removed.
+  */
+  async redirects() {
+    return [
+      {
+        source: '/',
+        destination: '/en',
+        permanent: true,
+      },
+    ];
+  },
+  /*
     Locale-aware 404s. Next 14 prerenders a single root `_not-found.html` for
     unmatched paths, so Vercel would serve the same English document for
     `/zh/nope`, `/es/nope`, `/th/nope`, etc. Fallback rewrites run only after

@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { guides, getGuide } from '../../../../content/guides';
+import { guides, getGuide, type GuideSlug } from '../../../../content/guides';
 import { locales } from '../../../../i18n';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
 import {
@@ -20,6 +20,28 @@ type GuideSection = {
 };
 
 type GuideFaq = { q: string; a: string };
+
+/**
+ * Where a guide sends a reader who is ready to plan the journey.
+ *
+ * One contextual link per article, chosen by topic rather than pasted into
+ * every page: the nine transport / season / altitude / packing guides point to
+ * the private charter service, while the etiquette guide points to the Tibetan
+ * walking tour it describes. The sentence above each link is written per slug
+ * in `messages.guideTripLinks.items`.
+ */
+const TRIP_LINK: Record<GuideSlug, 'charter' | 'walk'> = {
+  'serta-larung-gar-guide': 'charter',
+  'g318-highway-guide': 'charter',
+  'chengdu-to-tibet-transport': 'charter',
+  'tibet-permit-explained': 'charter',
+  'best-time-to-visit': 'charter',
+  'yading-guide': 'charter',
+  'first-time-tibet-travel': 'charter',
+  'altitude-sickness': 'charter',
+  'what-to-pack': 'charter',
+  'tibetan-culture-etiquette': 'walk',
+};
 
 /**
  * Prerendered at build time: every guide × every locale. Guide copy lives in
@@ -53,7 +75,8 @@ export async function generateMetadata({
   return {
     title,
     description,
-    keywords: guide.keywords,
+    // The keyword list is written in English; only the English page emits it.
+    ...(locale === 'en' ? { keywords: guide.keywords } : {}),
     alternates: buildLocalizedAlternates(locale, path),
     openGraph: {
       title,
@@ -87,6 +110,8 @@ export default async function GuideArticlePage({
 
   const t = await getTranslations({ locale, namespace: 'guideIndex' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
+  const tr = await getTranslations({ locale, namespace: 'routes' });
+  const ttl = await getTranslations({ locale, namespace: 'guideTripLinks' });
 
   // The prefilled WhatsApp text is English in every locale; take the guide
   // title from the English messages so the thread opens with a title the
@@ -101,6 +126,16 @@ export default async function GuideArticlePage({
 
   // Other guides, excluding the one being read.
   const related = guides.filter((g) => g.slug !== slug).slice(0, 3);
+
+  // Contextual next step: the service this article naturally leads to, in the
+  // reader's language (labels come from the route's own name in messages).
+  const tripService = TRIP_LINK[guide.slug];
+  const tripText = ttl(`items.${guide.slug}.text` as any);
+  const tripHref =
+    tripService === 'charter'
+      ? `/${locale}/routes/private-charter`
+      : `/${locale}/routes/tibetan-walk-chengdu`;
+  const tripLabel = tripService === 'charter' ? tr('route4.name' as any) : tr('route1.name' as any);
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -128,7 +163,7 @@ export default async function GuideArticlePage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/${locale}` },
+      { '@type': 'ListItem', position: 1, name: tr('labels.home' as any), item: `${SITE_URL}/${locale}` },
       {
         '@type': 'ListItem',
         position: 2,
@@ -277,6 +312,34 @@ export default async function GuideArticlePage({
               </div>
             </section>
           )}
+
+          {/* Plan this trip — one contextual link chosen for this article. */}
+          <aside
+            className="mt-16 pt-12 border-t border-stone-200"
+            aria-labelledby="plan-this-trip"
+          >
+            <h2
+              id="plan-this-trip"
+              className="text-sm font-medium tracking-[2px] uppercase text-stone-500 mb-4"
+            >
+              {ttl('eyebrow')}
+            </h2>
+            <p className="text-sm leading-[1.9] text-stone-600 mb-5 max-w-2xl">{tripText}</p>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link
+                href={tripHref}
+                className="inline-flex items-center gap-2 text-xs font-medium tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
+              >
+                {tripLabel} <span aria-hidden>→</span>
+              </Link>
+              <Link
+                href={`/${locale}/routes`}
+                className="text-xs tracking-[2px] uppercase text-stone-400 hover:text-[#8C3B2E] transition-colors"
+              >
+                {ttl('routesCta')} →
+              </Link>
+            </div>
+          </aside>
 
           {/* Related guides */}
           <section className="mt-16 pt-12 border-t border-stone-200">

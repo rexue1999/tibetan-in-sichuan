@@ -5,12 +5,11 @@ import { charterRoute } from '../../content/routes';
 import '../english-private-pages.css';
 
 /**
- * English Private Charter page (`/en/routes/private-charter`).
+ * Private Charter page (`/<locale>/routes/private-charter`).
  *
- * Rendered only when `locale === 'en'` (see routes/[slug]/page.tsx). The
- * zh/es/th detail pages keep the original template and copy. This component
- * owns the visible page and its FAQPage JSON-LD; the preserved BreadcrumbList
- * is passed in from the page so the breadcrumb markup stays unchanged.
+ * Shared by all four locales (en, es, th, zh); all copy lives in
+ * messages/*.json. This component owns the visible page and its FAQPage
+ * JSON-LD; the preserved BreadcrumbList is passed in from the page.
  *
  * All facts follow the confirmed Private Car & Driver rules:
  *  - 5-seat SUV (2–4 guests) ¥1,200/day · 7-seat van (5–6 guests) ¥1,500/day
@@ -26,6 +25,27 @@ type TermCard = { title: string; text: string };
 type Step = { title: string; text: string };
 type Idea = { tag: string; title: string; text: string };
 type FaqItem = { q: string; a: string };
+type RouteDay = { label: string; text: string };
+type DetailedRoute = { tag: string; title: string; lead: string; days: RouteDay[]; note: string };
+type DetailedRoutes = {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  siguniang: DetailedRoute;
+  tagong: DetailedRoute;
+  guidesTitle: string;
+  guidesSubtitle: string;
+  westernLink: string;
+};
+
+/** Guides that answer the questions these two routes raise most often. */
+const ROUTE_GUIDES = [
+  'g318-highway-guide',
+  'tibet-permit-explained',
+  'best-time-to-visit',
+  'yading-guide',
+  'serta-larung-gar-guide',
+] as const;
 
 export default async function EnglishPrivateCharter({
   locale,
@@ -37,6 +57,7 @@ export default async function EnglishPrivateCharter({
   const t = await getTranslations({ locale, namespace: 'privateCharterPage' });
   const tf = await getTranslations({ locale, namespace: 'privateCarFaq' });
   const tp = await getTranslations({ locale, namespace: 'privateCarHome' });
+  const tg = await getTranslations({ locale, namespace: 'guides' });
 
   const facts = (t.raw('hero.facts') as Fact[]) ?? [];
   const rates = (t.raw('pricing.rates') as Rate[]) ?? [];
@@ -45,6 +66,13 @@ export default async function EnglishPrivateCharter({
   const termCards = (t.raw('pricing.cards') as TermCard[]) ?? [];
   const steps = (t.raw('process.steps') as Step[]) ?? [];
   const ideas = (tp.raw('referenceRoutes.cards') as Idea[]) ?? [];
+  const detailedRoutes = (t.raw('routes') as DetailedRoutes) ?? null;
+  const routeSections: { id: string; route: DetailedRoute }[] = detailedRoutes
+    ? [
+        { id: 'siguniang', route: detailedRoutes.siguniang },
+        { id: 'tagong', route: detailedRoutes.tagong },
+      ]
+    : [];
 
   // Same source as the homepage FAQ, in the charter-specific order.
   const faqById = (tf.raw('byId') as Record<string, FaqItem>) ?? {};
@@ -271,6 +299,64 @@ export default async function EnglishPrivateCharter({
           </div>
         </div>
       </section>
+
+      {/* DETAILED ROUTES — Siguniang and Tagong as their own sections.
+          Not separate pages: the same charter service, described for the two
+          multi-day routes visitors ask about most. Each route is an H2 so the
+          heading carries the destination, not just the service. */}
+      {detailedRoutes && (
+        <section id="routes" className="cj-en-pc-routes">
+          <div className="cj-en-r-wrap">
+            <div className="cj-en-r-head">
+              <div>
+                <p className="cj-en-r-eyebrow">{detailedRoutes.eyebrow}</p>
+                <h2 className="cj-en-r-display">{detailedRoutes.title}</h2>
+              </div>
+              <p className="cj-en-r-side">{detailedRoutes.subtitle}</p>
+            </div>
+
+            <div className="cj-en-pc-route-grid">
+              {routeSections.map(({ id, route }) => (
+                <article key={id} id={id} className="cj-en-pc-route">
+                  <p className="tag">{route.tag}</p>
+                  <h2 className="cj-en-pc-route-title">{route.title}</h2>
+                  <p className="cj-en-pc-route-lead">{route.lead}</p>
+                  <ol className="cj-en-pc-route-days">
+                    {route.days.map((day) => (
+                      <li key={day.label}>
+                        <span className="day">{day.label}</span>
+                        <p>{day.text}</p>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="cj-en-pc-route-note">{route.note}</p>
+                </article>
+              ))}
+            </div>
+
+            <div className="cj-en-pc-guides">
+              <div>
+                <p className="subhead">{detailedRoutes.guidesTitle}</p>
+                <p className="cj-en-pc-guides-sub">{detailedRoutes.guidesSubtitle}</p>
+              </div>
+              <ul className="cj-en-pc-guide-links">
+                {ROUTE_GUIDES.map((slug) => (
+                  <li key={slug}>
+                    <Link href={`/${locale}/guides/${slug}`}>
+                      {tg(`${slug}.title` as any)} <span aria-hidden>→</span>
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link href={`/${locale}/routes#western-sichuan`}>
+                    {detailedRoutes.westernLink} <span aria-hidden>→</span>
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* SMALL-GROUP NOTE + FAQ */}
       <section id="faq" className="cj-en-pc-faqsec">
