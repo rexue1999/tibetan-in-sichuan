@@ -92,7 +92,7 @@ export const routes: RouteMeta[] = [
     slug: 'private-charter',
     kind: 'charter',
     key: 'route4',
-    image: '/images/g318-hairpins.jpg?v=2',
+    image: '/images/fleet-cayenne-sichuan.jpg',
     tierColor: 'bg-[#6E665C]',
     priority: 0.9,
     keywords: [

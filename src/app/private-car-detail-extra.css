@@ -1,0 +1,110 @@
+/* ============================================================================
+   Shared additions for the Private Car & Driver sales page and the Private
+   Trips hub: a short quotation checklist and an explicit service distinction.
+   Uses the existing `.cj-en-r-*` tokens from english-private-pages.css.
+   ========================================================================= */
+
+/* ── Simple quotation checklist on /routes/private-charter ──────────────── */
+.cj-inq {
+  padding: 54px 0;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-inq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.cj-inq .cj-en-r-display {
+  margin-top: 14px;
+  font-size: clamp(24px, 2.5vw, 34px);
+}
+
+.cj-inq-note {
+  margin: 14px 0 22px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-inq-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.cj-inq-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.cj-inq-list li span {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--brick);
+}
+
+/* ── Private Car & Driver vs Private Trips on /routes ───────────────────── */
+.cj-dist {
+  padding: 44px 0 48px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-dist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.cj-dist-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px 28px;
+  background: #fcfbf8;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.cj-dist-card--accent {
+  border-left: 3px solid var(--brick);
+}
+
+.cj-dist-card h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-dist-card p {
+  margin: 10px 0 18px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+  flex: 1 1 auto;
+}
+
+@media (max-width: 860px) {
+  .cj-inq,
+  .cj-dist {
+    padding: 40px 0;
+  }
+  .cj-inq-grid,
+  .cj-dist-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

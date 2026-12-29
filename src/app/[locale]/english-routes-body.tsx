@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { privateTours, charterRoute } from '../../content/routes';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import '../english-private-pages.css';
+import '../private-car-detail-extra.css';
 import './small-groups/small-groups.css';
 
 /**
@@ -76,6 +77,43 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
           </nav>
         </div>
       </header>
+
+      {/* Clear boundary: Private Car & Driver vs Private Trips, with cross-links */}
+      {(() => {
+        const d = tia.raw('privateTrips.distinction') as {
+          title: string;
+          carTitle: string;
+          carText: string;
+          carCta: string;
+          tripsTitle: string;
+          tripsText: string;
+          tripsCta: string;
+        } | null;
+        if (!d) return null;
+        return (
+          <section className="cj-dist" aria-label={d.title}>
+            <div className="cj-en-r-wrap">
+              <p className="cj-en-r-eyebrow">{d.title}</p>
+              <div className="cj-dist-grid">
+                <article className="cj-dist-card">
+                  <h2>{d.carTitle}</h2>
+                  <p>{d.carText}</p>
+                  <Link href={`/${locale}/routes/${charterRoute.slug}`} className="cj-en-r-link">
+                    {d.carCta} <span aria-hidden>→</span>
+                  </Link>
+                </article>
+                <article className="cj-dist-card cj-dist-card--accent">
+                  <h2>{d.tripsTitle}</h2>
+                  <p>{d.tripsText}</p>
+                  <Link href={`/${locale}/routes`} className="cj-en-r-link">
+                    {d.tripsCta} <span aria-hidden>→</span>
+                  </Link>
+                </article>
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Private Trips definition + shared service standards */}
       <section className="cj-en-r-essentials" aria-label={t('essentials.label')}>
@@ -287,8 +325,8 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         <div className="cj-en-r-wrap">
           <div className="cj-en-r-head">
             <div>
-              <p className="cj-en-r-eyebrow">{tn('subnav.privateCarDriver.label')}</p>
-              <h2 className="cj-en-r-display">{tn('subnav.privateCarDriver.label')}</h2>
+              <p className="cj-en-r-eyebrow">{tn('privateCarDriver')}</p>
+              <h2 className="cj-en-r-display">{tn('privateCarDriver')}</h2>
             </div>
             <p className="cj-en-r-side">{tn('subnav.privateCarDriver.desc')}</p>
           </div>
@@ -300,7 +338,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
               href={`/${locale}/routes/${charterRoute.slug}`}
               className="cj-en-r-btn cj-en-r-btn--dark"
             >
-              {tn('subnav.privateCarDriver.label')} <span aria-hidden>→</span>
+              {tn('privateCarDriver')} <span aria-hidden>→</span>
             </Link>
             <a
               href={whatsappLink(WA_INQUIRY.privateCharter)}

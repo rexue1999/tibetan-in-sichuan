@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import { charterRoute, privateTours } from '../../content/routes';
 import '../english-private-pages.css';
+import '../private-car-detail-extra.css';
 
 /**
  * Private Charter page (`/<locale>/routes/private-charter`).
@@ -138,11 +139,40 @@ export default async function EnglishPrivateCharter({
 
           <figure className="cj-en-pc-hero-fig">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={charterRoute.image} alt={t('hero.imageAlt')} />
+            <img src={charterRoute.image} alt={t('hero.imageAlt')} style={{ objectPosition: 'center 55%' }} />
             <figcaption>{t('hero.figureTag')}</figcaption>
           </figure>
         </div>
       </header>
+
+      {/* SIMPLE QUOTATION CHECKLIST — first-time visitors see what to send */}
+      {t.raw('inquiry') && (
+        <section id="inquiry" className="cj-inq">
+          <div className="cj-en-r-wrap cj-inq-grid">
+            <div>
+              <p className="cj-en-r-eyebrow">{t('inquiry.eyebrow')}</p>
+              <h2 className="cj-en-r-display">{t('inquiry.title')}</h2>
+              <p className="cj-inq-note">{t('inquiry.note')}</p>
+              <a
+                href={quoteHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cj-en-r-btn cj-en-r-btn--dark"
+              >
+                {t('inquiry.waCta')} <span aria-hidden>→</span>
+              </a>
+            </div>
+            <ul className="cj-inq-list">
+              {((t.raw('inquiry.items') as string[]) ?? []).map((item, i) => (
+                <li key={item}>
+                  <span aria-hidden>{String(i + 1).padStart(2, '0')}</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* RATES, VEHICLES, INCLUSIONS */}
       <section id="prices" className="cj-en-pc-pricing">

@@ -5,6 +5,10 @@ import Image from 'next/image';
 
 export type HeroSlide = {
   src: string;
+  /** Optional portrait art-directed frame for small screens. */
+  mobileSrc?: string;
+  /** Optional CSS object-position for wide/landscape frames. */
+  objectPosition?: string;
   /** Place name shown bottom-right. Already localized by the caller. */
   caption: string;
 };
@@ -112,8 +116,22 @@ export default function HeroCarousel({
               loading={i === 0 ? undefined : 'lazy'}
               sizes="100vw"
               quality={82}
-              className="object-cover"
+              className={`object-cover${s.mobileSrc ? ' hidden md:block' : ''}`}
+              style={s.objectPosition ? { objectPosition: s.objectPosition } : undefined}
             />
+            {s.mobileSrc && (
+              <Image
+                src={s.mobileSrc}
+                alt={active ? s.caption : ''}
+                fill
+                priority={i === 0}
+                loading={i === 0 ? undefined : 'lazy'}
+                sizes="100vw"
+                quality={82}
+                className="object-cover block md:hidden"
+                style={{ objectPosition: 'center 72%' }}
+              />
+            )}
           </div>
         );
       })}

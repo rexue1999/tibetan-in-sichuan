@@ -56,7 +56,8 @@
         "desc": "Paseos y estancias culturales compartidos"
       }
     },
-    "mainNav": "Navegación principal"
+    "mainNav": "Navegación principal",
+    "privateCarDriver": "Auto privado con chofer"
   },
   "hero": {
     "brand": "CHENGDU JOURNEYS",
@@ -78,7 +79,8 @@
     "photo5": "El Palacio Potala · Lhasa",
     "slideOf": "Diapositiva {n} de {total}",
     "previousSlide": "Fotografía anterior",
-    "nextSlide": "Fotografía siguiente"
+    "nextSlide": "Fotografía siguiente",
+    "photoVehicle": "Porsche Cayenne · Sichuan occidental (vehículo de referencia)"
   },
   "expect": {
     "label": "Más allá de la postal",
@@ -652,13 +654,13 @@
     "base": "Chengdu, Sichuan, China"
   },
   "seoPages": {
-    "homeTitle": "Chengdu Journeys | Transporte Privado Premium y Tours Privados en Sichuan",
-    "homeDesc": "Transporte Privado Premium en Sichuan desde Chengdu: SUV y MPV premium, choferes privados, itinerarios locales flexibles y presupuesto por escrito antes de reservar.",
+    "homeTitle": "Chengdu Journeys | Auto privado con chofer premium en Sichuan",
+    "homeDesc": "Auto privado con chofer premium en Sichuan desde Chengdu: SUV premium de 5 asientos desde ¥1,200/día y MPV premium de 7 asientos desde ¥1,500/día, chofer que habla inglés, combustible y peajes incluidos, hasta 300 km o 9 horas por día.",
     "bookingTitle": "Solicitar presupuesto de Transporte Privado Premium en Sichuan | Chengdu Journeys",
     "bookingDesc": "Contacte a Chengdu Journeys por WhatsApp, teléfono o correo para su Transporte Privado Premium en Sichuan: SUV Premium de 5 asientos ¥1,200/día, MPV Premium de 7 asientos ¥1,500/día. Presupuesto por escrito antes de reservar.",
-    "homeOgTitle": "Chengdu Journeys — Transporte Privado Premium en Sichuan",
-    "homeOgDesc": "Vehículos premium, transporte privado e itinerarios flexibles desde Chengdu, además de tours privados por Sichuan occidental.",
-    "homeOgAlt": "Chengdu Journeys — transporte privado premium y tours privados desde Chengdu por Sichuan"
+    "homeOgTitle": "Chengdu Journeys — Auto privado con chofer premium en Sichuan",
+    "homeOgDesc": "Vehículo y chofer privados con inglés desde Chengdu, opciones de SUV y MPV premium, combustible y peajes incluidos, y rutas flexibles por Sichuan.",
+    "homeOgAlt": "Servicio de auto privado con chofer premium desde Chengdu hacia Sichuan Occidental"
   },
   "faq": {
     "label": "Bueno saber",
@@ -2360,20 +2362,54 @@
       "sedaLarungGar": {
         "q": "¿Pueden organizar un viaje a Seda y Larung Gar?",
         "a": "Sí. Podemos organizar el auto privado con chofer para un viaje por carretera a Seda y Larung Gar desde Chengdu, normalmente de cuatro a cinco días. El acceso a Larung Gar depende del sistema de reservas de la propia academia y actualmente está muy restringido para visitantes internacionales, así que revisaremos las normas vigentes con usted antes de que confirme. Nuestra guía de Seda y Larung Gar explica las reglas de acceso y la ruta."
+      },
+      "homeCost": {
+        "q": "¿Cuánto cuesta un auto privado con chofer?",
+        "a": "El SUV Premium de 5 asientos (Porsche Cayenne o equivalente) cuesta ¥1,200/día para 2–4 personas y el MPV Premium de 7 asientos (DENZA D9 o equivalente) ¥1,500/día para 5–6 personas. El precio es por vehículo y día. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad."
+      },
+      "homeVehicles": {
+        "q": "¿Qué vehículos hay disponibles?",
+        "a": "Dos categorías premium: SUV Premium de 5 asientos (Porsche Cayenne o equivalente, para 2–4 personas) y MPV Premium de 7 asientos (DENZA D9 o equivalente, para 5–6 personas). El modelo exacto se confirma antes de la reserva según disponibilidad."
+      },
+      "homeFuel": {
+        "q": "¿El combustible está incluido?",
+        "a": "Sí. El combustible está incluido en la tarifa diaria."
+      },
+      "homeTolls": {
+        "q": "¿Están incluidos los peajes?",
+        "a": "Sí. Los peajes y puentes están incluidos en la tarifa diaria."
+      },
+      "homeKm": {
+        "q": "¿Cuántos kilómetros podemos recorrer al día?",
+        "a": "Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero. El recorrido adicional se acuerda y confirma por escrito en su presupuesto antes de la salida."
+      },
+      "homeEnglishDriver": {
+        "q": "¿El chofer habla inglés?",
+        "a": "Sí. Asignamos y confirmamos un chofer que habla inglés para su reserva, que ofrece comunicación en inglés y asistencia práctica durante el trayecto. Un chofer no es automáticamente un guía turístico profesional."
+      },
+      "homeGuide": {
+        "q": "¿Pueden organizar un guía profesional?",
+        "a": "Sí. Un guía profesional en inglés puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de la reserva."
+      },
+      "homeCustomize": {
+        "q": "¿Podemos personalizar la ruta?",
+        "a": "Sí. La ruta es privada y se adapta a sus fechas, grupo y ritmo dentro de la cuota diaria de 300 km o 9 horas, lo que ocurra primero. Cuéntenos a dónde desea ir y lo planificaremos con usted."
+      },
+      "homeQuotation": {
+        "q": "¿Cómo solicito un presupuesto?",
+        "a": "Envíe su fecha de viaje, número de personas, destinos o ruta, vehículo preferido y cualquier requisito especial por WhatsApp o mediante la página de contacto. Revisaremos su solicitud y le enviaremos un presupuesto por escrito."
       }
     },
     "homeOrder": [
-      "bookForForeigners",
-      "private",
-      "driverEnglish",
-      "guide",
-      "vehicleChoice",
-      "dailyPrice",
-      "allowance",
-      "exceed",
-      "multiDay",
-      "quote",
-      "smallGroup"
+      "homeCost",
+      "homeVehicles",
+      "homeFuel",
+      "homeTolls",
+      "homeKm",
+      "homeEnglishDriver",
+      "homeGuide",
+      "homeCustomize",
+      "homeQuotation"
     ],
     "charterOrder": [
       "bookForForeigners",
@@ -2400,8 +2436,8 @@
   },
   "privateCharterPage": {
     "hero": {
-      "eyebrow": "Transporte Privado Premium en Sichuan · Chengdu",
-      "title": "Vehículos Premium para su Viaje por Sichuan",
+      "eyebrow": "Servicio Premium de Auto Privado con Chofer en Sichuan · Chengdu",
+      "title": "Auto privado con chofer premium en Sichuan",
       "subtitle": "Recorra Sichuan con comodidad en vehículos premium cuidadosamente seleccionados, transporte privado e itinerarios locales flexibles.",
       "lead": "Viaje en un vehículo privado con chofer exclusivo para su grupo y adapte el itinerario a sus fechas e intereses. Envíenos sus fechas, número de viajeros y ruta; confirmaremos el modelo exacto, el chofer y el presupuesto por escrito antes de la reserva.",
       "facts": [
@@ -2432,8 +2468,8 @@
       ],
       "primaryCta": "Solicitar presupuesto",
       "secondaryCta": "Ver tarifas y condiciones",
-      "figureTag": "Sichuan occidental · carretera de montaña",
-      "imageAlt": "Una carretera de montaña con curvas cerradas en Sichuan occidental"
+      "figureTag": "SICHUAN OCCIDENTAL · VEHÍCULO DE REFERENCIA",
+      "imageAlt": "Un SUV Porsche Cayenne negro estacionado frente a montañas nevadas en Sichuan occidental"
     },
     "pricing": {
       "eyebrow": "Vehículos premium y tarifas",
@@ -2608,6 +2644,19 @@
         "xiling": "Excursión Privada de un Día a Xiling Snow Mountain",
         "guergouBipenggou": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou"
       }
+    },
+    "inquiry": {
+      "eyebrow": "Cuéntenos qué necesita",
+      "title": "Una solicitud sencilla",
+      "items": [
+        "Fecha de viaje",
+        "Número de personas",
+        "Destinos o ruta",
+        "Vehículo preferido",
+        "Requisitos especiales"
+      ],
+      "note": "Revisaremos su solicitud y le enviaremos un presupuesto.",
+      "waCta": "Enviar por WhatsApp"
     }
   },
   "routesIndexEn": {
@@ -3043,7 +3092,16 @@
           "href": "/routes#custom"
         }
       ],
-      "serviceNote": "Auto privado con chofer es la base de transporte de cada viaje privado y cuenta con su propia página."
+      "serviceNote": "¿Ya conoce su ruta? Elija auto privado con chofer. ¿Desea un itinerario completo? Elija viajes privados.",
+      "distinction": {
+        "title": "Dos formas de viajar con nosotros",
+        "carTitle": "Auto privado con chofer",
+        "carText": "Ya sabe a dónde ir y necesita principalmente vehículo y chofer.",
+        "carCta": "Detalles del auto privado con chofer",
+        "tripsTitle": "Viajes privados",
+        "tripsText": "Desea que le ayudemos a planificar el itinerario completo, con alojamiento, guía profesional y otros servicios a petición.",
+        "tripsCta": "Explorar viajes privados"
+      }
     },
     "smallGroups": {
       "definition": "Viajes compartidos en grupo pequeño para quienes desean descubrir Sichuan junto a otros viajeros.",
@@ -3149,6 +3207,152 @@
       "comparisonTitle": "¿No está seguro de cuál elegir?",
       "comparisonText": "Los viajes privados son exclusivos para su grupo; los grupos pequeños se comparten con otros viajeros.",
       "comparisonLink": "Comparar viajes privados y grupos pequeños →"
+    }
+  },
+  "homePositioning": {
+    "hero": {
+      "kicker": "Servicio Premium de Auto Privado con Chofer en Sichuan",
+      "title": "Auto privado con chofer premium en Sichuan",
+      "subtitle": "Desde Chengdu, con vehículo y chofer privados exclusivamente para su grupo: comodidad, rutas flexibles y comunicación en inglés.",
+      "lead": "Recorra Sichuan a su ritmo. Vehículos premium cuidadosamente seleccionados, un chofer que habla inglés confirmado para su reserva e itinerarios adaptados a sus fechas.",
+      "primaryCta": "Solicitar presupuesto",
+      "secondaryCta": "Ver nuestros vehículos",
+      "pills": [
+        "Salida desde Chengdu",
+        "Vehículo privado para su grupo",
+        "Chofer con inglés",
+        "Hasta 300 km o 9 horas / día"
+      ]
+    },
+    "vehicles": {
+      "eyebrow": "Nuestros vehículos premium",
+      "title": "Dos categorías de vehículos premium",
+      "subtitle": "Precio por vehículo y día, no por persona.",
+      "cards": [
+        {
+          "name": "SUV Premium de 5 asientos",
+          "model": "Porsche Cayenne o equivalente",
+          "price": "Desde ¥1,200/día",
+          "suitable": "Para 2–4 personas."
+        },
+        {
+          "name": "MPV Premium de 7 asientos",
+          "model": "DENZA D9 o equivalente",
+          "price": "Desde ¥1,500/día",
+          "suitable": "Para 5–6 personas."
+        }
+      ],
+      "note": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
+      "cta": "Ver detalles completos del servicio",
+      "photoAlt": "SUV Porsche Cayenne negro en Sichuan occidental (vehículo de referencia)",
+      "photoTag": "Vehículo de referencia",
+      "photoAltMpv": "Monovolumen premium DENZA D9 de 7 plazas (foto del modelo de referencia)",
+      "photoModelTag": "Modelo de referencia"
+    },
+    "included": {
+      "eyebrow": "Qué incluye",
+      "title": "Inclusiones claras, todos los días",
+      "allowanceLabel": "Cuota diaria",
+      "allowance": "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
+      "items": [
+        "Vehículo y chofer privados exclusivamente para su grupo.",
+        "Chofer que habla inglés, asignado y confirmado para su reserva.",
+        "Combustible.",
+        "Peajes y puentes.",
+        "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
+        "Recogida y regreso al hotel en el centro de Chengdu, según se confirme en su presupuesto."
+      ],
+      "note": "Los detalles de cobertura del seguro, el recorrido adicional a la cuota diaria y las condiciones de cancelación se confirman en su presupuesto por escrito."
+    },
+    "why": {
+      "eyebrow": "Por qué elegir Chengdu Journeys",
+      "title": "Viaje privado con conocimiento local",
+      "items": [
+        {
+          "title": "Opciones de vehículos premium",
+          "text": "SUV premium de 5 asientos o MPV premium de 7 asientos, según el tamaño de su grupo y la ruta."
+        },
+        {
+          "title": "Conocimiento local desde Chengdu",
+          "text": "Conocimiento práctico de Chengdu, las carreteras de altura y los lugares del camino."
+        },
+        {
+          "title": "Viaje privado flexible",
+          "text": "Su propio vehículo y su propio ritmo: ajuste las paradas dentro de la cuota diaria."
+        },
+        {
+          "title": "Comunicación en inglés",
+          "text": "Asignamos y confirmamos un chofer que habla inglés para su reserva."
+        },
+        {
+          "title": "Flota propia y socios locales de confianza",
+          "text": "Los vehículos provienen de nuestra flota propia y de socios locales de confianza; el modelo exacto se confirma antes de la reserva."
+        },
+        {
+          "title": "El fundador ha viajado a 39 países",
+          "text": "Una perspectiva personal del viaje internacional, sin presentarla como certificación profesional de guía."
+        }
+      ],
+      "guideNote": "El chofer ofrece comunicación en inglés y asistencia práctica durante el trayecto, pero no es automáticamente un guía turístico profesional. Un guía profesional en inglés puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de la reserva."
+    },
+    "routes": {
+      "eyebrow": "Rutas populares desde Chengdu",
+      "title": "A dónde llevan nuestros choferes privados",
+      "subtitle": "Rutas consolidadas desde Chengdu, adaptadas a sus fechas y ritmo.",
+      "items": [
+        {
+          "name": "Montaña Siguniang",
+          "tag": "2–3 días",
+          "href": "/routes/private-charter#siguniang"
+        },
+        {
+          "name": "Pradera de Tagong",
+          "tag": "3–4 días",
+          "href": "/routes/private-charter#tagong"
+        },
+        {
+          "name": "Xinduqiao",
+          "tag": "3–4 días",
+          "href": "/routes#western-sichuan"
+        },
+        {
+          "name": "Danba",
+          "tag": "3–5 días",
+          "href": "/routes#western-sichuan"
+        },
+        {
+          "name": "Seda / Larung Gar",
+          "tag": "4–5 días",
+          "href": "/guides/serta-larung-gar-guide"
+        },
+        {
+          "name": "Guergou y Bipenggou",
+          "tag": "2 días",
+          "href": "/routes/guergou-hot-springs-bipenggou-private-tour"
+        }
+      ],
+      "note": "Todas las rutas son privadas y personalizadas. La conducción diaria se planifica según la cuota de 300 km o 9 horas, lo que ocurra primero."
+    },
+    "privateTrips": {
+      "eyebrow": "Viajes privados",
+      "title": "¿Necesita un itinerario completo y no solo un vehículo?",
+      "text": "Viajes privados de varios días e itinerarios personalizados por Sichuan Occidental. Alojamiento y guía profesional se pueden organizar a petición.",
+      "contrast": "Auto privado con chofer: ya sabe a dónde ir y necesita principalmente vehículo y chofer. Viajes privados: le ayudamos a planificar el itinerario completo y podemos organizar alojamiento, guía profesional y otros servicios a petición.",
+      "cta": "Explorar viajes privados",
+      "carCta": "Detalles del auto privado con chofer"
+    },
+    "smallGroups": {
+      "eyebrow": "Grupos pequeños",
+      "title": "Viajes compartidos con otros viajeros",
+      "text": "Un complemento independiente de nuestro servicio de auto privado, con vehículo e itinerario compartidos. Fechas y disponibilidad se confirman individualmente.",
+      "cta": "Explorar grupos pequeños"
+    },
+    "finalCta": {
+      "eyebrow": "Solicitar presupuesto",
+      "title": "Cuéntenos su viaje",
+      "text": "Envíenos la fecha de viaje, número de personas, destinos o ruta, vehículo preferido y cualquier requisito especial. Revisaremos su solicitud y le enviaremos un presupuesto.",
+      "primary": "Solicitar presupuesto por WhatsApp",
+      "secondary": "Ir al formulario de contacto"
     }
   }
 }

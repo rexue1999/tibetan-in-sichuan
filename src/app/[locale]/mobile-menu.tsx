@@ -10,7 +10,7 @@ import type { NavItem } from './nav-types';
  *
  * The button stays in the header's right group (next to the language
  * dropdown). The drawer opens from the right below the header, lists the
- * same four primary sections as desktop, lets each dropdown expand/collapse
+ * same primary sections as desktop, lets each dropdown expand/collapse
  * in place, and ends with the single Get a Quote CTA.
  */
 export default function MobileMenu({

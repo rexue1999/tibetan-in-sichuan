@@ -8,7 +8,7 @@ import type { NavItem } from './nav-types';
 /**
  * Desktop primary navigation.
  *
- * Four top-level entries sit centred in the header. Entries with children
+ * Top-level entries sit centred in the header. Entries with children
  * open a light dropdown on hover or click and close on mouse leave, Escape,
  * outside click or route change. The parent entry is a real button so the
  * menu is usable by keyboard and touch as well as a mouse.

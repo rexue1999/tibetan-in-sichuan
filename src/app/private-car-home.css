@@ -1,0 +1,538 @@
+/* ============================================================================
+   Homepage — Premium Private Car & Driver positioning (all four locales).
+
+   Nine sections, ordered strictly around the core acquisition business:
+   Hero → Vehicles → Included → Why → Popular Routes → Private Trips →
+   Small Groups → FAQ → Final CTA. Scoped under `.cj-pc-*` so no styles leak
+   into inner pages; base tokens come from home.css / english-private-car.css.
+   ========================================================================= */
+
+.cj-pc-sec {
+  padding: 92px 0;
+}
+
+.cj-pc-sec--cream {
+  background: var(--cream);
+}
+
+.cj-pc-sec--paper {
+  background: var(--paper);
+}
+
+.cj-pc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 48px;
+  margin-bottom: 42px;
+}
+
+.cj-pc-head h2 {
+  font-size: clamp(28px, 3.2vw, 44px);
+  margin-top: 16px;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.cj-pc-side {
+  max-width: 32em;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--muted);
+  margin: 0;
+}
+
+.cj-pc-note {
+  margin-top: 22px;
+  max-width: 62em;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-pc-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 28px;
+}
+
+.cj-pc-r-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--brick);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* ── 2. VEHICLES ────────────────────────────────────────────────────────── */
+.cj-pc-vehicles {
+  background: var(--ink);
+  color: #f7f4ef;
+}
+
+.cj-pc-vehicles .cj-eyebrow {
+  color: #e8a895;
+}
+
+.cj-pc-vehicles h2 {
+  margin-top: 16px;
+  font-size: clamp(28px, 3.2vw, 44px);
+  color: #f8f5f0;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.cj-pc-vehicles .cj-pc-side {
+  color: rgba(247, 244, 239, 0.72);
+}
+
+.cj-pc-vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 40px;
+}
+
+.cj-pc-vehicle {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 32px;
+  border: 1px solid rgba(250, 248, 244, 0.16);
+  border-radius: 3px;
+  background: rgba(250, 248, 244, 0.04);
+}
+
+.cj-pc-vehicle-media {
+  position: relative;
+  height: 210px;
+  margin-bottom: 20px;
+  border-radius: 2px;
+  overflow: hidden;
+  background: rgba(250, 248, 244, 0.03);
+}
+
+.cj-pc-vehicle-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 82%;
+}
+
+.cj-pc-vehicle-media--mpv img {
+  object-position: center 62%;
+}
+
+.cj-pc-vehicle-tag {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 4px 9px;
+  border-radius: 2px;
+  background: rgba(12, 11, 9, 0.66);
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cj-pc-vehicle-media--icon {
+  display: flex;
+  align-items: center;
+  padding: 0 22px;
+  border: 1px solid rgba(250, 248, 244, 0.08);
+}
+
+.cj-pc-vehicle-icon {
+  width: 56px;
+  height: 28px;
+  color: #e8a895;
+  opacity: 0.85;
+}
+
+.cj-pc-vehicle h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.cj-pc-vehicle .model {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: rgba(247, 244, 239, 0.72);
+}
+
+.cj-pc-vehicle .price {
+  margin: 22px 0 0;
+  font-size: clamp(25px, 2.6vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.cj-pc-vehicle .suitable {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: rgba(247, 244, 239, 0.78);
+}
+
+.cj-pc-vehicle-note {
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(250, 248, 244, 0.16);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: rgba(247, 244, 239, 0.64);
+}
+
+.cj-pc-vehicles .cj-pc-r-link {
+  color: #e8c4b4;
+}
+
+/* ── 3. INCLUDED ────────────────────────────────────────────────────────── */
+.cj-pc-allowance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 24px;
+  margin: 0 0 32px;
+  padding: 20px 24px;
+  background: #fcfbf8;
+  border: 1px solid rgba(140, 59, 46, 0.24);
+  border-left: 3px solid var(--brick);
+  border-radius: 3px;
+}
+
+.cj-pc-allowance .k {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-pc-allowance .v {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.cj-pc-included-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 36px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.cj-pc-included-list li {
+  position: relative;
+  padding: 16px 0 16px 26px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #38332d;
+}
+
+.cj-pc-included-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 16px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brick);
+}
+
+/* ── 4. WHY ─────────────────────────────────────────────────────────────── */
+.cj-pc-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 34px;
+  border-top: 1px solid rgba(31, 31, 31, 0.26);
+}
+
+.cj-pc-why-item {
+  padding: 24px 0 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-pc-why-item .num {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--brick);
+}
+
+.cj-pc-why-item h3 {
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cj-pc-why-item p {
+  margin: 8px 0 0;
+  font-size: 13.8px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-pc-guide-note {
+  margin: 30px 0 0;
+  padding: 18px 22px;
+  border-left: 2px solid var(--brick);
+  background: rgba(140, 59, 46, 0.06);
+  font-size: 13px;
+  line-height: 1.75;
+  color: #4c463f;
+}
+
+/* ── 5. POPULAR ROUTES ──────────────────────────────────────────────────── */
+.cj-pc-route-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.cj-pc-route {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px 24px;
+  background: #fcfbf8;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cj-pc-route:hover {
+  border-color: rgba(140, 59, 46, 0.5);
+  transform: translateY(-2px);
+}
+
+.cj-pc-route .tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-pc-route h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-pc-route .go {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--brick);
+}
+
+/* ── 6 / 7. PRIVATE TRIPS & SMALL GROUPS ─────────────────────────────────── */
+.cj-pc-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.cj-pc-split h2 {
+  margin-top: 16px;
+  font-size: clamp(27px, 3vw, 40px);
+  line-height: 1.14;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.cj-pc-split p {
+  margin: 18px 0 0;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.cj-pc-contrast {
+  padding: 22px 24px;
+  background: #fcfbf8;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: #4c463f;
+}
+
+.cj-pc-small {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.cj-pc-small h2 {
+  margin-top: 14px;
+  font-size: clamp(24px, 2.6vw, 34px);
+}
+
+.cj-pc-small p {
+  margin: 14px 0 0;
+  max-width: 48em;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+
+.cj-pc-small .cj-pc-btn-row {
+  margin-top: 0;
+  flex-shrink: 0;
+}
+
+/* ── 8. FAQ ─────────────────────────────────────────────────────────────── */
+.cj-pc-faq {
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+}
+
+.cj-pc-faq details {
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-pc-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cj-pc-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.cj-pc-faq summary dt {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.cj-pc-faq summary i {
+  font-size: 20px;
+  font-style: normal;
+  color: var(--brick);
+  transition: transform 0.2s ease;
+}
+
+.cj-pc-faq details[open] summary i {
+  transform: rotate(45deg);
+}
+
+.cj-pc-faq dd {
+  margin: 0 0 20px;
+  max-width: 62em;
+  font-size: 14px;
+  line-height: 1.78;
+  color: var(--muted);
+}
+
+/* ── 9. FINAL CTA ───────────────────────────────────────────────────────── */
+.cj-pc-final {
+  background: var(--ink);
+  color: #f7f4ef;
+  text-align: center;
+}
+
+.cj-pc-final .cj-eyebrow {
+  justify-content: center;
+  color: #e8a895;
+}
+
+.cj-pc-final h2 {
+  margin-top: 18px;
+  font-size: clamp(28px, 3.4vw, 46px);
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.cj-pc-final p {
+  margin: 18px auto 0;
+  max-width: 48em;
+  font-size: 15px;
+  line-height: 1.78;
+  color: rgba(247, 244, 239, 0.78);
+}
+
+.cj-pc-final .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.cj-pc-final .cj-btn-outline {
+  border-color: rgba(247, 244, 239, 0.42);
+  color: #f7f4ef;
+}
+
+/* ── RESPONSIVE ─────────────────────────────────────────────────────────── */
+@media (max-width: 1020px) {
+  .cj-pc-why-grid,
+  .cj-pc-route-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cj-pc-split {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 860px) {
+  .cj-pc-sec {
+    padding: 64px 0;
+  }
+  .cj-pc-head,
+  .cj-pc-small,
+  .cj-pc-vehicle-grid,
+  .cj-pc-included-list,
+  .cj-pc-why-grid,
+  .cj-pc-route-grid {
+    grid-template-columns: 1fr;
+  }
+  .cj-pc-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+  .cj-pc-small {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .cj-pc-vehicles .cj-pc-btn-row .cj-btn,
+  .cj-pc-final .row .cj-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

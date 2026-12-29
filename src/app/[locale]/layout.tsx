@@ -117,18 +117,12 @@ export default async function LocaleLayout({
   const schema = (messages as unknown as { schema?: SchemaMessages }).schema;
   const offerName = (key: 'suv' | 'van') =>
     schema?.charterOffers?.[key]?.name ??
-    (locale === 'en'
-      ? key === 'suv'
-        ? 'Private Car & Driver — 5-seat SUV, by the day'
-        : 'Private Car & Driver — 7-seat van, by the day'
-      : key === 'suv'
-        ? 'Private Charter — 5-seat SUV, by the day'
-        : 'Private Charter — 7-seat van, by the day');
+    (key === 'suv'
+      ? 'Private Car & Driver — 5-Seat Premium SUV, by the day'
+      : 'Private Car & Driver — 7-Seat Premium MPV, by the day');
   const offerDescription = (key: 'suv' | 'van') =>
     schema?.charterOffers?.[key]?.description ??
-    (locale === 'en'
-      ? `${key === 'suv' ? 'A 5-seat SUV for 2–4 guests' : 'A 7-seat van for 5–6 guests'} with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.`
-      : `${key === 'suv' ? 'A 5-seat SUV for 2–4 guests' : 'A 7-seat van for 5–6 guests'} with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Insurance: Coverage details will be confirmed in your written quotation.`);
+    `${key === 'suv' ? 'A 5-seat premium SUV for 2–4 guests' : 'A 7-seat premium MPV for 5–6 guests'} with an English-speaking driver, fuel and tolls. Up to 300 km or 9 hours per day, whichever comes first. Exact vehicle model confirmed before booking and subject to availability. Insurance: Coverage details will be confirmed in your written quotation.`;
   const tourOffer = (key: 'route1' | 'route2' | 'route3') => ({
     name: schema?.tours?.[key]?.name ?? '',
     description: schema?.tours?.[key]?.description ?? '',
@@ -165,7 +159,7 @@ export default async function LocaleLayout({
         },
         description:
           messages.seo?.description ||
-          'Small-group journeys from Chengdu into Tibetan culture and Western China',
+          'Premium Private Car & Driver service in Sichuan from Chengdu',
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Chengdu',
@@ -349,11 +343,17 @@ export default async function LocaleLayout({
 
   const quoteHref = whatsappLink(WA_INQUIRY.general);
 
-  // Four primary entries in every locale: Private Trips, Small Groups, About,
-  // Get a Quote. Western Sichuan is a category inside Private Trips, never a
-  // parallel top-level business line. The quote CTA is the single primary CTA
-  // in the desktop nav and in the mobile drawer footer.
+  // Five primary entries in every locale. Private Car & Driver leads as the
+  // core acquisition business and is a direct link, never buried in a
+  // submenu. Private Trips is the value-added complete-itinerary service,
+  // Small Groups is an independent supplement, and Get a Quote remains the
+  // single highlighted CTA in the desktop nav and mobile drawer footer.
   const navItems: NavItem[] = [
+    {
+      id: 'private-car-driver',
+      label: tn('privateCarDriver'),
+      href: '/routes/private-charter',
+    },
     {
       id: 'private-trips',
       label: tn('privateTrips'),
@@ -382,11 +382,6 @@ export default async function LocaleLayout({
           label: tn('subnav.customJourneys.label'),
           description: tn('subnav.customJourneys.desc'),
           href: '/routes#custom',
-        },
-        {
-          label: tn('subnav.privateCarDriver.label'),
-          description: tn('subnav.privateCarDriver.desc'),
-          href: '/routes/private-charter',
         },
       ],
     },
@@ -461,8 +456,11 @@ export default async function LocaleLayout({
                 aria-label={tn('footerNav')}
                 className="flex flex-wrap justify-center gap-x-7 gap-y-3 text-[11px] tracking-[1.5px]"
               >
-                <Link href={`/${locale}/#three`} className="text-white/60 hover:text-white transition-colors">
-                  {tn('three')}
+                <Link
+                  href={`/${locale}/routes/private-charter`}
+                  className="text-white/60 hover:text-white transition-colors"
+                >
+                  {tn('privateCarDriver')}
                 </Link>
                 <Link href={`/${locale}/guides`} className="text-white/60 hover:text-white transition-colors">
                   {tn('guides')}
@@ -477,6 +475,27 @@ export default async function LocaleLayout({
               <SocialLinks tone="dark" label={tf('follow')} />
               <p>{tf('base')}</p>
               <p>{tf('copyright')}</p>
+              <p className="normal-case tracking-normal text-[9px] leading-relaxed">
+                DENZA D9 reference photo:{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Denza_D9_IAA_2023_1X7A0031.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Alexander-93 / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by-sa/4.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY-SA 4.0
+                </a>{' '}
+                (cropped)
+              </p>
             </div>
           </footer>
           <InquiryBar />

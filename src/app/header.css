@@ -559,48 +559,33 @@
 }
 
 
-/* Slightly tighter desktop nav between the breakpoint and wide screens so
-   Spanish, the longest locale, still clears the brand and the quote CTA. */
-@media (min-width: 1024px) and (max-width: 1199px) {
+/* Five primary entries (Private Car & Driver first) need tighter spacing
+   between the desktop breakpoint and wide screens so the longest locale,
+   Spanish, still clears the brand and the language switcher. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  /* Keep the five entries inside the middle grid column instead of centring
+     them absolutely, so even the longest locale (Spanish) cannot collide
+     with the brand mark or the language switcher. */
   .cj-desktop-nav {
-    gap: 14px;
+    position: static;
+    transform: none;
+    justify-self: center;
+    width: 100%;
+    gap: clamp(8px, 1vw, 14px);
   }
 
   .cj-nav-link {
-    font-size: 12px;
-    letter-spacing: 0.02em;
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+
+  .cj-nav-link--cta {
+    padding: 0 11px;
+    font-size: 11px;
   }
 
   .cj-header-right {
-    gap: 10px;
-  }
-
-  .cj-header-quote {
-    padding: 0 14px;
-    font-size: 12px;
-  }
-}
-
-
-/* Slightly tighter desktop nav between the breakpoint and wide screens so
-   Spanish, the longest locale, still clears the brand and the quote CTA. */
-@media (min-width: 1024px) and (max-width: 1199px) {
-  .cj-desktop-nav {
-    gap: 14px;
-  }
-
-  .cj-nav-link {
-    font-size: 12px;
-    letter-spacing: 0.02em;
-  }
-
-  .cj-header-right {
-    gap: 10px;
-  }
-
-  .cj-header-quote {
-    padding: 0 14px;
-    font-size: 12px;
+    gap: 8px;
   }
 }
 
