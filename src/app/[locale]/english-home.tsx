@@ -21,14 +21,8 @@ import '../private-car-home.css';
  * never as long-form essays on this page.
  */
 
-/** Real Western Sichuan vehicle / road / mountain photographs — no unrelated destinations. */
+/** Real Western Sichuan mountain / road photographs — no unrelated destinations. */
 const HERO_FRAMES = [
-  {
-    src: '/images/fleet-cayenne-sichuan.jpg',
-    mobileSrc: '/images/fleet-cayenne-sichuan-mobile.jpg',
-    objectPosition: 'center 70%',
-    captionKey: 'photoVehicle',
-  },
   { src: '/images/hero-gongga.jpg', captionKey: 'photo2' },
   { src: '/images/hero-ya318.jpg', captionKey: 'photo4' },
   { src: '/images/hero-genie.jpg', captionKey: 'photo3' },
@@ -47,8 +41,6 @@ export default async function EnglishHome({ locale }: { locale: string }) {
 
   const heroSlides: HeroSlide[] = HERO_FRAMES.map((f) => ({
     src: f.src,
-    mobileSrc: 'mobileSrc' in f ? f.mobileSrc : undefined,
-    objectPosition: 'objectPosition' in f ? f.objectPosition : undefined,
     caption: th(f.captionKey as any),
   }));
   const heroSlideLabels = HERO_FRAMES.map((_f, i) =>

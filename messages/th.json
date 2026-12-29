@@ -79,8 +79,7 @@
     "photo5": "พระราชวังโปตาลา · ลาซา",
     "slideOf": "ภาพที่ {n} จาก {total}",
     "previousSlide": "ภาพก่อนหน้า",
-    "nextSlide": "ภาพถัดไป",
-    "photoVehicle": "Porsche Cayenne · เสฉวนตะวันตก (รถตัวอย่าง)"
+    "nextSlide": "ภาพถัดไป"
   },
   "expect": {
     "label": "มากกว่าโปสการ์ด",

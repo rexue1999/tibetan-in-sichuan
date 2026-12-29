@@ -79,8 +79,7 @@
     "photo5": "El Palacio Potala · Lhasa",
     "slideOf": "Diapositiva {n} de {total}",
     "previousSlide": "Fotografía anterior",
-    "nextSlide": "Fotografía siguiente",
-    "photoVehicle": "Porsche Cayenne · Sichuan occidental (vehículo de referencia)"
+    "nextSlide": "Fotografía siguiente"
   },
   "expect": {
     "label": "Más allá de la postal",

@@ -79,8 +79,7 @@
     "photo5": "The Potala Palace · Lhasa",
     "slideOf": "Slide {n} of {total}",
     "previousSlide": "Previous photograph",
-    "nextSlide": "Next photograph",
-    "photoVehicle": "Porsche Cayenne · western Sichuan (reference vehicle)"
+    "nextSlide": "Next photograph"
   },
   "expect": {
     "label": "Beyond the postcard",

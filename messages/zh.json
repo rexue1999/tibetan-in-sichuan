@@ -79,8 +79,7 @@
     "photo5": "布达拉宫 · 拉萨",
     "slideOf": "第 {n} 张，共 {total} 张",
     "previousSlide": "上一张照片",
-    "nextSlide": "下一张照片",
-    "photoVehicle": "保时捷 Cayenne · 川西（参考用车）"
+    "nextSlide": "下一张照片"
   },
   "expect": {
     "label": "不止于明信片",
