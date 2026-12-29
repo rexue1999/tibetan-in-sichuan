@@ -1,0 +1,423 @@
+/* Named private tours (Xiling Snow Mountain, Guergou + Bipenggou).
+   Scoped to .cj-pt-* so existing product and hub styles are untouched. */
+
+.cj-pt {
+  padding-top: 64px;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+.cj-pt-hero {
+  position: relative;
+  min-height: 74vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: #23211e;
+}
+
+.cj-pt-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.cj-pt-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 22, 20, 0.28) 0%,
+    rgba(24, 22, 20, 0.58) 55%,
+    rgba(24, 22, 20, 0.84) 100%
+  );
+}
+
+.cj-pt-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 96px 40px 60px;
+  color: #fff;
+}
+
+.cj-pt-hero-kicker {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #e8a895;
+  margin-bottom: 14px;
+}
+
+.cj-pt-hero h1 {
+  font-size: clamp(32px, 4.6vw, 58px);
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -0.022em;
+  max-width: 17em;
+}
+
+.cj-pt-hero-tagline {
+  margin-top: 14px;
+  font-size: clamp(15px, 1.6vw, 19px);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 44em;
+}
+
+.cj-pt-hero-meta {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  align-items: center;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.cj-pt-hero-caption {
+  margin-top: 18px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.cj-pt-body {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 40px 96px;
+}
+
+.cj-pt-lead {
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.78;
+  color: var(--muted);
+  max-width: 46em;
+}
+
+.cj-pt-quick {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cj-pt-quick-card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 22px;
+}
+
+.cj-pt-quick-card .k {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brick);
+  margin-bottom: 8px;
+}
+
+.cj-pt-quick-card .v {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.cj-pt-sec {
+  margin-top: 72px;
+}
+
+.cj-pt-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-pt-sec h2 {
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.cj-pt-sec-head .kicker {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-pt-stops {
+  display: grid;
+  gap: 14px;
+}
+
+.cj-pt-stop {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 20px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 22px 24px;
+}
+
+.cj-pt-stop .label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brick);
+  padding-top: 3px;
+}
+
+.cj-pt-stop h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cj-pt-stop p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.cj-pt-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+}
+
+.cj-pt-highlights li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 16px 18px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.cj-pt-highlights .mark {
+  color: var(--brick);
+  flex: 0 0 auto;
+}
+
+.cj-pt-note {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink);
+  background: var(--cream);
+  border-left: 3px solid var(--brick);
+  padding: 16px 20px;
+}
+
+.cj-pt-vehicles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cj-pt-vehicle {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 24px;
+}
+
+.cj-pt-vehicle h3 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-pt-vehicle .model {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brick);
+}
+
+.cj-pt-vehicle p {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-pt-pricebox {
+  background: #1f1f1f;
+  color: #fff;
+  border-radius: var(--r);
+  padding: 32px;
+}
+
+.cj-pt-pricebox h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.cj-pt-pricebox p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.cj-pt-pricebox .fine {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.cj-pt-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.cj-pt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ink);
+  color: var(--cream);
+  padding: 15px 28px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.cj-pt-btn:hover {
+  background: var(--brick);
+  transform: translateY(-1px);
+}
+
+.cj-pt-btn--light {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.cj-pt-btn--light:hover {
+  background: var(--brick);
+  color: #fff;
+}
+
+.cj-pt-textlink {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brick);
+  text-decoration: none;
+}
+
+.cj-pt-boundaries {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.cj-pt-boundaries li::marker {
+  color: var(--brick);
+}
+
+.cj-pt-related {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cj-pt-related a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 20px 22px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s;
+}
+
+.cj-pt-related a:hover {
+  border-color: var(--brick);
+}
+
+.cj-pt-related .k {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-pt-related .n {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cj-pt-related .go {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+@media (max-width: 860px) {
+  .cj-pt-hero-inner {
+    padding: 72px 24px 44px;
+  }
+  .cj-pt-body {
+    padding: 48px 24px 72px;
+  }
+  .cj-pt-quick,
+  .cj-pt-vehicles,
+  .cj-pt-highlights,
+  .cj-pt-related {
+    grid-template-columns: 1fr;
+  }
+  .cj-pt-stop {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .cj-pt-pricebox {
+    padding: 24px;
+  }
+}

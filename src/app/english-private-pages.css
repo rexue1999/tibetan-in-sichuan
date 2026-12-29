@@ -268,6 +268,115 @@
   color: var(--muted);
 }
 
+/* Featured private tours (Xiling Snow Mountain / Guergou + Bipenggou) */
+.cj-en-r-featured {
+  margin-top: 44px;
+}
+
+.cj-en-r-featured-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-bottom: 20px;
+}
+
+.cj-en-r-featured-head h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-en-r-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cj-en-r-tourcard {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.cj-en-r-tourcard:hover {
+  transform: translateY(-3px);
+  border-color: var(--brick);
+  box-shadow: 0 16px 36px rgba(60, 45, 30, 0.1);
+}
+
+.cj-en-r-tourcard .pic {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #e8e2d9;
+}
+
+.cj-en-r-tourcard .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cj-en-r-tourcard .body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cj-en-r-tourcard .dur {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-r-tourcard h4 {
+  margin-top: 10px;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-en-r-tourcard .desc {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-en-r-tourcard .go {
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-r-tourcard .caption {
+  margin-top: 6px;
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+@media (max-width: 860px) {
+  .cj-en-r-featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .cj-en-r-actions {
   display: flex;
   flex-wrap: wrap;
@@ -726,6 +835,14 @@
   font-size: 15px;
   font-weight: 600;
   line-height: 1.3;
+}
+
+.cj-en-pc-rates .model {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--brick);
 }
 
 .cj-en-pc-rates .seats {

@@ -11,7 +11,7 @@ import { whatsappLink, WA_INQUIRY } from '../../content/company';
  * Styling lives in `english-private-car.css`, imported by `english-home.tsx`.
  */
 
-type Rate = { vehicle: string; seats: string; price: string };
+type Rate = { vehicle: string; model?: string; seats: string; price: string };
 type ServiceCard = { title: string; text: string; cta: string };
 type WhyItem = { title: string; text: string };
 type RouteIdea = { tag: string; title: string; text: string };
@@ -30,6 +30,7 @@ export async function EnglishPriceBand({ locale }: { locale: string }) {
           <h2 className="cj-display">{t('price.title')}</h2>
           <p className="cj-en-price-lead">{t('price.lead')}</p>
           <p className="cj-en-price-luggage">{t('price.luggage')}</p>
+          <p className="cj-en-price-note">{t('price.vehicleNote')}</p>
           <p className="cj-en-price-note">{t('price.note')}</p>
         </div>
 
@@ -40,6 +41,7 @@ export async function EnglishPriceBand({ locale }: { locale: string }) {
               <li key={rate.vehicle}>
                 <span className="v">
                   {rate.vehicle}
+                  {rate.model && <span className="model">{rate.model}</span>}
                   <span className="seats">{rate.seats}</span>
                 </span>
                 <span className="amt">{rate.price}</span>

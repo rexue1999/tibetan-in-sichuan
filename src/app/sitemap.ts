@@ -41,6 +41,9 @@ const CHARTER_UPDATED = '2026-12-28';
 /** Small-group route pages: copy refreshed on 2026-12-20, untouched since. */
 const ROUTE_UPDATED = '2026-12-20';
 
+/** Two named private tours launched in all four locales. */
+const PRIVATE_TOUR_UPDATED = '2026-12-29';
+
 /** Booking page gained the link to the charter page in every locale. */
 const BOOKING_UPDATED = '2026-12-28';
 
@@ -114,7 +117,13 @@ export default function sitemap() {
     for (const route of allRoutes) {
       entries.push({
         url: `${SITE_URL}/${locale}/routes/${route.slug}`,
-        lastModified: new Date(route.kind === 'charter' ? CHARTER_UPDATED : ROUTE_UPDATED),
+        lastModified: new Date(
+          route.kind === 'private-tour'
+            ? PRIVATE_TOUR_UPDATED
+            : route.kind === 'charter'
+              ? CHARTER_UPDATED
+              : ROUTE_UPDATED
+        ),
         changeFrequency: 'monthly',
         priority: route.priority,
       });

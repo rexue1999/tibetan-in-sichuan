@@ -2,8 +2,9 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { locales, defaultLocale } from '../../../i18n';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
+import { getRoute } from '../../../content/routes';
 import { SocialLinks } from '../../../components/SocialLinks';
-import { contactChannels, CONTACT, type ContactChannel } from '../../../content/company';
+import { contactChannels, CONTACT, whatsappLink, WA_INQUIRY, type ContactChannel } from '../../../content/company';
 
 /** Presentation for each contact channel. Link data comes from `contactChannels`. */
 const channelStyle: Record<ContactChannel, { icon: JSX.Element; color: string }> = {
@@ -74,7 +75,13 @@ export async function generateMetadata({
   };
 }
 
-export default async function BookingPage({ params: { locale } }: { params: { locale: string } }) {
+export default async function BookingPage({
+  params: { locale },
+  searchParams,
+}: {
+  params: { locale: string };
+  searchParams?: { product?: string };
+}) {
   setRequestLocale(locale);
   const tb = await getTranslations({ locale, namespace: 'booking' });
   const th = await getTranslations({ locale, namespace: 'howItWorks' });
@@ -82,6 +89,21 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
   // Reuse the footer's label rather than duplicating the same four strings
   // into the booking namespace.
   const tf = await getTranslations({ locale, namespace: 'footer' });
+
+  // A product link from a private-tour detail page carries the slug so the
+  // WhatsApp inquiry starts with the exact route name and slug. No database
+  // or form changes are needed: the team records it in ops notes/source.
+  const productRoute = searchParams?.product ? getRoute(searchParams.product) : undefined;
+  const productName = productRoute && productRoute.kind === 'private-tour'
+    ? tr(`${productRoute.key}.name` as any)
+    : undefined;
+  const trEn = await getTranslations({ locale: 'en', namespace: 'routes' });
+  const productNameEn = productRoute && productRoute.kind === 'private-tour'
+    ? trEn(`${productRoute.key}.name` as any)
+    : undefined;
+  const whatsappHref = productRoute && productNameEn
+    ? whatsappLink(WA_INQUIRY.product(productNameEn, productRoute.slug))
+    : contactChannels[0].href;
 
   return (
     <>
@@ -100,6 +122,20 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
       {/* Contact Methods */}
       <section className="py-20 px-6 bg-white">
         <div className="max-w-3xl mx-auto">
+          {productRoute && productName && (
+            <div className="mb-8 border border-[#8C3B2E]/30 bg-[#F5F2ED] rounded-sm p-4 text-center">
+              <p className="text-xs tracking-[1px] text-stone-600">
+                {tb('productLabel')} <strong className="text-[#1F1F1F]">{productName}</strong>
+                {' · '}
+                <Link
+                  href={`/${locale}/routes/${productRoute.slug}`}
+                  className="text-[#8C3B2E] underline underline-offset-2"
+                >
+                  {tb('productView')}
+                </Link>
+              </p>
+            </div>
+          )}
           {/*
             Three columns only from `md`, not `sm`. At 640–767px each column is
             ~137px wide but `info@chengdujourneys.com` needs ~240px, so the
@@ -114,6 +150,7 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
               // actually goes, which the card does not otherwise say.
               const buttonText =
                 key === 'email' ? tb('emailHandle' as any) : CONTACT.phoneDisplay;
+              const channelHref = key === 'whatsapp' ? whatsappHref : href;
               return (
                 <div key={key} className="border border-stone-200 rounded-sm p-5 sm:p-6 flex flex-col items-center text-center gap-3">
                   <div className="text-stone-600 mb-1">{icon}</div>
@@ -130,7 +167,7 @@ export default async function BookingPage({ params: { locale } }: { params: { lo
                     flex item shrink instead of escaping the card border.
                   */}
                   <a
-                    href={href}
+                    href={channelHref}
                     {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                     className={`inline-flex items-center justify-center min-w-0 max-w-full py-2.5 text-center leading-snug rounded-sm transition-all mt-auto font-medium ${
                       key === 'email'

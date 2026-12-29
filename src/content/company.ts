@@ -171,13 +171,15 @@ export const WA_INQUIRY = {
   general:
     "Hi Chengdu Journeys, I'd like to ask about a trip to Western Sichuan. Dates: ___ · Travellers: ___",
   charter:
-    "Hi Chengdu Journeys, I'd like to ask about hiring a private car with an English-speaking driver (5-seat SUV ¥1,200/day or 7-seat van ¥1,500/day). Dates: ___ · Travellers: ___",
+    "Hi Chengdu Journeys, I'd like to ask about Premium Private Transportation in Sichuan (5-Seat Premium SUV ¥1,200/day or 7-Seat Premium MPV ¥1,500/day, exact model confirmed before booking). Dates: ___ · Travellers: ___",
   trips:
     "Hi Chengdu Journeys, I'm looking at your trips and would like help choosing one. Dates: ___ · Travellers: ___",
   guides:
     "Hi Chengdu Journeys, I read your travel guides and have a question. Dates: ___ · Travellers: ___",
   booking:
     "Hi Chengdu Journeys, I'd like to ask about booking a trip. Trip: ___ · Dates: ___ · Travellers: ___",
+  product: (name: string, slug: string) =>
+    `Hi Chengdu Journeys, I'd like a quote for "${name}" (${slug}). Dates: ___ · Travellers: ___ · Vehicle preference: ___ · Notes: ___`,
   route: (name: string) =>
     `Hi Chengdu Journeys, I'd like to ask about the "${name}" trip. Dates: ___ · Travellers: ___`,
   guide: (title: string) =>
@@ -185,7 +187,7 @@ export const WA_INQUIRY = {
   /* English-homepage entry points (Phase 1, English only). Kept alongside the
      older templates so existing locale pages keep their prefilled text. */
   privateCharter:
-    "Hi Chengdu Journeys, I'd like a quote for Private Car & Driver with an English-speaking driver. Travel dates: ___ · Travellers: ___ · Days: ___ · Pickup location: ___ · Where we'd like to go: ___",
+    "Hi Chengdu Journeys, I'd like a quote for Premium Private Transportation in Sichuan with a private vehicle and English-speaking driver. Travel dates: ___ · Travellers: ___ · Days: ___ · Pickup location: ___ · Where we'd like to go: ___",
   dayTrip:
     "Hi Chengdu Journeys, I'd like a quote for a private day trip from Chengdu. Travel date: ___ · Travellers: ___ · Pickup location: ___ · Places we'd like to visit: ___",
   westernSichuan:

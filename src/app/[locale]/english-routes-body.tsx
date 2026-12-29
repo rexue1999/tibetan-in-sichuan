@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import RouteCard from './route-card';
-import { itineraryRoutes, charterRoute } from '../../content/routes';
+import { itineraryRoutes, charterRoute, privateTours } from '../../content/routes';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import '../english-private-pages.css';
 
@@ -33,6 +33,13 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
   const dayIdeas = (t.raw('dayTrips.cards') as Idea[]) ?? [];
   const westIdeas = (t.raw('westernSichuan.cards') as Idea[]) ?? [];
   const customPoints = (t.raw('custom.points') as string[]) ?? [];
+  const featured = (t.raw('westernSichuan.featured') as {
+    title: string;
+    subtitle: string;
+    cta: string;
+    caption: string;
+  }) ?? null;
+  const cardsByKey = (t.raw('westernSichuan.cardsByKey') as Record<string, { text: string }>) ?? {};
 
   return (
     <article className="cj-en-routes">
@@ -108,6 +115,9 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
             <Link href={`/${locale}/routes/${charterRoute.slug}`} className="cj-en-r-link">
               {t('dayTrips.detail')} <span aria-hidden>→</span>
             </Link>
+            <Link href={`/${locale}/routes/${privateTours[0]?.slug ?? ''}`} className="cj-en-r-link">
+              {t('dayTrips.productLink')} <span aria-hidden>→</span>
+            </Link>
           </div>
         </div>
       </section>
@@ -132,6 +142,36 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
               </article>
             ))}
           </div>
+
+          {featured && (
+            <div className="cj-en-r-featured">
+              <div className="cj-en-r-featured-head">
+                <h3>{featured.title}</h3>
+                <p className="cj-en-r-side">{featured.subtitle}</p>
+              </div>
+              <div className="cj-en-r-featured-grid">
+                {privateTours.map((tour) => (
+                  <Link
+                    key={tour.slug}
+                    href={`/${locale}/routes/${tour.slug}`}
+                    className="cj-en-r-tourcard"
+                  >
+                    <div className="pic">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={tour.image} alt={tr(`${tour.key}.name` as any)} loading="lazy" />
+                    </div>
+                    <div className="body">
+                      <p className="dur">{tr(`${tour.key}.duration` as any)}</p>
+                      <h4>{tr(`${tour.key}.name` as any)}</h4>
+                      <p className="desc">{cardsByKey[tour.key]?.text ?? ''}</p>
+                      <p className="caption">{featured.caption}</p>
+                      <span className="go">{featured.cta} →</span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
 
           <div className="cj-en-r-actions">
             <a

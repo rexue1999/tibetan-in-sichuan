@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
-import { charterRoute } from '../../content/routes';
+import { charterRoute, privateTours } from '../../content/routes';
 import '../english-private-pages.css';
 
 /**
@@ -19,7 +19,7 @@ import '../english-private-pages.css';
  *  - Styling lives under `.cj-en-pc-*` in english-private-pages.css
  */
 
-type Rate = { vehicle: string; seats: string; price: string; unit: string };
+type Rate = { vehicle: string; model?: string; text?: string; seats: string; price: string; unit: string };
 type Fact = { k: string; v: string };
 type TermCard = { title: string; text: string };
 type Step = { title: string; text: string };
@@ -153,6 +153,7 @@ export default async function EnglishPrivateCharter({
               <h2 className="cj-en-r-display">{t('pricing.title')}</h2>
               <p className="cj-en-pc-pricing-sub">{t('pricing.subtitle')}</p>
               <p className="cj-en-pc-pricing-note">{t('pricing.note')}</p>
+              <p className="cj-en-pc-pricing-note">{t('pricing.vehicleNote')}</p>
               <div className="cj-en-r-actions">
                 <a
                   href={quoteHref}
@@ -172,6 +173,8 @@ export default async function EnglishPrivateCharter({
                   <li key={rate.vehicle}>
                     <span className="v">
                       {rate.vehicle}
+                      {rate.model && <span className="model">{rate.model}</span>}
+                      {rate.text && <span className="model">{rate.text}</span>}
                       <span className="seats">{rate.seats}</span>
                     </span>
                     <span className="amt">
@@ -352,6 +355,21 @@ export default async function EnglishPrivateCharter({
                     {detailedRoutes.westernLink} <span aria-hidden>→</span>
                   </Link>
                 </li>
+              </ul>
+            </div>
+            <div className="cj-en-pc-guides" style={{ marginTop: 22 }}>
+              <div>
+                <p className="subhead">{t('routes.featuredToursTitle')}</p>
+                <p className="cj-en-pc-guides-sub">{t('routes.featuredToursSubtitle')}</p>
+              </div>
+              <ul className="cj-en-pc-guide-links">
+                {privateTours.map((tour) => (
+                  <li key={tour.slug}>
+                    <Link href={`/${locale}/routes/${tour.slug}`}>
+                      {t(`routes.featuredTours.${tour.key}` as any)} <span aria-hidden>→</span>
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

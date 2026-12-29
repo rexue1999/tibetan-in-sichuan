@@ -2,6 +2,7 @@ import { getTranslations, getMessages, setRequestLocale } from 'next-intl/server
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ItinerarySection from './itinerary-section';
+import PrivateTourDetail from './private-tour-detail';
 import EnglishPrivateCharter from '../../english-private-charter';
 import { locales } from '../../../../i18n';
 import {
@@ -71,9 +72,21 @@ export async function generateMetadata({
   // price section overrides `priceHead`.
   const seoTitle = routeData.seoTitle as string | undefined;
   const seoDesc = routeData.seoDesc as string | undefined;
-  const description = seoDesc ?? tr(`${route.key}.description` as any);
+  // Named private tours carry their SEO copy in the `privateTours` namespace
+  // beside their full four-language product content.
+  const privateCopy = route.kind === 'private-tour'
+    ? (((messages as any).privateTours?.[route.key] ?? {}) as Record<string, unknown>)
+    : null;
+  const description =
+    (privateCopy?.seoDesc as string | undefined) ??
+    seoDesc ??
+    tr(`${route.key}.description` as any);
 
-  const title = seoTitle ?? `${name} | ${tagline} - Chengdu Journeys`;
+  const title =
+    (privateCopy?.seoTitle as string | undefined) ??
+    seoTitle ??
+    `${name} | ${tagline} - Chengdu Journeys`;
+
   const path = `/routes/${slug}`;
   const ogImage = ogImageFor(route.image);
 
@@ -123,6 +136,61 @@ export default async function RouteDetail({
   if (!route) notFound();
 
   const tr = await getTranslations({ locale, namespace: 'routes' });
+
+  // Named private tours are quoted on request: no published package price, no
+  // fixed departure, no AggregateRating or Review. BreadcrumbList + TouristTrip
+  // describe the itinerary that is actually shown on the page.
+  if (route.kind === 'private-tour') {
+    const messages = await getMessages({ locale });
+    const copy = ((messages as any).privateTours?.[route.key] ?? {}) as {
+      name?: string;
+      description?: string;
+      itinerary?: { label: string; title: string }[];
+    };
+    const breadcrumbJsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: tr('labels.home' as any), item: `${SITE_URL}/${locale}` },
+        { '@type': 'ListItem', position: 2, name: tr('labels.trips' as any), item: `${SITE_URL}/${locale}/routes` },
+        { '@type': 'ListItem', position: 3, name: copy.name ?? '', item: `${SITE_URL}/${locale}/routes/${slug}` },
+      ],
+    };
+    const touristTripJsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'TouristTrip',
+      name: copy.name ?? '',
+      description: copy.description ?? '',
+      url: `${SITE_URL}/${locale}/routes/${slug}`,
+      image: `${SITE_URL}${route.image.split('?')[0]}`,
+      inLanguage: locale,
+      ...(copy.itinerary?.length
+        ? {
+            itinerary: {
+              '@type': 'ItemList',
+              itemListElement: copy.itinerary.map((stop, i) => ({
+                '@type': 'ListItem',
+                position: i + 1,
+                name: `${stop.label}: ${stop.title}`,
+              })),
+            },
+          }
+        : {}),
+    };
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(touristTripJsonLd) }}
+        />
+        <PrivateTourDetail locale={locale} route={route} />
+      </>
+    );
+  }
 
   // Private Charter is a dedicated landing page for every locale. Handled
   // before the generic template reads route4 itinerary/FAQ fields, which are
