@@ -189,7 +189,7 @@ export default async function ReviewsPage({ params: { locale } }: { params: { lo
                     <div>
                       <div className="text-sm font-medium">{r.name}</div>
                       <div className="text-[10px] tracking-[2px] uppercase text-stone-400 mt-1">
-                        {r.country} · {r.date}
+                        {[r.country, r.date].filter(Boolean).join(' · ')}
                       </div>
                     </div>
                     {typeof r.rating === 'number' && <Stars rating={r.rating} />}

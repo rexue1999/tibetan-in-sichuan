@@ -58,7 +58,7 @@ const GUIDES_HUB_UPDATED: Record<string, string> = {
 /** Every guide page gained the contextual "Plan this trip" module. */
 const GUIDE_UPDATED = '2026-12-28';
 
-const REVIEWS_UPDATED = '2026-12-20';
+const REVIEWS_UPDATED = '2026-12-29';
 
 export default function sitemap() {
   const entries: {

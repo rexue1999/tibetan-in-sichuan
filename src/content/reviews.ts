@@ -62,6 +62,32 @@ export type Review = {
 export const reviews: Review[] = [
   // Newest first.
   {
+    id: 'maren-viol-2026-12',
+    name: 'Maren Viol',
+    // The original message shows a +84 number, but no stated nationality.
+    // Leave country blank rather than guess; the page omits it when empty.
+    country: '',
+    route: null,
+    date: 'December 2026',
+    dateISO: '2026-12-29',
+    text: {
+      en: 'Thank you so much for everything Aaron! We had a great time.',
+      es: '¡Muchas gracias por todo, Aaron! Lo pasamos genial.',
+      th: 'ขอบคุณมาก ๆ สำหรับทุกอย่าง Aaron! เราสนุกมากเลยค่ะ',
+      zh: '非常感谢你做的一切，Aaron！我们玩得特别开心。',
+    },
+    verified: true,
+    published: true,
+    images: [
+      {
+        src: '/images/reviews/maren-review.jpg',
+        width: 760,
+        height: 182,
+        alt: 'Message from Maren Viol thanking Aaron after their West Sichuan journey',
+      },
+    ],
+  },
+  {
     id: 'martina-vilardo-2026-08',
     name: 'Martina Vilardo',
     country: 'Italy',
