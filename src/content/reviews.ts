@@ -48,9 +48,11 @@ export type Review = {
    */
   text: Partial<Record<'en' | 'es' | 'th' | 'zh', string>> & { en: string };
   /**
-   * Optional screenshot(s) of the original message, shown beside the text so
-   * the review reads as a real chat rather than site copy. Paths are relative
-   * to /public. Keep these cropped to the guest's own words.
+   * Optional screenshot(s) of the original chat, shown beside the text so the
+   * review reads as a real conversation rather than site copy. Paths are
+   * relative to /public. Keep enough surrounding context (the guest's name,
+   * our preceding message, timestamps) to look credible, while redacting
+   * phone numbers, avatars and internal group names.
    */
   images?: { src: string; width: number; height: number; alt: string }[];
   /** true once you have the original message on file. */
@@ -80,10 +82,10 @@ export const reviews: Review[] = [
     published: true,
     images: [
       {
-        src: '/images/reviews/maren-review.jpg',
+        src: '/images/reviews/maren-review.jpg?v=2',
         width: 760,
-        height: 182,
-        alt: 'Message from Maren Viol thanking Aaron after their West Sichuan journey',
+        height: 935,
+        alt: 'WeChat exchange with Maren Viol after their West Sichuan journey, ending with her thank-you message',
       },
     ],
   },
