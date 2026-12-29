@@ -52,6 +52,20 @@ export default function DesktopNav({
     <nav ref={navRef} className="cj-desktop-nav" aria-label={label}>
       {items.map((item) => {
         if (!item.children?.length) {
+          if (item.externalHref) {
+            return (
+              <div key={item.id} className="cj-nav-item">
+                <a
+                  href={item.externalHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`cj-nav-link${item.cta ? ' cj-nav-link--cta' : ''}`}
+                >
+                  {item.label}
+                </a>
+              </div>
+            );
+          }
           return (
             <div key={item.id} className="cj-nav-item">
               <Link

@@ -317,12 +317,12 @@
   color: #6f675c;
 }
 
-.cj-header-quote {
+.cj-nav-link--cta {
   display: none;
 }
 
 @media (min-width: 1024px) {
-  .cj-header-quote {
+  .cj-nav-link--cta {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -340,9 +340,14 @@
     transition: background 0.2s ease;
   }
 
-  .cj-header-quote:hover,
-  .cj-header-quote:focus-visible {
+  .cj-nav-link--cta::after {
+    display: none;
+  }
+
+  .cj-nav-link--cta:hover,
+  .cj-nav-link--cta:focus-visible {
     background: #000;
+    color: #faf8f4;
   }
 }
 

@@ -21,28 +21,19 @@ import { routes as allRoutes } from '../content/routes';
  * Pages that did not change in a locale keep their older date instead of
  * inheriting a neighbour's timestamp.
  */
-const HOME_UPDATED: Record<string, string> = {
-  en: '2026-12-28',
-  es: '2026-12-20',
-  zh: '2026-12-20',
-  th: '2026-12-20',
-};
-
-const ROUTES_HUB_UPDATED: Record<string, string> = {
-  en: '2026-12-28',
-  es: '2026-12-20',
-  zh: '2026-12-20',
-  th: '2026-12-20',
-};
+const HOME_UPDATED = '2026-12-29';
 
 /** Charter page gained the Siguniang / Tagong sections in every locale. */
 const CHARTER_UPDATED = '2026-12-28';
 
-/** Small-group route pages: copy refreshed on 2026-12-20, untouched since. */
-const ROUTE_UPDATED = '2026-12-20';
+/** Small-group route pages: breadcrumb and Small Groups links updated on 2026-12-29. */
+const ROUTE_UPDATED = '2026-12-29';
 
 /** Two named private tours launched in all four locales. */
 const PRIVATE_TOUR_UPDATED = '2026-12-29';
+
+/** Navigation / IA integration: Private Trips hub + independent Small Groups. */
+const IA_UPDATED = '2026-12-29';
 
 /** Booking page gained the link to the charter page in every locale. */
 const BOOKING_UPDATED = '2026-12-28';
@@ -80,7 +71,7 @@ export default function sitemap() {
   for (const locale of locales) {
     entries.push({
       url: `${SITE_URL}/${locale}`,
-      lastModified: new Date(HOME_UPDATED[locale] ?? '2026-12-20'),
+      lastModified: new Date(HOME_UPDATED),
       changeFrequency: 'weekly',
       priority: 1,
     });
@@ -100,9 +91,15 @@ export default function sitemap() {
     // Routes hub + individual route pages.
     entries.push({
       url: `${SITE_URL}/${locale}/routes`,
-      lastModified: new Date(ROUTES_HUB_UPDATED[locale] ?? '2026-12-20'),
+      lastModified: new Date(IA_UPDATED),
       changeFrequency: 'weekly',
-      priority: 0.8,
+      priority: 0.85,
+    });
+    entries.push({
+      url: `${SITE_URL}/${locale}/small-groups`,
+      lastModified: new Date(IA_UPDATED),
+      changeFrequency: 'monthly',
+      priority: 0.85,
     });
 
     // The positioning landing page. Priority sits just under the homepage

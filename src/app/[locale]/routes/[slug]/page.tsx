@@ -13,7 +13,7 @@ import {
   OG_IMAGE_HEIGHT,
 } from '../../../../lib/seo';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
-import { routes, getRoute } from '../../../../content/routes';
+import { routes, itineraryRoutes, getRoute } from '../../../../content/routes';
 
 /** Prerender every route page for every locale at build time. */
 export function generateStaticParams() {
@@ -147,13 +147,17 @@ export default async function RouteDetail({
       description?: string;
       itinerary?: { label: string; title: string }[];
     };
+    const category = route.key === 'xiling'
+      ? { name: tr('labels.chengduDayTrips' as any), href: '/routes#day-trips' }
+      : { name: tr('labels.shortGetaways' as any), href: '/routes#short-getaways' };
     const breadcrumbJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: tr('labels.home' as any), item: `${SITE_URL}/${locale}` },
-        { '@type': 'ListItem', position: 2, name: tr('labels.trips' as any), item: `${SITE_URL}/${locale}/routes` },
-        { '@type': 'ListItem', position: 3, name: copy.name ?? '', item: `${SITE_URL}/${locale}/routes/${slug}` },
+        { '@type': 'ListItem', position: 2, name: tr('labels.privateTrips' as any), item: `${SITE_URL}/${locale}/routes` },
+        { '@type': 'ListItem', position: 3, name: category.name, item: `${SITE_URL}/${locale}${category.href}` },
+        { '@type': 'ListItem', position: 4, name: copy.name ?? '', item: `${SITE_URL}/${locale}/routes/${slug}` },
       ],
     };
     const touristTripJsonLd = {
@@ -209,8 +213,8 @@ export default async function RouteDetail({
         {
           '@type': 'ListItem',
           position: 2,
-          name: tr('labels.trips' as any),
-          item: `${SITE_URL}/${locale}#trips`,
+          name: tr('labels.privateTrips' as any),
+          item: `${SITE_URL}/${locale}/routes`,
         },
         {
           '@type': 'ListItem',
@@ -305,12 +309,11 @@ export default async function RouteDetail({
   };
 
   const homeLabel = tr('labels.home' as any);
-  const tripsLabel = tr('labels.trips' as any);
   const routeName = tr(`${route.key}.name` as any);
 
-  // The other two small-group routes plus the private charter, used by the
-  // Related Experiences block below.
-  const relatedRoutes = routes.filter((r) => r.slug !== slug);
+  // Small-group detail pages only cross-link to other small-group trips, never
+  // to Private Trips or Private Car & Driver products.
+  const relatedRoutes = itineraryRoutes.filter((r) => r.slug !== slug);
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -325,8 +328,8 @@ export default async function RouteDetail({
       {
         '@type': 'ListItem',
         position: 2,
-        name: tripsLabel,
-        item: `${SITE_URL}/${locale}#trips`,
+        name: tr('labels.smallGroups' as any),
+        item: `${SITE_URL}/${locale}/small-groups`,
       },
       {
         '@type': 'ListItem',
@@ -662,13 +665,12 @@ export default async function RouteDetail({
               {labels.askWA}
             </a>
           </div>
-          {/* Back to the routes hub — the index page exists now, so "back"
-              means "back to the list of trips", not "back to the homepage". */}
+          {/* Back to the Small Groups business-line page. */}
           <Link
-            href={`/${locale}/routes`}
+            href={`/${locale}/small-groups`}
             className="inline-flex items-center gap-1 text-xs font-semibold tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
           >
-            ← {labels.back}
+            ← {tr('labels.smallGroups' as any)}
           </Link>
         </div>
       </div>

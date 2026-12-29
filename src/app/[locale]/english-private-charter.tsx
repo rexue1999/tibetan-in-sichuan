@@ -386,7 +386,7 @@ export default async function EnglishPrivateCharter({
               <p>{t('smallGroup.text')}</p>
             </div>
             <Link
-              href={`/${locale}/routes#small-group`}
+              href={`/${locale}/small-groups`}
               className="cj-en-r-btn cj-en-pc-btn-outline"
             >
               {t('smallGroup.link')} <span aria-hidden>→</span>

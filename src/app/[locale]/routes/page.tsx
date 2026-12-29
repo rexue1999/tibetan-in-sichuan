@@ -1,11 +1,13 @@
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import EnglishRoutesBody from '../english-routes-body';
-import { routes } from '../../../content/routes';
+import { charterRoute, privateTours } from '../../../content/routes';
 import { SITE_URL, ogLocale, buildLocalizedAlternates } from '../../../lib/seo';
 
 /**
- * Routes hub — shared by all locales. The four-section layout is rendered by
- * `EnglishRoutesBody`; all copy lives in `messages/*.json`.
+ * Private Trips hub — shared by all locales. The five categories (Chengdu Day
+ * Trips, Western Sichuan Trips, Short Getaways, Custom Journeys and Private
+ * Car & Driver) are rendered by `EnglishRoutesBody`; all copy lives in
+ * `messages/*.json`. Small Groups live on their own `/small-groups` page.
  */
 
 export async function generateMetadata({
@@ -47,6 +49,7 @@ export default async function RoutesIndexPage({
 }) {
   setRequestLocale(locale);
   const tr = await getTranslations({ locale, namespace: 'routes' });
+  const messages = await getMessages({ locale });
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -61,22 +64,25 @@ export default async function RoutesIndexPage({
       {
         '@type': 'ListItem',
         position: 2,
-        name: tr('labels.trips' as any),
+        name: tr('labels.privateTrips' as any),
         item: `${SITE_URL}/${locale}/routes`,
       },
     ],
   };
 
-  // An ItemList tells crawlers this is a curated collection of the routes,
-  // not a set of unrelated links.
+  // An ItemList tells crawlers this is a curated collection of private
+  // products, not a set of unrelated links. Small-group trips are listed on
+  // their own /small-groups page.
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    itemListElement: routes.map((route, i) => ({
+    itemListElement: [charterRoute, ...privateTours].map((route, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       url: `${SITE_URL}/${locale}/routes/${route.slug}`,
-      name: tr(`${route.key}.name` as any),
+      name: route.kind === 'private-tour'
+        ? ((messages as any).privateTours?.[route.key]?.name ?? tr(`${route.key}.name` as any))
+        : tr(`${route.key}.name` as any),
     })),
   };
 

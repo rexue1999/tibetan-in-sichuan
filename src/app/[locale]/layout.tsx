@@ -79,7 +79,6 @@ export default async function LocaleLayout({
 }) {
   const messages = await getMessages({ locale });
   const tn = await getTranslations({ locale, namespace: 'nav' });
-  const troutes = await getTranslations({ locale, namespace: 'routes' });
   const ts = await getTranslations({ locale, namespace: 'seoPages' });
   const tf = await getTranslations({ locale, namespace: 'footer' });
 
@@ -348,46 +347,46 @@ export default async function LocaleLayout({
   // Emitting it layout-wide also collided with the per-route FAQPage blocks.
   // It now lives in src/app/[locale]/page.tsx, next to the visible FAQ.
 
+  const quoteHref = whatsappLink(WA_INQUIRY.general);
+
+  // Four primary entries in every locale: Private Trips, Small Groups, About,
+  // Get a Quote. Western Sichuan is a category inside Private Trips, never a
+  // parallel top-level business line. The quote CTA is the single primary CTA
+  // in the desktop nav and in the mobile drawer footer.
   const navItems: NavItem[] = [
     {
       id: 'private-trips',
       label: tn('privateTrips'),
       children: [
         {
-          label: tn('subnav.charter.label'),
-          description: tn('subnav.charter.desc'),
-          href: '/routes/private-charter',
+          label: tn('subnav.overview.label'),
+          description: tn('subnav.overview.desc'),
+          href: '/routes',
         },
         {
-          label: tn('subnav.chengdu.label'),
-          description: tn('subnav.chengdu.desc'),
+          label: tn('subnav.dayTrips.label'),
+          description: tn('subnav.dayTrips.desc'),
           href: '/routes#day-trips',
         },
         {
-          label: tn('subnav.custom.label'),
-          description: tn('subnav.custom.desc'),
-          href: '/routes#custom',
-        },
-      ],
-    },
-    {
-      id: 'western-sichuan',
-      label: tn('westernSichuan'),
-      children: [
-        {
-          label: tn('subnav.westOverview.label'),
-          description: tn('subnav.westOverview.desc'),
+          label: tn('subnav.westernSichuanTrips.label'),
+          description: tn('subnav.westernSichuanTrips.desc'),
           href: '/routes#western-sichuan',
         },
         {
-          label: tn('subnav.westHighland.label'),
-          description: troutes('route2.duration'),
-          href: '/routes/go-west-go-tibet',
+          label: tn('subnav.shortGetaways.label'),
+          description: tn('subnav.shortGetaways.desc'),
+          href: '/routes#short-getaways',
         },
         {
-          label: tn('subnav.westNomad.label'),
-          description: troutes('route3.duration'),
-          href: '/routes/tibetan-nomad',
+          label: tn('subnav.customJourneys.label'),
+          description: tn('subnav.customJourneys.desc'),
+          href: '/routes#custom',
+        },
+        {
+          label: tn('subnav.privateCarDriver.label'),
+          description: tn('subnav.privateCarDriver.desc'),
+          href: '/routes/private-charter',
         },
       ],
     },
@@ -396,25 +395,25 @@ export default async function LocaleLayout({
       label: tn('smallGroups'),
       children: [
         {
-          label: tn('subnav.smallWalk.label'),
-          description: troutes('route1.duration'),
-          href: '/routes/tibetan-walk-chengdu',
+          label: tn('subnav.smallGroupsOverview.label'),
+          description: tn('subnav.smallGroupsOverview.desc'),
+          href: '/small-groups',
         },
         {
-          label: tn('subnav.smallHighland.label'),
-          description: troutes('route2.duration'),
-          href: '/routes/go-west-go-tibet',
+          label: tn('subnav.smallGroupsWestern.label'),
+          description: tn('subnav.smallGroupsWestern.desc'),
+          href: '/small-groups#western-sichuan-small-groups',
         },
         {
-          label: tn('subnav.smallNomad.label'),
-          description: troutes('route3.duration'),
-          href: '/routes/tibetan-nomad',
+          label: tn('subnav.smallGroupsCulture.label'),
+          description: tn('subnav.smallGroupsCulture.desc'),
+          href: '/small-groups#tibetan-culture',
         },
       ],
     },
     { id: 'about', label: tn('about'), href: '/about' },
+    { id: 'quote', label: tn('quote'), externalHref: quoteHref, cta: true },
   ];
-  const quoteHref = whatsappLink(WA_INQUIRY.general);
 
   return (
     <html lang={LOCALE_HTML_LANG[locale] ?? locale}>
@@ -437,17 +436,9 @@ export default async function LocaleLayout({
 
               <div className="cj-header-right">
                 <LangSwitcher locale={locale} label={tn('language')} />
-                <a
-                  href={quoteHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="cj-header-quote"
-                >
-                  {tn('quote')}
-                </a>
                 <MobileMenu
                   locale={locale}
-                  items={navItems}
+                  items={navItems.filter((item) => item.id !== 'quote')}
                   quoteHref={quoteHref}
                   quoteLabel={tn('quote')}
                   openLabel={tn('menuOpen')}

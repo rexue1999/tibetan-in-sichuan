@@ -8,7 +8,11 @@ export type NavChild = {
 export type NavItem = {
   id: string;
   label: string;
-  /** Direct link (no dropdown), e.g. About. */
+  /** Direct internal link (no dropdown), e.g. About. */
   href?: string;
+  /** Direct external link (no dropdown), e.g. the single Get a Quote CTA. */
+  externalHref?: string;
+  /** Render the direct link as the header's primary CTA button. */
+  cta?: boolean;
   children?: NavChild[];
 };

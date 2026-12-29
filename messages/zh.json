@@ -11,7 +11,7 @@
     "three": "三个藏区",
     "privateTrips": "私人行程",
     "westernSichuan": "川西",
-    "smallGroups": "小团",
+    "smallGroups": "共享小团",
     "quote": "获取报价",
     "menuOpen": "打开菜单",
     "menuClose": "关闭菜单",
@@ -19,36 +19,41 @@
     "language": "语言",
     "footerNav": "更多",
     "subnav": {
-      "charter": {
-        "label": "包车带司机",
-        "desc": "高端 SUV 或 MPV，按天私人包车"
+      "overview": {
+        "label": "私人行程总览",
+        "desc": "全部私人行程分类与包车带司机服务"
       },
-      "chengdu": {
-        "label": "成都私人一日游",
+      "dayTrips": {
+        "label": "成都周边一日游",
         "desc": "成都出发的私人一日行程"
       },
-      "custom": {
-        "label": "定制行程",
-        "desc": "按你的日期、人数和兴趣规划"
+      "westernSichuanTrips": {
+        "label": "川西多日私人游",
+        "desc": "深入川西高原的私人多日行程"
       },
-      "westOverview": {
-        "label": "川西多日包车",
-        "desc": "四姑娘山、塔公、新都桥、丹巴等路线"
+      "shortGetaways": {
+        "label": "2–3 天短途私人游",
+        "desc": "含古尔沟温泉＋毕棚沟两日私人游"
       },
-      "westHighland": {
-        "label": "高原公路与寺庙风光"
+      "customJourneys": {
+        "label": "完全定制行程",
+        "desc": "按日期、人数和兴趣单独规划"
       },
-      "westNomad": {
-        "label": "游牧天地间"
+      "privateCarDriver": {
+        "label": "包车带司机",
+        "desc": "高端 SUV 与 MPV，按天专属用车"
       },
-      "smallWalk": {
-        "label": "成都藏文化漫步"
+      "smallGroupsOverview": {
+        "label": "共享小团总览",
+        "desc": "与其他客人共享行程的小团旅行"
       },
-      "smallHighland": {
-        "label": "高原公路与寺庙风光"
+      "smallGroupsWestern": {
+        "label": "川西共享小团",
+        "desc": "与其他客人共享的高原路线"
       },
-      "smallNomad": {
-        "label": "游牧天地间"
+      "smallGroupsCulture": {
+        "label": "藏文化共享体验",
+        "desc": "共享的文化漫步与民宿体验"
       }
     },
     "mainNav": "主导航"
@@ -517,7 +522,11 @@
       "trips": "行程",
       "relatedEyebrow": "更多出行方式",
       "relatedTitle": "相关体验",
-      "relatedCta": "查看详情"
+      "relatedCta": "查看详情",
+      "privateTrips": "私人行程",
+      "smallGroups": "共享小团",
+      "chengduDayTrips": "成都周边一日游",
+      "shortGetaways": "2–3 天短途私人游"
     },
     "indexTitle": "成都包车带司机与独立小团体验",
     "indexSubtitle": "包车带司机是我们的主要服务：专属车辆与英文司机，只服务你们一行人。我们也保留少量独立运营的小团体验。",
@@ -1714,10 +1723,12 @@
     "aboutDesc": "了解成都旅程团队：高端私人用车、英文司机、精心甄选的车型与灵活的本地行程安排。",
     "reviewsTitle": "客人评价 - 成都旅程 川西与西藏小团",
     "reviewsDesc": "看看旅行者如何评价我们从成都出发、深入川西藏区高原的小团旅行。真实客人反馈。",
-    "routesIndexTitle": "四川私人游与高端私人用车 | 成都旅程",
-    "routesIndexDesc": "成都出发的私人行程，配高端车辆与专属司机：西岭雪山一日游、古尔沟温泉＋毕棚沟两日游、成都一日游与川西私人定制路线，书面报价确认后再预订。",
+    "routesIndexTitle": "四川私人行程与高端私人用车 | 成都旅程 Chengdu Journeys",
+    "routesIndexDesc": "专为你所在团队独享的四川私人行程：成都周边一日游、西岭雪山、古尔沟温泉＋毕棚沟、川西多日私人游、完全定制行程及包车带司机。预订前提供书面报价。",
     "permitPageTitle": "不用入藏函进藏区：能做什么，不能做什么",
-    "permitPageDesc": "西藏自治区要入藏函、持证导游和提前报批的行程；藏区三块里另外两块都不要。这篇讲实际差别，含海拔与车程。"
+    "permitPageDesc": "西藏自治区要入藏函、持证导游和提前报批的行程；藏区三块里另外两块都不要。这篇讲实际差别，含海拔与车程。",
+    "smallGroupsTitle": "四川共享小团 — 从成都出发的小团旅行 | 成都旅程 Chengdu Journeys",
+    "smallGroupsDesc": "从成都出发的共享小团行程：成都藏文化漫步、川西高原路线与藏区游牧家庭体验。小团不承诺固定团期，日期与名额逐一确认。"
   },
   "permit": {
     "label": "三个里的那一个",
@@ -2601,16 +2612,17 @@
   },
   "routesIndexEn": {
     "hero": {
-      "eyebrow": "行程与包车",
-      "title": "从成都出发的包车行程与小团体验。",
-      "subtitle": "包车带司机是我们的主要服务。选择成都一日私人游、川西多日包车或定制行程，也可以参加我们独立提供的小团体验。",
+      "eyebrow": "私人行程",
+      "title": "专为你独享的四川私人行程。",
+      "subtitle": "专为你、你的家人或你们自己的团队单独安排的旅行，配备专属车辆与灵活行程。可选择成都周边一日游、川西多日路线、短途私人游或完全定制行程，也可从包车带司机开始了解。",
       "rate": "包车带司机：5 座高端 SUV（2–4 人）¥1,200/天 · 7 座高端 MPV（5–6 人）¥1,500/天。",
       "navLabel": "跳转到行程类型",
       "nav": [
-        "成都一日游",
-        "川西多日包车",
-        "定制行程",
-        "小团体验"
+        "成都周边一日游",
+        "川西多日私人游",
+        "2–3 天短途私人游",
+        "完全定制行程",
+        "包车带司机"
       ]
     },
     "essentials": {
@@ -2722,17 +2734,26 @@
       "cta": "设计定制行程"
     },
     "smallGroup": {
-      "eyebrow": "拼团体验",
-      "title": "小团体验",
-      "subtitle": "少量拼团体验，与包车服务分开提供。可用情况和出发日期逐单确认。",
-      "cta": "咨询小团体验"
+      "eyebrow": "另一种旅行方式",
+      "title": "想找与其他客人共享的小团行程？",
+      "subtitle": "共享小团与其他客人一同出行，按人收费（以确认信息为准），与私人行程完全分开。",
+      "cta": "浏览共享小团"
     },
     "finalCta": {
       "eyebrow": "还在犹豫？",
       "title": "告诉我们你想去哪里。",
-      "text": "发送日期、人数和想看的地方。我们会帮你选择包车带司机，还是小团体验。",
+      "text": "提供日期、人数与想看的风景，我们帮你规划私人行程，或推荐合适的共享小团。",
       "primary": "在 WhatsApp 咨询",
       "secondary": "预订行程"
+    },
+    "shortGetaways": {
+      "eyebrow": "包车带司机 · 2–3 天",
+      "title": "2–3 天短途私人游",
+      "subtitle": "比一日游多留一点时间的私人短途行程，按你的日期与人数安排。",
+      "cta": "咨询短途私人游",
+      "productLink": "古尔沟温泉＋毕棚沟两日私人游",
+      "caption": "示意风景图片。",
+      "ctaLabel": "查看行程"
     }
   },
   "schema": {
@@ -2985,6 +3006,149 @@
       "imageCaption": "温泉与高山自然风光示意图，非客户实拍或公司自有车辆照片。",
       "seoTitle": "古尔沟温泉＋毕棚沟两日私人游 | 成都旅程",
       "seoDesc": "成都出发古尔沟温泉与毕棚沟两日私人游。古尔沟住宿一晚，雪山、森林与湖泊，配高端私人车辆与司机，按人数、日期与酒店需求单独报价。"
+    }
+  },
+  "ia": {
+    "privateTrips": {
+      "definition": "专为你、你的家人或你们自己的团队单独安排的旅行，配备专属车辆与灵活行程。",
+      "points": [
+        "车辆仅供你们自己的团队独享",
+        "行程按兴趣灵活调整",
+        "日期按你的要求安排",
+        "通常按车辆或私人行程报价"
+      ],
+      "categories": [
+        {
+          "eyebrow": "A · 1 天",
+          "title": "成都周边一日游",
+          "text": "都江堰、青城山、西岭雪山及其他成都周边真实可提供的私人一日行程。",
+          "href": "/routes#day-trips"
+        },
+        {
+          "eyebrow": "B · 多日",
+          "title": "川西多日私人游",
+          "text": "围绕四姑娘山、塔公、新都桥、丹巴、色达／喇荣沟规划的川西私人路线。",
+          "href": "/routes#western-sichuan"
+        },
+        {
+          "eyebrow": "C · 2–3 天",
+          "title": "2–3 天短途私人游",
+          "text": "例如古尔沟温泉＋毕棚沟两日私人游，适合时间有限的短途出行。",
+          "href": "/routes#short-getaways"
+        },
+        {
+          "eyebrow": "D · 完全定制",
+          "title": "完全定制行程",
+          "text": "提供日期、人数、兴趣与预算，由我们为你单独设计私人路线。",
+          "href": "/routes#custom"
+        }
+      ],
+      "serviceNote": "包车带司机是私人行程的交通服务基础，拥有独立的服务介绍页面。"
+    },
+    "smallGroups": {
+      "definition": "为希望与其他客人一同探索四川的旅行者准备的共享小团行程。",
+      "points": [
+        "不同客人报名同一条路线",
+        "共享车辆与固定行程",
+        "按人收费（以各产品已确认信息为准）",
+        "日期与名额逐一确认"
+      ],
+      "availability": "小团旅行不承诺固定团期，日期与名额逐一确认。"
+    },
+    "comparison": {
+      "eyebrow": "两种旅行方式",
+      "title": "私人行程与共享小团的区别",
+      "subtitle": "两种截然不同的四川旅行方式，按你希望的出行形式选择。",
+      "colPrivate": "私人行程",
+      "colSmall": "共享小团",
+      "rows": [
+        {
+          "label": "同行人员",
+          "private": "仅你、家人或你们自己的团队",
+          "small": "不同客人报名同一条路线"
+        },
+        {
+          "label": "车辆与行程",
+          "private": "专属车辆，行程灵活可调",
+          "small": "共享车辆与既定行程"
+        },
+        {
+          "label": "出发日期",
+          "private": "按你的要求安排",
+          "small": "日期与名额逐一确认"
+        },
+        {
+          "label": "计价方式",
+          "private": "通常按车辆或私人行程报价",
+          "small": "通常按人收费（以确认信息为准）"
+        }
+      ]
+    },
+    "home": {
+      "privateEyebrow": "专属私人旅行",
+      "privateTitle": "私人行程",
+      "privateIntro": "用专属车辆、灵活行程，按你的兴趣安排四川之旅。",
+      "privateCta": "浏览私人行程",
+      "smallEyebrow": "共享小团旅行",
+      "smallTitle": "共享小团",
+      "smallIntro": "与其他旅行者一同参加精心安排的小团体验，探索四川。",
+      "smallCta": "浏览共享小团",
+      "transportEyebrow": "四川高端私人用车",
+      "transportTitle": "高端车型，专属司机",
+      "transportIntro": "为你们团队独享的甄选高端车型与私人司机，是每一趟私人行程的交通基础。",
+      "transportCta": "了解包车带司机",
+      "vehicles": [
+        {
+          "name": "5 座高端 SUV",
+          "model": "保时捷 Cayenne 或同级车型",
+          "text": "适合情侣、家庭及小型私人团队。"
+        },
+        {
+          "name": "7 座高端 MPV",
+          "model": "腾势 D9 或同级车型",
+          "text": "适合一同出行的家庭及小型团队，乘坐更舒适。"
+        }
+      ],
+      "vehicleNote": "具体车型将在预订前确认，并视车辆可用情况安排。",
+      "smallNote": "小团旅行不承诺固定团期，日期与名额逐一确认。"
+    },
+    "smallGroupsPage": {
+      "heroEyebrow": "共享小团旅行",
+      "heroTitle": "共享小团",
+      "heroSubtitle": "为希望与其他客人一同探索四川的旅行者准备的共享小团行程。不同客人报名同一条路线，共享车辆与行程。",
+      "heroNote": "小团旅行不承诺固定团期，日期与名额逐一确认。",
+      "definitionLabel": "小团如何运作",
+      "definition": "为希望与其他客人一同探索四川的旅行者准备的共享小团行程。",
+      "points": [
+        "不同客人报名同一条路线",
+        "共享车辆与既定行程，非独享专车",
+        "通常按人收费，以各产品页面确认信息为准",
+        "日期与名额逐一确认"
+      ],
+      "westEyebrow": "共享高原路线",
+      "westTitle": "川西共享小团",
+      "westSubtitle": "与其他客人共享的川西高原行程，人数、住宿与包含项目以各产品页面为准。",
+      "cultureEyebrow": "共享文化体验",
+      "cultureTitle": "藏文化共享体验",
+      "cultureSubtitle": "在成都藏文化街区与其他客人一同漫步，体验当地文化、藏茶与锅庄舞。",
+      "availabilityEyebrow": "预订前须知",
+      "availabilityTitle": "日期与名额",
+      "availabilityText": "我们的小团产品不是固定发团路线。每次询价都会单独确认日期、成团人数与名额。",
+      "availabilityPoints": [
+        "每人价格、成团人数与住宿标准见各产品页面，并以书面确认为准。",
+        "包含与不包含项目以每条路线自身列明的内容为准。",
+        "希望独享专车、行程完全灵活？请查看私人行程。"
+      ],
+      "ctaTitle": "咨询小团行程",
+      "ctaText": "告诉我们你感兴趣的路线和出行日期，我们将确认名额与当前每人价格。",
+      "ctaPrimary": "通过 WhatsApp 咨询",
+      "ctaSecondary": "小团询价",
+      "backLabel": "返回首页",
+      "cardNote": "共享小团行程",
+      "privateLink": "更希望独享专车？查看私人行程 →",
+      "comparisonTitle": "还不确定选哪种？",
+      "comparisonText": "私人行程仅供你们自己的团队独享；共享小团则与其他客人一同出行。",
+      "comparisonLink": "对比私人行程与共享小团 →"
     }
   }
 }

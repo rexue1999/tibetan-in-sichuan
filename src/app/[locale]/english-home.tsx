@@ -1,6 +1,5 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
-import RouteCard from './route-card';
 import HeroCarousel, { type HeroSlide } from './hero-carousel';
 import {
   ThreeRegionsSection,
@@ -9,16 +8,11 @@ import {
   LandSection,
   WhoSection,
 } from './reposition-sections';
-import {
-  EnglishPriceBand,
-  EnglishServiceEntries,
-  EnglishWhy,
-  EnglishReferenceRoutes,
-  EnglishFinalCta,
-} from './private-car-sections';
+import { EnglishFinalCta } from './private-car-sections';
+import HomeBusinessLines from './home-business-lines';
 import { guides } from '../../content/guides';
 import { publishedReviews, reviewText } from '../../content/reviews';
-import { routes, itineraryRoutes, charterRoute } from '../../content/routes';
+import { routes, charterRoute } from '../../content/routes';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import '../english-private-car.css';
 
@@ -78,7 +72,6 @@ function whatsappHref(key: 'privateCharter' | 'dayTrip' | 'westernSichuan' | 'cu
 
 export default async function EnglishHome({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'hero' });
-  const tpc = await getTranslations({ locale, namespace: 'privateCarHome' });
   const tr = await getTranslations({ locale, namespace: 'routes' });
   const tg = await getTranslations({ locale, namespace: 'gallery' });
   const tv = await getTranslations({ locale, namespace: 'videos' });
@@ -172,10 +165,8 @@ export default async function EnglishHome({ locale }: { locale: string }) {
         </div>
       </section>
 
-      <EnglishPriceBand locale={locale} />
-      <EnglishServiceEntries locale={locale} />
-      <EnglishWhy locale={locale} />
-      <EnglishReferenceRoutes locale={locale} />
+      {/* Two business lines + premium transportation, no repeated route cards */}
+      <HomeBusinessLines locale={locale} />
 
       {/* PRESERVED NARRATIVE — Three Tibets, permit, compare, land */}
       <ThreeRegionsSection locale={locale} />
@@ -191,30 +182,6 @@ export default async function EnglishHome({ locale }: { locale: string }) {
           {tg('caption5')} <em>— {tv('label')}</em>
         </figcaption>
       </figure>
-
-      {/* SMALL-GROUP & SPECIAL EXPERIENCES — separate from Private Car & Driver */}
-      <section id="trips" className="cj-sec scroll-mt-16" style={{ background: 'var(--paper)' }}>
-        <div className="cj-wrap">
-          <div className="cj-head">
-            <div>
-              <p className="cj-eyebrow">{tpc('smallGroup.eyebrow')}</p>
-              <h2 className="cj-display">{tpc('smallGroup.title')}</h2>
-            </div>
-            <p className="cj-side">{tpc('smallGroup.subtitle')}</p>
-          </div>
-          <p className="cj-en-group-note">{tpc('smallGroup.note')}</p>
-          <div className="cj-routes">
-            {itineraryRoutes.map((route) => (
-              <RouteCard key={route.slug} route={route} locale={locale} tr={tr} />
-            ))}
-          </div>
-          <div className="text-center mt-14">
-            <Link href={`/${locale}/routes`} className="cj-btn cj-btn-dark">
-              {tpc('smallGroup.cta')} <span aria-hidden>→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <WhoSection locale={locale} />
 

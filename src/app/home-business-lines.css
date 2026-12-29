@@ -1,0 +1,183 @@
+/* Homepage: two clearly separated business lines + premium transportation. */
+
+.cj-hb {
+  padding: 86px 0;
+}
+
+.cj-hb--private {
+  background: #fcfbf8;
+}
+
+.cj-hb--small {
+  background: var(--paper);
+}
+
+.cj-hb--transport {
+  background: #1f1f1f;
+  color: #faf8f4;
+}
+
+.cj-hb .cj-en-r-eyebrow {
+  margin-bottom: 14px;
+}
+
+.cj-hb--transport .cj-en-r-eyebrow {
+  color: #e8a895;
+}
+
+.cj-hb-head {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+
+.cj-hb-intro {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #4c463f;
+  margin: 0;
+}
+
+.cj-hb--transport .cj-hb-intro {
+  color: rgba(250, 248, 244, 0.72);
+}
+
+.cj-hb-cats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.cj-hb-cat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 26px;
+  background: #fcfbf8;
+  border: 1px solid rgba(31, 31, 31, 0.1);
+  border-radius: 3px;
+  text-decoration: none;
+  color: #1f1f1f;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cj-hb-cat:hover {
+  border-color: rgba(140, 59, 46, 0.5);
+  transform: translateY(-2px);
+}
+
+.cj-hb-cat .k {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8c3b2e;
+}
+
+.cj-hb-cat h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.cj-hb-cat p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #6b635a;
+  margin: 0;
+}
+
+.cj-hb-cat .go,
+.cj-hb-textlink {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8c3b2e;
+}
+
+.cj-hb-split {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.cj-hb-note {
+  margin-top: 18px;
+  padding: 12px 16px;
+  border-left: 2px solid #8c3b2e;
+  background: rgba(140, 59, 46, 0.05);
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4c463f;
+}
+
+.cj-hb-vehicles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.cj-hb-vehicle {
+  padding: 24px 26px;
+  border: 1px solid rgba(250, 248, 244, 0.18);
+  border-radius: 3px;
+  background: rgba(250, 248, 244, 0.04);
+}
+
+.cj-hb-vehicle h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 0 0 6px;
+}
+
+.cj-hb-vehicle .model {
+  font-size: 13px;
+  color: #e8a895;
+  margin: 0 0 10px;
+}
+
+.cj-hb-vehicle p:last-child {
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(250, 248, 244, 0.65);
+  margin: 0;
+}
+
+.cj-hb-vehicle-note {
+  margin-top: 18px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(250, 248, 244, 0.55);
+}
+
+.cj-hb-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+}
+
+.cj-hb--transport .cj-hb-textlink {
+  color: #e8c4b4;
+}
+
+@media (max-width: 860px) {
+  .cj-hb {
+    padding: 60px 0;
+  }
+  .cj-hb-head,
+  .cj-hb-split,
+  .cj-hb-cats,
+  .cj-hb-vehicles {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
