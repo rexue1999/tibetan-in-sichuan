@@ -66,9 +66,9 @@ export const reviews: Review[] = [
   {
     id: 'maren-viol-2026-12',
     name: 'Maren Viol',
-    // The original message shows a +84 number, but no stated nationality.
-    // Leave country blank rather than guess; the page omits it when empty.
-    country: '',
+    // Nationality confirmed directly by the operator; the +84 number in the
+    // chat screenshot is a contact number, not an indicator of nationality.
+    country: 'Germany',
     route: null,
     date: 'December 2026',
     dateISO: '2026-12-29',
