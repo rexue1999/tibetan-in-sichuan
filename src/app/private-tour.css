@@ -432,6 +432,76 @@
   color: var(--muted);
 }
 
+.cj-pt-sec--first {
+  margin-top: 0;
+}
+
+.cj-pt-subhead {
+  margin-top: 32px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.cj-pt-lead--sm {
+  margin-top: 18px;
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
+.cj-pt-notice {
+  margin-top: 20px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brick);
+  border-radius: var(--r);
+  padding: 18px 22px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+
+.cj-pt-season-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cj-pt-season-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--brick);
+  background: var(--cream);
+  color: var(--brick);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cj-pt-accommodation {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 24px;
+}
+
+.cj-pt-accommodation h3 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cj-pt-accommodation p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
 @media (max-width: 860px) {
   .cj-pt-hero-inner {
     padding: 72px 24px 44px;

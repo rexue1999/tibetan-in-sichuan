@@ -366,12 +366,12 @@ export default async function LocaleLayout({
         {
           label: tn('subnav.dayTrips.label'),
           description: tn('subnav.dayTrips.desc'),
-          href: '/routes#day-trips',
+          href: '/routes#one-day',
         },
         {
           label: tn('subnav.westernSichuanTrips.label'),
           description: tn('subnav.westernSichuanTrips.desc'),
-          href: '/routes#western-sichuan',
+          href: '/routes#two-day',
         },
         {
           label: tn('subnav.customJourneys.label'),

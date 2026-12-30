@@ -292,7 +292,16 @@
   padding: 20px 20px 22px;
 }
 
+.cj-en-r-product h3 {
+  min-height: calc(2 * 1.35em);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
 .cj-en-r-product .tag {
+  margin-top: 8px;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -300,21 +309,66 @@
   color: var(--brick);
 }
 
-.cj-en-r-product h3 {
-  margin-top: 10px;
-  min-height: 4.05em;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: -0.01em;
+.cj-en-r-product .route {
+  margin-top: 8px;
+  min-height: calc(2 * 1.5em);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.cj-en-r-product .hl {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  min-height: calc(3 * 1.55em);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.cj-en-r-product .hl li {
+  position: relative;
+  padding-left: 13px;
+}
+
+.cj-en-r-product .hl li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--brick);
 }
 
 .cj-en-r-product .desc {
-  margin-top: 8px;
-  min-height: calc(4 * 1.65em);
-  font-size: 14px;
-  line-height: 1.65;
+  margin-top: 10px;
+  min-height: calc(4 * 1.6em);
+  font-size: 13.5px;
+  line-height: 1.6;
   color: var(--muted);
+}
+
+.cj-en-r-product .season {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  min-height: 2.2em;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.cj-en-r-product .season span {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brick);
 }
 
 .cj-en-r-product .caption {
@@ -327,8 +381,8 @@
 
 .cj-en-r-product .go {
   margin-top: auto;
-  padding-top: 16px;
-  height: 4.7em;
+  padding-top: 12px;
+  height: 2.9em;
   display: inline-flex;
   align-items: flex-start;
   gap: 6px;

@@ -29,11 +29,11 @@ const CHARTER_UPDATED = '2026-12-28';
 /** Small-group route pages: breadcrumb and Small Groups links updated on 2026-12-29. */
 const ROUTE_UPDATED = '2026-12-29';
 
-/** Two named private tours launched in all four locales. */
-const PRIVATE_TOUR_UPDATED = '2026-12-29';
+/** Private tours expanded to ten named itineraries with day-by-day detail pages. */
+const PRIVATE_TOUR_UPDATED = '2026-12-30';
 
 /** Navigation / IA integration: Private Tours hub + independent Small Group Tours. */
-const IA_UPDATED = '2026-12-29';
+const IA_UPDATED = '2026-12-30';
 
 /** Booking page gained the link to the charter page in every locale. */
 const BOOKING_UPDATED = '2026-12-28';

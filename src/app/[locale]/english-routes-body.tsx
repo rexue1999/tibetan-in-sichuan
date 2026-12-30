@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
-import { privateTours, charterRoute } from '../../content/routes';
+import { privateTourGroups, charterRoute, type RouteMeta } from '../../content/routes';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
 import PrivateTripCard from './private-trip-card';
 import '../english-private-pages.css';
@@ -10,48 +10,46 @@ import './small-groups/small-groups.css';
 /**
  * Private Tours hub — shared by all four locales at `/<locale>/routes`.
  *
- * Three categories inside one business line:
- *   A. Chengdu Day Tours               (#day-trips)
- *   B. Western Sichuan Private Tours   (#western-sichuan)
- *   C. Custom Private Tours            (#custom)
+ * Products are grouped by actual trip length, shortest first:
+ *   1-Day Private Tours          (#one-day)
+ *   2-Day Private Tours          (#two-day)
+ *   2–3-Day Private Tours        (#two-three-day)
+ *   3–4-Day Private Tours        (#three-four-day)
+ *   4+ Day Private Tours         (#four-plus-day)
+ *   Custom Private Tours         (#custom)
  *
  * Private Car & Driver and Small Group Tours are separate business lines;
  * each gets one short cross-entry at the foot of this page, never a repeated
  * service block.
  */
 
-type Idea = { tag: string; title: string; text: string };
+type ProductCopy = {
+  name: string;
+  duration: string;
+  routeLine: string;
+  cardText: string;
+  cardHighlights: string[];
+  bestSeasonShort: string;
+  imageCaption: string;
+};
 
-/**
- * Destination-matched photographs aligned by idea order (identical across
- * en / es / th / zh messages). Own trip photographs and properly attributed
- * Creative Commons destination photographs are both labelled as illustrative
- * scenery in the card caption; ideas without a matching photograph fall back
- * to the shared neutral placeholder rather than an unrelated destination.
- */
-const DAY_IDEA_IMAGES: (string | undefined)[] = [
-  '/images/dujiangyan-qingcheng.jpg?v=2', // Dujiangyan & Qingcheng Mountain — Anlan Suspension Bridge
-  '/images/chengdu-panda-base.jpg?v=2', // Chengdu Panda Base — giant panda at the breeding base
-  '/images/chengdu-tea-house.jpg?v=2', // Chengdu at Your Pace — Chengdu tea house courtyard
-];
-const WEST_IDEA_IMAGES: (string | undefined)[] = [
-  '/images/siguniang-mountain.jpg?v=2', // Siguniang Mountain — snow peak and fir forest
-  '/images/tagong.jpg?v=2', // Tagong & Xinduqiao — Tagong grasslands
-  '/images/danba.jpg?v=2', // Danba — Tibetan stone tower and valley
-  '/images/serta-larung-gar.jpg?v=1', // Seda / Larung Gar — monastery valley
-  '/images/g318-hairpins.jpg?v=2', // Longer Western Sichuan Routes — G318 hairpins
-];
+type GroupCopy = { eyebrow: string; title: string; subtitle: string };
 
-const SECTION_IDS = ['day-trips', 'western-sichuan', 'custom'] as const;
+const GROUP_IDS = [
+  'one-day',
+  'two-day',
+  'two-three-day',
+  'three-four-day',
+  'four-plus-day',
+  'custom',
+] as const;
 
 export default async function EnglishRoutesBody({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'routesIndexEn' });
   const tia = await getTranslations({ locale, namespace: 'ia' });
-  const tr = await getTranslations({ locale, namespace: 'routes' });
+  const tp = await getTranslations({ locale, namespace: 'privateTours' });
 
   const nav = (t.raw('hero.nav') as string[]) ?? [];
-  const dayIdeas = (t.raw('dayTrips.cards') as Idea[]) ?? [];
-  const westIdeas = (t.raw('westernSichuan.cards') as Idea[]) ?? [];
   const customPoints = (t.raw('custom.points') as string[]) ?? [];
   const sg = t.raw('smallGroup') as {
     eyebrow: string;
@@ -59,16 +57,12 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
     subtitle: string;
     cta: string;
   };
-
-  const xiling = privateTours.find((r) => r.key === 'xiling');
-  const guergou = privateTours.find((r) => r.key === 'guergouBipenggou');
-  const featured = t.raw('westernSichuan.featured') as {
-    title: string;
-    subtitle: string;
-    cta: string;
-    caption: string;
+  const labels = {
+    bestSeason: tp('labels.bestSeason' as any),
+    viewItinerary: tp('labels.viewItinerary' as any),
   };
-  const cardsByKey = (t.raw('westernSichuan.cardsByKey') as Record<string, { text: string }>) ?? {};
+
+  const copyFor = (route: RouteMeta) => tp.raw(route.key) as unknown as ProductCopy;
 
   return (
     <article className="cj-en-routes">
@@ -79,7 +73,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
           <p className="cj-en-r-lede">{t('hero.subtitle')}</p>
           <p className="cj-en-r-rate">{t('hero.rate')}</p>
           <nav className="cj-en-r-jump" aria-label={t('hero.navLabel')}>
-            {SECTION_IDS.map((id, i) => (
+            {GROUP_IDS.map((id, i) => (
               <a key={id} href={`#${id}`}>
                 {nav[i]}
               </a>
@@ -88,117 +82,51 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         </div>
       </header>
 
-      {/* A — CHENGDU DAY TOURS */}
-      <section id="day-trips" className="cj-en-r-sec">
-        <div className="cj-en-r-wrap">
-          <div className="cj-en-r-head">
-            <div>
-              <p className="cj-en-r-eyebrow">{t('dayTrips.eyebrow')}</p>
-              <h2 className="cj-en-r-display">{t('dayTrips.title')}</h2>
+      {privateTourGroups.map((entry, index) => {
+        const cat = t.raw(`categories.${entry.categoryKey}`) as unknown as GroupCopy;
+        if (!entry.tours.length) return null;
+        return (
+          <section
+            key={entry.group}
+            id={entry.group}
+            className={`cj-en-r-sec${index % 2 === 1 ? ' cj-en-r-sec--cream' : ''}`}
+          >
+            <div className="cj-en-r-wrap">
+              <div className="cj-en-r-head">
+                <div>
+                  <p className="cj-en-r-eyebrow">{cat.eyebrow}</p>
+                  <h2 className="cj-en-r-display">{cat.title}</h2>
+                </div>
+                <p className="cj-en-r-side">{cat.subtitle}</p>
+              </div>
+
+              <div className="cj-en-r-productgrid">
+                {entry.tours.map((route) => {
+                  const p = copyFor(route);
+                  return (
+                    <PrivateTripCard
+                      key={route.slug}
+                      duration={p.duration}
+                      title={p.name}
+                      routeLine={p.routeLine}
+                      highlights={p.cardHighlights}
+                      text={p.cardText}
+                      seasonLabel={labels.bestSeason}
+                      bestSeason={p.bestSeasonShort}
+                      image={route.image}
+                      caption={p.imageCaption}
+                      href={`/${locale}/routes/${route.slug}`}
+                      cta={labels.viewItinerary}
+                    />
+                  );
+                })}
+              </div>
             </div>
-            <p className="cj-en-r-side">{t('dayTrips.subtitle')}</p>
-          </div>
+          </section>
+        );
+      })}
 
-          <div className="cj-en-r-productgrid cj-en-r-daygrid">
-            {dayIdeas.map((idea, i) => {
-              const image = DAY_IDEA_IMAGES[i];
-              return (
-                <PrivateTripCard
-                  key={idea.title}
-                  dayCard
-                  tag={idea.tag}
-                  title={idea.title}
-                  text={idea.text}
-                  image={image}
-                  caption={image ? featured.caption : undefined}
-                  href={whatsappLink(WA_INQUIRY.dayTrip)}
-                  external
-                  cta={t('dayTrips.cta')}
-                />
-              );
-            })}
-            {xiling && (
-              <PrivateTripCard
-                dayCard
-                tag={tr(`${xiling.key}.duration` as any)}
-                title={t('dayTrips.productLink')}
-                text={cardsByKey[xiling.key]?.text ?? ''}
-                image={xiling.image}
-                caption={featured.caption}
-                href={`/${locale}/routes/${xiling.slug}`}
-                cta={featured.cta}
-              />
-            )}
-          </div>
-
-          <div className="cj-en-r-actions">
-            <a
-              href={whatsappLink(WA_INQUIRY.dayTrip)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cj-en-r-btn cj-en-r-btn--dark"
-            >
-              {t('dayTrips.cta')} <span aria-hidden>→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* B — WESTERN SICHUAN PRIVATE TOURS */}
-      <section id="western-sichuan" className="cj-en-r-sec cj-en-r-sec--cream">
-        <div className="cj-en-r-wrap">
-          <div className="cj-en-r-head">
-            <div>
-              <p className="cj-en-r-eyebrow">{t('westernSichuan.eyebrow')}</p>
-              <h2 className="cj-en-r-display">{t('westernSichuan.title')}</h2>
-            </div>
-            <p className="cj-en-r-side">{t('westernSichuan.subtitle')}</p>
-          </div>
-
-          <div className="cj-en-r-productgrid">
-            {westIdeas.map((idea, i) => {
-              const image = WEST_IDEA_IMAGES[i];
-              return (
-                <PrivateTripCard
-                  key={idea.title}
-                  tag={idea.tag}
-                  title={idea.title}
-                  text={idea.text}
-                  image={image}
-                  caption={image ? featured.caption : undefined}
-                  href={whatsappLink(WA_INQUIRY.westernSichuan)}
-                  external
-                  cta={t('westernSichuan.cta')}
-                />
-              );
-            })}
-            {guergou && (
-              <PrivateTripCard
-                tag={tr(`${guergou.key}.duration` as any)}
-                title={tr(`${guergou.key}.name` as any)}
-                text={cardsByKey[guergou.key]?.text ?? ''}
-                image={guergou.image}
-                caption={featured.caption}
-                href={`/${locale}/routes/${guergou.slug}`}
-                cta={featured.cta}
-              />
-            )}
-          </div>
-
-          <div className="cj-en-r-actions">
-            <a
-              href={whatsappLink(WA_INQUIRY.westernSichuan)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cj-en-r-btn cj-en-r-btn--dark"
-            >
-              {t('westernSichuan.cta')} <span aria-hidden>→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* C — CUSTOM PRIVATE TOURS */}
+      {/* CUSTOM PRIVATE TOURS */}
       <section id="custom" className="cj-en-r-custom">
         <div className="cj-en-r-wrap cj-en-r-custom-grid">
           <div>

@@ -60,9 +60,14 @@ export async function generateMetadata({
   const tr = await getTranslations({ locale, namespace: 'routes' });
   const messages = await getMessages({ locale });
   const routeData = ((messages as any).routes?.[route.key] ?? {}) as Record<string, unknown>;
-  const name = tr(`${route.key}.name` as any);
-  const tagline = tr(`${route.key}.tagline` as any);
-  const duration = tr(`${route.key}.duration` as any);
+  // Named private tours keep their copy in the `privateTours` namespace only,
+  // so read name/tagline/duration from there first and fall back to `routes`.
+  const privateCopy = route.kind === 'private-tour'
+    ? (((messages as any).privateTours?.[route.key] ?? {}) as Record<string, unknown>)
+    : null;
+  const name = (privateCopy?.name as string | undefined) ?? tr(`${route.key}.name` as any);
+  const tagline = (privateCopy?.tagline as string | undefined) ?? tr(`${route.key}.tagline` as any);
+  const duration = (privateCopy?.duration as string | undefined) ?? tr(`${route.key}.duration` as any);
 
   // The default title is `name | tagline - Chengdu Journeys`, which is the
   // product's own voice but reads badly in a result snippet ("One car, one
@@ -72,11 +77,6 @@ export async function generateMetadata({
   // price section overrides `priceHead`.
   const seoTitle = routeData.seoTitle as string | undefined;
   const seoDesc = routeData.seoDesc as string | undefined;
-  // Named private tours carry their SEO copy in the `privateTours` namespace
-  // beside their full four-language product content.
-  const privateCopy = route.kind === 'private-tour'
-    ? (((messages as any).privateTours?.[route.key] ?? {}) as Record<string, unknown>)
-    : null;
   const description =
     (privateCopy?.seoDesc as string | undefined) ??
     seoDesc ??
@@ -147,9 +147,20 @@ export default async function RouteDetail({
       description?: string;
       itinerary?: { label: string; title: string }[];
     };
-    const category = route.key === 'xiling'
-      ? { name: tr('labels.chengduDayTours' as any), href: '/routes#day-trips' }
-      : { name: tr('labels.westernSichuanPrivateTours' as any), href: '/routes#western-sichuan' };
+    // The breadcrumb points at the duration group this product belongs to.
+    const groupCategoryKey: Record<string, string> = {
+      'one-day': 'oneDay',
+      'two-day': 'twoDay',
+      'two-three-day': 'twoThreeDay',
+      'three-four-day': 'threeFourDay',
+      'four-plus-day': 'fourPlusDay',
+    };
+    const tri = await getTranslations({ locale, namespace: 'routesIndexEn' });
+    const groupId = route.group ?? 'one-day';
+    const category = {
+      name: tri(`categories.${groupCategoryKey[groupId]}.title` as any),
+      href: `/routes#${groupId}`,
+    };
     const breadcrumbJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',

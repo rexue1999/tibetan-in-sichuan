@@ -24,12 +24,12 @@
         "desc": "Chengdu day tours, Western Sichuan private tours and custom private tours"
       },
       "dayTrips": {
-        "label": "Chengdu Day Tours",
-        "desc": "Dujiangyan, Qingcheng Mountain, Panda Base, Xiling and city days from Chengdu"
+        "label": "1-Day Private Tours",
+        "desc": "Xiling, Dujiangyan, Panda Base and Chengdu at Your Pace"
       },
       "westernSichuanTrips": {
-        "label": "Western Sichuan Private Tours",
-        "desc": "Siguniang, Tagong, Danba, Seda, Guergou & Bipenggou and longer highland routes"
+        "label": "Multi-Day Private Tours",
+        "desc": "Guergou, Siguniang, Tagong, Danba, Seda and longer routes"
       },
       "customJourneys": {
         "label": "Custom Private Tours",
@@ -531,12 +531,12 @@
     "indexCtaText": "Tell us your dates, group size and where you would like to go. We will suggest a vehicle, route and written quote — or confirm the details of a small-group experience individually.",
     "xiling": {
       "name": "Xiling Snow Mountain Private Day Trip",
-      "tagline": "A private mountain escape from Chengdu",
+      "tagline": "A private snow-mountain day from Chengdu, at your own pace",
       "duration": "1 Day"
     },
     "guergouBipenggou": {
       "name": "Guergou Hot Springs & Bipenggou 2-Day Private Tour",
-      "tagline": "Hot springs and alpine scenery, privately arranged",
+      "tagline": "Hot springs and alpine landscapes, privately arranged from Chengdu",
       "duration": "2 Days"
     }
   },
@@ -2297,7 +2297,7 @@
     "reviewsTitle": "Traveller Reviews - Chengdu Journeys Sichuan & Tibet Tours",
     "reviewsDesc": "Read what travellers say about our small-group journeys from Chengdu into the Tibetan highlands of Western Sichuan. Verified guest feedback.",
     "routesIndexTitle": "Private Tours in Sichuan & Private Car & Driver | Chengdu Journeys",
-    "routesIndexDesc": "Private tours in Sichuan: Chengdu day tours, Xiling Snow Mountain, Siguniang Mountain, Guergou & Bipenggou, Western Sichuan private tours and custom private tours. Written quote before you book.",
+    "routesIndexDesc": "Private Tours in Sichuan: 1-day private tours from Chengdu, 2–3 day trips to Guergou, Siguniang and Bipenggou, 3–4 day journeys to Danba, Tagong and Xinduqiao, 4+ day Western Sichuan routes and custom private tours. Written quote before you book.",
     "permitPageTitle": "Tibet Without a Permit: What You Can and Cannot Do",
     "permitPageDesc": "The Tibet Autonomous Region needs a permit, a licensed guide and a fixed itinerary. Two of Tibet’s three regions do not. What that means in practice.",
     "smallGroupsTitle": "Small Group Tours in Sichuan — Shared Tours from Chengdu | Chengdu Journeys",
@@ -2856,82 +2856,41 @@
       "title": "Private Tours in Sichuan",
       "subtitle": "Explore Sichuan through privately arranged tours designed around your interests, travel dates and group size.",
       "rate": "Each private tour is quoted individually based on your itinerary, group size, vehicle requirements and requested travel arrangements.",
-      "navLabel": "Jump to a trip type",
+      "navLabel": "Jump to a tour length",
       "nav": [
-        "Chengdu Day Tours",
-        "Western Sichuan Private Tours",
+        "1-Day Private Tours",
+        "2-Day Private Tours",
+        "2–3-Day Private Tours",
+        "3–4-Day Private Tours",
+        "4+ Day Private Tours",
         "Custom Private Tours"
       ]
     },
-    "dayTrips": {
-      "eyebrow": "Private Tours",
-      "title": "Chengdu Day Tours",
-      "subtitle": "Ancient irrigation works, giant pandas, tea-house courtyards and alpine snow views — private day tours from Chengdu, arranged around your interests and timetable.",
-      "cta": "Request a Quote",
-      "cards": [
-        {
-          "tag": "1 Day",
-          "title": "Dujiangyan & Qingcheng Mountain",
-          "text": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
-        },
-        {
-          "tag": "1 Day",
-          "title": "Chengdu Panda Base",
-          "text": "An early start for a quieter visit, with the rest of the day shaped around your pace."
-        },
-        {
-          "tag": "1 Day",
-          "title": "Chengdu at Your Pace",
-          "text": "Temples, tea houses, local streets and alleys — a private car makes a slow city day easy."
-        }
-      ],
-      "productLink": "Xiling Snow Mountain Private Day Trip"
-    },
-    "westernSichuan": {
-      "eyebrow": "Private Tours",
-      "title": "Western Sichuan Private Tours",
-      "subtitle": "Highland valleys, Tibetan villages, hot springs and mountain roads — multi-day private tours across western Sichuan, shaped around your dates and pace.",
-      "cta": "Request a Quote",
-      "cards": [
-        {
-          "tag": "1 Day",
-          "title": "Siguniang Mountain",
-          "text": "Four Maidens, alpine valleys and a highland overnight."
-        },
-        {
-          "tag": "2–3 Days",
-          "title": "Tagong & Xinduqiao",
-          "text": "Grasslands, a golden monastery and the photogenic road between."
-        },
-        {
-          "tag": "3–4 Days",
-          "title": "Danba",
-          "text": "Tibetan stone towers and deep river valleys on the road west."
-        },
-        {
-          "tag": "3–5 Days",
-          "title": "Seda / Larung Gar",
-          "text": "Highland monastery valleys and mountain views in Seda, subject to current access rules and reservations."
-        },
-        {
-          "tag": "4–5 Days",
-          "title": "Longer Western Sichuan Routes",
-          "text": "Combine Siguniang, Tagong, Xinduqiao, Danba and beyond at your own pace."
-        }
-      ],
-      "featured": {
-        "title": "Featured private tours",
-        "subtitle": "Named private itineraries in western Sichuan, quoted for your dates and group.",
-        "cta": "View Itinerary",
-        "caption": "Illustrative scenery image."
+    "categories": {
+      "oneDay": {
+        "eyebrow": "1 Day",
+        "title": "1-Day Private Tours",
+        "subtitle": "Private day tours from Chengdu — snow mountains, ancient engineering, pandas and the city at your own pace."
       },
-      "cardsByKey": {
-        "xiling": {
-          "text": "A private day trip from Chengdu into alpine forests and seasonal snow views."
-        },
-        "guergouBipenggou": {
-          "text": "Overnight hot springs in Guergou and the alpine scenery of Bipenggou, privately arranged."
-        }
+      "twoDay": {
+        "eyebrow": "2 Days",
+        "title": "2-Day Private Tours",
+        "subtitle": "One overnight in the mountains: hot springs in Guergou and the alpine scenery of Bipenggou."
+      },
+      "twoThreeDay": {
+        "eyebrow": "2–3 Days",
+        "title": "2–3-Day Private Tours",
+        "subtitle": "Siguniang Mountain's snow peaks and valleys, with a pace that can stretch from two to three days."
+      },
+      "threeFourDay": {
+        "eyebrow": "3–4 Days",
+        "title": "3–4-Day Private Tours",
+        "subtitle": "Tibetan villages, watchtowers, monastery culture and highland photography around Danba, Tagong and Xinduqiao."
+      },
+      "fourPlusDay": {
+        "eyebrow": "4+ Days",
+        "title": "4+ Day Private Tours",
+        "subtitle": "Longer highland journeys across western Sichuan, including Seda / Larung Gar (subject to current access rules) and combined routes."
       }
     },
     "custom": {
@@ -3450,68 +3409,75 @@
   },
   "privateTours": {
     "labels": {
-      "itinerary": "Day-by-day itinerary",
-      "highlights": "Highlights",
-      "suitableFor": "Who it suits",
-      "vehicles": "Vehicles",
-      "vehicleNote": "Vehicle confirmation",
-      "pricing": "Quote & booking",
-      "boundaries": "Important details",
-      "related": "Other private tours",
+      "overview": "Tour Overview",
       "duration": "Duration",
-      "quote": "Request a Quote",
-      "allTrips": "All trips",
-      "basicInfo": "Trip at a glance",
+      "route": "Route",
+      "itinerary": "Day-by-day Itinerary",
+      "suggestedItinerary": "Suggested Itinerary",
+      "suggestedNote": "This itinerary is a suggested plan. The final route and daily arrangements are confirmed with you before booking.",
+      "highlights": "Highlights",
+      "bestTime": "Best Time to Visit",
+      "seasonalNotes": "Seasonal Notes",
+      "accommodation": "Accommodation",
       "included": "What's Included",
       "notIncluded": "What's Not Included",
+      "importantNotes": "Important Notes",
       "faq": "FAQ",
-      "suggestedDuration": "Suggested duration."
+      "related": "Other private tours",
+      "quote": "Request a Quote",
+      "allTrips": "All tours",
+      "pricing": "Quote & booking",
+      "bestSeason": "Best Season",
+      "viewItinerary": "View Itinerary",
+      "quickFacts": "Trip at a glance"
     },
     "xiling": {
       "name": "Xiling Snow Mountain Private Day Trip",
-      "tagline": "A private mountain escape from Chengdu, at your own pace",
+      "tagline": "A private snow-mountain day from Chengdu, at your own pace",
       "duration": "1 Day",
       "routeLine": "Chengdu → Xiling Snow Mountain → Chengdu",
-      "eyebrow": "Private Day Trip · Chengdu",
-      "description": "Escape the city for a day in the mountains. Enjoy the alpine scenery of Xiling Snow Mountain, with seasonal snow views, mountain forests and panoramic landscapes.",
-      "highlights": [
-        "Private round-trip transportation from Chengdu.",
-        "Mountain scenery and seasonal snow experiences.",
-        "Flexible departure arrangements.",
-        "Suitable for couples, families and small private groups.",
-        "Premium SUV or MPV options."
+      "eyebrow": "1-Day Private Tour · Chengdu",
+      "description": "Escape the city for a day in the mountains. Xiling Snow Mountain offers seasonal snow scenery, alpine forests and open mountain views, arranged as a private day trip from Chengdu. In winter, when conditions allow, you can enjoy snow play and skiing; in other seasons the visit focuses on mountain forests and scenery according to what the scenic area opens.",
+      "cardHighlights": [
+        "Snow Mountain Scenery",
+        "Skiing & Winter Activities",
+        "Alpine Forests"
       ],
+      "highlights": [
+        "Snow mountain scenery and alpine forests",
+        "Seasonal snow play and skiing when conditions allow",
+        "Cableway and mountain views according to the season",
+        "Private round-trip transport from Chengdu",
+        "Flexible pace for couples, families and small groups"
+      ],
+      "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Morning",
-          "title": "Pick-up from your downtown Chengdu hotel",
+          "title": "Pick-up in Chengdu",
           "text": "Pick-up from your hotel in downtown Chengdu and drive to Xiling Snow Mountain."
         },
         {
           "label": "Daytime",
-          "title": "Explore the scenic area",
-          "text": "Explore the scenic area, enjoy mountain views and choose available cableway or snow activities according to the season and operating conditions."
+          "title": "Explore Xiling Snow Mountain",
+          "text": "Spend the day in the scenic area. In winter, enjoy snow scenery, snow play or skiing when the season, weather and operating conditions allow. In other seasons, take in the alpine forests and mountain views via the cableway or walking routes that are open."
         },
         {
           "label": "Evening",
           "title": "Return to Chengdu",
-          "text": "Return to Chengdu."
+          "text": "Return to Chengdu after your day in the mountains."
         }
       ],
-      "suitableFor": "Couples, families, short-stay visitors and travellers looking for a mountain escape from Chengdu.",
-      "vehicles": [
-        {
-          "name": "5-Seat Premium SUV",
-          "model": "Porsche Cayenne or equivalent",
-          "text": "Ideal for couples, families and small private groups."
-        },
-        {
-          "name": "7-Seat Premium MPV",
-          "model": "DENZA D9 or equivalent",
-          "text": "A comfortable choice for families and small groups travelling together."
-        }
+      "bestSeason": [
+        "Winter"
       ],
-      "vehicleNote": "The exact vehicle model will be confirmed before booking and is subject to availability.",
+      "bestSeasonShort": "Winter",
+      "bestTime": "Winter is the recommended season for Xiling Snow Mountain, when snow scenery and winter activities are most likely. Snow and ski facilities depend on the season, weather and the scenic area's operations, and cannot be guaranteed.",
+      "seasonalNotes": [
+        "Winter: the best chance to see snow and take part in snow play or skiing, subject to weather and scenic-area operations.",
+        "Spring to autumn: snow may be absent; the visit focuses on forests, mountain air and the scenery open at that time.",
+        "Snow, cableway and activity availability are confirmed on your travel date."
+      ],
       "pricing": {
         "title": "Quoted for your date and group",
         "text": "We do not publish a fixed one-day tour total. Send us your travel date, number of travellers and requirements, and we will prepare a written quote.",
@@ -3519,7 +3485,7 @@
       },
       "boundaries": [
         "Snow is seasonal and cannot be guaranteed year-round.",
-        "Snow activities and cableway operations depend on the season and the scenic area’s operating conditions; availability is not guaranteed.",
+        "Snow activities and cableway operations depend on the season and the scenic area's operating conditions; availability is not guaranteed.",
         "Entrance tickets, scenic-area transport, cableways and snow activities are confirmed separately according to your choices and stated in your written quote.",
         "Scenic-area opening, weather, road conditions and activity arrangements are subject to what is actually in place on your travel date.",
         "No fixed departure time or exact visiting duration is promised; arrangements are made around your group.",
@@ -3552,9 +3518,285 @@
         },
         {
           "q": "Is snow guaranteed?",
-          "a": "No. Snow is seasonal, and snow activities and cableway operations depend on the season and the scenic area’s operating conditions."
+          "a": "No. Snow is seasonal, and snow activities and cableway operations depend on the season and the scenic area's operating conditions."
         }
-      ]
+      ],
+      "cardText": "A private day into alpine forests and seasonal snow views, with skiing and snow play when conditions allow."
+    },
+    "dujiangyan": {
+      "name": "Dujiangyan & Qingcheng Mountain Private Day Trip",
+      "tagline": "Ancient irrigation engineering and Taoist mountain scenery in one private day",
+      "duration": "1 Day",
+      "routeLine": "Chengdu → Dujiangyan → Qingcheng Mountain → Chengdu",
+      "eyebrow": "1-Day Private Tour · Chengdu",
+      "description": "Visit the ancient Dujiangyan irrigation system, which has managed the Min River for more than two thousand years, and continue to Qingcheng Mountain for forested slopes and Taoist culture. This private day trip from Chengdu is arranged at your own pace, with the visiting order adjusted to the day's conditions.",
+      "cardHighlights": [
+        "Ancient Irrigation Engineering",
+        "Taoist Culture",
+        "Forest Mountain Scenery"
+      ],
+      "highlights": [
+        "The 2,000-year-old Dujiangyan irrigation system",
+        "Taoist heritage on Qingcheng Mountain",
+        "Forested mountain scenery and walking paths",
+        "Private round-trip transport from Chengdu",
+        "Flexible visiting order for your group"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Morning",
+          "title": "Chengdu → Dujiangyan",
+          "text": "Depart from your Chengdu hotel and drive to Dujiangyan. Explore the ancient irrigation works that still divert and control the Min River, and learn how the system has worked for more than two thousand years."
+        },
+        {
+          "label": "Afternoon",
+          "title": "Qingcheng Mountain",
+          "text": "Continue to Qingcheng Mountain to experience its forested slopes, mountain paths and Taoist culture. The amount of walking and which areas you visit can be adjusted to your group's pace."
+        },
+        {
+          "label": "Evening",
+          "title": "Return to Chengdu",
+          "text": "Drive back to Chengdu after sightseeing, or return earlier if you prefer a slower day."
+        }
+      ],
+      "bestSeason": [
+        "Spring",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Spring & Autumn",
+      "bestTime": "Spring and autumn are the most comfortable seasons for walking in Dujiangyan and on Qingcheng Mountain, with mild temperatures and green or changing foliage. The sites can be visited in other seasons too; summer is warmer and wetter, and winter is quieter and cooler.",
+      "seasonalNotes": [
+        "Spring: mild weather and fresh green scenery along the mountain paths.",
+        "Autumn: comfortable temperatures and clear days for the irrigation site and mountain walks.",
+        "Summer can be hot and rainy, and winter cooler; the visiting order may be adjusted on the day."
+      ],
+      "pricing": {
+        "title": "Quoted for your date and group",
+        "text": "We do not publish a fixed one-day tour total. Send us your travel date, number of travellers and requirements, and we will prepare a written quote.",
+        "note": "Use Get a Quote with your date, group size and what you would like to include."
+      },
+      "boundaries": [
+        "The visiting order of Dujiangyan and Qingcheng Mountain may be adjusted on the day according to weather, traffic and your group's pace.",
+        "Entrance tickets, scenic-area transport and cableways are confirmed separately and stated in your written quote.",
+        "No fixed departure time or exact visiting duration is promised; arrangements are made around your group.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional English-speaking guide can be arranged separately on request.",
+        "Scenic-area opening and weather conditions are subject to what is actually in place on your travel date.",
+        "Overage charges, insurance coverage, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative scenery image — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Dujiangyan & Qingcheng Mountain Private Day Trip from Chengdu | Chengdu Journeys",
+      "seoDesc": "Private day trip from Chengdu to the ancient Dujiangyan irrigation system and Taoist Qingcheng Mountain. Flexible pace, private vehicle and driver, quoted for your date and group.",
+      "included": [
+        "Private round-trip transportation from your downtown Chengdu hotel with an English-speaking driver.",
+        "Flexible departure and sightseeing arrangements for your own group.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, scenic-area transport and cableways, unless explicitly listed in your written quote.",
+        "Professional English-speaking guiding; the driver provides transport and local assistance. A guide can be arranged separately on request.",
+        "Meals, personal expenses, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed one-day tour total. Your quote is prepared for your travel date, number of travellers and requested arrangements."
+        },
+        {
+          "q": "Can the visiting order change?",
+          "a": "Yes. The order of Dujiangyan and Qingcheng Mountain may be adjusted on the day according to weather, traffic and your group's pace."
+        },
+        {
+          "q": "Are tickets and cableways included?",
+          "a": "Entrance tickets, scenic-area transport and cableways are not assumed to be included. They are confirmed separately and stated in your written quote."
+        }
+      ],
+      "cardText": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
+    },
+    "panda": {
+      "name": "Chengdu Panda Base Private Day Trip",
+      "tagline": "A private morning with the giant pandas, at your own pace",
+      "duration": "1 Day",
+      "routeLine": "Chengdu → Chengdu Panda Base → Chengdu",
+      "eyebrow": "1-Day Private Tour · Chengdu",
+      "description": "Visit the Chengdu Panda Base on a private day trip from your hotel. An early start gives you a quieter look at the giant pandas while they are active, and the rest of the day can be shaped around your interests. Learn about giant panda conservation and breeding work at the base.",
+      "cardHighlights": [
+        "Giant Panda Viewing",
+        "Panda Conservation",
+        "Wildlife Experience"
+      ],
+      "highlights": [
+        "Giant panda viewing at the Chengdu Panda Base",
+        "Learn about panda conservation and breeding work",
+        "Early private transfer from your Chengdu hotel",
+        "Flexible time at the base and the rest of the day",
+        "Suitable for families, couples and small groups"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Morning",
+          "title": "Chengdu → Chengdu Panda Base",
+          "text": "Early pick-up from your Chengdu hotel and transfer to the Chengdu Panda Base. Visit at a relaxed pace while the pandas are most active, observing them in their enclosures and learning about conservation and breeding work."
+        },
+        {
+          "label": "Late morning",
+          "title": "At your own pace",
+          "text": "Spend as long as you wish in the areas that interest you most, then meet your driver when you are ready to leave."
+        },
+        {
+          "label": "Afternoon",
+          "title": "Return to Chengdu",
+          "text": "Return to your hotel or continue with another arrangement in Chengdu, depending on your plans for the day."
+        }
+      ],
+      "bestSeason": [
+        "Year-round"
+      ],
+      "bestSeasonShort": "Year-round",
+      "bestTime": "The Chengdu Panda Base can be visited year-round. Pandas are generally more active in the cooler morning hours, so an early start is recommended in every season.",
+      "seasonalNotes": [
+        "Year-round: the base is open in all seasons, with an early morning visit giving the best chance to see active pandas.",
+        "Summer can be hot and humid; a morning visit is more comfortable.",
+        "Panda activity, visibility and which areas are open depend on the base's daily arrangements."
+      ],
+      "pricing": {
+        "title": "Quoted for your date and group",
+        "text": "We do not publish a fixed one-day tour total. Send us your travel date, number of travellers and requirements, and we will prepare a written quote.",
+        "note": "Use Get a Quote with your date, group size and what you would like to include."
+      },
+      "boundaries": [
+        "Panda viewing is not guaranteed: the number of pandas visible, their ages and how active they are depend on the day and the animals themselves.",
+        "Entrance tickets and any transport inside the base are confirmed separately and stated in your written quote.",
+        "No fixed departure time or exact visiting duration is promised; arrangements are made around your group.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional English-speaking guide can be arranged separately on request.",
+        "Opening hours and which areas are open are subject to the base's daily arrangements.",
+        "Overage charges, insurance coverage, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative giant panda photograph — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Chengdu Panda Base Private Day Trip from Chengdu | Chengdu Journeys",
+      "seoDesc": "Private day trip from Chengdu to the Chengdu Panda Base with a private vehicle and driver. Early morning panda viewing, flexible pace and a written quote for your date and group.",
+      "included": [
+        "Private round-trip transportation from your downtown Chengdu hotel with an English-speaking driver.",
+        "Flexible departure and sightseeing arrangements for your own group.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets and any transport inside the base, unless explicitly listed in your written quote.",
+        "Professional English-speaking guiding; the driver provides transport and local assistance. A guide can be arranged separately on request.",
+        "Meals, personal expenses, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "Will we definitely see pandas?",
+          "a": "We cannot guarantee how many pandas are visible, their ages or how active they are on the day. An early morning visit gives the best chance to see them while they are active."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed one-day tour total. Your quote is prepared for your travel date, number of travellers and requested arrangements."
+        },
+        {
+          "q": "Are entrance tickets included?",
+          "a": "Entrance tickets and any transport inside the base are confirmed separately and stated in your written quote."
+        }
+      ],
+      "cardText": "An early private start for a quieter panda visit, with the rest of the day at your pace."
+    },
+    "chengduPace": {
+      "name": "Chengdu at Your Pace",
+      "tagline": "A private city day built around the Chengdu you want to see",
+      "duration": "1 Day",
+      "routeLine": "Chengdu City → Selected Local Experiences → Chengdu",
+      "eyebrow": "1-Day Private Tour · Chengdu",
+      "description": "A private day in Chengdu shaped around your interests. Choose between historic neighbourhoods, tea-house courtyards, Sichuan food and local street life, and your driver takes you between them at an unhurried pace. The exact places and activities are confirmed with you in advance rather than fixed for every guest.",
+      "cardHighlights": [
+        "Local Chengdu Culture",
+        "Historic Neighborhoods",
+        "Sichuan Food & Teahouse Culture"
+      ],
+      "highlights": [
+        "Historic neighbourhoods and local streets",
+        "Tea-house culture and Sichuan food",
+        "Flexible city route built around your interests",
+        "Private vehicle and driver for the day",
+        "Easy pace for families, couples and small groups"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Morning",
+          "title": "Historic Chengdu",
+          "text": "Start with the parts of Chengdu that interest you most — for example historic streets, temples or a traditional tea house — with your driver taking you between stops."
+        },
+        {
+          "label": "Afternoon",
+          "title": "Local life and Sichuan flavours",
+          "text": "Continue with a local neighbourhood, a tea-house break or a Sichuan meal chosen with you in advance. The plan stays flexible so you can spend longer where you like."
+        },
+        {
+          "label": "Evening",
+          "title": "Return at your pace",
+          "text": "Return to your hotel when you are ready. The day ends on your schedule, not a fixed tour timetable."
+        }
+      ],
+      "bestSeason": [
+        "Spring",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Spring & Autumn",
+      "bestTime": "Spring and autumn are the most comfortable seasons for walking around Chengdu, with mild temperatures and plenty of time outdoors. The city can be visited year-round; summer is hot and humid and winter is cooler and often overcast.",
+      "seasonalNotes": [
+        "Spring: mild weather, green streets and comfortable walking.",
+        "Autumn: pleasant temperatures and clear days for neighbourhoods and tea houses.",
+        "Summer afternoons can be hot and humid; the plan can shift towards indoor and evening experiences."
+      ],
+      "pricing": {
+        "title": "Quoted for your date and group",
+        "text": "We do not publish a fixed one-day tour total. Send us your travel date, number of travellers and requirements, and we will prepare a written quote.",
+        "note": "Use Get a Quote with your date, group size and what you would like to include."
+      },
+      "boundaries": [
+        "The specific sights and activities are confirmed with you in advance and are not all included by default.",
+        "Entrance tickets, meals, tea-house bills and personal expenses are not included unless explicitly stated in your written quote.",
+        "No fixed departure time or exact visiting duration is promised; arrangements are made around your group.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional English-speaking guide can be arranged separately on request.",
+        "Opening hours and weather conditions are subject to what is actually in place on your travel date.",
+        "Overage charges, insurance coverage, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative Chengdu tea-house courtyard — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Chengdu at Your Pace — Private City Day Tour | Chengdu Journeys",
+      "seoDesc": "A private day in Chengdu shaped around your interests: historic neighbourhoods, tea houses, Sichuan food and local life, with a private vehicle and driver. Quoted for your date and group.",
+      "included": [
+        "Private transportation in Chengdu with an English-speaking driver for the day.",
+        "Flexible arrangements for your group, with the plan agreed in advance.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, meals, tea-house bills and personal expenses, unless explicitly listed in your written quote.",
+        "Professional English-speaking guiding; the driver provides transport and local assistance. A guide can be arranged separately on request.",
+        "Insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "How is the day planned?",
+          "a": "You tell us what interests you — history, tea houses, food or local neighbourhoods — and we agree on the places and pace in advance. The plan is not fixed for every guest."
+        },
+        {
+          "q": "Are all the sights included?",
+          "a": "No. The specific sights and activities are confirmed with you in advance, and entrance tickets, meals and personal expenses are not included by default."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed one-day tour total. Your quote is prepared for your travel date, number of travellers and requested arrangements."
+        }
+      ],
+      "cardText": "Tea houses, historic streets, Sichuan flavours and local life, shaped around your interests."
     },
     "guergouBipenggou": {
       "name": "Guergou Hot Springs & Bipenggou 2-Day Private Tour",
@@ -3563,20 +3805,24 @@
       "routeLine": "Chengdu → Guergou → Bipenggou → Chengdu",
       "eyebrow": "2-Day Private Tour · Western Sichuan",
       "description": "Enjoy a relaxing two-day journey from Chengdu into the mountains of western Sichuan. Stay overnight in Guergou and experience its hot springs, then explore the spectacular alpine scenery of Bipenggou before returning to Chengdu.",
-      "highlights": [
-        "Two-day private journey from Chengdu.",
-        "Overnight stay in Guergou.",
-        "Hot spring relaxation.",
-        "Bipenggou alpine scenery.",
-        "Snow mountains, forests and lakes.",
-        "Private premium vehicle and driver.",
-        "Flexible arrangements for couples, families and small groups."
+      "cardHighlights": [
+        "Hot Springs",
+        "Alpine Scenery",
+        "Forests, Lakes & Snow Mountains"
       ],
+      "highlights": [
+        "Overnight hot springs in Guergou",
+        "Bipenggou alpine scenery",
+        "Snow mountains, forests and lakes",
+        "Private premium vehicle and driver",
+        "Flexible arrangements for couples, families and small groups"
+      ],
+      "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Day 1 · Chengdu → Guergou",
           "title": "Into the valley to Guergou",
-          "text": "Depart from your hotel in Chengdu and enjoy the western Sichuan valley scenery along the way. Arrive in Guergou, check in to a hot-spring hotel and experience the hot springs according to the hotel’s arrangements."
+          "text": "Depart from your hotel in Chengdu and enjoy the western Sichuan valley scenery along the way. Arrive in Guergou, check in to a hot-spring hotel and experience the hot springs according to the hotel's arrangements."
         },
         {
           "label": "Day 2 · Guergou → Bipenggou → Chengdu",
@@ -3584,20 +3830,21 @@
           "text": "After breakfast, drive to Bipenggou. Explore the scenic area and enjoy snow mountains, forests, lakes and alpine landscapes. Return to Chengdu in the afternoon according to actual sightseeing and road conditions."
         }
       ],
-      "suitableFor": "Couples, families, small groups and travellers who want to combine hot springs with mountain scenery.",
-      "vehicles": [
-        {
-          "name": "5-Seat Premium SUV",
-          "model": "Porsche Cayenne or equivalent",
-          "text": "Ideal for couples, families and small private groups."
-        },
-        {
-          "name": "7-Seat Premium MPV",
-          "model": "DENZA D9 or equivalent",
-          "text": "A comfortable choice for families and small groups travelling together."
-        }
+      "bestSeason": [
+        "Autumn",
+        "Winter"
       ],
-      "vehicleNote": "The exact vehicle model will be confirmed before booking and is subject to availability.",
+      "bestSeasonShort": "Autumn & Winter",
+      "bestTime": "Autumn and winter are the recommended seasons: autumn brings colourful mountain forests, while winter offers a stronger chance of snow scenery around Bipenggou. Winter views and road conditions are affected by weather.",
+      "seasonalNotes": [
+        "Autumn: forest colours in the valleys around Guergou and Bipenggou.",
+        "Winter: snow scenery and hot-spring evenings, with road and scenic-area conditions dependent on weather.",
+        "Hot-spring access, hotel arrangements and Bipenggou opening are confirmed for your dates."
+      ],
+      "accommodation": {
+        "title": "Hot-spring hotel in Guergou",
+        "text": "An overnight stay at a hot-spring hotel in Guergou is arranged on request. We do not name a specific hotel or fixed room rate before confirming availability and your requirements; the arrangement and room rate are confirmed in your written quote."
+      },
       "pricing": {
         "title": "Quoted for your date, vehicle and hotel needs",
         "text": "We do not publish a fixed two-day tour price. Tell us your dates, number of travellers, preferred vehicle and hotel requirements, and we will send a written quote.",
@@ -3641,7 +3888,498 @@
           "q": "Is this a fixed-departure group tour?",
           "a": "No. This is a private tailor-made itinerary on the route Chengdu → Guergou → Bipenggou → Chengdu only, with no additional destinations added."
         }
-      ]
+      ],
+      "cardText": "Overnight hot springs in Guergou and the alpine scenery of Bipenggou, privately arranged."
+    },
+    "siguniang": {
+      "name": "Siguniang Mountain Private Tour",
+      "tagline": "Snow peaks, alpine valleys and highland hiking in western Sichuan",
+      "duration": "2–3 Days",
+      "routeLine": "Chengdu → Siguniang Mountain → Chengdu",
+      "eyebrow": "2–3-Day Private Tour · Western Sichuan",
+      "description": "Siguniang Mountain (Four Maidens) is one of western Sichuan's best-known snow-mountain and outdoor destinations. This private tour takes you from Chengdu into the highlands for the valleys, snow peaks and alpine meadows around the mountain. A two-day version focuses on one valley; a three-day version adds time for a second valley or a longer walk.",
+      "cardHighlights": [
+        "Snow Peaks",
+        "Hiking",
+        "Alpine Valleys & Meadows"
+      ],
+      "highlights": [
+        "Snow peaks and alpine valleys of Siguniang Mountain",
+        "Shuangqiao Valley scenery: snow peaks, forests and meadows",
+        "Changping Valley walking on trails suited to your fitness",
+        "Private vehicle and driver from Chengdu",
+        "Two- or three-day pace arranged around your group"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Day 1 · Chengdu → Siguniang Mountain",
+          "title": "Into the highlands",
+          "text": "Depart from Chengdu and drive into the Qionglai Mountains to the Siguniang Mountain area. Settle in and, depending on your arrival time and the weather, take a short walk near your accommodation."
+        },
+        {
+          "label": "Day 2 · Shuangqiao Valley",
+          "title": "Snow peaks and alpine scenery",
+          "text": "Spend the day in Shuangqiao Valley, where a scenic bus and boardwalks connect viewpoints over snow peaks, forests and alpine meadows. The pace and how far you walk are up to you."
+        },
+        {
+          "label": "Day 3 (three-day version) · Changping Valley or return",
+          "title": "Valley hiking at your own level",
+          "text": "On the three-day version, use the extra day for Changping Valley, a longer valley walk chosen according to your fitness, the weather and what the scenic area has open. On the two-day version, return to Chengdu after Shuangqiao Valley."
+        }
+      ],
+      "bestSeason": [
+        "Summer",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Summer & Autumn",
+      "bestTime": "Summer and autumn are the recommended seasons for Siguniang Mountain. Summer brings green meadows and clear mountain air, while autumn is known for crisp days and colourful forests. Weather in the highlands changes quickly in every season.",
+      "seasonalNotes": [
+        "Summer: green meadows, wildflowers and long daylight for valley walks.",
+        "Autumn: clear days and golden larch and forest colours around the valleys.",
+        "Highland weather can change quickly; trails and scenic-area access depend on daily conditions and opening arrangements."
+      ],
+      "pricing": {
+        "title": "Quoted for your dates and group",
+        "text": "We do not publish a fixed package total. Tell us your dates, number of travellers, how many days you have and preferred vehicle, and we will send a written quote.",
+        "note": "Use Get a Quote with your dates, group size and whether you prefer the two- or three-day version."
+      },
+      "boundaries": [
+        "Hiking routes are not all easy walks; choose routes according to your fitness, the weather and the scenic area's opening conditions.",
+        "This is a suggested itinerary; the valleys visited and the daily order are confirmed with you before booking.",
+        "Entrance tickets, scenic-area buses and any horse-riding or local transport are confirmed separately in your written quote.",
+        "No specific hotel, meal or guide is included unless explicitly stated in your written quote.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional guide can be arranged separately on request.",
+        "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative mountain scenery — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Siguniang Mountain Private Tour (2–3 Days) from Chengdu | Chengdu Journeys",
+      "seoDesc": "Private 2–3 day tour from Chengdu to Siguniang Mountain: snow peaks, Shuangqiao Valley and Changping Valley hiking, with a private vehicle and driver. Quoted for your dates and group.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver for the number of days booked.",
+        "Flexible arrangements for your group, including valley choices adjusted to fitness and weather.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, scenic-area buses, meals and personal expenses, unless explicitly listed in your written quote.",
+        "Accommodation and any horse-riding or local transport, unless explicitly stated in your written quote.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "Should we choose the two-day or three-day version?",
+          "a": "The two-day version covers the drive from Chengdu and one valley day. The three-day version adds time for Changping Valley or a slower pace, chosen according to your fitness and the weather."
+        },
+        {
+          "q": "Are the hikes difficult?",
+          "a": "Not all routes are easy walks. Trails are chosen according to your fitness, the weather and what the scenic area has open, and you can keep walks short if you prefer."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed package total. Your quote is prepared for your dates, number of travellers, number of days and requested arrangements."
+        }
+      ],
+      "cardText": "Snow peaks, Shuangqiao Valley and Changping Valley hiking over two or three days."
+    },
+    "tagongXinduqiao": {
+      "name": "Tagong & Xinduqiao Private Tour",
+      "tagline": "Grasslands, monastery culture and highland photography landscapes",
+      "duration": "3–4 Days",
+      "routeLine": "Chengdu → Xinduqiao → Tagong → Chengdu",
+      "eyebrow": "3–4-Day Private Tour · Western Sichuan",
+      "description": "Travel from Chengdu into the highlands of western Sichuan to Tagong and Xinduqiao. Visit Tagong Monastery and Tagong Grassland with views of Mount Yala, then spend time around Xinduqiao, known for its plateau valleys, villages, pastures and changing mountain light. The three-to-four-day pace leaves room for weather and photography.",
+      "cardHighlights": [
+        "Tagong Monastery",
+        "Tagong Grassland & Mount Yala",
+        "Xinduqiao Photography Landscapes"
+      ],
+      "highlights": [
+        "Tagong Monastery and Tibetan Buddhist culture, subject to local visiting rules",
+        "Tagong Grassland and Mount Yala views when the weather is clear",
+        "Xinduqiao plateau valleys, villages and pasture landscapes",
+        "Highland photography at a relaxed pace",
+        "Private vehicle and driver from Chengdu"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Day 1 · Chengdu → Xinduqiao",
+          "title": "Into the plateau valleys",
+          "text": "Depart from Chengdu and drive through the mountains into the highlands, arriving at Xinduqiao in the afternoon. Take in the first views of the plateau valleys, pastures and scattered villages."
+        },
+        {
+          "label": "Day 2 · Xinduqiao → Tagong → Xinduqiao",
+          "title": "Tagong Monastery and grassland",
+          "text": "Drive to Tagong to visit Tagong Monastery in line with local visiting rules, then spend time on Tagong Grassland with views towards Mount Yala when the weather allows. Return to Xinduqiao for the night."
+        },
+        {
+          "label": "Day 3 · Xinduqiao and return to Chengdu",
+          "title": "Photography morning and the road home",
+          "text": "Use the morning for the landscapes around Xinduqiao — valleys, villages and mountain light — before the drive back to Chengdu."
+        },
+        {
+          "label": "Day 4 (four-day version)",
+          "title": "A slower highland day",
+          "text": "With an extra day, slow the pace around the Tagong–Xinduqiao area, spending more time on photography, grassland walks or village visits according to your interests and the weather."
+        }
+      ],
+      "bestSeason": [
+        "Summer",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Summer & Autumn",
+      "bestTime": "Summer and autumn are the recommended seasons for Tagong and Xinduqiao. Summer brings green grasslands and clearer highland days, while autumn turns the valleys and forests golden. Clear views of Mount Yala depend on the weather and cannot be guaranteed.",
+      "seasonalNotes": [
+        "Summer: green grassland, grazing herds and longer daylight.",
+        "Autumn: golden pastures and forest colours, often with crisp air.",
+        "Mountain views and road conditions change with the weather; monastery visiting is subject to local rules."
+      ],
+      "pricing": {
+        "title": "Quoted for your dates and group",
+        "text": "We do not publish a fixed package total. Tell us your dates, number of travellers, how many days you have and preferred vehicle, and we will send a written quote.",
+        "note": "Use Get a Quote with your dates, group size and whether you prefer the three- or four-day version."
+      },
+      "boundaries": [
+        "Tagong Monastery is an active religious site; visits must follow local rules, and not all religious areas are open to visitors.",
+        "Clear views of Mount Yala and the grasslands depend on the weather and cannot be guaranteed.",
+        "This is a suggested itinerary; daily stops are confirmed with you before booking.",
+        "Entrance tickets, monastery access, meals, accommodation and personal expenses are confirmed separately in your written quote.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional guide can be arranged separately on request.",
+        "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative Tagong grassland scenery — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Tagong & Xinduqiao Private Tour (3–4 Days) from Chengdu | Chengdu Journeys",
+      "seoDesc": "Private 3–4 day tour from Chengdu to Tagong Monastery, Tagong Grassland, Mount Yala views and Xinduqiao photography landscapes. Private vehicle and driver, quoted for your dates.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver for the number of days booked.",
+        "Flexible arrangements for your group, including stops adjusted to weather and your interests.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, monastery access, meals, accommodation and personal expenses, unless explicitly listed in your written quote.",
+        "Any donations or religious offerings at monasteries.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "Can we always see Mount Yala?",
+          "a": "No. Clear views of Mount Yala depend on the weather and cannot be guaranteed. The daily order can be adjusted to make the most of clearer periods."
+        },
+        {
+          "q": "Can we go inside Tagong Monastery?",
+          "a": "Visits must follow local rules, and not all religious areas are open to visitors. Your driver will explain what is possible on the day."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed package total. Your quote is prepared for your dates, number of travellers, number of days and requested arrangements."
+        }
+      ],
+      "cardText": "Tagong Monastery, grassland views of Mount Yala and Xinduqiao's photography landscapes."
+    },
+    "danba": {
+      "name": "Danba Private Tour",
+      "tagline": "Gyalrong Tibetan villages, ancient watchtowers and spring blossoms",
+      "duration": "3–4 Days",
+      "routeLine": "Chengdu → Danba → Chengdu",
+      "eyebrow": "3–4-Day Private Tour · Western Sichuan",
+      "description": "Danba is known for its Gyalrong Tibetan culture, traditional villages and ancient stone watchtowers set among steep river valleys. This private tour from Chengdu takes you to Jiaju Tibetan Village to see Gyalrong architecture and the watchtowers, with spring pear blossoms as a seasonal highlight. The three-to-four-day version allows a more relaxed pace in the valleys.",
+      "cardHighlights": [
+        "Gyalrong Tibetan Villages",
+        "Ancient Watchtowers",
+        "Spring Pear Blossoms"
+      ],
+      "highlights": [
+        "Jiaju Tibetan Village and Gyalrong Tibetan architecture",
+        "Ancient stone watchtowers",
+        "Seasonal pear blossoms in spring",
+        "Deep river valleys and mountain scenery",
+        "Private vehicle and driver from Chengdu"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Day 1 · Chengdu → Danba",
+          "title": "The road into the Dadu River valley",
+          "text": "Depart from Chengdu and drive into western Sichuan, following mountain roads towards Danba. The drive takes most of the day; arrive in the evening and settle in."
+        },
+        {
+          "label": "Day 2 · Danba and Jiaju Tibetan Village",
+          "title": "Villages and watchtowers",
+          "text": "Spend the day around Danba, visiting Jiaju Tibetan Village to see Gyalrong Tibetan houses, traditional village life and the ancient stone watchtowers. In spring, the pear blossoms around the villages are the seasonal highlight."
+        },
+        {
+          "label": "Day 3 · Danba → Chengdu",
+          "title": "Return to Chengdu",
+          "text": "After a final morning in the valley, drive back to Chengdu."
+        },
+        {
+          "label": "Day 4 (four-day version)",
+          "title": "A slower valley day",
+          "text": "With an extra day, spend more time in the Danba valleys and villages at a relaxed pace, with stops confirmed according to the route and local conditions."
+        }
+      ],
+      "bestSeason": [
+        "Spring",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Spring & Autumn",
+      "bestTime": "Spring and autumn are the recommended seasons for Danba. Spring is the season for pear blossoms around the villages, while autumn brings clear days and warm colours in the valleys. Pear blossoms are seasonal and cannot be guaranteed on a specific date.",
+      "seasonalNotes": [
+        "Spring: pear blossoms around the villages are the seasonal highlight, depending on the year's flowering.",
+        "Autumn: clear skies and golden valley scenery.",
+        "Other seasons are possible; summer is greener and wetter, and winter is quieter and colder."
+      ],
+      "pricing": {
+        "title": "Quoted for your dates and group",
+        "text": "We do not publish a fixed package total. Tell us your dates, number of travellers, how many days you have and preferred vehicle, and we will send a written quote.",
+        "note": "Use Get a Quote with your dates, group size and whether you prefer the three- or four-day version."
+      },
+      "boundaries": [
+        "Pear blossoms are a seasonal highlight in spring only and cannot be guaranteed.",
+        "Extra village stops beyond the confirmed route are arranged only when the route and timing allow; they are not fixed inclusions.",
+        "This is a suggested itinerary; daily stops are confirmed with you before booking.",
+        "Entrance tickets, meals, accommodation and personal expenses are confirmed separately in your written quote.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional guide can be arranged separately on request.",
+        "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative Danba stone tower and valley scenery — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Danba Private Tour (3–4 Days) — Tibetan Villages & Watchtowers | Chengdu Journeys",
+      "seoDesc": "Private 3–4 day tour from Chengdu to Danba: Jiaju Tibetan Village, Gyalrong Tibetan architecture, ancient stone watchtowers and seasonal spring pear blossoms. Quoted for your dates.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver for the number of days booked.",
+        "Flexible arrangements for your group, including village visits adjusted to route and timing.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, meals, accommodation and personal expenses, unless explicitly listed in your written quote.",
+        "Any local village fees or transport not stated in your written quote.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "When can we see the pear blossoms?",
+          "a": "Pear blossoms are a spring highlight only. The exact flowering time changes from year to year and cannot be guaranteed on a specific date."
+        },
+        {
+          "q": "Which villages do we visit?",
+          "a": "The confirmed route includes Jiaju Tibetan Village. Additional village stops are arranged only when the route and timing allow, and are confirmed with you before booking."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed package total. Your quote is prepared for your dates, number of travellers, number of days and requested arrangements."
+        }
+      ],
+      "cardText": "Gyalrong Tibetan villages, ancient watchtowers and seasonal pear blossoms in the valleys."
+    },
+    "seda": {
+      "name": "Seda / Larung Gar Private Tour",
+      "tagline": "Tibetan Buddhist culture and highland landscapes — access subject to current regulations",
+      "duration": "4–5 Days",
+      "routeLine": "Chengdu → Seda → Chengdu",
+      "eyebrow": "4–5-Day Private Tour · Western Sichuan",
+      "description": "Seda and Larung Gar are known for Tibetan Buddhist culture and a distinctive highland valley of monastery buildings. This is an inquiry-first private tour: access for foreign visitors, scenic-area opening and local management requirements must be confirmed before any arrangements are made, and entry cannot be guaranteed.",
+      "notice": "Inquiry-only product: access for foreign visitors to Seda / Larung Gar is subject to current regulations and local management requirements. We confirm eligibility before proposing a trip and cannot guarantee entry.",
+      "cardHighlights": [
+        "Tibetan Buddhist Culture",
+        "Highland Landscapes",
+        "Unique Mountain Architecture"
+      ],
+      "highlights": [
+        "Tibetan Buddhist culture in the Seda area, subject to access rules",
+        "Highland valley and mountain landscapes",
+        "Distinctive monastery architecture, where access is permitted",
+        "Private vehicle and driver from Chengdu",
+        "Inquiry-first planning around current visitor regulations"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Day 1 · Chengdu → Barkam (Maerkang)",
+          "title": "Into the highlands",
+          "text": "Depart from Chengdu and drive into the highlands towards Barkam (Maerkang), breaking the long journey with an overnight stay."
+        },
+        {
+          "label": "Day 2 · Barkam → Seda",
+          "title": "Towards Seda",
+          "text": "Continue by road to Seda. Whether the Seda area can be visited, and under what conditions, is confirmed before departure according to current regulations."
+        },
+        {
+          "label": "Day 3 · Seda area",
+          "title": "Seda / Larung Gar, subject to access",
+          "text": "If access is permitted on your travel dates, spend the day in the Seda area visiting the permitted areas and learning about local Tibetan Buddhist culture. If access is not available, alternative arrangements are discussed with you in advance."
+        },
+        {
+          "label": "Day 4 · Seda → Barkam or Kangding",
+          "title": "Return stage",
+          "text": "Begin the drive back towards Chengdu, with an overnight stop chosen according to road and weather conditions."
+        },
+        {
+          "label": "Day 5 · Return to Chengdu",
+          "title": "Back to Chengdu",
+          "text": "Complete the drive back to Chengdu."
+        }
+      ],
+      "bestSeason": [
+        "Summer",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Summer & Autumn",
+      "bestTime": "Summer and autumn are the recommended seasons for the highlands around Seda, with greener valleys and clearer days. Access rules, not the season, are the main planning factor: eligibility for foreign visitors must be confirmed before any trip is proposed.",
+      "seasonalNotes": [
+        "Summer: green highland valleys and relatively stable road conditions.",
+        "Autumn: clear days and golden highland scenery.",
+        "Access for foreign visitors is subject to current regulations and local management requirements, and may change; entry is not guaranteed in any season."
+      ],
+      "pricing": {
+        "title": "Inquiry first — quoted after access is confirmed",
+        "text": "We do not publish a fixed package total for this route. Send us your dates and group details, and we will first check current access rules for your nationality and travel dates before preparing a quote.",
+        "note": "Use Get a Quote with your dates, group size and nationality so we can check access first."
+      },
+      "boundaries": [
+        "Foreign visitor access to Seda / Larung Gar must be verified against current regulations before booking; this product is inquiry-only and entry cannot be guaranteed.",
+        "Not all areas may be open or accessible; visiting arrangements follow local management requirements.",
+        "This is a suggested itinerary; the final route is confirmed only after access eligibility is established.",
+        "Entrance tickets, meals, accommodation and personal expenses are confirmed separately in your written quote.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional guide can be arranged separately on request.",
+        "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative monastery valley scenery — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Seda / Larung Gar Private Tour — Access Subject to Current Rules | Chengdu Journeys",
+      "seoDesc": "Inquiry-only private tour from Chengdu to Seda / Larung Gar. Access for foreign visitors is subject to current regulations and must be confirmed before booking; entry cannot be guaranteed.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver for the number of days booked.",
+        "Advance checks on current access rules for your travel dates before any itinerary is proposed.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, monastery or scenic-area access, meals, accommodation and personal expenses, unless explicitly listed in your written quote.",
+        "Any arrangement to enter restricted areas; access is subject to local rules and is not something we can guarantee.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "Can foreign visitors enter Seda / Larung Gar?",
+          "a": "Access for foreign visitors is subject to current regulations and local management requirements. We check eligibility for your nationality and travel dates before proposing a trip, and entry cannot be guaranteed."
+        },
+        {
+          "q": "What if access is not available on our dates?",
+          "a": "If access is not available, we discuss alternative destinations or routes in western Sichuan with you in advance rather than proceeding with a trip that cannot visit the Seda area."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed package total. We first confirm access eligibility for your dates and nationality, then prepare a written quote for your group and arrangements."
+        }
+      ],
+      "cardText": "Tibetan Buddhist culture and highland landscapes in Seda, subject to current access rules."
+    },
+    "longerWestern": {
+      "name": "Longer Western Sichuan Routes",
+      "tagline": "A longer private highland journey combining western Sichuan's valleys and grasslands",
+      "duration": "4+ Days",
+      "routeLine": "Chengdu → Siguniang → Danba → Tagong / Xinduqiao → Chengdu",
+      "eyebrow": "4+ Day Private Tour · Western Sichuan",
+      "description": "A longer private journey across western Sichuan that combines several of the region's landscapes — Siguniang's snow peaks, Danba's Tibetan villages and watchtowers, and the grasslands and monastery country around Tagong and Xinduqiao. The route and number of days are shaped around your interests, pace and travel dates.",
+      "cardHighlights": [
+        "Siguniang & Danba",
+        "Tagong & Xinduqiao",
+        "Flexible Highland Route"
+      ],
+      "highlights": [
+        "A longer highland route combining several western Sichuan destinations",
+        "Snow peaks, Tibetan villages, grasslands and monastery landscapes",
+        "Photography and walking time along the way",
+        "Private vehicle and driver for the whole journey",
+        "Route and duration shaped around your group"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Day 1 · Chengdu → Siguniang Mountain",
+          "title": "Into the mountains",
+          "text": "Depart from Chengdu and drive into the Qionglai Mountains to Siguniang Mountain, with time to settle in and take a short walk depending on arrival time."
+        },
+        {
+          "label": "Day 2 · Siguniang Mountain",
+          "title": "Valley scenery",
+          "text": "Spend the day in Shuangqiao Valley for snow peaks, forests and alpine meadows, or choose a walk suited to your fitness."
+        },
+        {
+          "label": "Day 3 · Siguniang → Danba",
+          "title": "Towards the Tibetan valleys",
+          "text": "Drive across the highlands to Danba. In the afternoon, visit Jiaju Tibetan Village for Gyalrong architecture and ancient watchtowers."
+        },
+        {
+          "label": "Day 4 · Danba → Tagong / Xinduqiao",
+          "title": "Villages, grassland and monastery country",
+          "text": "Continue to the Tagong and Xinduqiao area, with time for Tagong Monastery and the grassland views according to the day's conditions."
+        },
+        {
+          "label": "Day 5+ · Xinduqiao → Chengdu",
+          "title": "Photography and the road home",
+          "text": "Take a final morning around Xinduqiao before driving back to Chengdu. With more days, add slower stops or further western Sichuan destinations in consultation with us."
+        }
+      ],
+      "bestSeason": [
+        "Summer",
+        "Autumn"
+      ],
+      "bestSeasonShort": "Summer & Autumn",
+      "bestTime": "Summer and autumn are the recommended seasons for a longer western Sichuan journey. Summer offers green grasslands and long daylight, while autumn brings clear days and colourful forests. Highland weather changes quickly, so the daily plan stays flexible.",
+      "seasonalNotes": [
+        "Summer: green valleys and grasslands, with long daylight for the long drives.",
+        "Autumn: crisp air and golden forests and pastures.",
+        "Road conditions, scenic-area opening and weather can change the daily order; stops are adjusted accordingly."
+      ],
+      "pricing": {
+        "title": "Quoted for your dates and route",
+        "text": "We do not publish a fixed package total. Tell us your dates, number of travellers, how many days you have and the places you would like to include, and we will send a written quote.",
+        "note": "Use Get a Quote with your dates, group size and the western Sichuan destinations you have in mind."
+      },
+      "boundaries": [
+        "This is a suggested multi-day route; the final itinerary and number of days are confirmed with you before booking.",
+        "Entrance tickets, scenic-area transport, meals, accommodation and personal expenses are confirmed separately in your written quote.",
+        "Highland weather and road conditions can change the daily plan.",
+        "The English-speaking driver provides transport and local assistance, not professional guiding. A professional guide can be arranged separately on request.",
+        "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
+      ],
+      "cta": "Request a Quote",
+      "bookingLink": "Or see booking options",
+      "imageCaption": "Illustrative mountain road scenery — not a photograph of a client trip or our vehicles.",
+      "seoTitle": "Longer Western Sichuan Private Tours (4+ Days) from Chengdu | Chengdu Journeys",
+      "seoDesc": "Longer private highland routes across western Sichuan combining Siguniang Mountain, Danba, Tagong and Xinduqiao. Route and duration shaped around your group, quoted for your dates.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver for the number of days booked.",
+        "Flexible arrangements for your group, including route and stops adjusted to weather and interests.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, scenic-area transport, meals, accommodation and personal expenses, unless explicitly listed in your written quote.",
+        "Any activities or local transport not stated in your written quote.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "How many days should we plan?",
+          "a": "The route is designed for four or more days. Five days covers the suggested loop at a comfortable pace; more days allow slower stops or additional destinations."
+        },
+        {
+          "q": "Can we change the route?",
+          "a": "Yes. This is a suggested route. Tell us which places matter most to you, and we will confirm the final itinerary and number of days before booking."
+        },
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed package total. Your quote is prepared for your dates, number of travellers, number of days and requested arrangements."
+        }
+      ],
+      "cardText": "Combine Siguniang, Danba, Tagong and Xinduqiao on a longer highland route."
     }
   },
   "ia": {
@@ -3656,15 +4394,15 @@
       "categories": [
         {
           "eyebrow": "A · 1 day",
-          "title": "Chengdu Day Tours",
-          "text": "Dujiangyan, Qingcheng Mountain, Chengdu Panda Base, Chengdu at Your Pace and Xiling Snow Mountain.",
-          "href": "/routes#day-trips"
+          "title": "1-Day Private Tours",
+          "text": "Xiling Snow Mountain, Dujiangyan & Qingcheng Mountain, Chengdu Panda Base and Chengdu at Your Pace.",
+          "href": "/routes#one-day"
         },
         {
           "eyebrow": "B · Multi-day",
-          "title": "Western Sichuan Private Tours",
-          "text": "Siguniang Mountain, Tagong & Xinduqiao, Danba, Seda / Larung Gar, Guergou & Bipenggou and longer highland routes.",
-          "href": "/routes#western-sichuan"
+          "title": "2–3 Day Private Tours",
+          "text": "Guergou & Bipenggou, Siguniang Mountain, Tagong & Xinduqiao, Danba, Seda / Larung Gar and longer highland routes.",
+          "href": "/routes#two-day"
         },
         {
           "eyebrow": "C · Tailor-made",

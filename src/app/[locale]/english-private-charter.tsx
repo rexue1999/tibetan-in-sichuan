@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
-import { charterRoute, privateTours } from '../../content/routes';
+import { charterRoute, charterFeaturedTours } from '../../content/routes';
 import '../english-private-pages.css';
 import '../private-car-detail-extra.css';
 
@@ -394,7 +394,7 @@ export default async function EnglishPrivateCharter({
                 <p className="cj-en-pc-guides-sub">{t('routes.featuredToursSubtitle')}</p>
               </div>
               <ul className="cj-en-pc-guide-links">
-                {privateTours.map((tour) => (
+                {charterFeaturedTours.map((tour) => (
                   <li key={tour.slug}>
                     <Link href={`/${locale}/routes/${tour.slug}`}>
                       {t(`routes.featuredTours.${tour.key}` as any)} <span aria-hidden>→</span>

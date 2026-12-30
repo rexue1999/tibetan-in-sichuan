@@ -24,12 +24,12 @@
         "desc": "Excursiones de un día desde Chengdu, tours privados por Sichuan Occidental y tours a medida"
       },
       "dayTrips": {
-        "label": "Excursiones de un día desde Chengdu",
-        "desc": "Dujiangyan, monte Qingcheng, base de los pandas, Xiling y días por la ciudad"
+        "label": "Tours privados de 1 día",
+        "desc": "Xiling, Dujiangyan, Base de los Pandas y Chengdu a su ritmo"
       },
       "westernSichuanTrips": {
-        "label": "Tours privados por Sichuan Occidental",
-        "desc": "Siguniang, Tagong, Danba, Seda, Guergou y Bipenggou y rutas más largas"
+        "label": "Tours privados de varios días",
+        "desc": "Guergou, Siguniang, Tagong, Danba, Seda y rutas más largas"
       },
       "customJourneys": {
         "label": "Tours privados a medida",
@@ -530,13 +530,13 @@
     "indexCtaTitle": "¿No están seguros de qué opción les conviene?",
     "indexCtaText": "Cuéntennos sus fechas, tamaño del grupo y adónde quieren ir. Les sugeriremos un vehículo, una ruta y una cotización por escrito, o confirmaremos los detalles de una experiencia en grupo pequeño caso por caso.",
     "xiling": {
-      "name": "Excursión Privada de un Día a Xiling Snow Mountain",
-      "tagline": "Una escapada privada a la montaña desde Chengdu",
+      "name": "Excursión privada de un día a la montaña nevada de Xiling",
+      "tagline": "Un día privado en la montaña nevada desde Chengdu, a su ritmo",
       "duration": "1 día"
     },
     "guergouBipenggou": {
-      "name": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou",
-      "tagline": "Aguas termales y paisajes alpinos en privado",
+      "name": "Tour privado de 2 días: aguas termales de Guergou y Bipenggou",
+      "tagline": "Aguas termales y paisajes alpinos, organizados en privado desde Chengdu",
       "duration": "2 días"
     }
   },
@@ -1721,7 +1721,7 @@
     "reviewsTitle": "Opiniones de Viajeros - Chengdu Journeys Sichuan y Tíbet",
     "reviewsDesc": "Lee lo que dicen los viajeros sobre nuestros viajes en grupo reducido desde Chengdu al altiplano tibetano del oeste de Sichuan.",
     "routesIndexTitle": "Tours privados en Sichuan y Auto privado con chofer | Chengdu Journeys",
-    "routesIndexDesc": "Tours privados en Sichuan: excursiones de un día desde Chengdu, Xiling Snow Mountain, monte Siguniang, Guergou y Bipenggou, tours privados por Sichuan Occidental y tours a medida. Presupuesto por escrito antes de reservar.",
+    "routesIndexDesc": "Tours privados en Sichuan: tours de 1 día desde Chengdu, viajes de 2–3 días a Guergou, Siguniang y Bipenggou, rutas de 3–4 días a Danba, Tagong y Xinduqiao, rutas de 4+ días por Sichuan Occidental y tours a medida. Presupuesto por escrito antes de reservar.",
     "permitPageTitle": "Tíbet sin permiso: qué se puede y qué no",
     "permitPageDesc": "La Región Autónoma del Tíbet exige permiso, guía oficial e itinerario cerrado. Dos de las tres regiones no. Qué significa en la práctica.",
     "smallGroupsTitle": "Tours en grupo pequeño en Sichuan — Tours compartidos desde Chengdu | Chengdu Journeys",
@@ -2658,107 +2658,66 @@
     "hero": {
       "eyebrow": "Tours privados",
       "title": "Tours privados en Sichuan",
-      "subtitle": "Descubra Sichuan con tours privados organizados según sus intereses, fechas de viaje y tamaño del grupo.",
-      "rate": "Cada tour privado se cotiza individualmente según su itinerario, tamaño del grupo, necesidades de vehículo y los servicios de viaje solicitados.",
-      "navLabel": "Ir a un tipo de viaje",
+      "subtitle": "Explore Sichuan con tours privados organizados según sus intereses, fechas de viaje y tamaño del grupo.",
+      "rate": "Cada tour privado se cotiza individualmente según su itinerario, tamaño del grupo, requisitos de vehículo y arreglos de viaje solicitados.",
+      "navLabel": "Ir a un tipo de duración",
       "nav": [
-        "Excursiones de un día desde Chengdu",
-        "Tours privados por Sichuan Occidental",
+        "Tours privados de 1 día",
+        "Tours privados de 2 días",
+        "Tours privados de 2 a 3 días",
+        "Tours privados de 3 a 4 días",
+        "Tours privados de 4 días o más",
         "Tours privados a medida"
       ]
     },
-    "dayTrips": {
-      "eyebrow": "Tours privados",
-      "title": "Excursiones de un día desde Chengdu",
-      "subtitle": "Antiguo sistema de irrigación, pandas gigantes, casas de té y vistas alpinas de nieve: excursiones privadas de un día desde Chengdu, según sus intereses y horario.",
-      "cta": "Solicitar presupuesto",
-      "cards": [
-        {
-          "tag": "1 día",
-          "title": "Dujiangyan y el monte Qingcheng",
-          "text": "El antiguo sistema de irrigación, la montaña taoísta y un regreso tranquilo a Chengdu."
-        },
-        {
-          "tag": "1 día",
-          "title": "Base de los pandas de Chengdu",
-          "text": "Una salida temprana para una visita más tranquila, con el resto del día a su ritmo."
-        },
-        {
-          "tag": "1 día",
-          "title": "Chengdu a su ritmo",
-          "text": "Templos, casas de té, calles y callejones locales: un auto privado con chofer hace fácil un día tranquilo en la ciudad."
-        }
-      ],
-      "productLink": "Excursión Privada de un Día a Xiling Snow Mountain"
-    },
-    "westernSichuan": {
-      "eyebrow": "Tours privados",
-      "title": "Tours privados por Sichuan Occidental",
-      "subtitle": "Valles de altura, pueblos tibetanos, aguas termales y carreteras de montaña: tours privados de varios días por Sichuan Occidental, adaptados a sus fechas y ritmo.",
-      "cta": "Solicitar presupuesto",
-      "cards": [
-        {
-          "tag": "1 día",
-          "title": "Monte Siguniang",
-          "text": "Cuatro Damas, valles alpinos y una noche en el altiplano."
-        },
-        {
-          "tag": "2–3 días",
-          "title": "Tagong y Xinduqiao",
-          "text": "Praderas, un monasterio dorado y el camino fotogénico entre ambos."
-        },
-        {
-          "tag": "3–4 días",
-          "title": "Danba",
-          "text": "Torres de piedra tibetanas y valles profundos en el camino hacia el oeste."
-        },
-        {
-          "tag": "3–5 días",
-          "title": "Seda / Larung Gar",
-          "text": "Valles de monasterios en el altiplano y vistas de montaña en Seda, sujetos a las normas de acceso y reservas vigentes."
-        },
-        {
-          "tag": "4–5 días",
-          "title": "Rutas más largas por Sichuan Occidental",
-          "text": "Combinen Siguniang, Tagong, Xinduqiao, Danba y más allá a su propio ritmo."
-        }
-      ],
-      "featured": {
-        "title": "Tours privados destacados",
-        "subtitle": "Itinerarios privados por Sichuan occidental, con presupuesto según sus fechas y grupo.",
-        "cta": "Ver itinerario",
-        "caption": "Imagen paisajística ilustrativa."
+    "categories": {
+      "oneDay": {
+        "eyebrow": "1 día",
+        "title": "Tours privados de 1 día",
+        "subtitle": "Excursiones privadas desde Chengdu: montañas nevadas, ingeniería antigua, pandas y la ciudad a su ritmo."
       },
-      "cardsByKey": {
-        "xiling": {
-          "text": "Una excursión privada desde Chengdu entre bosques alpinos y nieve estacional."
-        },
-        "guergouBipenggou": {
-          "text": "Noche en aguas termales de Guergou y paisajes alpinos de Bipenggou, en privado."
-        }
+      "twoDay": {
+        "eyebrow": "2 días",
+        "title": "Tours privados de 2 días",
+        "subtitle": "Una noche en la montaña: aguas termales en Guergou y el paisaje alpino de Bipenggou."
+      },
+      "twoThreeDay": {
+        "eyebrow": "2–3 días",
+        "title": "Tours privados de 2 a 3 días",
+        "subtitle": "Los picos nevados y los valles del monte Siguniang, con un ritmo que puede ser de dos o tres días."
+      },
+      "threeFourDay": {
+        "eyebrow": "3–4 días",
+        "title": "Tours privados de 3 a 4 días",
+        "subtitle": "Aldeas tibetanas, torres de vigilancia, cultura monástica y fotografía de altura en Danba, Tagong y Xinduqiao."
+      },
+      "fourPlusDay": {
+        "eyebrow": "4+ días",
+        "title": "Tours privados de 4 días o más",
+        "subtitle": "Viajes más largos por las tierras altas de Sichuan Occidental, incluido Seda / Larung Gar (sujeto a las normas de acceso vigentes) y rutas combinadas."
       }
     },
     "custom": {
       "eyebrow": "Tours privados",
       "title": "Tours privados a medida",
-      "subtitle": "¿Tiene una ruta en mente o ninguna? Comparta sus fechas, intereses, número de viajeros y ritmo, y diseñaremos un tour privado a su medida. Alojamiento, guía profesional y otros servicios se organizan a petición.",
+      "subtitle": "¿Tiene una ruta en mente, o ninguna? Comparta sus fechas, intereses, tamaño del grupo y ritmo, y diseñaremos un tour privado a partir de ellos. El alojamiento, un guía profesional y otros servicios de viaje pueden organizarse a petición.",
       "points": [
-        "Cuéntennos sus fechas de viaje y cuántos días tienen.",
-        "Compartan el tamaño del grupo, el equipaje y los lugares que tienen en mente.",
-        "Confirmamos un vehículo recomendado, una cotización por escrito y los detalles antes de reservar."
+        "Cuéntenos sus fechas de viaje y cuántos días tiene.",
+        "Comparta el tamaño de su grupo, el equipaje y los lugares que tiene en mente.",
+        "Confirmamos un vehículo recomendado, un presupuesto por escrito y los detalles antes de reservar."
       ],
       "cta": "Diseñar un viaje a medida"
     },
     "smallGroup": {
       "eyebrow": "Otra forma de viajar",
       "title": "¿Busca un tour en grupo pequeño?",
-      "subtitle": "Los tours en grupo pequeño se comparten con otros viajeros y se cobran por persona cuando está confirmado, por separado de los tours privados.",
-      "cta": "Explorar tours en grupo pequeño"
+      "subtitle": "Los tours en grupo pequeño se comparten con otros viajeros y se cobran por persona cuando están confirmados, por separado de los tours privados.",
+      "cta": "Ver tours en grupo pequeño"
     },
     "finalCta": {
-      "eyebrow": "¿Todavía decidiendo?",
-      "title": "Solicite un presupuesto para su tour privado",
-      "text": "Comparta sus fechas, número de viajeros y destinos que le interesan. Prepararemos un presupuesto por escrito para su tour privado.",
+      "eyebrow": "¿Todavía lo está pensando?",
+      "title": "Solicitar presupuesto para un tour privado",
+      "text": "Comparta sus fechas, tamaño del grupo y adónde le gustaría ir. Prepararemos un presupuesto por escrito para su tour privado.",
       "primary": "Solicitar presupuesto",
       "secondary": "Reservar un viaje"
     }
@@ -2874,198 +2833,977 @@
   },
   "privateTours": {
     "labels": {
-      "itinerary": "Itinerario día a día",
-      "highlights": "Puntos destacados",
-      "suitableFor": "Para quién es",
-      "vehicles": "Vehículos",
-      "vehicleNote": "Confirmación del vehículo",
-      "pricing": "Presupuesto y reserva",
-      "boundaries": "Detalles importantes",
-      "related": "Otros tours privados",
+      "overview": "Descripción general del tour",
       "duration": "Duración",
-      "quote": "Solicitar presupuesto",
-      "allTrips": "Todos los viajes",
-      "basicInfo": "Resumen del viaje",
+      "route": "Ruta",
+      "itinerary": "Itinerario día a día",
+      "suggestedItinerary": "Itinerario sugerido",
+      "suggestedNote": "Este itinerario es una propuesta. La ruta final y los arreglos diarios se confirman con usted antes de reservar.",
+      "highlights": "Destacados",
+      "bestTime": "Mejor época para viajar",
+      "seasonalNotes": "Notas estacionales",
+      "accommodation": "Alojamiento",
       "included": "Qué incluye",
       "notIncluded": "Qué no incluye",
+      "importantNotes": "Notas importantes",
       "faq": "Preguntas frecuentes",
-      "suggestedDuration": "Duración sugerida."
+      "related": "Otros tours privados",
+      "quote": "Solicitar presupuesto",
+      "allTrips": "Todos los tours",
+      "pricing": "Presupuesto y reserva",
+      "bestSeason": "Mejor época",
+      "viewItinerary": "Ver itinerario",
+      "quickFacts": "El viaje de un vistazo"
     },
     "xiling": {
-      "name": "Excursión Privada de un Día a Xiling Snow Mountain",
-      "tagline": "Una escapada privada a la montaña desde Chengdu, a su ritmo",
+      "name": "Excursión privada de un día a la montaña nevada de Xiling",
+      "tagline": "Un día privado en la montaña nevada desde Chengdu, a su ritmo",
       "duration": "1 día",
-      "routeLine": "Chengdu → Xiling Snow Mountain → Chengdu",
-      "eyebrow": "Excursión Privada · Chengdu",
-      "description": "Déjese llevar fuera de la ciudad por un día entre montañas. Disfrute del paisaje alpino de Xiling Snow Mountain, con nieve estacional, bosques de montaña y vistas panorámicas.",
-      "highlights": [
-        "Transporte privado de ida y vuelta desde Chengdu.",
-        "Paisajes de montaña y experiencia de nieve estacional.",
-        "Salida flexible, adaptada a su grupo.",
-        "Ideal para parejas, familias y grupos privados pequeños.",
-        "Opciones de SUV o MPV premium."
+      "routeLine": "Chengdu → Montaña nevada de Xiling → Chengdu",
+      "eyebrow": "Tour privado de 1 día · Chengdu",
+      "description": "Deje la ciudad por un día en la montaña. La montaña nevada de Xiling ofrece paisajes nevados de temporada, bosques alpinos y amplias vistas de montaña, en una excursión privada de un día desde Chengdu. En invierno, cuando las condiciones lo permiten, podrá disfrutar de la nieve y del esquí; en otras estaciones la visita se centra en los bosques y el paisaje que el área escénica tenga abierto.",
+      "cardHighlights": [
+        "Paisaje de montaña nevada",
+        "Esquí y actividades de invierno",
+        "Bosques alpinos"
       ],
+      "highlights": [
+        "Paisaje de montaña nevada y bosques alpinos",
+        "Juegos en la nieve y esquí de temporada cuando las condiciones lo permiten",
+        "Teleférico y vistas de montaña según la estación",
+        "Transporte privado de ida y vuelta desde Chengdu",
+        "Ritmo flexible para parejas, familias y grupos pequeños"
+      ],
+      "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Mañana",
-          "title": "Recogida en su hotel del centro de Chengdu",
-          "text": "Recogida en su hotel en el centro de Chengdu y salida hacia Xiling Snow Mountain."
+          "title": "Recogida en Chengdu",
+          "text": "Recogida en su hotel del centro de Chengdu y traslado a la montaña nevada de Xiling."
         },
         {
-          "label": "Día",
-          "title": "Explorar la zona escénica",
-          "text": "Explore la zona escénica, disfrute de las vistas de montaña y elija las actividades de teleférico o nieve disponibles según la estación y las condiciones de funcionamiento."
+          "label": "Durante el día",
+          "title": "Explorar la montaña nevada de Xiling",
+          "text": "Pase el día en el área escénica. En invierno, disfrute del paisaje nevado, de la nieve o del esquí cuando la estación, el clima y las condiciones de operación lo permitan. En otras estaciones, recorra los bosques alpinos y las vistas de montaña por el teleférico o los senderos abiertos."
         },
         {
           "label": "Tarde",
           "title": "Regreso a Chengdu",
-          "text": "Regreso a Chengdu."
+          "text": "Regrese a Chengdu después de su día en la montaña."
         }
       ],
-      "suitableFor": "Parejas, familias, visitantes con poco tiempo y viajeros que buscan una escapada a la montaña desde Chengdu.",
-      "vehicles": [
-        {
-          "name": "SUV Premium de 5 asientos",
-          "model": "Porsche Cayenne o equivalente",
-          "text": "Ideal para parejas, familias y grupos privados pequeños."
-        },
-        {
-          "name": "MPV Premium de 7 asientos",
-          "model": "DENZA D9 o equivalente",
-          "text": "Una opción cómoda para familias y grupos pequeños que viajan juntos."
-        }
+      "bestSeason": [
+        "Invierno"
       ],
-      "vehicleNote": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
+      "bestSeasonShort": "Invierno",
+      "bestTime": "El invierno es la estación recomendada para la montaña nevada de Xiling, cuando es más probable ver nieve y disfrutar de actividades invernales. La nieve y las instalaciones de esquí dependen de la estación, del clima y de la operación del área escénica, y no se pueden garantizar.",
+      "seasonalNotes": [
+        "Invierno: la mejor oportunidad de ver nieve y participar en juegos en la nieve o esquí, según el clima y la operación del área escénica.",
+        "De primavera a otoño: puede no haber nieve; la visita se centra en los bosques, el aire de montaña y el paisaje abierto en ese momento.",
+        "La disponibilidad de nieve, teleférico y actividades se confirma en la fecha de su viaje."
+      ],
       "pricing": {
         "title": "Presupuesto según su fecha y grupo",
-        "text": "No publicamos un precio cerrado para la excursión de un día. Envíenos su fecha, número de viajeros y lo que le gustaría incluir, y prepararemos un presupuesto por escrito.",
-        "note": "Use Solicitar presupuesto indicando fecha, número de personas y sus necesidades."
+        "text": "No publicamos un total fijo para la excursión de un día. Envíenos su fecha de viaje, número de viajeros y necesidades, y prepararemos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con su fecha, tamaño del grupo y lo que desea incluir."
       },
       "boundaries": [
         "La nieve es estacional y no se puede garantizar durante todo el año.",
-        "Las actividades en nieve y el funcionamiento del teleférico dependen de la estación y de las condiciones de la zona escénica; no se garantiza su disponibilidad.",
-        "Las entradas, el transporte dentro del parque, los teleféricos y las actividades de nieve se confirman por separado según su elección y se detallan en el presupuesto por escrito.",
-        "La apertura de la zona escénica, el tiempo, el estado de las carreteras y las actividades dependen de la situación real en la fecha de viaje.",
-        "No se promete una hora fija de salida ni una duración exacta de la visita; el itinerario se adapta a su grupo.",
-        "El chofer de habla inglesa ofrece transporte y asistencia local, no servicios de guía profesional. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva.",
-        "Los cargos por excedente, la cobertura de seguro, la cancelación y el cambio de fecha se confirman en el presupuesto por escrito."
+        "Las actividades en la nieve y el teleférico dependen de la estación y de las condiciones de operación del área escénica; no se garantiza su disponibilidad.",
+        "Las entradas, el transporte dentro del área escénica, el teleférico y las actividades en la nieve se confirman por separado según sus elecciones y se detallan en su presupuesto por escrito.",
+        "La apertura del área escénica, el clima, las condiciones de las carreteras y la organización de actividades dependen de lo que realmente esté disponible en la fecha de su viaje.",
+        "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
       "bookingLink": "O ver opciones de reserva",
-      "imageCaption": "Paisaje montañoso ilustrativo — no es una fotografía de un viaje de clientes ni de nuestros vehículos.",
-      "seoTitle": "Excursión Privada de un Día a Xiling Snow Mountain desde Chengdu | Chengdu Journeys",
-      "seoDesc": "Excursión privada de un día desde Chengdu a Xiling Snow Mountain en SUV o MPV premium con chofer privado. Nieve estacional, bosques alpinos y salida flexible; presupuesto a medida.",
+      "imageCaption": "Imagen ilustrativa de montaña: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Excursión privada de un día a la montaña nevada de Xiling desde Chengdu | Chengdu Journeys",
+      "seoDesc": "Excursión privada de un día desde Chengdu a la montaña nevada de Xiling con SUV o MPV premium y conductor privado. Nieve de temporada, bosques y salida flexible, con presupuesto según fecha y grupo.",
       "included": [
-        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu, con chofer de habla inglesa.",
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
         "Salida y visitas flexibles para su propio grupo.",
-        "Presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
       "notIncluded": [
-        "Entradas, transporte dentro del área escénica, teleféricos y actividades de nieve, salvo que figuren expresamente en su presupuesto por escrito.",
-        "Guía profesional de habla inglesa; el chofer ofrece transporte y asistencia local. Se puede contratar un guía por separado a petición.",
-        "Comidas, gastos personales, cobertura de seguro, cargos por excedente y condiciones de cancelación o reprogramación no indicadas en su presupuesto por escrito."
+        "Entradas, transporte dentro del área escénica, teleférico y actividades en la nieve, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa; el conductor ofrece transporte y asistencia local. Un guía puede organizarse por separado a petición.",
+        "Comidas, gastos personales, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
       ],
       "faq": [
         {
           "q": "¿Cómo se calcula el precio?",
-          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha, el número de viajeros y los servicios solicitados."
+          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha de viaje, el número de viajeros y los arreglos solicitados."
         },
         {
-          "q": "¿Qué vehículo utilizaremos?",
-          "a": "Según su grupo, asignamos el SUV Premium de 5 asientos (Porsche Cayenne o equivalente) o la MPV Premium de 7 asientos (DENZA D9 o equivalente). El modelo exacto se confirma antes de reservar y está sujeto a disponibilidad."
+          "q": "¿En qué vehículo viajaremos?",
+          "a": "Se asigna a su grupo un SUV premium de 5 plazas (Porsche Cayenne o equivalente) o un MPV premium de 7 plazas (DENZA D9 o equivalente). El modelo exacto se confirma antes de reservar y está sujeto a disponibilidad."
         },
         {
-          "q": "¿Está garantizada la nieve?",
-          "a": "No. La nieve es estacional y las actividades de nieve y el teleférico dependen de la temporada y de las condiciones de funcionamiento del área escénica."
+          "q": "¿Se garantiza la nieve?",
+          "a": "No. La nieve es estacional, y las actividades en la nieve y el teleférico dependen de la estación y de las condiciones de operación del área escénica."
         }
-      ]
+      ],
+      "cardText": "Un día privado entre bosques alpinos y nieve de temporada, con esquí y juegos en la nieve cuando las condiciones lo permiten."
+    },
+    "dujiangyan": {
+      "name": "Excursión privada de un día a Dujiangyan y el monte Qingcheng",
+      "tagline": "Ingeniería hidráulica antigua y paisaje taoísta de montaña en un día privado",
+      "duration": "1 día",
+      "routeLine": "Chengdu → Dujiangyan → Monte Qingcheng → Chengdu",
+      "eyebrow": "Tour privado de 1 día · Chengdu",
+      "description": "Visite el antiguo sistema de irrigación de Dujiangyan, que ha regulado el río Min durante más de dos mil años, y continúe hasta el monte Qingcheng para recorrer sus laderas boscosas y conocer la cultura taoísta. Esta excursión privada de un día desde Chengdu se organiza a su ritmo, con el orden de visita ajustado a las condiciones del día.",
+      "cardHighlights": [
+        "Ingeniería hidráulica antigua",
+        "Cultura taoísta",
+        "Paisaje de montaña y bosque"
+      ],
+      "highlights": [
+        "El sistema de irrigación de Dujiangyan, con más de 2.000 años de historia",
+        "Herencia taoísta en el monte Qingcheng",
+        "Paisaje forestal y senderos de montaña",
+        "Transporte privado de ida y vuelta desde Chengdu",
+        "Orden de visita flexible para su grupo"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Mañana",
+          "title": "Chengdu → Dujiangyan",
+          "text": "Salga de su hotel en Chengdu y diríjase a Dujiangyan. Recorra las antiguas obras de irrigación que aún desvían y controlan el río Min, y conozca cómo ha funcionado el sistema durante más de dos mil años."
+        },
+        {
+          "label": "Tarde",
+          "title": "Monte Qingcheng",
+          "text": "Continúe hasta el monte Qingcheng para disfrutar de sus laderas boscosas, senderos de montaña y cultura taoísta. La distancia que camine y las zonas que visite se ajustan al ritmo de su grupo."
+        },
+        {
+          "label": "Atardecer",
+          "title": "Regreso a Chengdu",
+          "text": "Regrese a Chengdu después de la visita, o antes si prefiere un día más tranquilo."
+        }
+      ],
+      "bestSeason": [
+        "Primavera",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Primavera y Otoño",
+      "bestTime": "La primavera y el otoño son las estaciones más cómodas para caminar por Dujiangyan y el monte Qingcheng, con temperaturas suaves y vegetación verde o de tonos otoñales. También se puede visitar en otras estaciones; el verano es más cálido y húmedo, y el invierno más tranquilo y frío.",
+      "seasonalNotes": [
+        "Primavera: clima suave y vegetación fresca en los senderos de montaña.",
+        "Otoño: temperaturas agradables y días despejados para el sitio de irrigación y las caminatas.",
+        "El verano puede ser caluroso y lluvioso, y el invierno más frío; el orden de visita puede ajustarse el mismo día."
+      ],
+      "pricing": {
+        "title": "Presupuesto según su fecha y grupo",
+        "text": "No publicamos un total fijo para la excursión de un día. Envíenos su fecha de viaje, número de viajeros y necesidades, y prepararemos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con su fecha, tamaño del grupo y lo que desea incluir."
+      },
+      "boundaries": [
+        "El orden de visita de Dujiangyan y el monte Qingcheng puede ajustarse el mismo día según el clima, el tráfico y el ritmo de su grupo.",
+        "Las entradas, el transporte dentro del área escénica y el teleférico se confirman por separado y se detallan en su presupuesto por escrito.",
+        "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "La apertura de las áreas escénicas y el clima dependen de lo que realmente esté disponible en la fecha de su viaje.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa del paisaje: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Excursión privada de un día a Dujiangyan y el monte Qingcheng desde Chengdu | Chengdu Journeys",
+      "seoDesc": "Excursión privada de un día desde Chengdu al antiguo sistema de irrigación de Dujiangyan y al monte taoísta Qingcheng. Ritmo flexible, vehículo y conductor privados, presupuesto según fecha y grupo.",
+      "included": [
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
+        "Salida y visitas flexibles para su propio grupo.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, transporte dentro del área escénica y teleférico, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa; el conductor ofrece transporte y asistencia local. Un guía puede organizarse por separado a petición.",
+        "Comidas, gastos personales, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha de viaje, el número de viajeros y los arreglos solicitados."
+        },
+        {
+          "q": "¿Puede cambiar el orden de la visita?",
+          "a": "Sí. El orden entre Dujiangyan y el monte Qingcheng puede ajustarse el mismo día según el clima, el tráfico y el ritmo de su grupo."
+        },
+        {
+          "q": "¿Están incluidas las entradas y el teleférico?",
+          "a": "No se asumen como incluidos. Se confirman por separado y se detallan en su presupuesto por escrito."
+        }
+      ],
+      "cardText": "El antiguo sistema de irrigación, la montaña taoísta y un regreso tranquilo a Chengdu."
+    },
+    "panda": {
+      "name": "Excursión privada de un día a la Base de los Pandas de Chengdu",
+      "tagline": "Una mañana privada con los osos panda gigantes, a su ritmo",
+      "duration": "1 día",
+      "routeLine": "Chengdu → Base de los Pandas de Chengdu → Chengdu",
+      "eyebrow": "Tour privado de 1 día · Chengdu",
+      "description": "Visite la Base de los Pandas de Chengdu en una excursión privada de un día desde su hotel. Salir temprano permite ver a los osos panda gigantes con más tranquilidad mientras están activos, y el resto del día se adapta a sus intereses. Conozca el trabajo de conservación y cría de osos panda en la base.",
+      "cardHighlights": [
+        "Observación de osos panda",
+        "Conservación de pandas",
+        "Experiencia con fauna silvestre"
+      ],
+      "highlights": [
+        "Observación de osos panda gigantes en la Base de los Pandas de Chengdu",
+        "Conocer el trabajo de conservación y cría de pandas",
+        "Traslado privado temprano desde su hotel en Chengdu",
+        "Tiempo flexible en la base y el resto del día",
+        "Apto para familias, parejas y grupos pequeños"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Mañana",
+          "title": "Chengdu → Base de los Pandas de Chengdu",
+          "text": "Recogida temprana en su hotel en Chengdu y traslado a la Base de los Pandas. Visite a un ritmo tranquilo mientras los pandas están más activos, observándolos en sus recintos y conociendo el trabajo de conservación y cría."
+        },
+        {
+          "label": "Final de la mañana",
+          "title": "A su ritmo",
+          "text": "Quédese todo el tiempo que desee en las zonas que más le interesen y reúnase con su conductor cuando esté listo para salir."
+        },
+        {
+          "label": "Tarde",
+          "title": "Regreso a Chengdu",
+          "text": "Vuelva a su hotel o continúe con otro arreglo en Chengdu, según sus planes para el día."
+        }
+      ],
+      "bestSeason": [
+        "Todo el año"
+      ],
+      "bestSeasonShort": "Todo el año",
+      "bestTime": "La Base de los Pandas de Chengdu se puede visitar todo el año. Los pandas suelen estar más activos en las horas frescas de la mañana, por lo que se recomienda salir temprano en cualquier estación.",
+      "seasonalNotes": [
+        "Todo el año: la base abre en todas las estaciones; una visita temprana da más oportunidades de ver pandas activos.",
+        "El verano puede ser caluroso y húmedo; una visita por la mañana resulta más cómoda.",
+        "La actividad de los pandas, su visibilidad y las zonas abiertas dependen de la organización diaria de la base."
+      ],
+      "pricing": {
+        "title": "Presupuesto según su fecha y grupo",
+        "text": "No publicamos un total fijo para la excursión de un día. Envíenos su fecha de viaje, número de viajeros y necesidades, y prepararemos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con su fecha, tamaño del grupo y lo que desea incluir."
+      },
+      "boundaries": [
+        "No se garantiza la observación de pandas: cuántos se ven, sus edades y su nivel de actividad dependen del día y de los propios animales.",
+        "Las entradas y cualquier transporte dentro de la base se confirman por separado y se detallan en su presupuesto por escrito.",
+        "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "El horario de apertura y las zonas abiertas dependen de la organización diaria de la base.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Fotografía ilustrativa de un oso panda gigante: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Excursión privada de un día a la Base de los Pandas de Chengdu | Chengdu Journeys",
+      "seoDesc": "Excursión privada de un día desde Chengdu a la Base de los Pandas con vehículo y conductor privados. Observación temprana de pandas, ritmo flexible y presupuesto por escrito según fecha y grupo.",
+      "included": [
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
+        "Salida y visitas flexibles para su propio grupo.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas y cualquier transporte dentro de la base, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa; el conductor ofrece transporte y asistencia local. Un guía puede organizarse por separado a petición.",
+        "Comidas, gastos personales, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Seguro que veremos pandas?",
+          "a": "No podemos garantizar cuántos pandas serán visibles, sus edades ni su nivel de actividad ese día. Una visita temprana da más oportunidades de verlos activos."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha de viaje, el número de viajeros y los arreglos solicitados."
+        },
+        {
+          "q": "¿Están incluidas las entradas?",
+          "a": "Las entradas y cualquier transporte dentro de la base se confirman por separado y se detallan en su presupuesto por escrito."
+        }
+      ],
+      "cardText": "Una salida privada temprana para ver pandas con más calma y el resto del día a su ritmo."
+    },
+    "chengduPace": {
+      "name": "Chengdu a su ritmo",
+      "tagline": "Un día privado por la ciudad diseñado según la Chengdu que quiere ver",
+      "duration": "1 día",
+      "routeLine": "Ciudad de Chengdu → Experiencias locales seleccionadas → Chengdu",
+      "eyebrow": "Tour privado de 1 día · Chengdu",
+      "description": "Un día privado en Chengdu adaptado a sus intereses. Elija entre barrios históricos, patios de casas de té, comida de Sichuan y la vida de las calles locales, y su conductor lo lleva de un lugar a otro sin prisa. Los lugares y actividades exactos se confirman con usted de antemano, en lugar de fijarse para todos los viajeros.",
+      "cardHighlights": [
+        "Cultura local de Chengdu",
+        "Barrios históricos",
+        "Comida de Sichuan y cultura del té"
+      ],
+      "highlights": [
+        "Barrios históricos y calles locales",
+        "Cultura de las casas de té y comida de Sichuan",
+        "Ruta urbana flexible según sus intereses",
+        "Vehículo y conductor privados durante el día",
+        "Ritmo tranquilo para familias, parejas y grupos pequeños"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Mañana",
+          "title": "La Chengdu histórica",
+          "text": "Empiece por las partes de Chengdu que más le interesen, como calles históricas, templos o una casa de té tradicional, con su conductor trasladándolo entre paradas."
+        },
+        {
+          "label": "Tarde",
+          "title": "Vida local y sabores de Sichuan",
+          "text": "Continúe por un barrio local, una pausa en una casa de té o una comida de Sichuan acordada de antemano. El plan sigue siendo flexible para quedarse más tiempo donde prefiera."
+        },
+        {
+          "label": "Atardecer",
+          "title": "Regreso a su ritmo",
+          "text": "Vuelva a su hotel cuando esté listo. El día termina según su horario, no según un itinerario fijo."
+        }
+      ],
+      "bestSeason": [
+        "Primavera",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Primavera y Otoño",
+      "bestTime": "La primavera y el otoño son las estaciones más cómodas para caminar por Chengdu, con temperaturas suaves y mucho tiempo al aire libre. La ciudad se puede visitar todo el año; el verano es caluroso y húmedo y el invierno más frío y a menudo nublado.",
+      "seasonalNotes": [
+        "Primavera: clima suave, calles verdes y paseos cómodos.",
+        "Otoño: temperaturas agradables y días despejados para barrios y casas de té.",
+        "Las tardes de verano pueden ser calurosas y húmedas; el plan puede orientarse a experiencias bajo techo y al atardecer."
+      ],
+      "pricing": {
+        "title": "Presupuesto según su fecha y grupo",
+        "text": "No publicamos un total fijo para la excursión de un día. Envíenos su fecha de viaje, número de viajeros y necesidades, y prepararemos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con su fecha, tamaño del grupo y lo que desea incluir."
+      },
+      "boundaries": [
+        "Los lugares y actividades concretos se confirman con usted de antemano y no están todos incluidos por defecto.",
+        "Las entradas, comidas, cuentas de casas de té y gastos personales no están incluidos salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "Los horarios de apertura y el clima dependen de lo que realmente esté disponible en la fecha de su viaje.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Patio ilustrativo de una casa de té de Chengdu: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Chengdu a su ritmo: tour privado de un día por la ciudad | Chengdu Journeys",
+      "seoDesc": "Un día privado en Chengdu según sus intereses: barrios históricos, casas de té, comida de Sichuan y vida local, con vehículo y conductor privados. Presupuesto según fecha y grupo.",
+      "included": [
+        "Transporte privado en Chengdu con conductor de habla inglesa durante el día.",
+        "Arreglos flexibles para su grupo, con el plan acordado de antemano.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, comidas, cuentas de casas de té y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa; el conductor ofrece transporte y asistencia local. Un guía puede organizarse por separado a petición.",
+        "Seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo se organiza el día?",
+          "a": "Usted nos cuenta qué le interesa —historia, casas de té, comida o barrios locales— y acordamos los lugares y el ritmo de antemano. El plan no es fijo para todos los viajeros."
+        },
+        {
+          "q": "¿Están incluidos todos los lugares?",
+          "a": "No. Los lugares y actividades concretos se confirman con usted de antemano, y las entradas, comidas y gastos personales no están incluidos por defecto."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha de viaje, el número de viajeros y los arreglos solicitados."
+        }
+      ],
+      "cardText": "Casas de té, calles históricas, sabores de Sichuan y vida local, según sus intereses."
     },
     "guergouBipenggou": {
-      "name": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou",
+      "name": "Tour privado de 2 días: aguas termales de Guergou y Bipenggou",
       "tagline": "Aguas termales y paisajes alpinos, organizados en privado desde Chengdu",
       "duration": "2 días",
       "routeLine": "Chengdu → Guergou → Bipenggou → Chengdu",
-      "eyebrow": "Tour Privado de 2 Días · Sichuan Occidental",
-      "description": "Disfrute de un viaje relajante de dos días desde Chengdu hacia las montañas del Sichuan occidental. Pase la noche en Guergou y experimente sus aguas termales, luego explore los espectaculares paisajes alpinos de Bipenggou antes de regresar a Chengdu.",
-      "highlights": [
-        "Viaje privado de dos días desde Chengdu.",
-        "Noche en Guergou.",
-        "Relajación en aguas termales.",
-        "Paisajes alpinos de Bipenggou.",
-        "Montañas nevadas, bosques y lagos.",
-        "Vehículo premium y chofer privados.",
-        "Arreglos flexibles para parejas, familias y grupos pequeños."
+      "eyebrow": "Tour privado de 2 días · Sichuan Occidental",
+      "description": "Disfrute de un relajante viaje de dos días desde Chengdu hacia las montañas de Sichuan Occidental. Pase una noche en Guergou y experimente sus aguas termales, y luego explore el espectacular paisaje alpino de Bipenggou antes de regresar a Chengdu.",
+      "cardHighlights": [
+        "Aguas termales",
+        "Paisaje alpino",
+        "Bosques, lagos y montañas nevadas"
       ],
+      "highlights": [
+        "Noche de aguas termales en Guergou",
+        "Paisaje alpino de Bipenggou",
+        "Montañas nevadas, bosques y lagos",
+        "Vehículo premium privado y conductor",
+        "Arreglos flexibles para parejas, familias y grupos pequeños"
+      ],
+      "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Día 1 · Chengdu → Guergou",
           "title": "Hacia el valle de Guergou",
-          "text": "Salida de su hotel en Chengdu y paisajes de los valles del Sichuan occidental durante el trayecto. Llegada a Guergou, registro en un hotel de aguas termales y disfrute de las termas según los horarios del hotel."
+          "text": "Salga de su hotel en Chengdu y disfrute del paisaje de los valles de Sichuan Occidental por el camino. Llegue a Guergou, haga el check-in en un hotel de aguas termales y disfrute de las termas según la organización del hotel."
         },
         {
           "label": "Día 2 · Guergou → Bipenggou → Chengdu",
           "title": "Bipenggou y regreso a Chengdu",
-          "text": "Tras el desayuno, salida hacia Bipenggou. Explore la zona escénica y disfrute de montañas nevadas, bosques, lagos y paisajes de alta montaña. Regreso a Chengdu por la tarde según la visita real y las condiciones de la carretera."
+          "text": "Después del desayuno, diríjase a Bipenggou. Explore el área escénica y disfrute de montañas nevadas, bosques, lagos y paisajes alpinos. Regrese a Chengdu por la tarde según la visita y las condiciones de la carretera."
         }
       ],
-      "suitableFor": "Parejas, familias, grupos pequeños y viajeros que deseen combinar aguas termales con paisajes de montaña.",
-      "vehicles": [
-        {
-          "name": "SUV Premium de 5 asientos",
-          "model": "Porsche Cayenne o equivalente",
-          "text": "Ideal para parejas, familias y grupos privados pequeños."
-        },
-        {
-          "name": "MPV Premium de 7 asientos",
-          "model": "DENZA D9 o equivalente",
-          "text": "Una opción cómoda para familias y grupos pequeños que viajan juntos."
-        }
+      "bestSeason": [
+        "Otoño",
+        "Invierno"
       ],
-      "vehicleNote": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
+      "bestSeasonShort": "Otoño e Invierno",
+      "bestTime": "El otoño y el invierno son las estaciones recomendadas: el otoño trae bosques de colores vivos, mientras que el invierno ofrece más probabilidades de ver nieve en Bipenggou. Las vistas invernales y las condiciones de la carretera dependen del clima.",
+      "seasonalNotes": [
+        "Otoño: colores de bosque en los valles de Guergou y Bipenggou.",
+        "Invierno: paisaje nevado y noches de aguas termales, con carreteras y áreas escénicas sujetas al clima.",
+        "El acceso a las termas, el arreglo del hotel y la apertura de Bipenggou se confirman para sus fechas."
+      ],
+      "accommodation": {
+        "title": "Hotel de aguas termales en Guergou",
+        "text": "La estancia de una noche en un hotel de aguas termales en Guergou se organiza a petición. No nombramos un hotel concreto ni una tarifa fija antes de confirmar disponibilidad y sus necesidades; el arreglo y la tarifa se confirman en su presupuesto por escrito."
+      },
       "pricing": {
-        "title": "Presupuesto según fecha, vehículo y alojamiento",
-        "text": "No publicamos un precio cerrado para el tour de dos días. Indíquenos sus fechas, número de viajeros, vehículo preferido y necesidades de alojamiento, y le enviaremos un presupuesto por escrito.",
-        "note": "Es un itinerario privado a medida, no un producto de salida fija."
+        "title": "Presupuesto según su fecha, vehículo y necesidades de alojamiento",
+        "text": "No publicamos un precio fijo para el tour de dos días. Indíquenos sus fechas, número de viajeros, vehículo preferido y necesidades de alojamiento, y le enviaremos un presupuesto por escrito.",
+        "note": "Este es un itinerario privado a medida, no un tour grupal con salidas fijas."
       },
       "boundaries": [
-        "Podemos ayudar a reservar un hotel de aguas termales en Guergou; el precio de la habitación no está incluido en la tarifa del vehículo salvo que se indique expresamente en el presupuesto por escrito.",
-        "La entrada a las aguas termales o el acceso termal del hotel, las entradas a Bipenggou y el transporte interno de la zona escénica no se dan por incluidos; cada concepto se confirma por separado en el presupuesto por escrito.",
-        "No nombramos un hotel concreto, categoría ni precio fijo de alojamiento antes de confirmar disponibilidad y sus necesidades.",
-        "No se puede garantizar un tiempo ni una nieve determinados.",
-        "La ruta es únicamente Chengdu → Guergou → Bipenggou → Chengdu; no se añaden otros destinos.",
-        "Se trata de un itinerario privado personalizado, no de un tour de grupo con fechas fijas.",
-        "El chofer de habla inglesa ofrece transporte y asistencia local, no servicios de guía profesional. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva.",
-        "Los cargos por excedente, la cobertura de seguro, las comidas y el alojamiento del chofer en viajes de varios días, la cancelación y el cambio de fecha se confirman en el presupuesto por escrito."
+        "Un hotel de aguas termales en Guergou puede organizarse a petición; las tarifas de habitación no están incluidas en el presupuesto del vehículo salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "La entrada a las termas o el acceso a las termas del hotel, las entradas de Bipenggou y los autobuses del área escénica no se asumen incluidos; cada uno se confirma por separado en el presupuesto por escrito.",
+        "No nombramos un hotel concreto, categoría hotelera ni precio fijo de alojamiento antes de confirmar disponibilidad y sus necesidades.",
+        "No se puede garantizar un clima concreto ni paisaje nevado.",
+        "La ruta es únicamente Chengdu → Guergou → Bipenggou → Chengdu; no se añaden otros destinos ni paradas.",
+        "Este es un itinerario privado a medida, no un producto grupal con salidas fijas.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
       "bookingLink": "O ver opciones de reserva",
-      "imageCaption": "Paisaje ilustrativo de aguas termales y alta montaña — no es una fotografía de un viaje de clientes ni de nuestros vehículos.",
-      "seoTitle": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou | Chengdu Journeys",
-      "seoDesc": "Tour privado de dos días desde Chengdu a las aguas termales de Guergou y Bipenggou. Noche en Guergou, montañas nevadas, bosques y lagos con vehículo premium privado. Presupuesto a medida.",
+      "imageCaption": "Imagen ilustrativa de aguas termales y paisajes alpinos: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tour privado de 2 días: aguas termales de Guergou y Bipenggou | Chengdu Journeys",
+      "seoDesc": "Tour privado de dos días desde Chengdu a las aguas termales de Guergou y Bipenggou. Noche en Guergou, montañas nevadas, bosques y lagos, con vehículo privado premium y conductor. Presupuesto a petición.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con chofer de habla inglesa durante dos días.",
-        "Arreglos flexibles para su grupo, incluida la noche en Guergou con aguas termales si se solicita.",
-        "Presupuesto por escrito que confirma el vehículo, el alojamiento y todo lo incluido antes de reservar."
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa durante dos días.",
+        "Arreglos flexibles para su grupo, incluida una noche en las aguas termales de Guergou organizada a petición.",
+        "Un presupuesto por escrito que confirma el vehículo, el arreglo del hotel y todo lo incluido antes de reservar."
       ],
       "notIncluded": [
-        "Tarifas de habitación y acceso a aguas termales, salvo que figuren expresamente en su presupuesto por escrito.",
-        "Entradas a Bipenggou, autobuses internos del área escénica, comidas y gastos personales.",
-        "Guía profesional de habla inglesa, comidas y alojamiento del chofer en viajes de varios días, seguro, cargos por excedente y condiciones de cancelación o reprogramación no indicadas en su presupuesto por escrito."
+        "Tarifas de habitación y entrada a las termas o acceso a las termas del hotel, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Entradas de Bipenggou, autobuses del área escénica, comidas y gastos personales.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
       ],
       "faq": [
         {
           "q": "¿Cómo se calcula el precio?",
-          "a": "No publicamos un precio fijo para el tour de dos días. Indíquenos fechas, número de viajeros, vehículo preferido y necesidades de alojamiento, y le enviaremos un presupuesto por escrito."
+          "a": "No publicamos un precio fijo para el tour de dos días. Indíquenos sus fechas, número de viajeros, vehículo preferido y necesidades de alojamiento, y le enviaremos un presupuesto por escrito."
         },
         {
           "q": "¿Está incluido el hotel de aguas termales?",
-          "a": "Se puede organizar un hotel de aguas termales en Guergou a petición. No indicamos un hotel concreto ni un precio fijo de alojamiento antes de confirmar disponibilidad y requisitos; las habitaciones solo se incluyen si se expresan en su presupuesto por escrito."
+          "a": "Un hotel de aguas termales en Guergou puede organizarse a petición. No nombramos un hotel concreto ni un precio fijo antes de confirmar disponibilidad y sus necesidades; las tarifas solo están incluidas si se indican expresamente en su presupuesto por escrito."
         },
         {
-          "q": "¿Es un tour de salida fija en grupo?",
-          "a": "No. Es un itinerario privado a medida, exclusivamente en la ruta Chengdu → Guergou → Bipenggou → Chengdu, sin añadir otros destinos."
+          "q": "¿Es un tour grupal con salidas fijas?",
+          "a": "No. Es un itinerario privado a medida únicamente en la ruta Chengdu → Guergou → Bipenggou → Chengdu, sin destinos adicionales."
         }
-      ]
+      ],
+      "cardText": "Noche de aguas termales en Guergou y el paisaje alpino de Bipenggou, organizados en privado."
+    },
+    "siguniang": {
+      "name": "Tour privado al monte Siguniang",
+      "tagline": "Picos nevados, valles alpinos y senderismo de altura en Sichuan Occidental",
+      "duration": "2–3 días",
+      "routeLine": "Chengdu → Monte Siguniang → Chengdu",
+      "eyebrow": "Tour privado de 2–3 días · Sichuan Occidental",
+      "description": "El monte Siguniang (las Cuatro Doncellas) es uno de los destinos de montaña nevada y actividades al aire libre más conocidos de Sichuan Occidental. Este tour privado lo lleva desde Chengdu hasta las tierras altas para recorrer los valles, picos nevados y praderas alpinas alrededor de la montaña. La versión de dos días se centra en un valle; la de tres días añade tiempo para un segundo valle o una caminata más larga.",
+      "cardHighlights": [
+        "Picos nevados",
+        "Senderismo",
+        "Valles alpinos y praderas"
+      ],
+      "highlights": [
+        "Picos nevados y valles alpinos del monte Siguniang",
+        "Paisaje del valle de Shuangqiao: picos nevados, bosques y praderas",
+        "Caminata por el valle de Changping según su condición física",
+        "Vehículo y conductor privados desde Chengdu",
+        "Ritmo de dos o tres días adaptado a su grupo"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Día 1 · Chengdu → Monte Siguniang",
+          "title": "Hacia las tierras altas",
+          "text": "Salga de Chengdu y conduzca por las montañas de Qionglai hasta la zona del monte Siguniang. Instálese y, según la hora de llegada y el clima, dé un paseo corto cerca de su alojamiento."
+        },
+        {
+          "label": "Día 2 · Valle de Shuangqiao",
+          "title": "Picos nevados y paisaje alpino",
+          "text": "Pase el día en el valle de Shuangqiao, donde un autobús escénico y pasarelas conectan miradores sobre picos nevados, bosques y praderas alpinas. El ritmo y la distancia que camine dependen de usted."
+        },
+        {
+          "label": "Día 3 (versión de tres días) · Valle de Changping o regreso",
+          "title": "Senderismo a su nivel",
+          "text": "En la versión de tres días, dedique el día extra al valle de Changping, una caminata más larga elegida según su condición física, el clima y lo que el área escénica tenga abierto. En la versión de dos días, regrese a Chengdu después de Shuangqiao."
+        }
+      ],
+      "bestSeason": [
+        "Verano",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Verano y Otoño",
+      "bestTime": "El verano y el otoño son las estaciones recomendadas para el monte Siguniang. El verano trae praderas verdes y aire de montaña limpio, mientras que el otoño es conocido por sus días frescos y bosques de colores. El clima en las tierras altas cambia rápido en cualquier estación.",
+      "seasonalNotes": [
+        "Verano: praderas verdes, flores silvestres y días largos para caminar por los valles.",
+        "Otoño: días despejados y tonos dorados en los alerces y bosques de los valles.",
+        "El clima de altura cambia rápido; los senderos y el acceso a las áreas escénicas dependen de las condiciones diarias y de la apertura."
+      ],
+      "pricing": {
+        "title": "Presupuesto según sus fechas y grupo",
+        "text": "No publicamos un total fijo para el paquete. Indíquenos sus fechas, número de viajeros, cuántos días tiene y vehículo preferido, y le enviaremos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con sus fechas, tamaño del grupo y si prefiere la versión de dos o tres días."
+      },
+      "boundaries": [
+        "Las rutas de senderismo no son todas caminatas fáciles; elija según su condición física, el clima y la apertura del área escénica.",
+        "Este es un itinerario sugerido; los valles visitados y el orden diario se confirman con usted antes de reservar.",
+        "Las entradas, los autobuses del área escénica y cualquier paseo a caballo o transporte local se confirman por separado en su presupuesto por escrito.",
+        "No se incluye un hotel, comida o guía concreto salvo que se indique expresamente en su presupuesto por escrito.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa de montaña: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tour privado al monte Siguniang (2–3 días) desde Chengdu | Chengdu Journeys",
+      "seoDesc": "Tour privado de 2–3 días desde Chengdu al monte Siguniang: picos nevados, valle de Shuangqiao y senderismo en Changping, con vehículo y conductor privados. Presupuesto según fechas y grupo.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Arreglos flexibles para su grupo, incluida la elección de valles según su condición física y el clima.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, autobuses del área escénica, comidas y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Alojamiento y cualquier paseo a caballo o transporte local, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Conviene elegir la versión de dos o de tres días?",
+          "a": "La versión de dos días incluye el traslado desde Chengdu y un día de valle. La de tres días añade tiempo para Changping o un ritmo más pausado, según su condición física y el clima."
+        },
+        {
+          "q": "¿Son difíciles las caminatas?",
+          "a": "No todas las rutas son paseos fáciles. Los senderos se eligen según su condición física, el clima y lo que esté abierto, y puede mantener las caminatas cortas si lo prefiere."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para el paquete. Su presupuesto se prepara según sus fechas, número de viajeros, número de días y arreglos solicitados."
+        }
+      ],
+      "cardText": "Picos nevados, el valle de Shuangqiao y senderismo en Changping en dos o tres días."
+    },
+    "tagongXinduqiao": {
+      "name": "Tour privado a Tagong y Xinduqiao",
+      "tagline": "Praderas, cultura monástica y paisajes de fotografía en altura",
+      "duration": "3–4 días",
+      "routeLine": "Chengdu → Xinduqiao → Tagong → Chengdu",
+      "eyebrow": "Tour privado de 3–4 días · Sichuan Occidental",
+      "description": "Viaje desde Chengdu hacia las tierras altas de Sichuan Occidental para conocer Tagong y Xinduqiao. Visite el monasterio de Tagong y la pradera de Tagong con vistas al monte Yala, y pase tiempo en Xinduqiao, conocido por sus valles de altura, aldeas, pastos y la luz cambiante de la montaña. El ritmo de tres a cuatro días deja margen para el clima y la fotografía.",
+      "cardHighlights": [
+        "Monasterio de Tagong",
+        "Pradera de Tagong y monte Yala",
+        "Paisajes fotográficos de Xinduqiao"
+      ],
+      "highlights": [
+        "Monasterio de Tagong y cultura budista tibetana, según las normas locales de visita",
+        "Pradera de Tagong y vistas al monte Yala cuando el clima está despejado",
+        "Valles de altura, aldeas y pastos de Xinduqiao",
+        "Fotografía de altura a un ritmo tranquilo",
+        "Vehículo y conductor privados desde Chengdu"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Día 1 · Chengdu → Xinduqiao",
+          "title": "Hacia los valles de altura",
+          "text": "Salga de Chengdu y conduzca por las montañas hasta las tierras altas, llegando a Xinduqiao por la tarde. Disfrute de las primeras vistas de los valles, pastos y aldeas dispersas."
+        },
+        {
+          "label": "Día 2 · Xinduqiao → Tagong → Xinduqiao",
+          "title": "Monasterio y pradera de Tagong",
+          "text": "Diríjase a Tagong para visitar el monasterio siguiendo las normas locales, y luego pase tiempo en la pradera de Tagong con vistas al monte Yala cuando el clima lo permita. Regrese a Xinduqiao para pasar la noche."
+        },
+        {
+          "label": "Día 3 · Xinduqiao y regreso a Chengdu",
+          "title": "Mañana de fotografía y vuelta a casa",
+          "text": "Aproveche la mañana para los paisajes de Xinduqiao —valles, aldeas y luz de montaña— antes de regresar a Chengdu."
+        },
+        {
+          "label": "Día 4 (versión de cuatro días)",
+          "title": "Un día más pausado en altura",
+          "text": "Con un día extra, baje el ritmo en la zona de Tagong–Xinduqiao y dedique más tiempo a la fotografía, paseos por la pradera o visitas a aldeas según sus intereses y el clima."
+        }
+      ],
+      "bestSeason": [
+        "Verano",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Verano y Otoño",
+      "bestTime": "El verano y el otoño son las estaciones recomendadas para Tagong y Xinduqiao. El verano trae praderas verdes y días más despejados en altura, mientras que el otoño tiñe de dorado los valles y bosques. Las vistas despejadas del monte Yala dependen del clima y no se pueden garantizar.",
+      "seasonalNotes": [
+        "Verano: pradera verde, rebaños pastando y más horas de luz.",
+        "Otoño: pastos y bosques dorados, a menudo con aire fresco.",
+        "Las vistas de montaña y las carreteras cambian con el clima; la visita al monasterio está sujeta a las normas locales."
+      ],
+      "pricing": {
+        "title": "Presupuesto según sus fechas y grupo",
+        "text": "No publicamos un total fijo para el paquete. Indíquenos sus fechas, número de viajeros, cuántos días tiene y vehículo preferido, y le enviaremos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con sus fechas, tamaño del grupo y si prefiere la versión de tres o cuatro días."
+      },
+      "boundaries": [
+        "El monasterio de Tagong es un lugar religioso activo; la visita debe seguir las normas locales y no todas las zonas religiosas están abiertas a visitantes.",
+        "Las vistas despejadas del monte Yala y las praderas dependen del clima y no se pueden garantizar.",
+        "Este es un itinerario sugerido; las paradas diarias se confirman con usted antes de reservar.",
+        "Las entradas, el acceso al monasterio, las comidas, el alojamiento y los gastos personales se confirman por separado en su presupuesto por escrito.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa de la pradera de Tagong: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tour privado a Tagong y Xinduqiao (3–4 días) desde Chengdu | Chengdu Journeys",
+      "seoDesc": "Tour privado de 3–4 días desde Chengdu: monasterio de Tagong, pradera de Tagong, vistas al monte Yala y paisajes fotográficos de Xinduqiao. Vehículo y conductor privados, presupuesto según fechas.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Arreglos flexibles para su grupo, incluidas paradas ajustadas al clima y sus intereses.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, acceso al monasterio, comidas, alojamiento y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Cualquier donación u ofrenda religiosa en los monasterios.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Siempre se ve el monte Yala?",
+          "a": "No. Las vistas despejadas del monte Yala dependen del clima y no se pueden garantizar. El orden diario puede ajustarse para aprovechar los momentos más claros."
+        },
+        {
+          "q": "¿Se puede entrar al monasterio de Tagong?",
+          "a": "La visita debe seguir las normas locales y no todas las zonas religiosas están abiertas a visitantes. Su conductor le explicará qué es posible ese día."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para el paquete. Su presupuesto se prepara según sus fechas, número de viajeros, número de días y arreglos solicitados."
+        }
+      ],
+      "cardText": "Monasterio de Tagong, vistas al monte Yala desde la pradera y los paisajes de Xinduqiao."
+    },
+    "danba": {
+      "name": "Tour privado a Danba",
+      "tagline": "Aldeas tibetanas de Gyalrong, torres de vigilancia antiguas y flores de peral en primavera",
+      "duration": "3–4 días",
+      "routeLine": "Chengdu → Danba → Chengdu",
+      "eyebrow": "Tour privado de 3–4 días · Sichuan Occidental",
+      "description": "Danba es conocida por su cultura tibetana Gyalrong, sus aldeas tradicionales y sus antiguas torres de vigilancia de piedra, levantadas entre empinados valles fluviales. Este tour privado desde Chengdu lo lleva a la aldea tibetana de Jiaju para ver la arquitectura Gyalrong y las torres, con las flores de peral de primavera como destacado de temporada. La versión de tres a cuatro días permite un ritmo más pausado en los valles.",
+      "cardHighlights": [
+        "Aldeas tibetanas de Gyalrong",
+        "Torres de vigilancia antiguas",
+        "Flores de peral en primavera"
+      ],
+      "highlights": [
+        "Aldea tibetana de Jiaju y arquitectura tibetana Gyalrong",
+        "Antiguas torres de vigilancia de piedra",
+        "Flores de peral de temporada en primavera",
+        "Valles fluviales profundos y paisaje de montaña",
+        "Vehículo y conductor privados desde Chengdu"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Día 1 · Chengdu → Danba",
+          "title": "El camino hacia el valle del río Dadu",
+          "text": "Salga de Chengdu y conduzca hacia Sichuan Occidental por carreteras de montaña hasta Danba. El trayecto ocupa la mayor parte del día; llegue por la tarde-noche e instálese."
+        },
+        {
+          "label": "Día 2 · Danba y la aldea tibetana de Jiaju",
+          "title": "Aldeas y torres de vigilancia",
+          "text": "Pase el día por la zona de Danba, visitando la aldea tibetana de Jiaju para ver las casas tibetanas Gyalrong, la vida tradicional de la aldea y las antiguas torres de piedra. En primavera, las flores de peral alrededor de las aldeas son el destacado de la temporada."
+        },
+        {
+          "label": "Día 3 · Danba → Chengdu",
+          "title": "Regreso a Chengdu",
+          "text": "Después de una última mañana en el valle, regrese a Chengdu."
+        },
+        {
+          "label": "Día 4 (versión de cuatro días)",
+          "title": "Un día más pausado en el valle",
+          "text": "Con un día extra, pase más tiempo en los valles y aldeas de Danba a un ritmo tranquilo, con paradas confirmadas según la ruta y las condiciones locales."
+        }
+      ],
+      "bestSeason": [
+        "Primavera",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Primavera y Otoño",
+      "bestTime": "La primavera y el otoño son las estaciones recomendadas para Danba. La primavera es la estación de las flores de peral alrededor de las aldeas, mientras que el otoño trae días despejados y colores cálidos en los valles. Las flores de peral son estacionales y no se pueden garantizar en una fecha concreta.",
+      "seasonalNotes": [
+        "Primavera: las flores de peral alrededor de las aldeas son el destacado de la temporada, según la floración de ese año.",
+        "Otoño: cielos despejados y paisaje dorado en los valles.",
+        "Otras estaciones son posibles; el verano es más verde y húmedo, y el invierno más tranquilo y frío."
+      ],
+      "pricing": {
+        "title": "Presupuesto según sus fechas y grupo",
+        "text": "No publicamos un total fijo para el paquete. Indíquenos sus fechas, número de viajeros, cuántos días tiene y vehículo preferido, y le enviaremos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con sus fechas, tamaño del grupo y si prefiere la versión de tres o cuatro días."
+      },
+      "boundaries": [
+        "Las flores de peral son un destacado estacional solo en primavera y no se pueden garantizar.",
+        "Las paradas adicionales en aldeas fuera de la ruta confirmada solo se organizan cuando la ruta y el tiempo lo permiten; no son inclusiones fijas.",
+        "Este es un itinerario sugerido; las paradas diarias se confirman con usted antes de reservar.",
+        "Las entradas, comidas, alojamiento y gastos personales se confirman por separado en su presupuesto por escrito.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa de una torre de piedra y el valle de Danba: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tour privado a Danba (3–4 días): aldeas tibetanas y torres de vigilancia | Chengdu Journeys",
+      "seoDesc": "Tour privado de 3–4 días desde Chengdu a Danba: aldea tibetana de Jiaju, arquitectura tibetana Gyalrong, antiguas torres de piedra y flores de peral de primavera. Presupuesto según fechas.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Arreglos flexibles para su grupo, incluidas visitas a aldeas ajustadas a la ruta y los tiempos.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, comidas, alojamiento y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Cualquier tarifa de aldea local o transporte no indicado en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cuándo se ven las flores de peral?",
+          "a": "Las flores de peral son un destacado solo de primavera. La fecha exacta de floración cambia de un año a otro y no se puede garantizar en una fecha concreta."
+        },
+        {
+          "q": "¿Qué aldeas visitamos?",
+          "a": "La ruta confirmada incluye la aldea tibetana de Jiaju. Las paradas adicionales en aldeas se organizan solo cuando la ruta y el tiempo lo permiten, y se confirman con usted antes de reservar."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para el paquete. Su presupuesto se prepara según sus fechas, número de viajeros, número de días y arreglos solicitados."
+        }
+      ],
+      "cardText": "Aldeas tibetanas Gyalrong, torres de vigilancia antiguas y flores de peral de temporada."
+    },
+    "seda": {
+      "name": "Tour privado a Seda / Larung Gar",
+      "tagline": "Cultura budista tibetana y paisajes de altura: acceso sujeto a las normas vigentes",
+      "duration": "4–5 días",
+      "routeLine": "Chengdu → Seda → Chengdu",
+      "eyebrow": "Tour privado de 4–5 días · Sichuan Occidental",
+      "description": "Seda y Larung Gar son conocidos por su cultura budista tibetana y un singular valle de altura con edificios monásticos. Este es un tour privado que empieza por una consulta: el acceso de visitantes extranjeros, la apertura del área y los requisitos de gestión local deben confirmarse antes de hacer cualquier arreglo, y la entrada no se puede garantizar.",
+      "notice": "Producto solo de consulta: el acceso de visitantes extranjeros a Seda / Larung Gar está sujeto a las normas vigentes y a los requisitos de gestión local. Confirmamos la elegibilidad antes de proponer un viaje y no podemos garantizar la entrada.",
+      "cardHighlights": [
+        "Cultura budista tibetana",
+        "Paisajes de altura",
+        "Arquitectura singular de montaña"
+      ],
+      "highlights": [
+        "Cultura budista tibetana en la zona de Seda, sujeta a las normas de acceso",
+        "Paisajes de valle y montaña en altura",
+        "Arquitectura monástica singular, donde el acceso esté permitido",
+        "Vehículo y conductor privados desde Chengdu",
+        "Planificación previa a la consulta según las normas vigentes para visitantes"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Día 1 · Chengdu → Barkam (Maerkang)",
+          "title": "Hacia las tierras altas",
+          "text": "Salga de Chengdu y conduzca hacia las tierras altas en dirección a Barkam (Maerkang), dividiendo el largo trayecto con una noche de descanso."
+        },
+        {
+          "label": "Día 2 · Barkam → Seda",
+          "title": "Hacia Seda",
+          "text": "Continúe por carretera hasta Seda. Si la zona de Seda puede visitarse y en qué condiciones se confirma antes de la salida según las normas vigentes."
+        },
+        {
+          "label": "Día 3 · Zona de Seda",
+          "title": "Seda / Larung Gar, según el acceso permitido",
+          "text": "Si el acceso está permitido en sus fechas de viaje, pase el día en la zona de Seda visitando las áreas permitidas y conociendo la cultura budista tibetana local. Si no hay acceso, se acuerdan con usted alternativas de antemano."
+        },
+        {
+          "label": "Día 4 · Seda → Barkam o Kangding",
+          "title": "Etapa de regreso",
+          "text": "Empiece el regreso hacia Chengdu, con una noche de descanso elegida según las condiciones de la carretera y el clima."
+        },
+        {
+          "label": "Día 5 · Regreso a Chengdu",
+          "title": "De vuelta en Chengdu",
+          "text": "Complete el trayecto de regreso a Chengdu."
+        }
+      ],
+      "bestSeason": [
+        "Verano",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Verano y Otoño",
+      "bestTime": "El verano y el otoño son las estaciones recomendadas para las tierras altas de Seda, con valles más verdes y días más despejados. Lo que realmente decide el viaje son las normas de acceso, no la estación: la elegibilidad de los visitantes extranjeros debe confirmarse antes de proponer cualquier viaje.",
+      "seasonalNotes": [
+        "Verano: valles de altura verdes y condiciones de carretera relativamente estables.",
+        "Otoño: días despejados y paisaje dorado en altura.",
+        "El acceso de visitantes extranjeros está sujeto a las normas vigentes y a los requisitos de gestión local, y puede cambiar; no se garantiza la entrada en ninguna estación."
+      ],
+      "pricing": {
+        "title": "Primero la consulta; presupuesto tras confirmar el acceso",
+        "text": "No publicamos un total fijo para esta ruta. Envíenos sus fechas y datos del grupo, y primero verificaremos las normas de acceso vigentes para su nacionalidad y fechas antes de preparar un presupuesto.",
+        "note": "Use Solicitar presupuesto con sus fechas, tamaño del grupo y nacionalidad para que podamos verificar el acceso primero."
+      },
+      "boundaries": [
+        "El acceso de visitantes extranjeros a Seda / Larung Gar debe verificarse según las normas vigentes antes de reservar; este producto es solo de consulta y no se puede garantizar la entrada.",
+        "No todas las zonas están abiertas o son accesibles; la visita sigue los requisitos de gestión local.",
+        "Este es un itinerario sugerido; la ruta final solo se confirma una vez establecida la elegibilidad de acceso.",
+        "Las entradas, comidas, alojamiento y gastos personales se confirman por separado en su presupuesto por escrito.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa de un valle con monasterios: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tour privado a Seda / Larung Gar — acceso sujeto a las normas vigentes | Chengdu Journeys",
+      "seoDesc": "Tour privado solo de consulta desde Chengdu a Seda / Larung Gar. El acceso de visitantes extranjeros está sujeto a las normas vigentes y debe confirmarse antes de reservar; no se garantiza la entrada.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Verificación previa de las normas de acceso vigentes para sus fechas antes de proponer cualquier itinerario.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, acceso a monasterios o áreas escénicas, comidas, alojamiento y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Cualquier arreglo para entrar en zonas restringidas; el acceso depende de las normas locales y no podemos garantizarlo.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Pueden entrar visitantes extranjeros a Seda / Larung Gar?",
+          "a": "El acceso de visitantes extranjeros está sujeto a las normas vigentes y a los requisitos de gestión local. Verificamos la elegibilidad para su nacionalidad y fechas antes de proponer un viaje, y no se puede garantizar la entrada."
+        },
+        {
+          "q": "¿Y si no hay acceso en nuestras fechas?",
+          "a": "Si no hay acceso, le proponemos de antemano destinos o rutas alternativas en Sichuan Occidental, en lugar de seguir con un viaje que no pueda visitar la zona de Seda."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para el paquete. Primero confirmamos la elegibilidad de acceso para sus fechas y nacionalidad, y luego preparamos un presupuesto por escrito para su grupo y arreglos."
+        }
+      ],
+      "cardText": "Cultura budista tibetana y paisajes de altura en Seda, sujeto a las normas de acceso vigentes."
+    },
+    "longerWestern": {
+      "name": "Rutas más largas por Sichuan Occidental",
+      "tagline": "Un viaje privado más largo por las tierras altas, combinando valles y praderas de Sichuan Occidental",
+      "duration": "4 días o más",
+      "routeLine": "Chengdu → Monte Siguniang → Danba → Tagong / Xinduqiao → Chengdu",
+      "eyebrow": "Tour privado de 4 días o más · Sichuan Occidental",
+      "description": "Un viaje privado más largo por Sichuan Occidental que combina varios de los paisajes de la región: los picos nevados de Siguniang, las aldeas tibetanas y torres de Danba, y las praderas y tierras monásticas de Tagong y Xinduqiao. La ruta y el número de días se adaptan a sus intereses, ritmo y fechas de viaje.",
+      "cardHighlights": [
+        "Siguniang y Danba",
+        "Tagong y Xinduqiao",
+        "Ruta de altura flexible"
+      ],
+      "highlights": [
+        "Una ruta de altura más larga que combina varios destinos de Sichuan Occidental",
+        "Picos nevados, aldeas tibetanas, praderas y paisajes monásticos",
+        "Tiempo para fotografía y caminatas por el camino",
+        "Vehículo y conductor privados durante todo el viaje",
+        "Ruta y duración adaptadas a su grupo"
+      ],
+      "itinerarySuggested": true,
+      "itinerary": [
+        {
+          "label": "Día 1 · Chengdu → Monte Siguniang",
+          "title": "Hacia las montañas",
+          "text": "Salga de Chengdu y conduzca por las montañas de Qionglai hasta el monte Siguniang, con tiempo para instalarse y dar un paseo corto según la hora de llegada."
+        },
+        {
+          "label": "Día 2 · Monte Siguniang",
+          "title": "Paisaje de valle",
+          "text": "Pase el día en el valle de Shuangqiao viendo picos nevados, bosques y praderas alpinas, o elija una caminata adecuada a su condición física."
+        },
+        {
+          "label": "Día 3 · Siguniang → Danba",
+          "title": "Hacia los valles tibetanos",
+          "text": "Conduzca por las tierras altas hasta Danba. Por la tarde, visite la aldea tibetana de Jiaju para ver la arquitectura Gyalrong y las antiguas torres de vigilancia."
+        },
+        {
+          "label": "Día 4 · Danba → Tagong / Xinduqiao",
+          "title": "Aldeas, pradera y monasterios",
+          "text": "Continúe hacia la zona de Tagong y Xinduqiao, con tiempo para el monasterio de Tagong y las vistas de la pradera según las condiciones del día."
+        },
+        {
+          "label": "Día 5+ · Xinduqiao → Chengdu",
+          "title": "Fotografía y regreso",
+          "text": "Disfrute de una última mañana en Xinduqiao antes de regresar a Chengdu. Con más días, añada paradas más pausadas u otros destinos de Sichuan Occidental en consulta con nosotros."
+        }
+      ],
+      "bestSeason": [
+        "Verano",
+        "Otoño"
+      ],
+      "bestSeasonShort": "Verano y Otoño",
+      "bestTime": "El verano y el otoño son las estaciones recomendadas para un viaje más largo por Sichuan Occidental. El verano ofrece praderas verdes y días largos, mientras que el otoño trae cielos despejados y bosques de colores. El clima de altura cambia rápido, así que el plan diario se mantiene flexible.",
+      "seasonalNotes": [
+        "Verano: valles y praderas verdes, con días largos para los trayectos.",
+        "Otoño: aire fresco y bosques y pastos dorados.",
+        "Las carreteras, la apertura de áreas escénicas y el clima pueden cambiar el orden diario; las paradas se ajustan en consecuencia."
+      ],
+      "pricing": {
+        "title": "Presupuesto según sus fechas y ruta",
+        "text": "No publicamos un total fijo para el paquete. Indíquenos sus fechas, número de viajeros, cuántos días tiene y los lugares que desea incluir, y le enviaremos un presupuesto por escrito.",
+        "note": "Use Solicitar presupuesto con sus fechas, tamaño del grupo y los destinos de Sichuan Occidental que tiene en mente."
+      },
+      "boundaries": [
+        "Esta es una ruta sugerida de varios días; el itinerario final y el número de días se confirman con usted antes de reservar.",
+        "Las entradas, el transporte en áreas escénicas, las comidas, el alojamiento y los gastos personales se confirman por separado en su presupuesto por escrito.",
+        "El clima de altura y las condiciones de las carreteras pueden cambiar el plan diario.",
+        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
+      ],
+      "cta": "Solicitar presupuesto",
+      "bookingLink": "O ver opciones de reserva",
+      "imageCaption": "Imagen ilustrativa de una carretera de montaña: no es una foto de un viaje de cliente ni de nuestros vehículos.",
+      "seoTitle": "Tours privados más largos por Sichuan Occidental (4+ días) desde Chengdu | Chengdu Journeys",
+      "seoDesc": "Rutas privadas más largas por las tierras altas de Sichuan Occidental combinando el monte Siguniang, Danba, Tagong y Xinduqiao. Ruta y duración adaptadas a su grupo, presupuesto según fechas.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Arreglos flexibles para su grupo, incluida la ruta y las paradas ajustadas al clima y sus intereses.",
+        "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, transporte en áreas escénicas, comidas, alojamiento y gastos personales, salvo que se indiquen expresamente en su presupuesto por escrito.",
+        "Cualquier actividad o transporte local no indicado en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del conductor en viajes de varios días, seguro, cargos por exceso de kilometraje u horas y condiciones de cancelación y reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cuántos días conviene planificar?",
+          "a": "La ruta está pensada para cuatro días o más. Cinco días cubren el circuito sugerido a un ritmo cómodo; más días permiten paradas más pausadas o destinos adicionales."
+        },
+        {
+          "q": "¿Se puede cambiar la ruta?",
+          "a": "Sí. Esta es una ruta sugerida. Díganos qué lugares son más importantes para usted y confirmaremos el itinerario final y el número de días antes de reservar."
+        },
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para el paquete. Su presupuesto se prepara según sus fechas, número de viajeros, número de días y arreglos solicitados."
+        }
+      ],
+      "cardText": "Combine Siguniang, Danba, Tagong y Xinduqiao en una ruta de altura más larga."
     }
   },
   "ia": {
@@ -3080,15 +3818,15 @@
       "categories": [
         {
           "eyebrow": "A · 1 día",
-          "title": "Excursiones de un día desde Chengdu",
-          "text": "Dujiangyan, monte Qingcheng, base de los pandas de Chengdu, Chengdu a su ritmo y Xiling Snow Mountain.",
-          "href": "/routes#day-trips"
+          "title": "Tours privados de 1 día",
+          "text": "Montaña nevada de Xiling, Dujiangyan y monte Qingcheng, Base de los Pandas de Chengdu y Chengdu a su ritmo.",
+          "href": "/routes#one-day"
         },
         {
           "eyebrow": "B · Varios días",
-          "title": "Tours privados por Sichuan Occidental",
-          "text": "Monte Siguniang, Tagong y Xinduqiao, Danba, Seda / Larung Gar, Guergou y Bipenggou y rutas más largas.",
-          "href": "/routes#western-sichuan"
+          "title": "Tours privados de 2 a 3 días",
+          "text": "Guergou y Bipenggou, monte Siguniang, Tagong y Xinduqiao, Danba, Seda / Larung Gar y rutas de altura más largas.",
+          "href": "/routes#two-day"
         },
         {
           "eyebrow": "C · A medida",

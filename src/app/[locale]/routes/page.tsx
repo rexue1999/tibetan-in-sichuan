@@ -4,10 +4,10 @@ import { privateTours } from '../../../content/routes';
 import { SITE_URL, ogLocale, buildLocalizedAlternates } from '../../../lib/seo';
 
 /**
- * Private Tours hub — shared by all locales. Three categories (Chengdu Day
- * Tours, Western Sichuan Private Tours and Custom Private Tours) are rendered
- * by `EnglishRoutesBody`; all copy lives in `messages/*.json`. Private Car &
- * Driver and Small Group Tours live on their own pages.
+ * Private Tours hub — shared by all locales. Products are grouped by trip
+ * length (1-Day, 2-Day, 2–3-Day, 3–4-Day, 4+ Day and Custom Private Tours)
+ * and rendered by `EnglishRoutesBody`; all copy lives in `messages/*.json`.
+ * Private Car & Driver and Small Group Tours live on their own pages.
  */
 
 export async function generateMetadata({

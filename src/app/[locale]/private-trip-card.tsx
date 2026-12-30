@@ -3,25 +3,27 @@ import Link from 'next/link';
 /**
  * Single product card for the entire Private Tours catalog.
  *
- * Every category on `/<locale>/routes` (Chengdu Day Trips, Western Sichuan
- * Western Sichuan Private Tours, Custom Private Tours) renders this same component: one
- * 4:3 media slot, one tag/title/description/caption/CTA stack, one clickable
- * surface. Named itineraries link to their detail page; route ideas without a
- * published itinerary open a prefilled WhatsApp inquiry, so no card is a
- * dead end and no card gets a one-off layout.
+ * Every duration group on `/<locale>/routes` (1-Day, 2-Day, 2–3-Day,
+ * 3–4-Day and 4+ Day Private Tours) renders this same component: one 4:3
+ * media slot, one uniform stack — title, duration, route, core highlights,
+ * short introduction, best season and View Itinerary — and one clickable
+ * surface. Every named private tour links to its own detail page, so no card
+ * is a dead end and no card gets a one-off layout.
  */
 export type PrivateTripCardProps = {
   href: string;
   external?: boolean;
   image?: string;
   alt?: string;
-  tag: string;
+  duration: string;
   title: string;
+  routeLine: string;
+  highlights: string[];
   text: string;
+  seasonLabel: string;
+  bestSeason: string;
   caption?: string;
   cta: string;
-  /** Legacy alias kept so existing visual audits keep targeting `#day-trips .cj-en-r-daycard`. */
-  dayCard?: boolean;
 };
 
 export default function PrivateTripCard({
@@ -29,15 +31,16 @@ export default function PrivateTripCard({
   external = false,
   image,
   alt,
-  tag,
+  duration,
   title,
+  routeLine,
+  highlights,
   text,
+  seasonLabel,
+  bestSeason,
   caption,
   cta,
-  dayCard = false,
 }: PrivateTripCardProps) {
-  const className = `cj-en-r-product${dayCard ? ' cj-en-r-daycard' : ''}`;
-
   const content = (
     <>
       <div className="pic">
@@ -45,9 +48,9 @@ export default function PrivateTripCard({
           /* eslint-disable-next-line @next/next/no-img-element */
           <img src={image} alt={alt ?? title} loading="lazy" />
         ) : (
-          /* No verified destination photo exists for this idea: a neutral line
-             motif keeps the card geometry uniform without passing off an
-             unrelated image as a real photograph. */
+          /* No verified destination photo exists: a neutral line motif keeps
+             the card geometry uniform without passing off an unrelated image
+             as a real photograph. */
           <div className="pic-placeholder" aria-hidden="true">
             <svg viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
@@ -64,9 +67,18 @@ export default function PrivateTripCard({
         )}
       </div>
       <div className="body">
-        <p className="tag">{tag}</p>
         <h3>{title}</h3>
+        <p className="tag">{duration}</p>
+        <p className="route">{routeLine}</p>
+        <ul className="hl">
+          {highlights.slice(0, 3).map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
         <p className="desc">{text}</p>
+        <p className="season">
+          <span>{seasonLabel}</span> · {bestSeason}
+        </p>
         {caption ? (
           <p className="caption">{caption}</p>
         ) : (
@@ -79,13 +91,13 @@ export default function PrivateTripCard({
 
   if (external) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+      <a href={href} target="_blank" rel="noopener noreferrer" className="cj-en-r-product">
         {content}
       </a>
     );
   }
   return (
-    <Link href={href} className={className}>
+    <Link href={href} className="cj-en-r-product">
       {content}
     </Link>
   );
