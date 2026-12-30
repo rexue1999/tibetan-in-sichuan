@@ -13,7 +13,8 @@ import '../private-car-detail-extra.css';
  * JSON-LD; the preserved BreadcrumbList is passed in from the page.
  *
  * All facts follow the confirmed Private Car & Driver rules:
- *  - 5-seat SUV (2–4 guests) ¥1,200/day · 7-seat van (5–6 guests) ¥1,500/day
+ *  - 5-Seat Premium SUV — Porsche Cayenne or equivalent (2–4 guests) ¥1,200/day
+ *  - 7-Seat Premium MPV — DENZA D9 or equivalent (5–6 guests) ¥1,500/day
  *  - Up to 300 km or 9 hours per day, whichever comes first
  *  - Insurance / cancellation / overage details confirmed in the written quote
  *  - English-speaking driver, not automatically a professional tour guide

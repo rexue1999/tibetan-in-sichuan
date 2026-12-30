@@ -21,22 +21,22 @@
     "subnav": {
       "overview": {
         "label": "Private Trips Overview",
-        "desc": "All private journeys, categories and Private Car & Driver"
+        "desc": "All private journeys, grouped by category"
       },
       "dayTrips": {
         "label": "Chengdu Day Trips",
         "desc": "One-day private trips around Chengdu"
       },
       "westernSichuanTrips": {
-        "label": "Western Sichuan Trips",
+        "label": "Western Sichuan Private Journeys",
         "desc": "Multi-day private journeys into the highlands"
       },
       "shortGetaways": {
-        "label": "Short Getaways",
+        "label": "Short Private Getaways",
         "desc": "2–3 day private escapes, including Guergou & Bipenggou"
       },
       "customJourneys": {
-        "label": "Custom Journeys",
+        "label": "Custom Private Journeys",
         "desc": "A private route designed around your dates and interests"
       },
       "privateCarDriver": {
@@ -527,7 +527,7 @@
       "privateTrips": "Private Trips",
       "smallGroups": "Small Groups",
       "chengduDayTrips": "Chengdu Day Trips",
-      "shortGetaways": "Short Getaways"
+      "shortGetaways": "Short Private Getaways"
     },
     "indexTitle": "Private car journeys and small-group trips from Chengdu",
     "indexSubtitle": "Private Car & Driver is our main service: a private vehicle for your group only, with an English-speaking driver. We also offer a small selection of shared group experiences, offered separately from our private car service.",
@@ -2430,7 +2430,7 @@
     "label": "Who you go with",
     "title": "The people behind Chengdu Journeys",
     "lede": "Chengdu Journeys is run by a small Chengdu-based team. We plan your trip, match your vehicle and driver, and stay reachable on WhatsApp while you travel.",
-    "aaronQuote": "I have lived and worked in Europe and the United States, and I stayed here for the highlands. In all these years, no guest has gone home unhappy.",
+    "aaronQuote": "I have lived and worked in Europe and the United States, and I stayed here for the highlands.",
     "yinnQuote": "Born in Wuhan, educated in Spain. I ride whenever I can, and the rest of the time I go back up. The monastery visits and the nomad camp are mine.",
     "cta": "Meet the team"
   },
@@ -2857,52 +2857,22 @@
   "routesIndexEn": {
     "hero": {
       "eyebrow": "Private Trips",
-      "title": "Private journeys in Sichuan, arranged exclusively for you.",
-      "subtitle": "Private journeys arranged exclusively for you, your family or your own group, with a dedicated vehicle and flexible itinerary. Choose a Chengdu day trip, Western Sichuan route, short getaway or custom journey — or start with Private Car & Driver.",
-      "rate": "Private Car & Driver: 5-Seat Premium SUV (2–4 guests) ¥1,200/day · 7-Seat Premium MPV (5–6 guests) ¥1,500/day.",
+      "title": "Private Journeys in Sichuan",
+      "subtitle": "Discover Sichuan through privately arranged journeys designed around your interests, schedule and group size.",
+      "rate": "Each private trip is quoted individually based on your itinerary, group size, vehicle requirements and requested travel arrangements.",
       "navLabel": "Jump to a trip type",
       "nav": [
-        "Chengdu day trips",
-        "Western Sichuan trips",
-        "Short getaways",
-        "Custom journeys",
-        "Private Car & Driver"
-      ]
-    },
-    "essentials": {
-      "label": "Premium Private Transportation — the essentials",
-      "items": [
-        {
-          "label": "Vehicles & price",
-          "text": "5-Seat Premium SUV (Porsche Cayenne or equivalent) ¥1,200/day · 7-Seat Premium MPV (DENZA D9 or equivalent) ¥1,500/day. Exact model confirmed before booking, subject to availability."
-        },
-        {
-          "label": "Daily allowance",
-          "text": "Up to 300 km or 9 hours per day, whichever comes first."
-        },
-        {
-          "label": "Pickup & drop-off",
-          "text": "Downtown Chengdu hotel, as confirmed in your quote."
-        },
-        {
-          "label": "Included",
-          "text": "Private vehicle and driver for your group only; fuel; tolls and bridge fees."
-        }
-      ],
-      "driver": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed. A professional English-speaking guide can be arranged separately on request, with cost and availability confirmed before booking.",
-      "terms": [
-        "The exact vehicle model will be confirmed before booking and is subject to availability.",
-        "Insurance: Coverage details will be confirmed in your written quotation.",
-        "Cancellation and rescheduling terms are confirmed in your written quotation.",
-        "Overage charges beyond 300 km or 9 hours per day are not published; any adjustment is agreed in writing before departure.",
-        "Driver meals and accommodation on multi-day trips, and airport or railway station transfers, are confirmed in your written quotation."
+        "Chengdu Day Trips",
+        "Western Sichuan Private Journeys",
+        "Short Private Getaways",
+        "Custom Private Journeys"
       ]
     },
     "dayTrips": {
-      "eyebrow": "Private Car & Driver · Chengdu",
-      "title": "Chengdu Private Day Trips",
+      "eyebrow": "Private Trips",
+      "title": "Chengdu Day Trips",
       "subtitle": "A private vehicle and driver for your group only, on your timetable. Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
-      "cta": "Ask about a day trip",
+      "cta": "Request a Quote",
       "detail": "Private Car & Driver details",
       "cards": [
         {
@@ -2924,10 +2894,10 @@
       "productLink": "Xiling Snow Mountain Private Day Trip"
     },
     "westernSichuan": {
-      "eyebrow": "Private Car & Driver · Western Sichuan",
-      "title": "Western Sichuan Private Tours",
+      "eyebrow": "Private Trips",
+      "title": "Western Sichuan Private Journeys",
       "subtitle": "A Western Sichuan private tour is a multi-day journey into the highlands, with a vehicle and driver matched to your group. Tell us your dates and pace, and we will propose a route around them.",
-      "cta": "Ask about a multi-day trip",
+      "cta": "Request a Quote",
       "detail": "Private Car & Driver details",
       "cards": [
         {
@@ -2944,6 +2914,11 @@
           "tag": "Idea for 3–5 days",
           "title": "Danba",
           "text": "Tibetan stone towers and deep river valleys on the road west."
+        },
+        {
+          "tag": "Idea for 4–5 days",
+          "title": "Seda / Larung Gar",
+          "text": "Highland monastery valleys and mountain views in Seda, subject to current access rules and reservations."
         },
         {
           "tag": "Idea for 4+ days",
@@ -2967,7 +2942,7 @@
       }
     },
     "custom": {
-      "eyebrow": "Tailored planning",
+      "eyebrow": "Private Trips",
       "title": "Custom Private Journeys",
       "subtitle": "Have a route in mind, or none at all? Share your dates, interests, group size and pace, and we will design a private journey around them.",
       "points": [
@@ -2985,16 +2960,16 @@
     },
     "finalCta": {
       "eyebrow": "Still deciding?",
-      "title": "Tell us where you want to go.",
-      "text": "Share your dates, group size and what you want to see. We will help you shape a private journey — or point you to one of our small-group trips.",
-      "primary": "Ask on WhatsApp",
+      "title": "Request a Private Trip Quote",
+      "text": "Share your dates, group size and where you would like to go. We will prepare a written quote for your private journey.",
+      "primary": "Request a Quote",
       "secondary": "Book a trip"
     },
     "shortGetaways": {
-      "eyebrow": "Private Car & Driver · 2–3 days",
-      "title": "Short Getaways",
+      "eyebrow": "Private Trips",
+      "title": "Short Private Getaways",
       "subtitle": "Two-to-three-day private journeys when you have a little more time than a day trip, arranged around your dates and group.",
-      "cta": "Ask about a short getaway",
+      "cta": "Request a Quote",
       "productLink": "Guergou Hot Springs & Bipenggou 2-Day Private Tour",
       "caption": "Illustrative scenery image.",
       "ctaLabel": "View itinerary"
@@ -3491,17 +3466,21 @@
   },
   "privateTours": {
     "labels": {
-      "itinerary": "Itinerary",
+      "itinerary": "Day-by-day itinerary",
       "highlights": "Highlights",
       "suitableFor": "Who it suits",
       "vehicles": "Vehicles",
       "vehicleNote": "Vehicle confirmation",
-      "pricing": "Pricing & booking",
+      "pricing": "Quote & booking",
       "boundaries": "Important details",
-      "related": "More ways to travel",
+      "related": "Other private journeys",
       "duration": "Duration",
-      "quote": "Get a Quote",
-      "allTrips": "All trips"
+      "quote": "Request a Quote",
+      "allTrips": "All trips",
+      "basicInfo": "Trip at a glance",
+      "included": "What's Included",
+      "notIncluded": "What's Not Included",
+      "faq": "FAQ"
     },
     "xiling": {
       "name": "Xiling Snow Mountain Private Day Trip",
@@ -3562,11 +3541,35 @@
         "The English-speaking driver provides transport and local assistance, not professional guiding. A professional English-speaking guide can be arranged separately on request, with cost and availability confirmed before booking.",
         "Overage charges, insurance coverage, cancellation and rescheduling terms are confirmed in your written quotation."
       ],
-      "cta": "Get a Quote",
+      "cta": "Request a Quote",
       "bookingLink": "Or see booking options",
       "imageCaption": "Illustrative mountain scenery — not a photograph of a client trip or our vehicles.",
       "seoTitle": "Xiling Snow Mountain Private Day Trip from Chengdu | Chengdu Journeys",
-      "seoDesc": "Private day trip from Chengdu to Xiling Snow Mountain with a premium SUV or MPV and private driver. Seasonal snow views, mountain forests and flexible departure, quoted for your date and group."
+      "seoDesc": "Private day trip from Chengdu to Xiling Snow Mountain with a premium SUV or MPV and private driver. Seasonal snow views, mountain forests and flexible departure, quoted for your date and group.",
+      "included": [
+        "Private round-trip transportation from your downtown Chengdu hotel with an English-speaking driver.",
+        "Flexible departure and sightseeing arrangements for your own group.",
+        "A written quotation confirming the vehicle, inclusions and terms before booking."
+      ],
+      "notIncluded": [
+        "Entrance tickets, scenic-area transport, cableways and snow activities, unless explicitly listed in your written quote.",
+        "Professional English-speaking guiding; the driver provides transport and local assistance. A guide can be arranged separately on request.",
+        "Meals, personal expenses, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed one-day tour total. Your quote is prepared for your travel date, number of travellers and requested arrangements."
+        },
+        {
+          "q": "Which vehicle will we travel in?",
+          "a": "The 5-Seat Premium SUV (Porsche Cayenne or equivalent) or 7-Seat Premium MPV (DENZA D9 or equivalent) is matched to your group. The exact model is confirmed before booking and is subject to availability."
+        },
+        {
+          "q": "Is snow guaranteed?",
+          "a": "No. Snow is seasonal, and snow activities and cableway operations depend on the season and the scenic area’s operating conditions."
+        }
+      ]
     },
     "guergouBipenggou": {
       "name": "Guergou Hot Springs & Bipenggou 2-Day Private Tour",
@@ -3625,11 +3628,35 @@
         "The English-speaking driver provides transport and local assistance, not professional guiding. A professional English-speaking guide can be arranged separately on request, with cost and availability confirmed before booking.",
         "Overage charges, insurance coverage, driver meals and accommodation on multi-day trips, cancellation and rescheduling terms are confirmed in your written quotation."
       ],
-      "cta": "Get a Quote",
+      "cta": "Request a Quote",
       "bookingLink": "Or see booking options",
       "imageCaption": "Illustrative scenery of hot springs and alpine landscapes — not a photograph of a client trip or our vehicles.",
       "seoTitle": "Guergou Hot Springs & Bipenggou 2-Day Private Tour | Chengdu Journeys",
-      "seoDesc": "Two-day private tour from Chengdu to Guergou hot springs and Bipenggou. Overnight in Guergou, snow mountains, forests and lakes, with a premium private vehicle and driver. Quoted on request."
+      "seoDesc": "Two-day private tour from Chengdu to Guergou hot springs and Bipenggou. Overnight in Guergou, snow mountains, forests and lakes, with a premium private vehicle and driver. Quoted on request.",
+      "included": [
+        "Private round-trip transportation from Chengdu with an English-speaking driver over two days.",
+        "Flexible arrangements for your group, including a Guergou hot-spring overnight arranged on request.",
+        "A written quotation confirming the vehicle, hotel arrangement and all inclusions before booking."
+      ],
+      "notIncluded": [
+        "Hotel room rates and hot-spring admission or hotel hot-spring access, unless explicitly stated in your written quote.",
+        "Bipenggou entrance tickets, scenic-area shuttle buses, meals and personal expenses.",
+        "Professional English-speaking guiding, driver meals and accommodation on multi-day trips, insurance coverage, overage charges, cancellation and rescheduling terms not stated in your written quote."
+      ],
+      "faq": [
+        {
+          "q": "How is the price calculated?",
+          "a": "We do not publish a fixed two-day tour price. Tell us your dates, number of travellers, preferred vehicle and hotel requirements, and we will send a written quote."
+        },
+        {
+          "q": "Is the hot-spring hotel included?",
+          "a": "A hot-spring hotel in Guergou can be arranged on request. We do not name a specific hotel or fixed accommodation price before confirming availability and your requirements; room rates are only included if explicitly stated in your written quote."
+        },
+        {
+          "q": "Is this a fixed-departure group tour?",
+          "a": "No. This is a private tailor-made itinerary on the route Chengdu → Guergou → Bipenggou → Chengdu only, with no additional destinations added."
+        }
+      ]
     }
   },
   "ia": {
@@ -3650,26 +3677,26 @@
         },
         {
           "eyebrow": "B · Multi-day",
-          "title": "Western Sichuan Trips",
+          "title": "Western Sichuan Private Journeys",
           "text": "Private highland journeys around Siguniang Mountain, Tagong, Xinduqiao, Danba and Seda / Larung Gar.",
           "href": "/routes#western-sichuan"
         },
         {
           "eyebrow": "C · 2–3 days",
-          "title": "Short Getaways",
+          "title": "Short Private Getaways",
           "text": "Short private escapes such as the Guergou Hot Springs & Bipenggou 2-Day Private Tour.",
           "href": "/routes#short-getaways"
         },
         {
           "eyebrow": "D · Tailor-made",
-          "title": "Custom Journeys",
+          "title": "Custom Private Journeys",
           "text": "Tell us your dates, group size, interests and budget for a private itinerary designed around you.",
           "href": "/routes#custom"
         }
       ],
-      "serviceNote": "Know your route? Choose Private Car & Driver. Want a full itinerary planned for you? Choose Private Trips.",
+      "serviceNote": "Explore our Private Car & Driver Service.",
       "distinction": {
-        "title": "Two ways to travel with us",
+        "title": "Need a vehicle and driver only?",
         "carTitle": "Private Car & Driver",
         "carText": "You already know where you want to go and mainly need a private vehicle and driver.",
         "carCta": "Private Car & Driver details",

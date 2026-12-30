@@ -21,22 +21,22 @@
     "subnav": {
       "overview": {
         "label": "Resumen de viajes privados",
-        "desc": "Todos los viajes privados, categorías y Auto privado con chofer"
+        "desc": "Todos los viajes privados, organizados por categoría"
       },
       "dayTrips": {
-        "label": "Excursiones privadas desde Chengdu",
+        "label": "Excursiones privadas de un día desde Chengdu",
         "desc": "Viajes privados de un día por los alrededores de Chengdu"
       },
       "westernSichuanTrips": {
-        "label": "Viajes por Sichuan Occidental",
+        "label": "Viajes privados por Sichuan Occidental",
         "desc": "Recorridos privados de varios días hacia la montaña"
       },
       "shortGetaways": {
-        "label": "Escapadas cortas",
+        "label": "Escapadas privadas cortas",
         "desc": "Viajes privados de 2–3 días, incluido Guergou y Bipenggou"
       },
       "customJourneys": {
-        "label": "Viajes a medida",
+        "label": "Viajes privados a medida",
         "desc": "Un recorrido privado diseñado según sus fechas e intereses"
       },
       "privateCarDriver": {
@@ -526,8 +526,8 @@
       "relatedCta": "Explorar",
       "privateTrips": "Viajes privados",
       "smallGroups": "Grupos pequeños",
-      "chengduDayTrips": "Excursiones privadas desde Chengdu",
-      "shortGetaways": "Escapadas cortas"
+      "chengduDayTrips": "Excursiones privadas de un día desde Chengdu",
+      "shortGetaways": "Escapadas privadas cortas"
     },
     "indexTitle": "Viajes en auto privado con chofer y experiencias separadas en grupo pequeño desde Chengdu",
     "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un auto privado y un chofer de habla inglesa solo para su grupo. También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",
@@ -1854,7 +1854,7 @@
     "label": "Con quién vas",
     "title": "Dos personas, no un centro de llamadas.",
     "lede": "Lo que hace que esto funcione no es el itinerario. Es viajar con gente que vive aquí, habla los idiomas y cambiará el plan cuando la montaña lo pida.",
-    "aaronQuote": "He vivido y trabajado en Europa y en Estados Unidos, y me quedé aquí por la meseta. En todos estos años, ningún cliente se ha ido decepcionado.",
+    "aaronQuote": "He vivido y trabajado en Europa y en Estados Unidos, y me quedé aquí por la meseta.",
     "yinnQuote": "Nací en Wuhan y estudié en España. Salgo en moto siempre que puedo; el resto del tiempo subo a la meseta. Las visitas a los monasterios y el campamento nómada son míos.",
     "cta": "Conocer al equipo"
   },
@@ -2661,52 +2661,22 @@
   "routesIndexEn": {
     "hero": {
       "eyebrow": "Viajes privados",
-      "title": "Viajes privados en Sichuan, organizados exclusivamente para usted.",
-      "subtitle": "Viajes privados organizados exclusivamente para usted, su familia o su propio grupo, con vehículo dedicado e itinerario flexible. Elija una excursión de un día, un recorrido por Sichuan Occidental, una escapada corta o un viaje a medida; o comience con Auto privado con chofer.",
-      "rate": "Auto privado con chofer: SUV Premium de 5 asientos (2–4 personas) ¥1,200/día · MPV Premium de 7 asientos (5–6 personas) ¥1,500/día.",
+      "title": "Viajes privados en Sichuan",
+      "subtitle": "Descubra Sichuan con viajes privados diseñados según sus intereses, su calendario y el tamaño de su grupo.",
+      "rate": "Cada viaje privado se cotiza individualmente según su itinerario, tamaño del grupo, necesidades de vehículo y los servicios de viaje solicitados.",
       "navLabel": "Ir a un tipo de viaje",
       "nav": [
-        "Excursiones desde Chengdu",
-        "Sichuan Occidental",
-        "Escapadas cortas",
-        "Viajes a medida",
-        "Auto privado con chofer"
-      ]
-    },
-    "essentials": {
-      "label": "Transporte Privado Premium — lo esencial",
-      "items": [
-        {
-          "label": "Vehículos y precio",
-          "text": "SUV Premium de 5 asientos (Porsche Cayenne o equivalente) ¥1,200/día · MPV Premium de 7 asientos (DENZA D9 o equivalente) ¥1,500/día. Modelo exacto confirmado antes de la reserva, sujeto a disponibilidad."
-        },
-        {
-          "label": "Cuota diaria",
-          "text": "Hasta 300 km o 9 horas por día, lo que ocurra primero."
-        },
-        {
-          "label": "Recogida y regreso",
-          "text": "Hotel en el centro de Chengdu, según se confirme en su presupuesto."
-        },
-        {
-          "label": "Incluido",
-          "text": "Vehículo y chofer privados para su grupo; combustible; peajes y puentes."
-        }
-      ],
-      "driver": "Su chofer facilita la comunicación en inglés y ayuda durante el viaje. Un chofer no es automáticamente un guía profesional, por lo que no se garantiza un comentario turístico detallado. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva.",
-      "terms": [
-        "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
-        "Seguro: el alcance de la cobertura se confirmará en su presupuesto por escrito.",
-        "Las condiciones de cancelación y cambio de fecha se confirman en el presupuesto por escrito.",
-        "No se publica un cargo por exceder los 300 km o las 9 horas diarias; cualquier ajuste se acuerda por escrito antes de la salida.",
-        "Las comidas y el alojamiento del chofer en viajes de varios días, así como los traslados al aeropuerto o estación, se confirman en el presupuesto por escrito."
+        "Excursiones privadas de un día desde Chengdu",
+        "Viajes privados por Sichuan Occidental",
+        "Escapadas privadas cortas",
+        "Viajes privados a medida"
       ]
     },
     "dayTrips": {
-      "eyebrow": "Auto privado con chofer · Chengdu",
+      "eyebrow": "Viajes privados",
       "title": "Excursiones privadas de un día desde Chengdu",
       "subtitle": "Un auto privado y un chofer solo para su grupo, a su ritmo. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización.",
-      "cta": "Consultar una excursión de un día",
+      "cta": "Solicitar presupuesto",
       "detail": "Detalles del auto privado con chofer",
       "cards": [
         {
@@ -2728,10 +2698,10 @@
       "productLink": "Excursión Privada de un Día a Xiling Snow Mountain"
     },
     "westernSichuan": {
-      "eyebrow": "Auto privado con chofer · Sichuan Occidental",
-      "title": "Viajes privados de varios días por Sichuan Occidental",
+      "eyebrow": "Viajes privados",
+      "title": "Viajes privados por Sichuan Occidental",
       "subtitle": "Viajes privados de varios días hacia el altiplano, con un vehículo y un chofer elegidos para su grupo. Cuéntennos sus fechas y su ritmo, y les propondremos una ruta alrededor de ellos.",
-      "cta": "Consultar un viaje de varios días",
+      "cta": "Solicitar presupuesto",
       "detail": "Detalles del auto privado con chofer",
       "cards": [
         {
@@ -2748,6 +2718,11 @@
           "tag": "Idea para 3–5 días",
           "title": "Danba",
           "text": "Torres de piedra tibetanas y valles profundos en el camino hacia el oeste."
+        },
+        {
+          "tag": "Idea para 4–5 días",
+          "title": "Seda / Larung Gar",
+          "text": "Valles de monasterios en el altiplano y vistas de montaña en Seda, sujetos a las normas de acceso y reservas vigentes."
         },
         {
           "tag": "Idea para 4+ días",
@@ -2771,7 +2746,7 @@
       }
     },
     "custom": {
-      "eyebrow": "Planificación a medida",
+      "eyebrow": "Viajes privados",
       "title": "Viajes privados a medida",
       "subtitle": "¿Tienen una ruta en mente o ninguna? Compartan sus fechas, intereses, tamaño del grupo y ritmo, y diseñaremos un viaje privado en torno a ellos.",
       "points": [
@@ -2789,16 +2764,16 @@
     },
     "finalCta": {
       "eyebrow": "¿Todavía decidiendo?",
-      "title": "Díganos adónde quiere ir.",
-      "text": "Comparta sus fechas, número de viajeros y lugares de interés. Le ayudaremos a organizar un viaje privado o a elegir uno de nuestros grupos pequeños.",
-      "primary": "Consultar por WhatsApp",
+      "title": "Solicite un presupuesto para su viaje privado",
+      "text": "Comparta sus fechas, número de viajeros y destinos que le interesan. Prepararemos un presupuesto por escrito para su viaje privado.",
+      "primary": "Solicitar presupuesto",
       "secondary": "Reservar un viaje"
     },
     "shortGetaways": {
-      "eyebrow": "Auto privado con chofer · 2–3 días",
-      "title": "Escapadas cortas",
+      "eyebrow": "Viajes privados",
+      "title": "Escapadas privadas cortas",
       "subtitle": "Recorridos privados de dos a tres días cuando dispone de algo más de tiempo que una excursión de un día.",
-      "cta": "Consultar una escapada corta",
+      "cta": "Solicitar presupuesto",
       "productLink": "Tour privado de 2 días Guergou Hot Springs & Bipenggou",
       "caption": "Imagen paisajística ilustrativa.",
       "ctaLabel": "Ver itinerario"
@@ -2915,17 +2890,21 @@
   },
   "privateTours": {
     "labels": {
-      "itinerary": "Itinerario",
+      "itinerary": "Itinerario día a día",
       "highlights": "Puntos destacados",
       "suitableFor": "Para quién es",
       "vehicles": "Vehículos",
       "vehicleNote": "Confirmación del vehículo",
-      "pricing": "Precio y reserva",
+      "pricing": "Presupuesto y reserva",
       "boundaries": "Detalles importantes",
-      "related": "Más formas de viajar",
+      "related": "Otros viajes privados",
       "duration": "Duración",
       "quote": "Solicitar presupuesto",
-      "allTrips": "Todos los viajes"
+      "allTrips": "Todos los viajes",
+      "basicInfo": "Resumen del viaje",
+      "included": "Qué incluye",
+      "notIncluded": "Qué no incluye",
+      "faq": "Preguntas frecuentes"
     },
     "xiling": {
       "name": "Excursión Privada de un Día a Xiling Snow Mountain",
@@ -2990,7 +2969,31 @@
       "bookingLink": "O ver opciones de reserva",
       "imageCaption": "Paisaje montañoso ilustrativo — no es una fotografía de un viaje de clientes ni de nuestros vehículos.",
       "seoTitle": "Excursión Privada de un Día a Xiling Snow Mountain desde Chengdu | Chengdu Journeys",
-      "seoDesc": "Excursión privada de un día desde Chengdu a Xiling Snow Mountain en SUV o MPV premium con chofer privado. Nieve estacional, bosques alpinos y salida flexible; presupuesto a medida."
+      "seoDesc": "Excursión privada de un día desde Chengdu a Xiling Snow Mountain en SUV o MPV premium con chofer privado. Nieve estacional, bosques alpinos y salida flexible; presupuesto a medida.",
+      "included": [
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu, con chofer de habla inglesa.",
+        "Salida y visitas flexibles para su propio grupo.",
+        "Presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
+      ],
+      "notIncluded": [
+        "Entradas, transporte dentro del área escénica, teleféricos y actividades de nieve, salvo que figuren expresamente en su presupuesto por escrito.",
+        "Guía profesional de habla inglesa; el chofer ofrece transporte y asistencia local. Se puede contratar un guía por separado a petición.",
+        "Comidas, gastos personales, cobertura de seguro, cargos por excedente y condiciones de cancelación o reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un total fijo para la excursión de un día. Su presupuesto se prepara según la fecha, el número de viajeros y los servicios solicitados."
+        },
+        {
+          "q": "¿Qué vehículo utilizaremos?",
+          "a": "Según su grupo, asignamos el SUV Premium de 5 asientos (Porsche Cayenne o equivalente) o la MPV Premium de 7 asientos (DENZA D9 o equivalente). El modelo exacto se confirma antes de reservar y está sujeto a disponibilidad."
+        },
+        {
+          "q": "¿Está garantizada la nieve?",
+          "a": "No. La nieve es estacional y las actividades de nieve y el teleférico dependen de la temporada y de las condiciones de funcionamiento del área escénica."
+        }
+      ]
     },
     "guergouBipenggou": {
       "name": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou",
@@ -3053,7 +3056,31 @@
       "bookingLink": "O ver opciones de reserva",
       "imageCaption": "Paisaje ilustrativo de aguas termales y alta montaña — no es una fotografía de un viaje de clientes ni de nuestros vehículos.",
       "seoTitle": "Tour Privado de 2 Días: Aguas Termales de Guergou y Bipenggou | Chengdu Journeys",
-      "seoDesc": "Tour privado de dos días desde Chengdu a las aguas termales de Guergou y Bipenggou. Noche en Guergou, montañas nevadas, bosques y lagos con vehículo premium privado. Presupuesto a medida."
+      "seoDesc": "Tour privado de dos días desde Chengdu a las aguas termales de Guergou y Bipenggou. Noche en Guergou, montañas nevadas, bosques y lagos con vehículo premium privado. Presupuesto a medida.",
+      "included": [
+        "Transporte privado de ida y vuelta desde Chengdu con chofer de habla inglesa durante dos días.",
+        "Arreglos flexibles para su grupo, incluida la noche en Guergou con aguas termales si se solicita.",
+        "Presupuesto por escrito que confirma el vehículo, el alojamiento y todo lo incluido antes de reservar."
+      ],
+      "notIncluded": [
+        "Tarifas de habitación y acceso a aguas termales, salvo que figuren expresamente en su presupuesto por escrito.",
+        "Entradas a Bipenggou, autobuses internos del área escénica, comidas y gastos personales.",
+        "Guía profesional de habla inglesa, comidas y alojamiento del chofer en viajes de varios días, seguro, cargos por excedente y condiciones de cancelación o reprogramación no indicadas en su presupuesto por escrito."
+      ],
+      "faq": [
+        {
+          "q": "¿Cómo se calcula el precio?",
+          "a": "No publicamos un precio fijo para el tour de dos días. Indíquenos fechas, número de viajeros, vehículo preferido y necesidades de alojamiento, y le enviaremos un presupuesto por escrito."
+        },
+        {
+          "q": "¿Está incluido el hotel de aguas termales?",
+          "a": "Se puede organizar un hotel de aguas termales en Guergou a petición. No indicamos un hotel concreto ni un precio fijo de alojamiento antes de confirmar disponibilidad y requisitos; las habitaciones solo se incluyen si se expresan en su presupuesto por escrito."
+        },
+        {
+          "q": "¿Es un tour de salida fija en grupo?",
+          "a": "No. Es un itinerario privado a medida, exclusivamente en la ruta Chengdu → Guergou → Bipenggou → Chengdu, sin añadir otros destinos."
+        }
+      ]
     }
   },
   "ia": {
@@ -3068,32 +3095,32 @@
       "categories": [
         {
           "eyebrow": "A · 1 día",
-          "title": "Excursiones privadas desde Chengdu",
+          "title": "Excursiones privadas de un día desde Chengdu",
           "text": "Dujiangyan, Qingcheng Mountain, Xiling Snow Mountain y otras excursiones privadas de un día desde Chengdu.",
           "href": "/routes#day-trips"
         },
         {
           "eyebrow": "B · Varios días",
-          "title": "Viajes por Sichuan Occidental",
+          "title": "Viajes privados por Sichuan Occidental",
           "text": "Recorridos privados de altura por Siguniang, Tagong, Xinduqiao, Danba y Seda / Larung Gar.",
           "href": "/routes#western-sichuan"
         },
         {
           "eyebrow": "C · 2–3 días",
-          "title": "Escapadas cortas",
+          "title": "Escapadas privadas cortas",
           "text": "Escapadas privadas breves como el Tour privado de 2 días Guergou Hot Springs & Bipenggou.",
           "href": "/routes#short-getaways"
         },
         {
           "eyebrow": "D · A medida",
-          "title": "Viajes a medida",
+          "title": "Viajes privados a medida",
           "text": "Comparta sus fechas, número de viajeros, intereses y presupuesto para diseñar un itinerario privado.",
           "href": "/routes#custom"
         }
       ],
-      "serviceNote": "¿Ya conoce su ruta? Elija auto privado con chofer. ¿Desea un itinerario completo? Elija viajes privados.",
+      "serviceNote": "Conozca nuestro servicio de Auto privado con chofer.",
       "distinction": {
-        "title": "Dos formas de viajar con nosotros",
+        "title": "¿Solo necesita vehículo y chofer?",
         "carTitle": "Auto privado con chofer",
         "carText": "Ya sabe a dónde ir y necesita principalmente vehículo y chofer.",
         "carCta": "Detalles del auto privado con chofer",

@@ -400,6 +400,31 @@
   color: var(--muted);
 }
 
+.cj-pt-faq {
+  display: grid;
+  gap: 12px;
+}
+
+.cj-pt-faq-item {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 18px 20px;
+}
+
+.cj-pt-faq-item h3 {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.cj-pt-faq-item p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
 @media (max-width: 860px) {
   .cj-pt-hero-inner {
     padding: 72px 24px 44px;

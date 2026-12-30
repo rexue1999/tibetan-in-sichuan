@@ -1,11 +1,12 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
-import { charterRoute, privateTours, type RouteMeta } from '../../../../content/routes';
+import { privateTours, type RouteMeta } from '../../../../content/routes';
 import '../../../private-tour.css';
 
 type Stop = { label: string; title: string; text: string };
 type Vehicle = { name: string; model: string; text: string };
+type Faq = { q: string; a: string };
 type ProductCopy = {
   name: string;
   tagline: string;
@@ -19,6 +20,9 @@ type ProductCopy = {
   vehicles: Vehicle[];
   vehicleNote: string;
   pricing: { title: string; text: string; note: string };
+  included: string[];
+  notIncluded: string[];
+  faq: Faq[];
   boundaries: string[];
   cta: string;
   bookingLink: string;
@@ -26,14 +30,16 @@ type ProductCopy = {
 };
 
 /**
- * Dedicated detail page for the two named private tours:
+ * Shared detail template for every named private tour:
  *   /<locale>/routes/xiling-snow-mountain-private-day-trip
  *   /<locale>/routes/guergou-hot-springs-bipenggou-private-tour
  *
- * They are private, quoted-on-request itineraries — not small-group departures
- * and not the per-day charter — so they get their own template instead of the
- * per-person price / fixed-departure layout used by routes 1–3. All copy lives
- * in `messages/*.json` under `privateTours.<key>` and `privateTours.labels`.
+ * Both products use one visual structure — Hero image, title & intro,
+ * duration & basic information, day-by-day itinerary, What's Included,
+ * What's Not Included, FAQ and Request a Quote CTA — while every product's
+ * actual content stays independent in `messages/*.json` under
+ * `privateTours.<key>`. These are quoted-on-request private itineraries,
+ * not small-group departures and not the per-day charter service.
  */
 export default async function PrivateTourDetail({
   locale,
@@ -47,7 +53,11 @@ export default async function PrivateTourDetail({
   const ten = await getTranslations({ locale: 'en', namespace: 'privateTours' });
 
   const labels = {
+    basicInfo: t('labels.basicInfo' as any),
     itinerary: t('labels.itinerary' as any),
+    included: t('labels.included' as any),
+    notIncluded: t('labels.notIncluded' as any),
+    faq: t('labels.faq' as any),
     highlights: t('labels.highlights' as any),
     suitableFor: t('labels.suitableFor' as any),
     vehicles: t('labels.vehicles' as any),
@@ -69,13 +79,11 @@ export default async function PrivateTourDetail({
   // team can identify the route in the existing inquiry / ops notes workflow.
   const quoteHref = whatsappLink(WA_INQUIRY.product(enName, route.slug));
   const bookingHref = `/${locale}/booking?product=${encodeURIComponent(route.slug)}`;
-  const related = [
-    charterRoute,
-    ...privateTours.filter((r) => r.slug !== route.slug),
-  ];
+  const related = privateTours.filter((r) => r.slug !== route.slug);
 
   return (
     <article className="cj-pt">
+      {/* 1 — Hero image, product title and introduction */}
       <header className="cj-pt-hero">
         <div className="cj-pt-hero-bg" style={{ backgroundImage: `url(${route.image})` }} />
         <div className="cj-pt-hero-scrim" aria-hidden />
@@ -92,8 +100,10 @@ export default async function PrivateTourDetail({
       </header>
 
       <div className="cj-pt-body">
+        {/* 2 — Introduction */}
         <p className="cj-pt-lead">{p.description}</p>
 
+        {/* 3 — Duration & basic information */}
         <div className="cj-pt-quick">
           <div className="cj-pt-quick-card">
             <p className="k">{labels.duration}</p>
@@ -109,7 +119,33 @@ export default async function PrivateTourDetail({
           </div>
         </div>
 
-        {/* Itinerary */}
+        <section className="cj-pt-sec" id="basic-info">
+          <div className="cj-pt-sec-head">
+            <h2>{labels.basicInfo}</h2>
+            <span className="kicker">{p.duration}</span>
+          </div>
+          <p className="cj-pt-note">{p.suitableFor}</p>
+          <div className="cj-pt-vehicles" style={{ marginTop: 20 }}>
+            {p.vehicles.map((v) => (
+              <div key={v.name} className="cj-pt-vehicle">
+                <h3>{v.name}</h3>
+                <p className="model">{v.model}</p>
+                <p>{v.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="cj-pt-note">{labels.vehicleNote}: {p.vehicleNote}</p>
+          <ul className="cj-pt-highlights" style={{ marginTop: 20 }}>
+            {p.highlights.map((h) => (
+              <li key={h}>
+                <span className="mark" aria-hidden>✦</span>
+                <span>{h}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* 4 — Day-by-day itinerary */}
         <section className="cj-pt-sec" id="itinerary">
           <div className="cj-pt-sec-head">
             <h2>{labels.itinerary}</h2>
@@ -128,47 +164,69 @@ export default async function PrivateTourDetail({
           </div>
         </section>
 
-        {/* Highlights */}
-        <section className="cj-pt-sec" id="highlights">
+        {/* 5 — What's Included */}
+        <section className="cj-pt-sec" id="included">
           <div className="cj-pt-sec-head">
-            <h2>{labels.highlights}</h2>
+            <h2>{labels.included}</h2>
           </div>
-          <ul className="cj-pt-highlights">
-            {p.highlights.map((h) => (
-              <li key={h}>
-                <span className="mark" aria-hidden>✦</span>
-                <span>{h}</span>
-              </li>
-            ))}
+          <ul className="cj-pt-boundaries">
+            {p.included.map((item) => <li key={item}>{item}</li>)}
           </ul>
         </section>
 
-        {/* Suitable for */}
-        <section className="cj-pt-sec" id="suitable-for">
+        {/* 6 — What's Not Included */}
+        <section className="cj-pt-sec" id="not-included">
           <div className="cj-pt-sec-head">
-            <h2>{labels.suitableFor}</h2>
+            <h2>{labels.notIncluded}</h2>
           </div>
-          <p className="cj-pt-note">{p.suitableFor}</p>
+          <ul className="cj-pt-boundaries">
+            {p.notIncluded.map((item) => <li key={item}>{item}</li>)}
+          </ul>
         </section>
 
-        {/* Vehicles */}
-        <section className="cj-pt-sec" id="vehicles">
+        {/* 7 — FAQ */}
+        <section className="cj-pt-sec" id="faq">
           <div className="cj-pt-sec-head">
-            <h2>{labels.vehicles}</h2>
+            <h2>{labels.faq}</h2>
           </div>
-          <div className="cj-pt-vehicles">
-            {p.vehicles.map((v) => (
-              <div key={v.name} className="cj-pt-vehicle">
-                <h3>{v.name}</h3>
-                <p className="model">{v.model}</p>
-                <p>{v.text}</p>
+          <div className="cj-pt-faq">
+            {p.faq.map((item) => (
+              <div key={item.q} className="cj-pt-faq-item">
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
               </div>
             ))}
           </div>
-          <p className="cj-pt-note">{labels.vehicleNote}: {p.vehicleNote}</p>
         </section>
 
-        {/* Quote & boundaries */}
+        {/* Verified operational details — preserved from the original template */}
+        <section className="cj-pt-sec" id="important-details">
+          <div className="cj-pt-sec-head">
+            <h2>{labels.boundaries}</h2>
+          </div>
+          <ul className="cj-pt-boundaries">
+            {p.boundaries.map((b) => <li key={b}>{b}</li>)}
+          </ul>
+        </section>
+
+        {related.length > 0 && (
+          <aside className="cj-pt-sec" aria-labelledby="pt-related-title">
+            <div className="cj-pt-sec-head">
+              <h2 id="pt-related-title">{labels.related}</h2>
+            </div>
+            <div className="cj-pt-related">
+              {related.map((r) => (
+                <Link key={r.slug} href={`/${locale}/routes/${r.slug}`}>
+                  <span className="k">{tr(`${r.key}.duration` as any)}</span>
+                  <span className="n">{tr(`${r.key}.name` as any)}</span>
+                  <span className="go">{labels.allTrips} →</span>
+                </Link>
+              ))}
+            </div>
+          </aside>
+        )}
+
+        {/* 8 — Request a Quote CTA */}
         <section className="cj-pt-sec" id="quote">
           <div className="cj-pt-sec-head">
             <h2>{labels.pricing}</h2>
@@ -191,49 +249,20 @@ export default async function PrivateTourDetail({
               </Link>
             </div>
           </div>
+          <div className="cj-pt-actions">
+            <a
+              href={quoteHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cj-pt-btn"
+            >
+              {p.cta} <span aria-hidden>→</span>
+            </a>
+            <Link href={`/${locale}/routes`} className="cj-pt-textlink">
+              ← {labels.allTrips}
+            </Link>
+          </div>
         </section>
-
-        {/* Important details — same section hierarchy as every other block */}
-        <section className="cj-pt-sec" id="important-details">
-          <div className="cj-pt-sec-head">
-            <h2>{labels.boundaries}</h2>
-          </div>
-          <ul className="cj-pt-boundaries">
-            {p.boundaries.map((b) => (
-              <li key={b}>{b}</li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Related experiences */}
-        <aside className="cj-pt-sec" aria-labelledby="pt-related-title">
-          <div className="cj-pt-sec-head">
-            <h2 id="pt-related-title">{labels.related}</h2>
-          </div>
-          <div className="cj-pt-related">
-            {related.map((r) => (
-              <Link key={r.slug} href={`/${locale}/routes/${r.slug}`}>
-                <span className="k">{tr(`${r.key}.duration` as any)}</span>
-                <span className="n">{tr(`${r.key}.name` as any)}</span>
-                <span className="go">{labels.allTrips} →</span>
-              </Link>
-            ))}
-          </div>
-        </aside>
-
-        <div className="cj-pt-actions" style={{ marginTop: 48 }}>
-          <a
-            href={quoteHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cj-pt-btn"
-          >
-            {p.cta} <span aria-hidden>→</span>
-          </a>
-          <Link href={`/${locale}/routes`} className="cj-pt-textlink">
-            ← {labels.allTrips}
-          </Link>
-        </div>
       </div>
     </article>
   );

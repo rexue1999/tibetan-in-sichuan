@@ -219,9 +219,9 @@
 }
 
 /* ── UNIFIED PRIVATE TRIPS PRODUCT GRID ──────────────────────────────────────
-   One card system for every Private Trips category on `/routes`: Chengdu
-   Private Day Trips, Western Sichuan Private Tours and Short Getaways.
-   16:9 media slot, fixed text slots, whole-card link and one CTA treatment.
+   One card system for every Private Trips category on `/routes`: Chengdu Day
+   Trips, Western Sichuan Private Journeys and Short Private Getaways.
+   4:3 media slot, fixed text slots, whole-card link and one CTA treatment.
    `.cj-en-r-daygrid` / `.cj-en-r-daycard` remain as compatibility aliases so
    existing visual audits keep targeting the same nodes. */
 .cj-en-r-productgrid {
@@ -256,7 +256,7 @@
 
 .cj-en-r-product .pic {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   background: #e8e2d9;
   border-bottom: 1px solid var(--line);
@@ -517,6 +517,26 @@
   font-size: 15px;
   line-height: 1.75;
   color: rgba(246, 243, 239, 0.76);
+}
+
+/* Compact cross-links at the foot of the Private Trips hub. */
+.cj-en-r-crosslink {
+  padding: 40px 0 48px;
+  border-top: 1px solid var(--line);
+  background: var(--cream);
+  scroll-margin-top: 84px;
+}
+
+.cj-en-r-crosslink-note {
+  margin-top: 12px;
+  max-width: 56em;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.cj-en-r-crosslink .cj-en-r-actions {
+  margin-top: 16px;
 }
 
 /* ── RESPONSIVE ─────────────────────────────────────────────────────────── */

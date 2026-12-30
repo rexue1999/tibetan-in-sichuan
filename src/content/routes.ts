@@ -115,7 +115,7 @@ export const routes: RouteMeta[] = [
     slug: 'xiling-snow-mountain-private-day-trip',
     kind: 'private-tour',
     key: 'xiling',
-    image: '/images/xiling-snow-mountain.jpg?v=1',
+    image: '/images/xiling-snow-mountain.jpg?v=2',
     tierColor: 'bg-[#5B7B5A]',
     priority: 0.85,
     keywords: [
@@ -129,7 +129,7 @@ export const routes: RouteMeta[] = [
     slug: 'guergou-hot-springs-bipenggou-private-tour',
     kind: 'private-tour',
     key: 'guergouBipenggou',
-    image: '/images/guergou-hot-springs.jpg?v=1',
+    image: '/images/guergou-hot-springs.jpg?v=2',
     tierColor: 'bg-[#8C3B2E]',
     priority: 0.85,
     keywords: [
