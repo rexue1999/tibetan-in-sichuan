@@ -108,6 +108,23 @@ operator's own trip records.
 | `serta-larung-gar.jpg` | 1067×800 | Seda / Larung Gar | `serta-mandala.jpg` — own library (4:3 crop, EXIF stripped) |
 | `g318-hairpins.jpg` | 1067×800 | Longer Western Sichuan Routes | own library |
 
+### Private Car & Driver fleet reference photos (4:3)
+
+Reference photos for the four vehicle classes and two Premium interiors. They are labelled
+"Reference model" / "Reference interior" on the page — they are not photographs of a specific
+client vehicle, and the exact model is confirmed before booking. Credits are also linked in
+the site footer.
+
+| File | Size | Used for | Source / credit |
+|------|------|----------|-----------------|
+| `fleet-cayenne-sichuan.jpg` | 1200×900 | Premium 5-seat SUV exterior, homepage | own library (black Porsche Cayenne in Western Sichuan) |
+| `fleet-cayenne-sichuan-mobile.jpg` | — | mobile variant of the above | own library |
+| `fleet-denza-d9.jpg` | — | Premium 7-seat MPV exterior | `Denza_D9_IAA_2023_1X7A0031.jpg` — Alexander-93 / Wikimedia Commons, CC BY-SA 4.0 |
+| `fleet-honda-civic.jpg` | 1000×750 | Standard 5-seat Sedan exterior, homepage | `HONDA CIVIC SEDAN (FE,FL) China (10).jpg` — Dinkun Chen / Wikimedia Commons, CC BY-SA 4.0 (cropped) |
+| `fleet-wuling-starlight-730.jpg` | 1000×750 | Standard 7-seat MPV exterior | `Wuling Starlight 730 001.jpg` — JustAnotherCarDesigner / Wikimedia Commons, CC0 1.0 (cropped) |
+| `fleet-cayenne-interior.jpg` | 720×540 | Premium 5-seat SUV interior inset | `2007 Porsche Cayenne interior.jpg` — Adrià garcía / Wikimedia Commons, CC BY-SA 2.0 (cropped) |
+| `fleet-denza-d9-interior.jpg` | 720×540 | Premium 7-seat MPV interior inset | `2024 Denza D9 interior.jpg` — User3204 / Wikimedia Commons, CC BY-SA 4.0 (cropped) |
+
 ## Not used
 
 `zheduo.jpg` is in the folder and referenced by nothing. It is kept because the

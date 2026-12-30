@@ -492,6 +492,81 @@ export default async function LocaleLayout({
                 (cropped)
               </p>
               <p className="normal-case tracking-normal text-[9px] leading-relaxed">
+                Vehicle reference photos:{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FE,FL)_China_(10).jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Honda Civic — Dinkun Chen / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by-sa/4.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY-SA 4.0
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:2007_Porsche_Cayenne_interior.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Cayenne interior — Adrià garcía / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by-sa/2.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY-SA 2.0
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:2024_Denza_D9_interior.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  DENZA D9 interior — User3204 / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by-sa/4.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY-SA 4.0
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Wuling_Starlight_730_001.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Wuling Starlight 730 — JustAnotherCarDesigner / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/publicdomain/zero/1.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC0 1.0
+                </a>{' '}
+                (cropped)
+              </p>
+              <p className="normal-case tracking-normal text-[9px] leading-relaxed">
                 Destination reference photos:{' '}
                 <a
                   href="https://commons.wikimedia.org/wiki/File:36665-Dujiangyan_%2830418293747%29.jpg"

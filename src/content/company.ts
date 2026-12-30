@@ -167,11 +167,20 @@ export function whatsappLink(message?: string): string {
  * English, so every locale shares these. The blanks are prompts the visitor
  * fills in before sending.
  */
+/** English values for the Vehicle / Service Preference select, shared by all locales. */
+export const CAR_SERVICE_OPTIONS = [
+  'Standard 5-seat Sedan',
+  'Standard 7-seat MPV',
+  'Premium 5-seat SUV',
+  'Premium 7-seat MPV',
+  'Not sure — recommend a suitable vehicle',
+] as const;
+
 export const WA_INQUIRY = {
   general:
-    "Hi Chengdu Journeys, I'd like a quote for Premium Private Car & Driver in Sichuan with a private vehicle and English-speaking driver. Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Special requirements: ___",
+    "Hi Chengdu Journeys, I'd like a quote for Private Car & Driver in Sichuan (Standard from ¥1,000/day · Premium from ¥1,200/day; exact vehicle model confirmed before booking). Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Luggage requirements: ___ · Additional requirements: ___",
   charter:
-    "Hi Chengdu Journeys, I'd like a quote for a Premium Private Car & Driver in Sichuan (5-Seat Premium SUV from ¥1,200/day or 7-Seat Premium MPV from ¥1,500/day, exact model confirmed before booking). Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Special requirements: ___",
+    "Hi Chengdu Journeys, I'd like a quote for Private Car & Driver in Sichuan (Standard: 5-seat Sedan ¥1,000/day or 7-seat MPV ¥1,200/day with a Chinese-speaking driver · Premium: 5-seat SUV ¥1,200/day or 7-seat MPV ¥1,500/day with an English-speaking driver included; exact model confirmed before booking). Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Luggage requirements: ___ · Additional requirements: ___",
   trips:
     "Hi Chengdu Journeys, I'm looking at your trips and would like help choosing one. Dates: ___ · Travellers: ___",
   guides:
@@ -187,7 +196,7 @@ export const WA_INQUIRY = {
   /* English-homepage entry points (Phase 1, English only). Kept alongside the
      older templates so existing locale pages keep their prefilled text. */
   privateCharter:
-    "Hi Chengdu Journeys, I'd like a quote for Premium Private Car & Driver in Sichuan with a private vehicle and English-speaking driver. Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Special requirements: ___",
+    "Hi Chengdu Journeys, I'd like a quote for Private Car & Driver in Sichuan (Standard from ¥1,000/day · Premium from ¥1,200/day; exact vehicle model confirmed before booking). Travel date: ___ · Guests: ___ · Days: ___ · Destinations or route: ___ · Preferred vehicle: ___ · Luggage requirements: ___ · Additional requirements: ___",
   dayTrip:
     "Hi Chengdu Journeys, I'd like a quote for a private day trip from Chengdu. Travel date: ___ · Travellers: ___ · Pickup location: ___ · Places we'd like to visit: ___",
   westernSichuan:

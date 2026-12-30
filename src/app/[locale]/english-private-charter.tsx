@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
-import { CONTACT, whatsappLink, WA_INQUIRY } from '../../content/company';
+import { CAR_SERVICE_OPTIONS, CONTACT, whatsappLink, WA_INQUIRY } from '../../content/company';
 import { charterRoute, charterFeaturedTours } from '../../content/routes';
+import InquirySelector from './inquiry-selector';
 import '../english-private-pages.css';
 import '../private-car-detail-extra.css';
 
@@ -13,15 +14,36 @@ import '../private-car-detail-extra.css';
  * JSON-LD; the preserved BreadcrumbList is passed in from the page.
  *
  * All facts follow the confirmed Private Car & Driver rules:
- *  - 5-Seat Premium SUV — Porsche Cayenne or equivalent (2–4 guests) ¥1,200/day
- *  - 7-Seat Premium MPV — DENZA D9 or equivalent (5–6 guests) ¥1,500/day
- *  - Up to 300 km or 9 hours per day, whichever comes first
+ *  - Standard: 5-seat Sedan ¥1,000/day (2–3 guests), 7-seat MPV ¥1,200/day (5–6 guests), Chinese-speaking driver
+ *  - Premium: 5-seat Premium SUV ¥1,200/day (2–4 guests), 7-seat Premium MPV ¥1,500/day (5–6 guests), English-speaking driver included
+ *  - Up to 300 km or 9 hours per day, whichever comes first; fuel and tolls included
  *  - Insurance / cancellation / overage details confirmed in the written quote
- *  - English-speaking driver, not automatically a professional tour guide
+ *  - A driver is not automatically a professional tour guide
  *  - Styling lives under `.cj-en-pc-*` in english-private-pages.css
  */
 
-type Rate = { vehicle: string; model?: string; text?: string; seats: string; price: string; unit: string };
+type Rate = { tier?: string; vehicle: string; model?: string; text?: string; seats?: string; price: string; unit: string };
+type TierCard = {
+  vehicleClass?: string;
+  name?: string;
+  reference?: string;
+  model?: string;
+  price: string;
+  driver: string;
+  suitable: string;
+  feature: string;
+  photo: string | null;
+  photoAlt?: string;
+  photoTag: string;
+};
+type ServiceTier = {
+  badge: string;
+  tagline: string;
+  positioning: string;
+  driverNote: string;
+  cta: string;
+  cards: TierCard[];
+};
 type Fact = { k: string; v: string };
 type TermCard = { title: string; text: string };
 type Step = { title: string; text: string };
@@ -53,6 +75,9 @@ type VehicleSpec = {
   photo: string;
   photoAlt: string;
   photoTag: string;
+  interiorPhoto?: string;
+  interiorPhotoAlt?: string;
+  interiorPhotoTag?: string;
 };
 type LocalRoute = { name: string; text: string };
 
@@ -76,6 +101,7 @@ export default async function EnglishPrivateCharter({
   const tf = await getTranslations({ locale, namespace: 'privateCarFaq' });
   const tp = await getTranslations({ locale, namespace: 'privateCarHome' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
+  const tt = await getTranslations({ locale, namespace: 'privateCarTiers' });
 
   const facts = (t.raw('hero.facts') as Fact[]) ?? [];
   const rates = (t.raw('pricing.rates') as Rate[]) ?? [];
@@ -114,6 +140,21 @@ export default async function EnglishPrivateCharter({
     routes: LocalRoute[];
     note: string;
   } | null) ?? null;
+  const tiers = {
+    eyebrow: tt('eyebrow'),
+    title: tt('title'),
+    subtitle: tt('subtitle'),
+    labels: tt.raw('labels') as Record<string, string>,
+    inquiry: tt.raw('inquiry') as { selectLabel: string; options: string[]; selectNote: string },
+    standard: tt.raw('standard') as ServiceTier,
+    premium: tt.raw('premium') as ServiceTier,
+    sharedRules: tt.raw('sharedRules') as {
+      title: string;
+      items: string[];
+      notPromisedTitle: string;
+      notPromised: string[];
+    },
+  };
   const routeSections: { id: string; route: DetailedRoute }[] = detailedRoutes
     ? [
         { id: 'siguniang', route: detailedRoutes.siguniang },
@@ -177,7 +218,7 @@ export default async function EnglishPrivateCharter({
               >
                 {t('hero.primaryCta')} <span aria-hidden>→</span>
               </a>
-              <a href="#vehicles" className="cj-en-r-btn cj-en-pc-btn-outline">
+              <a href="#tiers" className="cj-en-r-btn cj-en-pc-btn-outline">
                 {t('hero.secondaryCta')} <span aria-hidden>↓</span>
               </a>
             </div>
@@ -218,30 +259,122 @@ export default async function EnglishPrivateCharter({
         </section>
       )}
 
-      {/* OUR VEHICLE OPTIONS — real reference photos, honest specs */}
+      {/* TWO SERVICE TIERS — Standard and Premium, clearly separated */}
+      <section id="tiers" className="cj-en-pc-tiers">
+        <div className="cj-en-r-wrap">
+          <div className="cj-en-r-head">
+            <div>
+              <p className="cj-en-r-eyebrow">{tiers.eyebrow}</p>
+              <h2 className="cj-en-r-display">{tiers.title}</h2>
+            </div>
+            <p className="cj-en-r-side">{tiers.subtitle}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 1 — STANDARD PRIVATE CAR */}
+      <section id="standard" className="cj-en-pc-standard">
+        <div className="cj-en-r-wrap">
+          <div className="cj-en-pc-tier-head">
+            <span className="cj-en-pc-tier-badge">{tiers.standard.badge}</span>
+            <h3 className="cj-en-r-display">{tiers.standard.tagline}</h3>
+            <p className="cj-en-r-side">{tiers.standard.positioning}</p>
+          </div>
+          <div className="cj-en-pc-std-grid">
+            {tiers.standard.cards.map((card) => (
+              <article key={card.vehicleClass} className="cj-std-card">
+                <div className="pic">
+                  {card.photo ? (
+                    /* eslint-disable-next-line @next/next/no-img-element */
+                    <img src={card.photo} alt={card.photoAlt ?? card.vehicleClass} />
+                  ) : (
+                    <div className="cj-std-placeholder" role="img" aria-label={tiers.labels.photoPending}>
+                      <svg className="cj-std-car-mark" viewBox="0 0 120 48" fill="none" aria-hidden="true">
+                        <path d="M8 33h104v7H8zM18 33l9-14h66l9 14" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+                        <circle cx="34" cy="40" r="6" stroke="currentColor" strokeWidth="2" />
+                        <circle cx="86" cy="40" r="6" stroke="currentColor" strokeWidth="2" />
+                      </svg>
+                    </div>
+                  )}
+                  <span className="tag">{card.photoTag}</span>
+                </div>
+                <div className="body">
+                  <p className="tier-label">{tiers.standard.badge}</p>
+                  <h4>{card.vehicleClass}</h4>
+                  <p className="model">{tiers.labels.referenceModel}: {card.reference}</p>
+                  <p className="price">{card.price}</p>
+                  <dl className="specs">
+                    <div>
+                      <dt>{tiers.labels.driverLanguage}</dt>
+                      <dd>{card.driver}</dd>
+                    </div>
+                    <div>
+                      <dt>{tiers.labels.suitableFor}</dt>
+                      <dd>{card.suitable}</dd>
+                    </div>
+                    <div>
+                      <dt>{tiers.labels.serviceFocus}</dt>
+                      <dd>{card.feature}</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="cj-en-pc-why-note">{tiers.standard.driverNote}</p>
+          <div className="cj-en-r-actions">
+            <a
+              href={quoteHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cj-en-r-btn cj-en-r-btn--dark"
+            >
+              {tiers.standard.cta} <span aria-hidden>→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* 2 — PREMIUM PRIVATE CAR — real reference photos, honest specs */}
       {vehicleOptions && (
         <section id="vehicles" className="cj-en-pc-vehicles">
           <div className="cj-en-r-wrap">
+            <span id="premium" className="cj-en-pc-anchor" aria-hidden="true" />
             <div className="cj-en-r-head">
               <div>
-                <p className="cj-en-r-eyebrow">{vehicleOptions.eyebrow}</p>
-                <h2 className="cj-en-r-display">{vehicleOptions.title}</h2>
+                <p className="cj-en-r-eyebrow">{tiers.premium.badge}</p>
+                <h2 className="cj-en-r-display">{tiers.premium.tagline}</h2>
               </div>
-              <p className="cj-en-r-side">{vehicleOptions.subtitle}</p>
+              <p className="cj-en-r-side">{tiers.premium.positioning}</p>
             </div>
             <div className="cj-en-pc-vehicle-grid">
-              {vehicleOptions.cards.map((card) => (
+              {vehicleOptions.cards.map((card, idx) => (
                 <article key={card.name} className="cj-en-pc-vehicle-card">
                   <div className="pic">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={card.photo} alt={card.photoAlt} />
                     <span className="tag">{card.photoTag}</span>
+                    {card.interiorPhoto && (
+                      <div className="pic-inset">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={card.interiorPhoto}
+                          alt={card.interiorPhotoAlt ?? tiers.labels.interiorPhoto}
+                        />
+                        <span>{card.interiorPhotoTag ?? tiers.labels.interiorPhoto}</span>
+                      </div>
+                    )}
                   </div>
                   <div className="body">
+                    <p className="tier-label">{tiers.premium.badge}</p>
                     <h3>{card.name}</h3>
-                    <p className="model">{card.model}</p>
+                    <p className="model">{tiers.labels.referenceModel}: {card.model}</p>
                     <p className="price">{card.price}</p>
                     <p className="suitable">{card.suitable}</p>
+                    <p className="driver-line">
+                      <strong>{tiers.labels.driverLanguage}:</strong> {tiers.premium.cards[idx]?.driver}
+                    </p>
+                    <p className="feature-line">{tiers.premium.cards[idx]?.feature}</p>
                     <dl className="specs">
                       <div>
                         <dt>{vehicleOptions.labels.exterior}</dt>
@@ -264,6 +397,7 @@ export default async function EnglishPrivateCharter({
                 </article>
               ))}
             </div>
+            <p className="cj-en-pc-why-note">{tiers.premium.driverNote}</p>
             <p className="cj-en-pc-vehicle-note">{vehicleOptions.note}</p>
             <div className="cj-en-r-actions">
               <a
@@ -278,6 +412,29 @@ export default async function EnglishPrivateCharter({
           </div>
         </section>
       )}
+
+      {/* SHARED SERVICE RULES */}
+      <section id="service-rules" className="cj-en-pc-rules">
+        <div className="cj-en-r-wrap cj-en-pc-rules-grid">
+          <div>
+            <p className="cj-en-r-eyebrow">{tiers.eyebrow}</p>
+            <h2 className="cj-en-r-display">{tiers.sharedRules.title}</h2>
+            <ul className="cj-en-pc-rules-list">
+              {tiers.sharedRules.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div className="cj-en-pc-rules-box">
+            <p className="subhead">{tiers.sharedRules.notPromisedTitle}</p>
+            <ul>
+              {tiers.sharedRules.notPromised.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
 
       {/* MORE THAN JUST TRANSPORTATION */}
       {moreThan && (
@@ -297,43 +454,23 @@ export default async function EnglishPrivateCharter({
         </section>
       )}
 
-      {/* SIMPLE QUOTATION CHECKLIST — first-time visitors see what to send */}
-      {t.raw('inquiry') && (
-        <section id="inquiry" className="cj-inq">
-          <div className="cj-en-r-wrap cj-inq-grid">
-            <div>
-              <p className="cj-en-r-eyebrow">{t('inquiry.eyebrow')}</p>
-              <h2 className="cj-en-r-display">{t('inquiry.title')}</h2>
-              <p className="cj-inq-note">{t('inquiry.note')}</p>
-              <a
-                href={quoteHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="cj-en-r-btn cj-en-r-btn--dark"
-              >
-                {t('inquiry.waCta')} <span aria-hidden>→</span>
-              </a>
-              <p className="cj-inq-channels">
-                <span>
-                  {t('inquiry.whatsappLabel')}: {CONTACT.phoneDisplay}
-                </span>
-                <span>
-                  {t('inquiry.emailLabel')}:{' '}
-                  <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-                </span>
-              </p>
-            </div>
-            <ul className="cj-inq-list">
-              {((t.raw('inquiry.items') as string[]) ?? []).map((item, i) => (
-                <li key={item}>
-                  <span aria-hidden>{String(i + 1).padStart(2, '0')}</span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
+      {/* SINGLE QUOTATION REQUEST — Vehicle / Service Preference + checklist */}
+      <InquirySelector
+        eyebrow={t('inquiry.eyebrow')}
+        title={t('inquiry.title')}
+        note={t('inquiry.note')}
+        waCta={t('inquiry.waCta')}
+        whatsappLabel={t('inquiry.whatsappLabel')}
+        emailLabel={t('inquiry.emailLabel')}
+        items={(t.raw('inquiry.items') as string[]) ?? []}
+        selectLabel={tiers.inquiry.selectLabel}
+        options={tiers.inquiry.options.map((label, i) => ({
+          label,
+          value: CAR_SERVICE_OPTIONS[i] ?? label,
+        }))}
+        selectNote={tiers.inquiry.selectNote}
+        baseMessage={WA_INQUIRY.privateCharter}
+      />
 
       {/* RATES, VEHICLES, INCLUSIONS */}
       <section id="prices" className="cj-en-pc-pricing">
@@ -361,12 +498,13 @@ export default async function EnglishPrivateCharter({
               <p className="label">{t('pricing.priceLabel')}</p>
               <ul className="cj-en-pc-rates">
                 {rates.map((rate) => (
-                  <li key={rate.vehicle}>
+                  <li key={`${rate.tier ?? ''}-${rate.vehicle}`}>
                     <span className="v">
+                      {rate.tier && <span className="tier-chip">{rate.tier}</span>}
                       {rate.vehicle}
                       {rate.model && <span className="model">{rate.model}</span>}
                       {rate.text && <span className="model">{rate.text}</span>}
-                      <span className="seats">{rate.seats}</span>
+                      {rate.seats && <span className="seats">{rate.seats}</span>}
                     </span>
                     <span className="amt">
                       {rate.price}

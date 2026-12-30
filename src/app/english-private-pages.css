@@ -2198,6 +2198,39 @@
   letter-spacing: 0.06em;
 }
 
+.cj-en-pc-vehicle-card .pic .pic-inset {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  width: 32%;
+  aspect-ratio: 4 / 3;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #e9e4dc;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.cj-en-pc-vehicle-card .pic .pic-inset img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cj-en-pc-vehicle-card .pic .pic-inset span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px 4px;
+  background: rgba(18, 16, 14, 0.74);
+  color: #fff;
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
 .cj-en-pc-vehicle-card .body {
   padding: 24px 26px 28px;
 }
@@ -2405,5 +2438,316 @@
 @media (max-width: 420px) {
   .cj-en-pc-hero .cj-en-r-display {
     font-size: 28px;
+  }
+}
+
+/* ============================================================================
+   Two-tier Private Car & Driver (STANDARD / PREMIUM)
+   ============================================================================ */
+
+.cj-en-pc-anchor {
+  height: 0;
+  scroll-margin-top: 88px;
+}
+
+.cj-en-pc-tiers {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+  padding: 72px 0 48px;
+}
+
+.cj-en-pc-tier-head {
+  max-width: 62em;
+  margin-bottom: 34px;
+}
+
+.cj-en-pc-tier-badge,
+.cj-en-pc-rates .tier-chip {
+  display: inline-block;
+  padding: 5px 11px;
+  border: 1px solid var(--brick);
+  border-radius: 2px;
+  color: var(--brick);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cj-en-pc-tier-head h3 {
+  margin-top: 18px;
+  font-size: clamp(26px, 2.6vw, 38px);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.cj-en-pc-tier-head .cj-en-r-side {
+  margin-top: 12px;
+}
+
+.cj-en-pc-standard {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 72px 0 84px;
+}
+
+.cj-en-pc-std-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.cj-std-card {
+  display: flex;
+  flex-direction: column;
+  background: #fcfbf8;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.cj-std-card .pic {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #efeae3;
+  overflow: hidden;
+}
+
+.cj-std-card .pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cj-std-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: rgba(31, 31, 31, 0.28);
+}
+
+.cj-std-car-mark {
+  width: 140px;
+  height: 56px;
+}
+
+.cj-std-card .pic .tag {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(18, 16, 14, 0.66);
+  color: #fff;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+}
+
+.cj-std-card .body {
+  padding: 24px 26px 28px;
+}
+
+.cj-std-card .tier-label,
+.cj-en-pc-vehicle-card .tier-label {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-std-card h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-std-card .model,
+.cj-en-pc-vehicle-card .model {
+  margin-top: 4px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.cj-std-card .price,
+.cj-en-pc-vehicle-card .price {
+  margin-top: 14px;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cj-en-pc-vehicle-card .driver-line {
+  margin: 10px 0 0;
+  font-size: 12.8px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.cj-en-pc-vehicle-card .feature-line {
+  margin: 8px 0 0;
+  font-size: 12.8px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.cj-std-card .specs {
+  margin: 20px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.cj-std-card .specs > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 38%) 1fr;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-std-card .specs dt {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cj-std-card .specs dd {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.cj-en-pc-rules {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 72px 0;
+}
+
+.cj-en-pc-rules-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.cj-en-pc-rules-list {
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cj-en-pc-rules-list li {
+  position: relative;
+  padding: 10px 0 10px 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13.6px;
+  line-height: 1.7;
+}
+
+.cj-en-pc-rules-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--brick);
+  font-size: 12px;
+}
+
+.cj-en-pc-rules-box {
+  padding: 26px 28px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.cj-en-pc-rules-box .subhead {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+
+.cj-en-pc-rules-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.cj-en-pc-rules-box li {
+  padding: 6px 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.cj-inq-select {
+  margin: 22px 0 24px;
+  max-width: 30em;
+}
+
+.cj-inq-select label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cj-inq-select select {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--paper);
+  border: 1px solid rgba(31, 31, 31, 0.28);
+  border-radius: 3px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.cj-inq-select-note {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.cj-en-pc-rates .tier-chip {
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+
+@media (max-width: 1020px) {
+  .cj-en-pc-rules-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 860px) {
+  .cj-en-pc-tiers,
+  .cj-en-pc-standard,
+  .cj-en-pc-rules {
+    padding: 56px 0;
+  }
+  .cj-en-pc-std-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .cj-std-card .specs > div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+  .cj-en-pc-standard .cj-en-r-actions .cj-en-r-btn {
+    width: 100%;
   }
 }

@@ -38,6 +38,7 @@ export default async function EnglishHome({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'homePositioning' });
   const th = await getTranslations({ locale, namespace: 'hero' });
   const tf = await getTranslations({ locale, namespace: 'privateCarFaq' });
+  const tt = await getTranslations({ locale, namespace: 'privateCarTiers' });
 
   const heroSlides: HeroSlide[] = HERO_FRAMES.map((f) => ({
     src: f.src,
@@ -127,32 +128,49 @@ export default async function EnglishHome({ locale }: { locale: string }) {
           </div>
 
           <div className="cj-pc-vehicle-grid">
-            {vehicles.map((v, i) => (
-              <article key={v.name} className="cj-pc-vehicle">
-                {i === 0 ? (
-                  <div className="cj-pc-vehicle-media">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/images/fleet-cayenne-sichuan.jpg" alt={t('vehicles.photoAlt')} />
-                    <span className="cj-pc-vehicle-tag">{t('vehicles.photoTag')}</span>
-                  </div>
-                ) : (
-                  <div className="cj-pc-vehicle-media cj-pc-vehicle-media--mpv">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/images/fleet-denza-d9.jpg" alt={t('vehicles.photoAltMpv')} />
-                    <span className="cj-pc-vehicle-tag">{t('vehicles.photoModelTag')}</span>
-                  </div>
-                )}
-                <h3>{v.name}</h3>
-                <p className="model">{v.model}</p>
-                <p className="price">{v.price}</p>
-                <p className="suitable">{v.suitable}</p>
-              </article>
-            ))}
+            {vehicles.map((v, i) => {
+              const isStandard = i === 0;
+              const tierCards = (isStandard ? tt.raw('standard.cards') : tt.raw('premium.cards')) as {
+                vehicleClass?: string;
+                name?: string;
+                price: string;
+              }[];
+              return (
+                <article key={v.name} className={`cj-pc-vehicle${isStandard ? ' cj-pc-vehicle--standard' : ''}`}>
+                  {isStandard ? (
+                    <div className="cj-pc-vehicle-media">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/images/fleet-honda-civic.jpg" alt={t('vehicles.photoAltStandard')} />
+                      <span className="cj-pc-vehicle-tag">{t('vehicles.photoTagStandard')}</span>
+                    </div>
+                  ) : (
+                    <div className="cj-pc-vehicle-media">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src="/images/fleet-cayenne-sichuan.jpg" alt={t('vehicles.photoAlt')} />
+                      <span className="cj-pc-vehicle-tag">{t('vehicles.photoTag')}</span>
+                    </div>
+                  )}
+                  <p className="tier-tag">{isStandard ? tt('standard.badge') : tt('premium.badge')}</p>
+                  <h3>{v.name}</h3>
+                  <p className="model">{v.model}</p>
+                  <p className="price">{v.price}</p>
+                  <ul className="cj-pc-vehicle-rates">
+                    {tierCards.map((card) => (
+                      <li key={card.vehicleClass ?? card.name}>
+                        <span>{card.vehicleClass ?? card.name}</span>
+                        <strong>{card.price}</strong>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="suitable">{v.suitable}</p>
+                </article>
+              );
+            })}
           </div>
           <p className="cj-pc-vehicle-note">{t('vehicles.note')}</p>
           <div className="cj-pc-btn-row">
             <Link
-              href={`/${locale}/routes/${charterRoute.slug}#prices`}
+              href={`/${locale}/routes/${charterRoute.slug}#tiers`}
               className="cj-pc-r-link"
             >
               {t('vehicles.cta')} <span aria-hidden>→</span>

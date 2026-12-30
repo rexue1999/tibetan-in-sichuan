@@ -65,8 +65,8 @@
     "secondaryCta": "Conocer el servicio de auto privado con chofer",
     "pills": [
       "Solo auto privado con chofer",
-      "Chofer de habla inglesa",
-      "Desde ¥1,200 / día"
+      "Chofer chino (Standard) / chofer de habla inglesa (Premium)",
+      "Desde ¥1,000 / día"
     ],
     "photo1": "Pradera de Batang bajo el cielo azul · Sichuan Occidental",
     "photo2": "Monte Gongga, 7,556 m · Sichuan Occidental",
@@ -526,7 +526,7 @@
       "westernSichuanPrivateTours": "Tours privados por Sichuan Occidental"
     },
     "indexTitle": "Viajes en auto privado con chofer y experiencias separadas en grupo pequeño desde Chengdu",
-    "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un auto privado y un chofer de habla inglesa solo para su grupo. También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",
+    "indexSubtitle": "El auto privado con chofer es nuestro servicio principal: un vehículo privado solo para su grupo, con dos niveles: Standard (chofer que habla chino) y Premium (chofer que habla inglés incluido). También ofrecemos una pequeña selección de experiencias compartidas en grupo, organizadas por separado.",
     "indexCtaTitle": "¿No están seguros de qué opción les conviene?",
     "indexCtaText": "Cuéntennos sus fechas, tamaño del grupo y adónde quieren ir. Les sugeriremos un vehículo, una ruta y una cotización por escrito, o confirmaremos los detalles de una experiencia en grupo pequeño caso por caso.",
     "xiling": {
@@ -543,12 +543,12 @@
   "charter": {
     "eyebrow": "Auto privado con chofer",
     "title": "Un auto privado con chofer. Su ruta.",
-    "lead": "Un auto privado solo para su grupo, con un chofer de habla inglesa. Precio por vehículo y por día desde ¥1,200.",
+    "lead": "Un auto privado solo para su grupo, desde ¥1,000 por vehículo y por día. Standard incluye chofer que habla chino; Premium incluye chofer que habla inglés.",
     "priceLabel": "Por vehículo · por día",
     "note": "Su cotización por escrito confirma el vehículo, el chofer, lo incluido y el total antes de reservar.",
     "facts": [
       "Hasta 300 km o 9 horas por día",
-      "Chofer de habla inglesa",
+      "Chofer chino (Standard) / chofer de habla inglesa (Premium)",
       "Auto privado con chofer solo para su grupo",
       "Recogida y regreso en el centro de Chengdu"
     ],
@@ -566,7 +566,7 @@
       }
     ],
     "barTag": "Auto privado con chofer",
-    "barText": "Un auto privado con chofer de habla inglesa desde ¥1,200 al día. Obtenga una cotización por WhatsApp.",
+    "barText": "Un auto privado desde ¥1,000 al día. Chofer de habla inglesa incluido en Premium. Obtenga una cotización por WhatsApp.",
     "waCta": "Obtener cotización por WhatsApp"
   },
   "why": {
@@ -625,7 +625,7 @@
     "emailHandle": "info@chengdujourneys.com",
     "phone": "Llámenos",
     "pricing": "Tarifas publicadas, confirmadas por escrito",
-    "pricingNote": "El Transporte Privado Premium se cobra por vehículo y por día: el SUV Premium de 5 asientos (Porsche Cayenne o equivalente) cuesta ¥1,200/día para 2–4 personas y el MPV Premium de 7 asientos (DENZA D9 o equivalente) ¥1,500/día para 5–6 personas. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso al hotel en el centro de Chengdu según presupuesto; combustible, peajes y puentes incluidos. El modelo exacto se confirmará antes de la reserva y está sujeto a disponibilidad. Seguro: el alcance de la cobertura se confirmará en su presupuesto por escrito. Los cargos por excedente, cancelación, comidas y alojamiento del chofer en viajes de varios días y traslados al aeropuerto o estación se confirman por escrito. Nuestras experiencias de grupo pequeño son viajes compartidos independientes con precio por persona; disponibilidad, fechas y precios se confirman individualmente. Indíquenos sus fechas, número de viajeros y qué tour o vehículo le interesa, y confirmaremos el total exacto por escrito antes de reservar.",
+    "pricingNote": "El servicio de auto privado con chofer se cobra por vehículo y por día en dos niveles: Standard (sedán 5 plazas, Honda Civic o equivalente, ¥1,000/día para 2–3 pasajeros y monovolumen 7 plazas, Wuling Xingguang 730 o equivalente, ¥1,200/día para 5–6 pasajeros), con chofer que habla chino; y Premium (SUV Premium 5 plazas, Porsche Cayenne o equivalente, ¥1,200/día para 2–4 pasajeros y monovolumen Premium 7 plazas, DENZA D9 o equivalente, ¥1,500/día para 5–6 pasajeros), con chofer que habla inglés incluido. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso al hotel en el centro de Chengdu según presupuesto; combustible, peajes y puentes incluidos. El modelo exacto se confirmará antes de la reserva y está sujeto a disponibilidad. Seguro: el alcance de la cobertura se confirmará en su presupuesto por escrito. Los cargos por excedente, cancelación, comidas y alojamiento del chofer en viajes de varios días y traslados al aeropuerto o estación se confirman por escrito. Nuestras experiencias de grupo pequeño son viajes compartidos independientes con precio por persona; disponibilidad, fechas y precios se confirman individualmente. Indíquenos sus fechas, número de viajeros y qué tour o vehículo le interesa, y confirmaremos el total exacto por escrito antes de reservar.",
     "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el auto que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada.",
     "charterLink": "Ver tarifas y condiciones de vehículos premium",
     "productLabel": "Consulta sobre:",
@@ -649,12 +649,12 @@
     "base": "Chengdu, Sichuan, China"
   },
   "seoPages": {
-    "homeTitle": "Chengdu Journeys | Auto privado con chofer premium en Sichuan",
-    "homeDesc": "Auto privado con chofer premium en Sichuan desde Chengdu: SUV premium de 5 asientos desde ¥1,200/día y MPV premium de 7 asientos desde ¥1,500/día, chofer que habla inglés, combustible y peajes incluidos, hasta 300 km o 9 horas por día.",
-    "bookingTitle": "Solicitar presupuesto de Transporte Privado Premium en Sichuan | Chengdu Journeys",
-    "bookingDesc": "Contacte a Chengdu Journeys por WhatsApp, teléfono o correo para su Transporte Privado Premium en Sichuan: SUV Premium de 5 asientos ¥1,200/día, MPV Premium de 7 asientos ¥1,500/día. Presupuesto por escrito antes de reservar.",
-    "homeOgTitle": "Chengdu Journeys — Auto privado con chofer premium en Sichuan",
-    "homeOgDesc": "Vehículo y chofer privados con inglés desde Chengdu, opciones de SUV y MPV premium, combustible y peajes incluidos, y rutas flexibles por Sichuan.",
+    "homeTitle": "Chengdu Journeys | Auto privado con chofer Standard y Premium en Sichuan",
+    "homeDesc": "Auto privado con chofer en Sichuan desde Chengdu: sedán Standard de 5 plazas desde ¥1,000/día con chofer que habla chino; SUV Premium de 5 plazas desde ¥1,200/día y MPV Premium de 7 plazas ¥1,500/día con chofer que habla inglés incluido. Combustible y peajes incluidos, hasta 300 km o 9 horas por día.",
+    "bookingTitle": "Solicitar presupuesto de auto privado con chofer en Sichuan | Chengdu Journeys",
+    "bookingDesc": "Contacte a Chengdu Journeys por WhatsApp, teléfono o correo para su auto privado con chofer Standard y Premium en Sichuan: desde ¥1,000/día (chofer que habla chino) o desde ¥1,200/día (chofer que habla inglés incluido). Presupuesto por escrito antes de reservar.",
+    "homeOgTitle": "Chengdu Journeys — Auto privado con chofer Standard y Premium en Sichuan",
+    "homeOgDesc": "Vehículos y choferes privados Standard y Premium desde Chengdu, chofer de habla china o inglesa según el nivel, combustible y peajes incluidos, y rutas flexibles por Sichuan.",
     "homeOgAlt": "Servicio de auto privado con chofer premium desde Chengdu hacia Sichuan Occidental"
   },
   "faq": {
@@ -671,13 +671,13 @@
     "q5": "¿Cuánto cuesta un viaje y qué incluye?",
     "a5": "El auto privado con chofer se cobra por vehículo y por día: el SUV Premium de 5 asientos cuesta ¥1,200/día para 2–4 personas y la MPV Premium de 7 asientos ¥1,500/día para 5–6 personas. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero, con recogida y regreso en el centro de Chengdu según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Nuestras experiencias en grupo pequeño tienen precios separados por persona, con disponibilidad, fechas de salida y precios confirmados caso por caso.",
     "q6": "¿Pueden atender a personas que no hablan inglés o necesidades alimentarias especiales?",
-    "a6": "Organizamos un chofer de habla inglesa para las reservas de auto privado con chofer. En las experiencias en grupo pequeño, los arreglos de idioma y las solicitudes alimentarias se confirman caso por caso: cuéntennos qué necesitan al consultar.",
+    "a6": "El servicio Standard de auto privado con chofer incluye un chofer que habla chino; Premium incluye un chofer que habla inglés por defecto. En las experiencias en grupo pequeño, los arreglos de idioma y las solicitudes alimentarias se confirman caso por caso: cuéntennos qué necesitan al consultar.",
     "q7": "¿Puedo reservar solo un auto privado con chofer, sin unirme a un viaje en grupo pequeño?",
     "a7": "Sí. El auto privado con chofer es nuestro servicio principal: un SUV Premium de 5 asientos (2–4 personas) cuesta ¥1,200/día y una MPV Premium de 7 asientos (5–6 personas) ¥1,500/día, con chofer de habla inglesa, combustible y peajes incluidos. Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero. Recogida y regreso en el centro de Chengdu, según se confirme en su cotización. Seguro: los detalles de cobertura se confirmarán en su cotización por escrito. Cualquier recorrido que supere el límite diario se acuerda y confirma por escrito antes de la salida. Envíen sus fechas, tamaño del grupo y ruta por WhatsApp y confirmaremos su vehículo, chofer y cotización por escrito."
   },
   "seo": {
-    "tagline": "Transporte Privado Premium en Sichuan — vehículos, choferes e itinerarios locales flexibles",
-    "description": "Transporte Privado Premium en Sichuan desde Chengdu. SUV Premium de 5 asientos ¥1,200/día, MPV Premium de 7 asientos ¥1,500/día, hasta 300 km o 9 horas por día. Excursiones privadas, viajes por Sichuan occidental y rutas a medida. Modelo exacto confirmado antes de la reserva."
+    "tagline": "Auto privado con chofer Standard y Premium en Sichuan — vehículos, choferes e itinerarios locales flexibles",
+    "description": "Auto privado con chofer en Sichuan desde Chengdu: Standard desde ¥1,000/día (chofer que habla chino) y Premium desde ¥1,200/día (chofer que habla inglés incluido), hasta 300 km o 9 horas por día. Excursiones privadas, viajes por Sichuan occidental y rutas a medida. Modelo exacto confirmado antes de la reserva."
   },
   "guideIndex": {
     "label": "Notas de viaje",
@@ -1572,7 +1572,7 @@
   "about": {
     "label": "Quiénes somos",
     "title": "El equipo detrás del auto privado con chofer desde Chengdu",
-    "subtitle": "El auto privado con chofer es nuestro servicio principal: un auto privado para su grupo, con un chofer de habla inglesa, organizado por un pequeño equipo con base en Chengdu.",
+    "subtitle": "El auto privado con chofer es nuestro servicio principal: un vehículo privado para su grupo, organizado por un pequeño equipo con base en Chengdu, con opciones Standard (chofer que habla chino) y Premium (chofer que habla inglés incluido).",
     "lead": "Planificamos viajes privados desde Chengdu: una excursión de un día, un viaje por carretera de varios días por Sichuan Occidental o una ruta diseñada por ustedes. También ofrecemos una pequeña selección de experiencias compartidas en grupo, que se organizan por separado.",
     "heroCta": "Obtener cotización por WhatsApp",
     "heroSecondary": "Ver auto privado con chofer",
@@ -1598,7 +1598,7 @@
     "storyHead": "Después de 39 países, todo se redujo a la gente con la que viajan.",
     "intro": [
       "Después de recorrer 39 países, una cosa marcaba siempre la diferencia: las personas que me mostraron dónde estaba. No solo llevarme de un lugar a otro, sino conocer los caminos, los tiempos y los lugares intermedios.",
-      "Por eso Chengdu Journeys se construyó alrededor del auto privado con chofer. Organizamos el vehículo y un chofer de habla inglesa solo para su grupo, y además les ayudamos a planificar un día en Chengdu o una ruta más larga hacia el altiplano tibetano de Sichuan Occidental."
+      "Por eso Chengdu Journeys se construyó alrededor del auto privado con chofer. Organizamos el vehículo y un chofer solo para su grupo —en chino en Standard y en inglés en Premium—, y además les ayudamos a planificar un día en Chengdu o una ruta más larga hacia el altiplano tibetano de Sichuan Occidental."
     ],
     "story": [
       {
@@ -1625,8 +1625,8 @@
           "text": "Cuando reservan el auto privado con chofer, el vehículo y el chofer son solo para su grupo. No se agregan otros pasajeros."
         },
         {
-          "title": "Un chofer de habla inglesa",
-          "text": "Organizamos un chofer que pueda comunicarse en inglés para su reserva. Los choferes se asignan por viaje y se confirman en su cotización por escrito."
+          "title": "Un chofer acorde a su nivel de servicio",
+          "text": "Standard incluye un chofer que habla chino; Premium incluye un chofer que habla inglés por defecto. Los choferes se asignan por viaje y se confirman en su cotización por escrito."
         },
         {
           "title": "Vehículos de nuestra flota y de socios",
@@ -1638,7 +1638,7 @@
         }
       ],
       "driverLabel": "El rol de su chofer",
-      "driverStatement": "Su chofer le ofrece comunicación en inglés y asistencia práctica durante el viaje. Un chofer no es automáticamente un guía turístico profesional, por lo que no se garantiza un comentario detallado de los sitios.",
+      "driverStatement": "En Premium, su chofer ofrece comunicación en inglés y asistencia práctica durante el viaje; Standard incluye un chofer que habla chino. Un chofer no es automáticamente un guía turístico profesional, por lo que no se garantiza un comentario detallado de los sitios.",
       "groupLabel": "Tours en grupo pequeño y guías profesionales",
       "groupStatement": "Nuestras experiencias en grupo pequeño tienen su propia organización. Para viajes privados, se puede contratar aparte un guía profesional de habla inglesa a pedido.",
       "cta": "Ver tarifas y lo incluido",
@@ -1664,7 +1664,7 @@
       },
       "v3": {
         "title": "Honestidad sobre lo que es un chofer",
-        "text": "Su chofer ayuda con la comunicación en inglés y la asistencia práctica en el camino. No se garantiza un comentario detallado de los sitios; se puede contratar aparte un guía profesional de habla inglesa a pedido."
+        "text": "Su chofer ayuda con la asistencia práctica en el camino; la comunicación en inglés está incluida en Premium y Standard incluye un chofer que habla chino. No se garantiza un comentario detallado de los sitios; se puede contratar aparte un guía profesional de habla inglesa a pedido."
       },
       "v4": {
         "title": "Flexibilidad cuando cambian los caminos y el clima",
@@ -1717,7 +1717,7 @@
     "guidesIndexTitle": "Guías de Viaje de Sichuan y Tíbet - Altitud y Estaciones",
     "guidesIndexDesc": "Guías prácticas de viaje para Chengdu, el oeste de Sichuan y el altiplano tibetano. Mal de altura, mejores estaciones, equipaje, etiqueta cultural y transporte.",
     "aboutTitle": "Sobre Chengdu Journeys — Transporte Privado Premium en Sichuan",
-    "aboutDesc": "Conozca al equipo de Chengdu Journeys: transporte privado premium, choferes de habla inglesa, vehículos seleccionados e itinerarios locales flexibles.",
+    "aboutDesc": "Conozca al equipo de Chengdu Journeys: transporte privado Standard y Premium, choferes de habla china o inglesa según el nivel, vehículos seleccionados e itinerarios locales flexibles.",
     "reviewsTitle": "Opiniones de Viajeros - Chengdu Journeys Sichuan y Tíbet",
     "reviewsDesc": "Lee lo que dicen los viajeros sobre nuestros viajes en grupo reducido desde Chengdu al altiplano tibetano del oeste de Sichuan.",
     "routesIndexTitle": "Tours privados en Sichuan y Auto privado con chofer | Chengdu Journeys",
@@ -2165,7 +2165,7 @@
         "No se publica un cargo por exceder los 300 km o las 9 horas diarias; cualquier ajuste se acuerda por escrito antes de la salida.",
         "Las comidas y el alojamiento del chofer en viajes de varios días se confirman en el presupuesto por escrito.",
         "Los traslados al aeropuerto o a la estación de tren no son servicios estándar; su disponibilidad y precio se confirman por escrito.",
-        "Un chofer que habla inglés no es automáticamente un guía profesional. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva."
+        "Un chofer que habla inglés (incluido en Premium) no es automáticamente un guía profesional. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva."
       ],
       "luggage": "La capacidad de equipaje depende del vehículo asignado y del tamaño de sus maletas. Cuéntenos qué llevará y se lo confirmaremos antes de presupuestar.",
       "vehicleNote": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
@@ -2198,15 +2198,15 @@
     "why": {
       "eyebrow": "La diferencia",
       "title": "Por qué viajar con Chengdu Journeys",
-      "subtitle": "Un auto privado, un chofer que habla inglés y un plan que se ajusta a su grupo.",
+      "subtitle": "Un auto privado, un chofer acorde a su nivel de servicio y un plan que se ajusta a su grupo.",
       "items": [
         {
           "title": "Auto privado con chofer, nunca compartido",
           "text": "Reservan el vehículo completo para su grupo. Sin desconocidos ni salidas compartidas."
         },
         {
-          "title": "Chofer de habla inglesa",
-          "text": "Organizamos un chofer que pueda comunicarse en inglés para su reserva. Su chofer se confirma en la cotización por escrito."
+          "title": "Idioma del chofer según el nivel",
+          "text": "Standard incluye un chofer que habla chino; Premium incluye un chofer que habla inglés por defecto. Su chofer se confirma en la cotización por escrito."
         },
         {
           "title": "Vehículos premium seleccionados",
@@ -2287,16 +2287,16 @@
         "a": "Privado. Al reservar el auto privado con chofer, el vehículo y el chofer son solo para su grupo: no se agregan otros pasajeros. Nuestras experiencias compartidas en grupo son productos separados y se indican claramente como compartidas."
       },
       "driverEnglish": {
-        "q": "¿Nuestro chofer hablará inglés?",
-        "a": "Organizamos un chofer que pueda comunicarse en inglés para su reserva. Los choferes se asignan por viaje y su chofer se confirma en la cotización por escrito antes de viajar."
+        "q": "¿Nuestro conductor hablará inglés?",
+        "a": "En Standard, el conductor habla chino y no se incluye un conductor que hable inglés. En Premium, el conductor habla inglés de serie. Los conductores se asignan por viaje y el idioma confirmado consta en el presupuesto escrito."
       },
       "vehicleChoice": {
         "q": "¿Cómo eligen el vehículo para nuestro viaje?",
-        "a": "Consideramos el tamaño del grupo, el equipaje, la ruta y la disponibilidad para recomendar un SUV o MPV premium. El modelo exacto se confirmará antes de la reserva y está sujeto a disponibilidad, según se indique en su presupuesto por escrito."
+        "a": "Consideramos el tamaño del grupo, equipaje, ruta, necesidades de idioma y disponibilidad para recomendar una categoría Standard o Premium. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad, según se indica en tu presupuesto escrito."
       },
       "dailyPrice": {
         "q": "¿Qué incluye el precio diario?",
-        "a": "La tarifa diaria publicada cubre el vehículo y chofer privados para su grupo, un chofer de habla inglesa, combustible, peajes y puentes, y hasta 300 km o 9 horas por día, lo que ocurra primero. Recogida y regreso al hotel en el centro de Chengdu, según su presupuesto. Seguro: el alcance de la cobertura se confirmará por escrito. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad. Su presupuesto por escrito detalla exactamente qué incluye su viaje."
+        "a": "Ambos niveles incluyen el vehículo privado y el conductor solo para tu grupo, combustible, peajes y puentes, y hasta 300 km o 9 horas al día, lo que ocurra primero, además de recogida y regreso en hotel del centro de Chengdu según presupuesto. Standard incluye conductor que habla chino; en Premium el conductor habla inglés de serie. Seguro: la cobertura se confirma en el presupuesto escrito."
       },
       "allowance": {
         "q": "¿Cuánto podemos recorrer cada día?",
@@ -2312,7 +2312,7 @@
       },
       "quote": {
         "q": "¿Cómo obtenemos una cotización y reservamos?",
-        "a": "Escríbanos por WhatsApp con sus fechas, número de viajeros, número de días y adónde quieren ir. Les sugeriremos un vehículo y una ruta, enviaremos una cotización clara por escrito y, cuando confirmen, su viaje privado queda reservado."
+        "a": "Escríbenos por WhatsApp con tus fechas, número de viajeros, número de días, destinos o ruta, vehículo / preferencia de servicio y requisitos de equipaje. Te propondremos una opción Standard o Premium, enviaremos un presupuesto claro por escrito y, al confirmarlo, quedará reservado."
       },
       "smallGroup": {
         "q": "¿Ofrecen solo auto privado con chofer o también viajes compartidos en grupo?",
@@ -2320,7 +2320,7 @@
       },
       "pricePerVehicle": {
         "q": "¿El precio es por vehículo o por persona?",
-        "a": "El precio es por vehículo y por día. El SUV Premium de 5 asientos (Porsche Cayenne o equivalente) cuesta ¥1,200/día para 2–4 personas y el MPV Premium de 7 asientos (DENZA D9 o equivalente) ¥1,500/día para 5–6 personas. El modelo exacto se confirmará antes de la reserva y está sujeto a disponibilidad."
+        "a": "El precio es por vehículo y día. Standard: sedán 5 plazas ¥1,000/día (2–3 pasajeros) y monovolumen 7 plazas ¥1,200/día (5–6 pasajeros), con conductor que habla chino. Premium: SUV Premium 5 plazas ¥1,200/día (2–4 pasajeros) y monovolumen Premium 7 plazas ¥1,500/día (5–6 pasajeros), con conductor que habla inglés incluido. Modelo exacto confirmado antes de la reserva y sujeto a disponibilidad."
       },
       "luggage": {
         "q": "¿Cuánto equipaje podemos llevar?",
@@ -2344,11 +2344,11 @@
       },
       "privateDriver": {
         "q": "¿Puedo contratar un chofer privado en Chengdu por un día?",
-        "a": "Sí. Un chofer privado en Chengdu incluye un auto privado solo para su grupo: el SUV Premium de 5 asientos cuesta ¥1,200/día para 2–4 personas y la MPV Premium de 7 asientos ¥1,500/día para 5–6 personas. Están incluidos el combustible, los peajes y hasta 300 km o 9 horas por día, lo que llegue primero. Envíenos sus fechas y le confirmaremos el vehículo y una cotización por escrito."
+        "a": "Sí. Un conductor privado en Chengdu incluye un coche privado solo para tu grupo. Standard desde ¥1,000/día (sedán 5 plazas) y Premium desde ¥1,200/día (SUV Premium 5 plazas). Combustible, peajes y hasta 300 km o 9 horas al día están incluidos, lo que ocurra primero. Standard incluye conductor que habla chino; en Premium se puede solicitar comunicación en inglés. Envíanos fechas y preferencia de servicio y confirmamos vehículo, conductor y presupuesto."
       },
       "included": {
         "q": "¿Qué incluye el precio del auto privado con chofer?",
-        "a": "La tarifa diaria publicada incluye el vehículo privado para su grupo, un chofer de habla inglesa confirmado para su reserva, combustible, peajes y puentes, hasta 300 km o 9 horas por día (lo que ocurra primero) y recogida y regreso al hotel en el centro de Chengdu según presupuesto. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad. Hoteles, comidas, entradas, guía profesional, comidas y alojamiento del chofer, y traslados al aeropuerto o estación no están incluidos salvo que su presupuesto por escrito indique lo contrario."
+        "a": "La tarifa diaria publicada incluye el vehículo privado para tu grupo, combustible, peajes y puentes, hasta 300 km o 9 horas al día (lo que ocurra primero) y recogida y regreso en hotel del centro de Chengdu según presupuesto. Standard incluye conductor que habla chino; Premium incluye conductor que habla inglés. Modelo exacto sujeto a disponibilidad. Hoteles, comidas, entradas, guía profesional, comidas y alojamiento del conductor y traslados a aeropuerto o estación no están incluidos salvo indicación en el presupuesto escrito."
       },
       "airportTransfer": {
         "q": "¿Pueden organizar traslados desde el aeropuerto o la estación de tren?",
@@ -2360,11 +2360,11 @@
       },
       "homeCost": {
         "q": "¿Cuánto cuesta un auto privado con chofer?",
-        "a": "El SUV Premium de 5 asientos (Porsche Cayenne o equivalente) cuesta ¥1,200/día para 2–4 personas y el MPV Premium de 7 asientos (DENZA D9 o equivalente) ¥1,500/día para 5–6 personas. El precio es por vehículo y día. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad."
+        "a": "Coche privado Standard: sedán 5 plazas (Honda Civic o equivalente) ¥1,000/día para 2–3 pasajeros y monovolumen 7 plazas (Wuling Xingguang 730 o equivalente) ¥1,200/día para 5–6 pasajeros, ambos con conductor que habla chino. Coche privado Premium: SUV 5 plazas (Porsche Cayenne o equivalente) ¥1,200/día para 2–4 pasajeros y monovolumen 7 plazas (DENZA D9 o equivalente) ¥1,500/día para 5–6 pasajeros, con conductor que habla inglés incluido. Precios por vehículo y día. Modelo exacto sujeto a disponibilidad y confirmado antes de la reserva."
       },
       "homeVehicles": {
         "q": "¿Qué vehículos hay disponibles?",
-        "a": "Dos categorías premium: SUV Premium de 5 asientos (Porsche Cayenne o equivalente, para 2–4 personas) y MPV Premium de 7 asientos (DENZA D9 o equivalente, para 5–6 personas). El modelo exacto se confirma antes de la reserva según disponibilidad."
+        "a": "Dos niveles de servicio con cuatro categorías. Standard: sedán 5 plazas (Honda Civic o equivalente, 2–3 pasajeros) y monovolumen 7 plazas (Wuling Xingguang 730 o equivalente, 5–6 pasajeros), con conductor que habla chino. Premium: SUV Premium 5 plazas (Porsche Cayenne o equivalente, 2–4 pasajeros) y monovolumen Premium 7 plazas (DENZA D9 o equivalente, 5–6 pasajeros), con conductor que habla inglés incluido. Modelo exacto confirmado antes de la reserva y sujeto a disponibilidad."
       },
       "homeFuel": {
         "q": "¿El combustible está incluido?",
@@ -2379,8 +2379,8 @@
         "a": "Cada día incluye hasta 300 km o 9 horas, lo que ocurra primero. El recorrido adicional se acuerda y confirma por escrito en su presupuesto antes de la salida."
       },
       "homeEnglishDriver": {
-        "q": "¿El chofer habla inglés?",
-        "a": "Sí. Asignamos y confirmamos un chofer que habla inglés para su reserva, que ofrece comunicación en inglés y asistencia práctica durante el trayecto. Un chofer no es automáticamente un guía turístico profesional."
+        "q": "¿El conductor habla inglés?",
+        "a": "Depende del nivel de servicio. Standard incluye un conductor que habla chino y no incluye un conductor que hable inglés. En Premium, el conductor habla inglés de serie. Un conductor no es automáticamente un guía profesional; un guía profesional de habla inglesa puede contratarse por separado a petición."
       },
       "homeGuide": {
         "q": "¿Pueden organizar un guía profesional?",
@@ -2392,7 +2392,7 @@
       },
       "homeQuotation": {
         "q": "¿Cómo solicito un presupuesto?",
-        "a": "Envíe su fecha de viaje, número de personas, número de días, destinos o ruta, vehículo preferido y cualquier requisito especial por WhatsApp o mediante la página de contacto. Revisaremos su solicitud y le enviaremos un presupuesto por escrito."
+        "a": "Envíanos por WhatsApp o desde la página de reserva tu fecha de viaje, número de pasajeros, número de días, destinos o ruta, vehículo / preferencia de servicio, requisitos de equipaje y cualquier otra necesidad. Revisaremos tu solicitud y te enviaremos un presupuesto por escrito."
       },
       "fuelTolls": {
         "q": "¿Están incluidos el combustible y los peajes?",
@@ -2400,7 +2400,11 @@
       },
       "vehicleGuarantee": {
         "q": "¿Se garantiza el modelo exacto de vehículo?",
-        "a": "El modelo exacto se confirma antes de la reserva y depende de la disponibilidad. Ofrecemos dos categorías premium: SUV Premium de 5 plazas (Porsche Cayenne o equivalente) y Monovolumen Premium de 7 plazas (DENZA D9 o equivalente), y especificamos el vehículo confirmado o su equivalente en el presupuesto por escrito."
+        "a": "El modelo exacto se confirma antes de la reserva y depende de la disponibilidad. Ofrecemos categorías Standard (sedán 5 plazas, monovolumen 7 plazas) y Premium (SUV 5 plazas, monovolumen 7 plazas), y especificamos el vehículo confirmado o equivalente en el presupuesto escrito."
+      },
+      "tiersDifference": {
+        "q": "¿Cuál es la diferencia entre Standard y Premium?",
+        "a": "Standard es un transporte privado práctico y asequible con conductor que habla chino (sedán 5 plazas ¥1,000/día o monovolumen 7 plazas ¥1,200/día). Premium utiliza vehículos de gama superior para una experiencia más cómoda, con conductor que habla inglés incluido (SUV 5 plazas ¥1,200/día o monovolumen 7 plazas ¥1,500/día). Ambos niveles incluyen combustible, peajes, hasta 300 km o 9 horas al día y recogida/regreso en hotel del centro de Chengdu según presupuesto."
       }
     },
     "homeOrder": [
@@ -2418,6 +2422,7 @@
       "bookForForeigners",
       "private",
       "pricePerVehicle",
+      "tiersDifference",
       "fuelTolls",
       "vehicleChoice",
       "vehicleGuarantee",
@@ -2443,25 +2448,25 @@
   },
   "privateCharterPage": {
     "hero": {
-      "eyebrow": "Servicio Premium de Auto Privado con Chofer en Sichuan · Chengdu",
-      "title": "Explore Sichuan a tu manera.",
-      "subtitle": "Una forma más cómoda de explorar Sichuan: vehículos premium, chofer privado y conocimiento local de las rutas.",
-      "lead": "Descubre Chengdu y Sichuan Occidental con vehículos premium confortables, asistencia de viaje atenta y conocimiento local de las rutas. Envíenos sus fechas, número de viajeros y ruta; confirmamos el modelo exacto del vehículo, el chofer y el presupuesto por escrito antes de reservar.",
+      "eyebrow": "Servicio de coche privado con conductor en Sichuan · Chengdu",
+      "title": "Elige el vehículo adecuado para tu viaje por Sichuan.",
+      "subtitle": "Desde un transporte privado práctico hasta una experiencia premium más cómoda, elige el servicio que se adapta a tu grupo, presupuesto y estilo de viaje.",
+      "lead": "Descubre Chengdu y Sichuan Occidental con un coche privado Standard o Premium. Envíanos tus fechas, número de viajeros, ruta y preferencia de servicio; confirmamos el modelo exacto, el idioma del conductor y el presupuesto por escrito antes de la reserva.",
       "facts": [
         {
           "k": "Desde",
-          "v": "¥1,200 / día"
+          "v": "¥1,000 / día (Standard) · ¥1,200 / día (Premium)"
         },
         {
           "k": "Vehículos",
-          "v": "SUV Premium de 5 asientos · MPV Premium de 7 asientos"
+          "v": "Standard: sedán y monovolumen · Premium: SUV y monovolumen"
         },
         {
-          "k": "Chofer",
-          "v": "De habla inglesa"
+          "k": "Conductor",
+          "v": "Habla chino (Standard) · Conductor que habla inglés (Premium)"
         },
         {
-          "k": "Cuota diaria",
+          "k": "Kilometraje diario",
           "v": "Hasta 300 km o 9 horas"
         },
         {
@@ -2470,78 +2475,99 @@
         },
         {
           "k": "Recogida",
-          "v": "Hotel en el centro de Chengdu, según presupuesto"
+          "v": "Hotel del centro de Chengdu, según presupuesto"
         }
       ],
-      "primaryCta": "Solicitar presupuesto de auto privado",
-      "secondaryCta": "Ver vehículos y tarifas",
+      "primaryCta": "Solicitar presupuesto de coche privado",
+      "secondaryCta": "Comparar Standard y Premium",
       "figureTag": "SICHUAN OCCIDENTAL · VEHÍCULO DE REFERENCIA",
-      "imageAlt": "Un SUV Porsche Cayenne negro estacionado frente a montañas nevadas en Sichuan occidental"
+      "imageAlt": "Un SUV Porsche Cayenne negro aparcado ante montañas nevadas en Sichuan Occidental"
     },
     "pricing": {
-      "eyebrow": "Vehículos premium y tarifas",
-      "title": "Dos categorías premium. Una tarifa diaria clara.",
-      "subtitle": "Se cobra por vehículo y por día, no por persona. Elija un SUV o un MPV premium para su grupo; el modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad.",
+      "eyebrow": "Precios y detalles del servicio",
+      "title": "Dos niveles de servicio. Cuatro categorías. Tarifas diarias claras.",
+      "subtitle": "Precio por vehículo y día, no por persona. Standard incluye conductor que habla chino; Premium incluye conductor que habla inglés.",
       "priceLabel": "Por vehículo · por día",
       "rates": [
         {
-          "vehicle": "SUV Premium de 5 asientos",
-          "model": "Porsche Cayenne o equivalente · 2–4 personas",
+          "tier": "Standard",
+          "vehicle": "Sedán 5 plazas",
+          "model": "Honda Civic o equivalente · Conductor que habla chino",
+          "seats": "2–3 pasajeros",
+          "price": "¥1,000",
+          "unit": "/ día"
+        },
+        {
+          "tier": "Standard",
+          "vehicle": "Monovolumen 7 plazas",
+          "model": "Wuling Xingguang 730 o equivalente · Conductor que habla chino",
+          "seats": "5–6 pasajeros",
           "price": "¥1,200",
           "unit": "/ día"
         },
         {
-          "vehicle": "MPV Premium de 7 asientos",
-          "model": "DENZA D9 o equivalente · 5–6 personas",
+          "tier": "Premium",
+          "vehicle": "SUV Premium 5 plazas",
+          "model": "Porsche Cayenne o equivalente · Conductor en inglés",
+          "seats": "2–4 pasajeros",
+          "price": "¥1,200",
+          "unit": "/ día"
+        },
+        {
+          "tier": "Premium",
+          "vehicle": "Monovolumen Premium 7 plazas",
+          "model": "DENZA D9 o equivalente · Conductor en inglés",
+          "seats": "5–6 pasajeros",
           "price": "¥1,500",
           "unit": "/ día"
         }
       ],
-      "includedTitle": "Incluido",
+      "includedTitle": "Incluido en ambos niveles",
       "included": [
-        "Vehículo y chofer privados exclusivamente para su grupo.",
+        "Vehículo privado y conductor solo para tu grupo.",
         "Combustible incluido.",
-        "Peajes y puentes incluidos.",
-        "Recogida y regreso al hotel en el centro de Chengdu, según se confirme en su presupuesto."
+        "Peajes y tarifas de puente incluidos.",
+        "Recogida y regreso en hotel del centro de Chengdu, según se confirme en tu presupuesto."
       ],
-      "termsTitle": "Estándares de servicio y límites",
+      "termsTitle": "Estándares y límites del servicio",
       "terms": [
-        "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
-        "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
-        "Seguro: el alcance de la cobertura se confirmará en su presupuesto por escrito.",
-        "Las condiciones de cancelación y cambio de fecha se confirman en el presupuesto por escrito.",
-        "No se publica un cargo por exceder los 300 km o las 9 horas diarias; cualquier ajuste se acuerda por escrito antes de la salida.",
-        "Las comidas y el alojamiento del chofer en viajes de varios días se confirman en el presupuesto por escrito.",
-        "Los traslados al aeropuerto o a la estación de tren no son servicios estándar; su disponibilidad y precio se confirman por escrito.",
-        "Un chofer que habla inglés no es automáticamente un guía profesional. Un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva."
+        "Hasta 300 km o 9 horas al día, lo que ocurra primero.",
+        "Standard incluye un conductor que habla chino; no se incluye un conductor que hable inglés.",
+        "Premium: el conductor habla inglés de serie; un guía profesional de habla inglesa es un servicio independiente y no está incluido automáticamente.",
+        "El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad.",
+        "Seguro: la cobertura se confirma en el presupuesto escrito.",
+        "Las condiciones de cancelación y cambio se confirman en el presupuesto escrito.",
+        "Los cargos por exceso de kilómetros u horas no se publican; cualquier ajuste se acuerda por escrito antes de la salida.",
+        "Las comidas y el alojamiento del conductor en viajes de varios días se confirman en el presupuesto escrito.",
+        "Los traslados a aeropuertos y estaciones de tren no son servicios estándar; disponibilidad y precio se confirman por escrito."
       ],
-      "vehicleNote": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
+      "vehicleNote": "El modelo de vehículo está sujeto a disponibilidad y se confirma antes de la reserva. Las fotos de referencia no garantizan disponibilidad de stock.",
       "cards": [
         {
-          "title": "Al superar la cuota diaria",
-          "text": "No publicamos un cargo por exceder los 300 km o las 9 horas diarias; cualquier ajuste se acuerda por escrito antes de la salida."
+          "title": "Exceso de recorrido",
+          "text": "Los cargos adicionales por superar 300 km o 9 horas al día no se publican. Cualquier ajuste se acuerda y confirma por escrito antes de la salida."
         },
         {
           "title": "Equipaje",
-          "text": "La capacidad depende del vehículo asignado y del tamaño de sus maletas. Cuéntenos qué llevará y se lo confirmaremos antes de presupuestar."
+          "text": "La capacidad de equipaje depende del vehículo real y del tamaño de las maletas. Indícanos qué llevas y lo confirmamos antes del presupuesto."
         },
         {
-          "title": "Elección de vehículo",
-          "text": "Indíquenos el tamaño del grupo, el equipaje y la ruta. Recomendamos la categoría premium adecuada y confirmamos el modelo exacto antes de la reserva, sujeto a disponibilidad."
+          "title": "Elegir tu nivel",
+          "text": "Cuéntanos el tamaño del grupo, equipaje, ruta y necesidades de idioma. Recomendamos Standard o Premium y confirmamos el modelo y el idioma del conductor antes de la reserva."
         }
       ],
-      "note": "Los precios son por vehículo y por día. Su presupuesto por escrito confirma el modelo, el chofer, lo incluido y el total antes de reservar.",
+      "note": "Precios por vehículo y día. Tu presupuesto escrito confirma el nivel de servicio, modelo, idioma del conductor, inclusiones y total antes de la reserva.",
       "cta": "Solicitar presupuesto"
     },
     "driver": {
-      "eyebrow": "Su chofer",
-      "title": "Un chofer de habla inglesa. Un guía a pedido.",
-      "lead": "Su chofer le ofrece comunicación en inglés y asistencia práctica durante el viaje. Un chofer no es automáticamente un guía turístico profesional, por lo que no se garantiza un comentario detallado de los sitios.",
-      "note": "Los choferes se asignan por viaje y se confirman en su cotización por escrito antes de viajar.",
-      "guideLabel": "Guía profesional",
-      "guideText": "Para viajes privados, se puede contratar aparte un guía profesional de habla inglesa a pedido.",
-      "vehicleLabel": "Vehículos",
-      "vehicleText": "Opciones cuidadosamente seleccionadas de SUV y MPV premium, adaptadas a su grupo, equipaje y ruta. El modelo exacto se confirma antes de la reserva y está sujeto a disponibilidad."
+      "eyebrow": "Idioma del conductor y límites",
+      "title": "Expectativas claras sobre tu conductor.",
+      "lead": "El servicio Standard incluye un conductor que habla chino y no incluye un conductor que hable inglés. En Premium, el conductor habla inglés de serie.",
+      "note": "Indícanos tus necesidades de idioma al solicitar el presupuesto. La capacidad lingüística y la disponibilidad se confirman por escrito antes de la reserva.",
+      "guideLabel": "Un conductor no es un guía",
+      "guideText": "Un guía profesional de habla inglesa es un servicio independiente y no está incluido automáticamente. Coste y disponibilidad se confirman antes de la reserva.",
+      "vehicleLabel": "Modelo y disponibilidad",
+      "vehicleText": "El modelo exacto se confirma antes de la reserva y depende de la disponibilidad. Las fotos muestran solo vehículos o modelos de referencia."
     },
     "process": {
       "eyebrow": "Cómo funciona la reserva",
@@ -2659,12 +2685,12 @@
       "eyebrow": "Cuéntenos qué necesita",
       "title": "Una solicitud sencilla",
       "items": [
-        "Fecha del viaje",
-        "Número de viajeros",
+        "Fecha de viaje",
+        "Número de pasajeros",
         "Número de días",
         "Destinos o ruta",
-        "Vehículo preferido",
-        "Requisitos especiales"
+        "Requisitos de equipaje",
+        "Requisitos adicionales"
       ],
       "note": "Revisaremos su solicitud y le enviaremos un presupuesto.",
       "waCta": "Enviar por WhatsApp",
@@ -2693,14 +2719,14 @@
           "text": "Flexibilidad para conversar sobre la ruta y organizar el viaje según sus requisitos, con inclusiones claras y un presupuesto por escrito antes de reservar."
         }
       ],
-      "guideNote": "Somos un servicio premium de auto privado con chofer, no una empresa de alquiler económico. Cada acuerdo se confirma por escrito antes de la salida."
+      "guideNote": "El servicio Standard incluye un conductor que habla chino y no incluye un conductor que hable inglés. En Premium, el conductor habla inglés de serie. Un conductor no es automáticamente un guía profesional; un guía profesional de habla inglesa es un servicio independiente."
     },
     "vehicles": {
-      "eyebrow": "Nuestras opciones de vehículos",
-      "title": "Dos categorías premium, adaptadas a su grupo.",
-      "subtitle": "Precio por vehículo y por día, no por persona. Las fotos muestran vehículos de referencia; el modelo exacto se confirma antes de la reserva y depende de la disponibilidad.",
-      "note": "Los detalles del interior, la distribución de asientos y la capacidad de equipaje dependen del vehículo final asignado. Indíquenos el número de viajeros y el equipaje al solicitar el presupuesto y confirmaremos la idoneidad antes de reservar.",
-      "cta": "Solicitar presupuesto de vehículo",
+      "eyebrow": "COCHE PRIVADO PREMIUM",
+      "title": "Una experiencia de viaje privada más cómoda",
+      "subtitle": "Una experiencia de viaje privada más cómoda, con vehículos premium y asistencia personalizada.",
+      "note": "Se puede solicitar un conductor con comunicación en inglés, sujeto a confirmación antes de la reserva. Un guía profesional de habla inglesa es un servicio independiente y no está incluido automáticamente. El modelo exacto se confirma antes de la reserva.",
+      "cta": "Solicitar presupuesto Premium",
       "labels": {
         "exterior": "Exterior",
         "interior": "Interior",
@@ -2709,30 +2735,40 @@
       },
       "cards": [
         {
-          "name": "SUV Premium de 5 plazas",
+          "name": "SUV Premium 5 plazas",
           "model": "Porsche Cayenne o equivalente",
-          "price": "Desde ¥1.200/día",
-          "suitable": "Apto para 2–4 viajeros.",
+          "price": "Desde ¥1,200/día",
+          "suitable": "Apto para 2–4 pasajeros.",
+          "driver": "Conductor que habla inglés incluido",
+          "feature": "Viajes de larga distancia con comodidad, conocimiento local de rutas y planificación flexible por Chengdu y Sichuan Occidental.",
           "exterior": "Se muestra vehículo de referencia (Porsche Cayenne negro en Sichuan Occidental).",
-          "interior": "Se confirma con el vehículo asignado antes de la reserva.",
-          "seating": "Categoría de 5 plazas; recomendado para 2–4 viajeros con equipaje.",
-          "luggage": "Depende del vehículo asignado y del tamaño del equipaje; se confirma antes del presupuesto.",
+          "interior": "Se muestra interior de referencia (Porsche Cayenne); el vehículo exacto se confirma antes de la reserva.",
+          "seating": "Categoría de 5 plazas; recomendado para 2–4 pasajeros con equipaje.",
+          "luggage": "Depende del vehículo real y del tamaño del equipaje; se confirma antes del presupuesto.",
           "photo": "/images/fleet-cayenne-sichuan.jpg",
           "photoAlt": "SUV Porsche Cayenne negro en Sichuan Occidental (vehículo de referencia)",
-          "photoTag": "Vehículo de referencia"
+          "photoTag": "Vehículo de referencia",
+          "interiorPhoto": "/images/fleet-cayenne-interior.jpg",
+          "interiorPhotoAlt": "Interior de Porsche Cayenne (foto de referencia)",
+          "interiorPhotoTag": "Interior de referencia"
         },
         {
-          "name": "Monovolumen Premium de 7 plazas",
+          "name": "Monovolumen Premium 7 plazas",
           "model": "DENZA D9 o equivalente",
-          "price": "Desde ¥1.500/día",
-          "suitable": "Apto para 5–6 viajeros.",
+          "price": "Desde ¥1,500/día",
+          "suitable": "Apto para 5–6 pasajeros.",
+          "driver": "Conductor que habla inglés incluido",
+          "feature": "Más espacio y comodidad para familias o grupos pequeños, con un vehículo premium y asistencia personalizada.",
           "exterior": "Se muestra modelo de referencia (DENZA D9).",
-          "interior": "Se confirma con el vehículo asignado antes de la reserva.",
-          "seating": "Categoría de 7 plazas; recomendado para 5–6 viajeros con equipaje.",
-          "luggage": "Depende del vehículo asignado y del tamaño del equipaje; se confirma antes del presupuesto.",
+          "interior": "Se muestra interior de referencia (DENZA D9); el vehículo exacto se confirma antes de la reserva.",
+          "seating": "Categoría de 7 plazas; recomendado para 5–6 pasajeros con equipaje.",
+          "luggage": "Depende del vehículo real y del tamaño del equipaje; se confirma antes del presupuesto.",
           "photo": "/images/fleet-denza-d9.jpg",
-          "photoAlt": "Monovolumen premium DENZA D9 de 7 plazas (foto de modelo de referencia)",
-          "photoTag": "Modelo de referencia"
+          "photoAlt": "DENZA D9, monovolumen premium de 7 plazas (foto de modelo de referencia)",
+          "photoTag": "Modelo de referencia",
+          "interiorPhoto": "/images/fleet-denza-d9-interior.jpg",
+          "interiorPhotoAlt": "Interior de DENZA D9 (foto de referencia)",
+          "interiorPhotoTag": "Interior de referencia"
         }
       ]
     },
@@ -3030,7 +3066,7 @@
         "Las entradas, el transporte dentro del área escénica, el teleférico y las actividades en la nieve se confirman por separado según sus elecciones y se detallan en su presupuesto por escrito.",
         "La apertura del área escénica, el clima, las condiciones de las carreteras y la organización de actividades dependen de lo que realmente esté disponible en la fecha de su viaje.",
         "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3039,7 +3075,7 @@
       "seoTitle": "Excursión privada de un día a la montaña nevada de Xiling desde Chengdu | Chengdu Journeys",
       "seoDesc": "Excursión privada de un día desde Chengdu a la montaña nevada de Xiling con SUV o MPV premium y conductor privado. Nieve de temporada, bosques y salida flexible, con presupuesto según fecha y grupo.",
       "included": [
-        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor privado (Premium incluye conductor que habla inglés).",
         "Salida y visitas flexibles para su propio grupo.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3121,7 +3157,7 @@
         "El orden de visita de Dujiangyan y el monte Qingcheng puede ajustarse el mismo día según el clima, el tráfico y el ritmo de su grupo.",
         "Las entradas, el transporte dentro del área escénica y el teleférico se confirman por separado y se detallan en su presupuesto por escrito.",
         "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
         "La apertura de las áreas escénicas y el clima dependen de lo que realmente esté disponible en la fecha de su viaje.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
@@ -3131,7 +3167,7 @@
       "seoTitle": "Excursión privada de un día a Dujiangyan y el monte Qingcheng desde Chengdu | Chengdu Journeys",
       "seoDesc": "Excursión privada de un día desde Chengdu al antiguo sistema de irrigación de Dujiangyan y al monte taoísta Qingcheng. Ritmo flexible, vehículo y conductor privados, presupuesto según fecha y grupo.",
       "included": [
-        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor privado (Premium incluye conductor que habla inglés).",
         "Salida y visitas flexibles para su propio grupo.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3212,7 +3248,7 @@
         "No se garantiza la observación de pandas: cuántos se ven, sus edades y su nivel de actividad dependen del día y de los propios animales.",
         "Las entradas y cualquier transporte dentro de la base se confirman por separado y se detallan en su presupuesto por escrito.",
         "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
         "El horario de apertura y las zonas abiertas dependen de la organización diaria de la base.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
@@ -3222,7 +3258,7 @@
       "seoTitle": "Excursión privada de un día a la Base de los Pandas de Chengdu | Chengdu Journeys",
       "seoDesc": "Excursión privada de un día desde Chengdu a la Base de los Pandas con vehículo y conductor privados. Observación temprana de pandas, ritmo flexible y presupuesto por escrito según fecha y grupo.",
       "included": [
-        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor de habla inglesa.",
+        "Transporte privado de ida y vuelta desde su hotel en el centro de Chengdu con conductor privado (Premium incluye conductor que habla inglés).",
         "Salida y visitas flexibles para su propio grupo.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3304,7 +3340,7 @@
         "Los lugares y actividades concretos se confirman con usted de antemano y no están todos incluidos por defecto.",
         "Las entradas, comidas, cuentas de casas de té y gastos personales no están incluidos salvo que se indiquen expresamente en su presupuesto por escrito.",
         "No se promete una hora de salida fija ni una duración exacta de la visita; los arreglos se adaptan a su grupo.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición.",
         "Los horarios de apertura y el clima dependen de lo que realmente esté disponible en la fecha de su viaje.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
@@ -3314,7 +3350,7 @@
       "seoTitle": "Chengdu a su ritmo: tour privado de un día por la ciudad | Chengdu Journeys",
       "seoDesc": "Un día privado en Chengdu según sus intereses: barrios históricos, casas de té, comida de Sichuan y vida local, con vehículo y conductor privados. Presupuesto según fecha y grupo.",
       "included": [
-        "Transporte privado en Chengdu con conductor de habla inglesa durante el día.",
+        "Transporte privado en Chengdu con conductor privado (Premium incluye conductor que habla inglés) durante el día.",
         "Arreglos flexibles para su grupo, con el plan acordado de antemano.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3398,7 +3434,7 @@
         "No se puede garantizar un clima concreto ni paisaje nevado.",
         "La ruta es únicamente Chengdu → Guergou → Bipenggou → Chengdu; no se añaden otros destinos ni paradas.",
         "Este es un itinerario privado a medida, no un producto grupal con salidas fijas.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional de habla inglesa puede organizarse por separado a petición, con costo y disponibilidad confirmados antes de reservar.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3407,7 +3443,7 @@
       "seoTitle": "Tour privado de 2 días: aguas termales de Guergou y Bipenggou | Chengdu Journeys",
       "seoDesc": "Tour privado de dos días desde Chengdu a las aguas termales de Guergou y Bipenggou. Noche en Guergou, montañas nevadas, bosques y lagos, con vehículo privado premium y conductor. Presupuesto a petición.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa durante dos días.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) durante dos días.",
         "Arreglos flexibles para su grupo, incluida una noche en las aguas termales de Guergou organizada a petición.",
         "Un presupuesto por escrito que confirma el vehículo, el arreglo del hotel y todo lo incluido antes de reservar."
       ],
@@ -3490,7 +3526,7 @@
         "Este es un itinerario sugerido; los valles visitados y el orden diario se confirman con usted antes de reservar.",
         "Las entradas, los autobuses del área escénica y cualquier paseo a caballo o transporte local se confirman por separado en su presupuesto por escrito.",
         "No se incluye un hotel, comida o guía concreto salvo que se indique expresamente en su presupuesto por escrito.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3499,7 +3535,7 @@
       "seoTitle": "Tour privado al monte Siguniang (2–3 días) desde Chengdu | Chengdu Journeys",
       "seoDesc": "Tour privado de 2–3 días desde Chengdu al monte Siguniang: picos nevados, valle de Shuangqiao y senderismo en Changping, con vehículo y conductor privados. Presupuesto según fechas y grupo.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) por el número de días reservados.",
         "Arreglos flexibles para su grupo, incluida la elección de valles según su condición física y el clima.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3587,7 +3623,7 @@
         "Las vistas despejadas del monte Yala y las praderas dependen del clima y no se pueden garantizar.",
         "Este es un itinerario sugerido; las paradas diarias se confirman con usted antes de reservar.",
         "Las entradas, el acceso al monasterio, las comidas, el alojamiento y los gastos personales se confirman por separado en su presupuesto por escrito.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3596,7 +3632,7 @@
       "seoTitle": "Tour privado a Tagong y Xinduqiao (3–4 días) desde Chengdu | Chengdu Journeys",
       "seoDesc": "Tour privado de 3–4 días desde Chengdu: monasterio de Tagong, pradera de Tagong, vistas al monte Yala y paisajes fotográficos de Xinduqiao. Vehículo y conductor privados, presupuesto según fechas.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) por el número de días reservados.",
         "Arreglos flexibles para su grupo, incluidas paradas ajustadas al clima y sus intereses.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3684,7 +3720,7 @@
         "Las paradas adicionales en aldeas fuera de la ruta confirmada solo se organizan cuando la ruta y el tiempo lo permiten; no son inclusiones fijas.",
         "Este es un itinerario sugerido; las paradas diarias se confirman con usted antes de reservar.",
         "Las entradas, comidas, alojamiento y gastos personales se confirman por separado en su presupuesto por escrito.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3693,7 +3729,7 @@
       "seoTitle": "Tour privado a Danba (3–4 días): aldeas tibetanas y torres de vigilancia | Chengdu Journeys",
       "seoDesc": "Tour privado de 3–4 días desde Chengdu a Danba: aldea tibetana de Jiaju, arquitectura tibetana Gyalrong, antiguas torres de piedra y flores de peral de primavera. Presupuesto según fechas.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) por el número de días reservados.",
         "Arreglos flexibles para su grupo, incluidas visitas a aldeas ajustadas a la ruta y los tiempos.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3787,7 +3823,7 @@
         "No todas las zonas están abiertas o son accesibles; la visita sigue los requisitos de gestión local.",
         "Este es un itinerario sugerido; la ruta final solo se confirma una vez establecida la elegibilidad de acceso.",
         "Las entradas, comidas, alojamiento y gastos personales se confirman por separado en su presupuesto por escrito.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3796,7 +3832,7 @@
       "seoTitle": "Tour privado a Seda / Larung Gar — acceso sujeto a las normas vigentes | Chengdu Journeys",
       "seoDesc": "Tour privado solo de consulta desde Chengdu a Seda / Larung Gar. El acceso de visitantes extranjeros está sujeto a las normas vigentes y debe confirmarse antes de reservar; no se garantiza la entrada.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) por el número de días reservados.",
         "Verificación previa de las normas de acceso vigentes para sus fechas antes de proponer cualquier itinerario.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -3888,7 +3924,7 @@
         "Esta es una ruta sugerida de varios días; el itinerario final y el número de días se confirman con usted antes de reservar.",
         "Las entradas, el transporte en áreas escénicas, las comidas, el alojamiento y los gastos personales se confirman por separado en su presupuesto por escrito.",
         "El clima de altura y las condiciones de las carreteras pueden cambiar el plan diario.",
-        "El conductor de habla inglesa ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
+        "El conductor ofrece transporte y asistencia local, no guía profesional. Un guía profesional puede organizarse por separado a petición.",
         "Los cargos por exceso de kilometraje u horas, la cobertura del seguro, las comidas y el alojamiento del conductor en viajes de varios días, y las condiciones de cancelación y reprogramación se confirman en su presupuesto por escrito."
       ],
       "cta": "Solicitar presupuesto",
@@ -3897,7 +3933,7 @@
       "seoTitle": "Tours privados más largos por Sichuan Occidental (4+ días) desde Chengdu | Chengdu Journeys",
       "seoDesc": "Rutas privadas más largas por las tierras altas de Sichuan Occidental combinando el monte Siguniang, Danba, Tagong y Xinduqiao. Ruta y duración adaptadas a su grupo, presupuesto según fechas.",
       "included": [
-        "Transporte privado de ida y vuelta desde Chengdu con conductor de habla inglesa por el número de días reservados.",
+        "Transporte privado de ida y vuelta desde Chengdu con conductor privado (Premium incluye conductor que habla inglés) por el número de días reservados.",
         "Arreglos flexibles para su grupo, incluida la ruta y las paradas ajustadas al clima y sus intereses.",
         "Un presupuesto por escrito que confirma el vehículo, lo incluido y las condiciones antes de reservar."
       ],
@@ -4079,35 +4115,37 @@
       "secondaryCta": "Explorar tours privados",
       "pills": [
         "Salida desde Chengdu",
-        "Vehículo privado para su grupo",
-        "Comunicación en inglés",
+        "Vehículo privado solo para tu grupo",
+        "Dos niveles de servicio: Standard y Premium",
         "Hasta 300 km o 9 horas / día"
       ]
     },
     "vehicles": {
-      "eyebrow": "Nuestros vehículos premium",
-      "title": "Dos categorías de vehículos premium",
-      "subtitle": "Precio por vehículo y día, no por persona.",
+      "eyebrow": "Coche privado con conductor · Dos niveles de servicio",
+      "title": "Standard o Premium — elige lo que encaja con tu viaje.",
+      "subtitle": "Standard desde ¥1,000/día · Premium desde ¥1,200/día. Compara categorías e idioma del conductor en la página del servicio.",
       "cards": [
         {
-          "name": "SUV Premium de 5 asientos",
-          "model": "Porsche Cayenne o equivalente",
-          "price": "Desde ¥1,200/día",
-          "suitable": "Para 2–4 personas."
+          "name": "Coche privado Standard",
+          "model": "Standard · Sedán 5 plazas: Honda Civic o equivalente · Standard · Monovolumen 7 plazas: Wuling Xingguang 730 o equivalente",
+          "price": "Desde ¥1,000/día",
+          "suitable": "Conductor que habla chino · Transporte privado práctico y asequible"
         },
         {
-          "name": "MPV Premium de 7 asientos",
-          "model": "DENZA D9 o equivalente",
-          "price": "Desde ¥1,500/día",
-          "suitable": "Para 5–6 personas."
+          "name": "Coche privado Premium",
+          "model": "Premium · SUV 5 plazas: Porsche Cayenne o equivalente · Premium · Monovolumen 7 plazas: DENZA D9 o equivalente",
+          "price": "Desde ¥1,200/día",
+          "suitable": "Conductor que habla inglés incluido · Vehículos premium y asistencia personalizada"
         }
       ],
-      "note": "El modelo exacto del vehículo se confirmará antes de la reserva y está sujeto a disponibilidad.",
-      "cta": "Ver detalles completos del servicio",
-      "photoAlt": "SUV Porsche Cayenne negro en Sichuan occidental (vehículo de referencia)",
+      "note": "Precios por vehículo y día. Standard: sedán 5 plazas ¥1,000/día, monovolumen 7 plazas ¥1,200/día; Premium: SUV 5 plazas ¥1,200/día, monovolumen 7 plazas ¥1,500/día. Standard incluye conductor que habla chino y no incluye conductor que hable inglés. En Premium, el conductor habla inglés de serie. Modelo exacto sujeto a disponibilidad.",
+      "cta": "Comparar Standard y Premium en la página de coche privado",
+      "photoAlt": "SUV Porsche Cayenne negro en Sichuan Occidental (vehículo de referencia)",
       "photoTag": "Vehículo de referencia",
-      "photoAltMpv": "Monovolumen premium DENZA D9 de 7 plazas (foto del modelo de referencia)",
-      "photoModelTag": "Modelo de referencia"
+      "photoAltMpv": "DENZA D9, monovolumen premium de 7 plazas (foto de modelo de referencia)",
+      "photoModelTag": "Modelo de referencia",
+      "photoTagStandard": "Modelo de referencia",
+      "photoAltStandard": "Sedán Honda Civic (modelo de referencia del sedán Standard de 5 plazas)"
     },
     "included": {
       "eyebrow": "Qué incluye",
@@ -4116,6 +4154,11 @@
       "allowance": "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
       "items": [
         "Vehículo y chofer privados exclusivamente para su grupo.",
+        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
+        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
+        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
+        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
+        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
         "Chofer que habla inglés, asignado y confirmado para su reserva.",
         "Combustible.",
         "Peajes y puentes.",
@@ -4145,7 +4188,7 @@
           "text": "Conversamos flexiblemente sobre la ruta y organizamos el viaje según sus requisitos, con inclusiones claras y un presupuesto por escrito antes de reservar."
         }
       ],
-      "guideNote": "Con el chofer se puede coordinar comunicación en inglés y asistencia práctica durante el trayecto. Un chofer no es automáticamente guía turístico profesional; un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva."
+      "guideNote": "El servicio Standard incluye un conductor que habla chino y no incluye un conductor que hable inglés. En Premium, el conductor habla inglés de serie. Un conductor no es automáticamente un guía profesional; un guía profesional de habla inglesa puede contratarse por separado, con coste y disponibilidad confirmados antes de la reserva."
     },
     "routes": {
       "eyebrow": "Rutas populares desde Chengdu",
@@ -4205,6 +4248,128 @@
       "text": "Envíenos la fecha de viaje, número de personas, destinos o ruta, vehículo preferido y cualquier requisito especial. Revisaremos su solicitud y le enviaremos un presupuesto.",
       "primary": "Solicitar presupuesto por WhatsApp",
       "secondary": "Ir al formulario de contacto"
+    }
+  },
+  "privateCarTiers": {
+    "eyebrow": "Coche privado con conductor · Dos niveles de servicio",
+    "title": "Elige el vehículo adecuado para tu viaje por Sichuan.",
+    "subtitle": "Desde un transporte privado práctico hasta una experiencia premium más cómoda, elige el servicio que se adapta a tu grupo, presupuesto y estilo de viaje.",
+    "labels": {
+      "vehicleClass": "Categoría de vehículo",
+      "referenceModel": "Modelo de referencia",
+      "dailyPrice": "Precio diario",
+      "driverLanguage": "Idioma del conductor",
+      "suitableFor": "Apto para",
+      "serviceFocus": "Enfoque del servicio",
+      "from": "Desde",
+      "photoPending": "Modelo de referencia",
+      "referenceVehicle": "Vehículo de referencia",
+      "referenceModelTag": "Modelo de referencia",
+      "interiorPhoto": "Interior de referencia"
+    },
+    "inquiry": {
+      "selectLabel": "Vehículo / preferencia de servicio",
+      "options": [
+        "Standard · Sedán 5 plazas",
+        "Standard · Monovolumen 7 plazas",
+        "Premium · SUV 5 plazas",
+        "Premium · Monovolumen 7 plazas",
+        "No estoy seguro — recomienda un vehículo adecuado"
+      ],
+      "selectNote": "Tu selección se incluirá en el mensaje de WhatsApp. El modelo exacto se confirma antes de la reserva; Standard incluye conductor que habla chino y Premium incluye conductor que habla inglés."
+    },
+    "standard": {
+      "badge": "COCHE PRIVADO STANDARD",
+      "tagline": "Transporte privado práctico y económico",
+      "positioning": "Transporte privado práctico y asequible para viajeros que se desenvuelven comunicándose en chino.",
+      "driverNote": "El servicio Standard incluye un conductor que habla chino. No se incluye un conductor que hable inglés. El modelo de vehículo está sujeto a disponibilidad y se confirma antes de la reserva.",
+      "cta": "Solicitar presupuesto Standard",
+      "cards": [
+        {
+          "vehicleClass": "Sedán 5 plazas",
+          "reference": "Honda Civic o equivalente",
+          "price": "¥1,000/día",
+          "driver": "Conductor que habla chino",
+          "suitable": "Apto para 2–3 pasajeros",
+          "feature": "Transporte privado práctico para jornadas en la ciudad y rutas cortas, con combustible y peajes incluidos y hasta 300 km o 9 horas al día.",
+          "photo": "/images/fleet-honda-civic.jpg",
+          "photoTag": "Modelo de referencia",
+          "photoAlt": "Sedán Honda Civic azul (modelo de referencia)"
+        },
+        {
+          "vehicleClass": "Monovolumen 7 plazas",
+          "reference": "Wuling Xingguang 730 o equivalente",
+          "price": "¥1,200/día",
+          "driver": "Conductor que habla chino",
+          "suitable": "Apto para 5–6 pasajeros",
+          "feature": "Espacio para un grupo más numeroso y equipaje con un presupuesto práctico, con el mismo vehículo privado, conductor y kilometraje diario.",
+          "photo": "/images/fleet-wuling-starlight-730.jpg",
+          "photoTag": "Modelo de referencia",
+          "photoAlt": "Monovolumen Wuling Starlight 730 de 7 plazas (modelo de referencia)"
+        }
+      ]
+    },
+    "premium": {
+      "badge": "COCHE PRIVADO PREMIUM",
+      "tagline": "Una experiencia de viaje privada más cómoda",
+      "positioning": "Una experiencia de viaje privada más cómoda, con vehículos premium y asistencia personalizada.",
+      "driverNote": "Se puede solicitar un conductor con comunicación en inglés, sujeto a confirmación antes de la reserva. Un guía profesional de habla inglesa es un servicio independiente y no está incluido automáticamente. El modelo exacto se confirma antes de la reserva.",
+      "cta": "Solicitar presupuesto Premium",
+      "cards": [
+        {
+          "name": "SUV Premium 5 plazas",
+          "model": "Porsche Cayenne o equivalente",
+          "price": "Desde ¥1,200/día",
+          "suitable": "Apto para 2–4 pasajeros.",
+          "driver": "Conductor que habla inglés incluido",
+          "feature": "Viajes de larga distancia con comodidad, conocimiento local de rutas y planificación flexible por Chengdu y Sichuan Occidental.",
+          "exterior": "Se muestra vehículo de referencia (Porsche Cayenne negro en Sichuan Occidental).",
+          "interior": "Se muestra interior de referencia (Porsche Cayenne); el vehículo exacto se confirma antes de la reserva.",
+          "seating": "Categoría de 5 plazas; recomendado para 2–4 pasajeros con equipaje.",
+          "luggage": "Depende del vehículo real y del tamaño del equipaje; se confirma antes del presupuesto.",
+          "photo": "/images/fleet-cayenne-sichuan.jpg",
+          "photoAlt": "SUV Porsche Cayenne negro en Sichuan Occidental (vehículo de referencia)",
+          "photoTag": "Vehículo de referencia",
+          "interiorPhoto": "/images/fleet-cayenne-interior.jpg",
+          "interiorPhotoAlt": "Interior de Porsche Cayenne (foto de referencia)",
+          "interiorPhotoTag": "Interior de referencia"
+        },
+        {
+          "name": "Monovolumen Premium 7 plazas",
+          "model": "DENZA D9 o equivalente",
+          "price": "Desde ¥1,500/día",
+          "suitable": "Apto para 5–6 pasajeros.",
+          "driver": "Conductor que habla inglés incluido",
+          "feature": "Más espacio y comodidad para familias o grupos pequeños, con un vehículo premium y asistencia personalizada.",
+          "exterior": "Se muestra modelo de referencia (DENZA D9).",
+          "interior": "Se muestra interior de referencia (DENZA D9); el vehículo exacto se confirma antes de la reserva.",
+          "seating": "Categoría de 7 plazas; recomendado para 5–6 pasajeros con equipaje.",
+          "luggage": "Depende del vehículo real y del tamaño del equipaje; se confirma antes del presupuesto.",
+          "photo": "/images/fleet-denza-d9.jpg",
+          "photoAlt": "DENZA D9, monovolumen premium de 7 plazas (foto de modelo de referencia)",
+          "photoTag": "Modelo de referencia",
+          "interiorPhoto": "/images/fleet-denza-d9-interior.jpg",
+          "interiorPhotoAlt": "Interior de DENZA D9 (foto de referencia)",
+          "interiorPhotoTag": "Interior de referencia"
+        }
+      ]
+    },
+    "sharedRules": {
+      "title": "Normas de servicio aplicables a ambos niveles",
+      "items": [
+        "Hasta 300 km o 9 horas al día, lo que ocurra primero.",
+        "Combustible y peajes incluidos.",
+        "Recogida y regreso en hotel del centro de Chengdu, según se confirme en el presupuesto.",
+        "Los cargos adicionales y arreglos especiales deben confirmarse por escrito en el presupuesto."
+      ],
+      "notPromisedTitle": "No incluido salvo confirmación por escrito",
+      "notPromised": [
+        "El exceso de horas o kilómetros no es gratuito.",
+        "La cobertura del seguro se confirma en el presupuesto escrito, no está incluida automáticamente.",
+        "Las comidas y el alojamiento del conductor no están incluidos automáticamente.",
+        "Los traslados a aeropuertos y estaciones de tren no son servicios estándar.",
+        "El modelo exacto y la disponibilidad del vehículo se confirman antes de la reserva."
+      ]
     }
   }
 }

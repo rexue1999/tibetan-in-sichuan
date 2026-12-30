@@ -536,3 +536,46 @@
     justify-content: center;
   }
 }
+
+/* ── TWO-TIER HOMEPAGE SUMMARY ──────────────────────────────────────────── */
+.cj-pc-vehicle-media--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(250, 248, 244, 0.08);
+}
+
+.cj-pc-vehicle .tier-tag {
+  margin: 0 0 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e8a895;
+}
+
+.cj-pc-vehicle-rates {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(250, 248, 244, 0.14);
+}
+
+.cj-pc-vehicle-rates li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(250, 248, 244, 0.14);
+  font-size: 12.5px;
+  color: rgba(247, 244, 239, 0.78);
+}
+
+.cj-pc-vehicle-rates strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f8f5f0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
