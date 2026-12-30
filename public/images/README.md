@@ -86,6 +86,26 @@ are displayed at; there is no reason to re-export them at hero resolution.
 | `laigu-glacier.jpg` | 2000×1500 | Gallery — Laigu |
 | `jiuzhaigou-tigerlake.jpg` | 2000×1500 | Gallery — Jiuzhaigou |
 
+### Private Trips catalog cards (16:9)
+
+All nine cards on `/<locale>/routes` use the same 16:9 media slot. Own-trip
+photographs are cropped from the operator's library; the two destination
+photographs listed as CC are true photographs from Wikimedia Commons, credited
+in the site footer and labelled "Illustrative scenery image" on the card —
+they are not presented as the operator's own trip records.
+
+| File | File size | Used for | Source / credit |
+|------|-----------|----------|-----------------|
+| `dujiangyan-qingcheng.jpg` | 1280×720 | Dujiangyan & Qingcheng Mountain | `36665-Dujiangyan (30418293747).jpg` — xiquinhosilva, CC BY 2.0 (cropped) |
+| `chengdu-panda-base.jpg` | 1280×720 | Chengdu Panda Base | `Chengdu Sichuan China Panda-breeding-and-research-center-02.jpg` — CEphoto, Uwe Aranas, CC BY-SA 3.0 (cropped) |
+| `chengdu-tea-house.jpg` | 1600×900 | Chengdu at Your Pace | `网站素材-旅行风光/keep/川西-成都/成都铁像寺水街.jpg` — own library |
+| `siguniang-mountain.jpg` | 889×500 | Siguniang Mountain | `cx5-assets/hero-siguniang.jpg` — own library |
+| `xiling-snow-mountain.jpg` | 1600×900 | Xiling Snow Mountain Private Day Trip | own library |
+| `guergou-hot-springs.jpg` | 1600×900 | Guergou Hot Springs & Bipenggou 2-Day Private Tour | own library |
+| `tagong.jpg` | 1400×1050 | Tagong & Xinduqiao | own library |
+| `danba.jpg` | 1400×1050 | Danba | own library |
+| `g318-hairpins.jpg` | 1200×800 | Longer Western Sichuan Routes | own library |
+
 ## Not used
 
 `zheduo.jpg` is in the folder and referenced by nothing. It is kept because the

@@ -496,6 +496,45 @@ export default async function LocaleLayout({
                 </a>{' '}
                 (cropped)
               </p>
+              <p className="normal-case tracking-normal text-[9px] leading-relaxed">
+                Destination reference photos:{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:36665-Dujiangyan_%2830418293747%29.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Dujiangyan — xiquinhosilva / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by/2.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY 2.0
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://commons.wikimedia.org/wiki/File:Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  Chengdu Panda Base — CEphoto, Uwe Aranas / Wikimedia Commons
+                </a>{' '}
+                ·{' '}
+                <a
+                  href="https://creativecommons.org/licenses/by-sa/3.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-white/80"
+                >
+                  CC BY-SA 3.0
+                </a>{' '}
+                (cropped)
+              </p>
             </div>
           </footer>
           <InquiryBar />

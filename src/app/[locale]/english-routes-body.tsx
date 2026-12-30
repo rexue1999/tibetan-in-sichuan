@@ -26,18 +26,19 @@ type Idea = { tag: string; title: string; text: string };
 type Essential = { label: string; text: string };
 
 /**
- * Verified, destination-matched photographs from the operator's own library,
- * aligned by idea order (identical across en / es / th / zh messages).
- * Ideas with no matching photograph render the shared neutral placeholder —
- * never an unrelated destination or a fabricated "real trip" photo.
+ * Destination-matched photographs aligned by idea order (identical across
+ * en / es / th / zh messages). Own trip photographs and properly attributed
+ * Creative Commons destination photographs are both labelled as illustrative
+ * scenery in the card caption; ideas without a matching photograph fall back
+ * to the shared neutral placeholder rather than an unrelated destination.
  */
 const DAY_IDEA_IMAGES: (string | undefined)[] = [
-  undefined, // Dujiangyan & Qingcheng Mountain
-  undefined, // Chengdu Panda Base
+  '/images/dujiangyan-qingcheng.jpg?v=1', // Dujiangyan & Qingcheng Mountain — Anlan Suspension Bridge
+  '/images/chengdu-panda-base.jpg?v=1', // Chengdu Panda Base — giant panda at the breeding base
   '/images/chengdu-tea-house.jpg?v=1', // Chengdu at Your Pace — Chengdu tea house courtyard
 ];
 const WEST_IDEA_IMAGES: (string | undefined)[] = [
-  undefined, // Siguniang Mountain
+  '/images/siguniang-mountain.jpg?v=1', // Siguniang Mountain — snow peak and fir forest
   '/images/tagong.jpg?v=1', // Tagong & Xinduqiao — Tagong grasslands
   '/images/danba.jpg?v=1', // Danba — Tibetan stone tower and valley
   '/images/g318-hairpins.jpg?v=1', // Longer Western Sichuan Routes — G318 hairpins
