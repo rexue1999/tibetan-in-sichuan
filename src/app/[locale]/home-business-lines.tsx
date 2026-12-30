@@ -4,8 +4,8 @@ import { charterRoute } from '../../content/routes';
 import '../home-business-lines.css';
 
 /**
- * Homepage business-line overview. Shows the two distinct ways to travel
- * (Private Trips vs Small Groups) and the premium transportation foundation,
+ * Homepage business-line overview. Shows the two distinct travel products
+ * (Private Tours vs Small Group Tours) and the premium transportation service,
  * without repeating individual route cards on the homepage.
  */
 
@@ -31,12 +31,12 @@ export default async function HomeBusinessLines({ locale }: { locale: string }) 
     vehicleNote: string;
     smallNote: string;
   };
-  const categories = (t.raw('privateTrips.categories') as Category[]) ?? [];
+  const categories = (t.raw('privateTours.categories') as Category[]) ?? [];
 
   return (
     <>
-      {/* 1 — PRIVATE TRIPS */}
-      <section id="private-trips" className="cj-hb cj-hb--private">
+      {/* 1 — PRIVATE TOURS */}
+      <section id="private-tours" className="cj-hb cj-hb--private">
         <div className="cj-wrap">
           <div className="cj-hb-head">
             <div>
@@ -65,7 +65,7 @@ export default async function HomeBusinessLines({ locale }: { locale: string }) 
         </div>
       </section>
 
-      {/* 2 — SMALL GROUPS (independent shared travel) */}
+      {/* 2 — SMALL GROUP TOURS (independent shared travel) */}
       <section id="small-groups" className="cj-hb cj-hb--small">
         <div className="cj-wrap">
           <div className="cj-hb-split">

@@ -148,14 +148,14 @@ export default async function RouteDetail({
       itinerary?: { label: string; title: string }[];
     };
     const category = route.key === 'xiling'
-      ? { name: tr('labels.chengduDayTrips' as any), href: '/routes#day-trips' }
-      : { name: tr('labels.shortGetaways' as any), href: '/routes#short-getaways' };
+      ? { name: tr('labels.chengduDayTours' as any), href: '/routes#day-trips' }
+      : { name: tr('labels.westernSichuanPrivateTours' as any), href: '/routes#western-sichuan' };
     const breadcrumbJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: tr('labels.home' as any), item: `${SITE_URL}/${locale}` },
-        { '@type': 'ListItem', position: 2, name: tr('labels.privateTrips' as any), item: `${SITE_URL}/${locale}/routes` },
+        { '@type': 'ListItem', position: 2, name: tr('labels.privateTours' as any), item: `${SITE_URL}/${locale}/routes` },
         { '@type': 'ListItem', position: 3, name: category.name, item: `${SITE_URL}/${locale}${category.href}` },
         { '@type': 'ListItem', position: 4, name: copy.name ?? '', item: `${SITE_URL}/${locale}/routes/${slug}` },
       ],
@@ -213,7 +213,7 @@ export default async function RouteDetail({
         {
           '@type': 'ListItem',
           position: 2,
-          name: tr('labels.privateTrips' as any),
+          name: tr('labels.privateTours' as any),
           item: `${SITE_URL}/${locale}/routes`,
         },
         {
@@ -312,7 +312,7 @@ export default async function RouteDetail({
   const routeName = tr(`${route.key}.name` as any);
 
   // Small-group detail pages only cross-link to other small-group trips, never
-  // to Private Trips or Private Car & Driver products.
+  // to Private Tours or Private Car & Driver products.
   const relatedRoutes = itineraryRoutes.filter((r) => r.slug !== slug);
 
   const breadcrumbJsonLd = {
@@ -328,7 +328,7 @@ export default async function RouteDetail({
       {
         '@type': 'ListItem',
         position: 2,
-        name: tr('labels.smallGroups' as any),
+        name: tr('labels.smallGroupTours' as any),
         item: `${SITE_URL}/${locale}/small-groups`,
       },
       {
@@ -670,7 +670,7 @@ export default async function RouteDetail({
             href={`/${locale}/small-groups`}
             className="inline-flex items-center gap-1 text-xs font-semibold tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
           >
-            ← {tr('labels.smallGroups' as any)}
+            ← {tr('labels.smallGroupTours' as any)}
           </Link>
         </div>
       </div>

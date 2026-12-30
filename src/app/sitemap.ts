@@ -32,7 +32,7 @@ const ROUTE_UPDATED = '2026-12-29';
 /** Two named private tours launched in all four locales. */
 const PRIVATE_TOUR_UPDATED = '2026-12-29';
 
-/** Navigation / IA integration: Private Trips hub + independent Small Groups. */
+/** Navigation / IA integration: Private Tours hub + independent Small Group Tours. */
 const IA_UPDATED = '2026-12-29';
 
 /** Booking page gained the link to the charter page in every locale. */

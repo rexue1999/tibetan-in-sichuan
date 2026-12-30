@@ -54,7 +54,7 @@
   color: var(--brick);
 }
 
-/* ── Private Car & Driver vs Private Trips on /routes ───────────────────── */
+/* ── Private Car & Driver vs Private Tours on /routes ───────────────────── */
 .cj-dist {
   padding: 44px 0 48px;
   background: var(--paper);

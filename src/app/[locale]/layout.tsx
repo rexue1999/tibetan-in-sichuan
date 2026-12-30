@@ -345,8 +345,8 @@ export default async function LocaleLayout({
 
   // Five primary entries in every locale. Private Car & Driver leads as the
   // core acquisition business and is a direct link, never buried in a
-  // submenu. Private Trips is the value-added complete-itinerary service,
-  // Small Groups is an independent supplement, and Get a Quote remains the
+  // submenu. Private Tours is the value-added complete-itinerary service,
+  // Small Group Tours is an independent supplement, and Get a Quote remains the
   // single highlighted CTA in the desktop nav and mobile drawer footer.
   const navItems: NavItem[] = [
     {
@@ -355,8 +355,8 @@ export default async function LocaleLayout({
       href: '/routes/private-charter',
     },
     {
-      id: 'private-trips',
-      label: tn('privateTrips'),
+      id: 'private-tours',
+      label: tn('privateTours'),
       children: [
         {
           label: tn('subnav.overview.label'),
@@ -374,11 +374,6 @@ export default async function LocaleLayout({
           href: '/routes#western-sichuan',
         },
         {
-          label: tn('subnav.shortGetaways.label'),
-          description: tn('subnav.shortGetaways.desc'),
-          href: '/routes#short-getaways',
-        },
-        {
           label: tn('subnav.customJourneys.label'),
           description: tn('subnav.customJourneys.desc'),
           href: '/routes#custom',
@@ -387,7 +382,7 @@ export default async function LocaleLayout({
     },
     {
       id: 'small-groups',
-      label: tn('smallGroups'),
+      label: tn('smallGroupTours'),
       children: [
         {
           label: tn('subnav.smallGroupsOverview.label'),

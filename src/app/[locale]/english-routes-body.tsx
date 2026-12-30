@@ -8,20 +8,16 @@ import '../private-car-detail-extra.css';
 import './small-groups/small-groups.css';
 
 /**
- * Private Trips hub — shared by all four locales at `/<locale>/routes`.
+ * Private Tours hub — shared by all four locales at `/<locale>/routes`.
  *
- * Western Sichuan is a category inside Private Trips, not a parallel business
- * line. Small Groups have their own independent page at `/<locale>/small-groups`
- * and are never listed as private products here.
+ * Three categories inside one business line:
+ *   A. Chengdu Day Tours               (#day-trips)
+ *   B. Western Sichuan Private Tours   (#western-sichuan)
+ *   C. Custom Private Tours            (#custom)
  *
- * Categories:
- *   A. Chengdu Day Trips                  (#day-trips)
- *   B. Western Sichuan Private Journeys   (#western-sichuan)
- *   C. Short Private Getaways             (#short-getaways)
- *   D. Custom Private Journeys            (#custom)
- *
- * The only Private Car & Driver reference on this page is one short
- * cross-link at the foot; the service itself lives on its own page.
+ * Private Car & Driver and Small Group Tours are separate business lines;
+ * each gets one short cross-entry at the foot of this page, never a repeated
+ * service block.
  */
 
 type Idea = { tag: string; title: string; text: string };
@@ -46,7 +42,7 @@ const WEST_IDEA_IMAGES: (string | undefined)[] = [
   '/images/g318-hairpins.jpg?v=2', // Longer Western Sichuan Routes — G318 hairpins
 ];
 
-const SECTION_IDS = ['day-trips', 'western-sichuan', 'short-getaways', 'custom'] as const;
+const SECTION_IDS = ['day-trips', 'western-sichuan', 'custom'] as const;
 
 export default async function EnglishRoutesBody({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'routesIndexEn' });
@@ -57,17 +53,20 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
   const dayIdeas = (t.raw('dayTrips.cards') as Idea[]) ?? [];
   const westIdeas = (t.raw('westernSichuan.cards') as Idea[]) ?? [];
   const customPoints = (t.raw('custom.points') as string[]) ?? [];
-
-  const xiling = privateTours.find((r) => r.key === 'xiling');
-  const guergou = privateTours.find((r) => r.key === 'guergouBipenggou');
-  const shortCopy = t.raw('shortGetaways') as {
+  const sg = t.raw('smallGroup') as {
     eyebrow: string;
     title: string;
     subtitle: string;
     cta: string;
-    productLink: string;
+  };
+
+  const xiling = privateTours.find((r) => r.key === 'xiling');
+  const guergou = privateTours.find((r) => r.key === 'guergouBipenggou');
+  const featured = t.raw('westernSichuan.featured') as {
+    title: string;
+    subtitle: string;
+    cta: string;
     caption: string;
-    ctaLabel: string;
   };
   const cardsByKey = (t.raw('westernSichuan.cardsByKey') as Record<string, { text: string }>) ?? {};
 
@@ -89,7 +88,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         </div>
       </header>
 
-      {/* A — CHENGDU DAY TRIPS */}
+      {/* A — CHENGDU DAY TOURS */}
       <section id="day-trips" className="cj-en-r-sec">
         <div className="cj-en-r-wrap">
           <div className="cj-en-r-head">
@@ -111,7 +110,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
                   title={idea.title}
                   text={idea.text}
                   image={image}
-                  caption={image ? shortCopy.caption : undefined}
+                  caption={image ? featured.caption : undefined}
                   href={whatsappLink(WA_INQUIRY.dayTrip)}
                   external
                   cta={t('dayTrips.cta')}
@@ -125,9 +124,9 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
                 title={t('dayTrips.productLink')}
                 text={cardsByKey[xiling.key]?.text ?? ''}
                 image={xiling.image}
-                caption={shortCopy.caption}
+                caption={featured.caption}
                 href={`/${locale}/routes/${xiling.slug}`}
-                cta={shortCopy.ctaLabel}
+                cta={featured.cta}
               />
             )}
           </div>
@@ -145,7 +144,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         </div>
       </section>
 
-      {/* B — WESTERN SICHUAN PRIVATE TRIPS */}
+      {/* B — WESTERN SICHUAN PRIVATE TOURS */}
       <section id="western-sichuan" className="cj-en-r-sec cj-en-r-sec--cream">
         <div className="cj-en-r-wrap">
           <div className="cj-en-r-head">
@@ -166,13 +165,24 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
                   title={idea.title}
                   text={idea.text}
                   image={image}
-                  caption={image ? shortCopy.caption : undefined}
+                  caption={image ? featured.caption : undefined}
                   href={whatsappLink(WA_INQUIRY.westernSichuan)}
                   external
                   cta={t('westernSichuan.cta')}
                 />
               );
             })}
+            {guergou && (
+              <PrivateTripCard
+                tag={tr(`${guergou.key}.duration` as any)}
+                title={tr(`${guergou.key}.name` as any)}
+                text={cardsByKey[guergou.key]?.text ?? ''}
+                image={guergou.image}
+                caption={featured.caption}
+                href={`/${locale}/routes/${guergou.slug}`}
+                cta={featured.cta}
+              />
+            )}
           </div>
 
           <div className="cj-en-r-actions">
@@ -188,45 +198,7 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         </div>
       </section>
 
-      {/* C — SHORT GETAWAYS (2–3 days) */}
-      <section id="short-getaways" className="cj-en-r-sec">
-        <div className="cj-en-r-wrap">
-          <div className="cj-en-r-head">
-            <div>
-              <p className="cj-en-r-eyebrow">{shortCopy.eyebrow}</p>
-              <h2 className="cj-en-r-display">{shortCopy.title}</h2>
-            </div>
-            <p className="cj-en-r-side">{shortCopy.subtitle}</p>
-          </div>
-
-          {guergou && (
-            <div className="cj-en-r-productgrid">
-              <PrivateTripCard
-                tag={tr(`${guergou.key}.duration` as any)}
-                title={tr(`${guergou.key}.name` as any)}
-                text={cardsByKey[guergou.key]?.text ?? ''}
-                image={guergou.image}
-                caption={shortCopy.caption}
-                href={`/${locale}/routes/${guergou.slug}`}
-                cta={shortCopy.ctaLabel}
-              />
-            </div>
-          )}
-
-          <div className="cj-en-r-actions">
-            <a
-              href={whatsappLink(WA_INQUIRY.westernSichuan)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cj-en-r-btn cj-en-r-btn--dark"
-            >
-              {shortCopy.cta} <span aria-hidden>→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* D — CUSTOM PRIVATE JOURNEYS */}
+      {/* C — CUSTOM PRIVATE TOURS */}
       <section id="custom" className="cj-en-r-custom">
         <div className="cj-en-r-wrap cj-en-r-custom-grid">
           <div>
@@ -277,16 +249,22 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
         </div>
       </section>
 
-      {/* One short cross-entry only: Private Car & Driver is a separate service. */}
+      {/* Two short cross-entries only: separate business lines, no repeated service blocks. */}
       <section id="private-car-driver" className="cj-en-r-crosslink">
         <div className="cj-en-r-wrap">
-          <p className="cj-en-r-eyebrow">{tia('privateTrips.distinction.title')}</p>
+          <p className="cj-en-r-eyebrow">{tia('privateTours.distinction.title')}</p>
           <div className="cj-en-r-actions">
             <Link
               href={`/${locale}/routes/${charterRoute.slug}`}
               className="cj-en-r-link"
             >
-              {tia('privateTrips.serviceNote')} <span aria-hidden>→</span>
+              {tia('privateTours.serviceNote')} <span aria-hidden>→</span>
+            </Link>
+          </div>
+          <p className="cj-en-r-eyebrow" style={{ marginTop: 28 }}>{sg.title}</p>
+          <div className="cj-en-r-actions">
+            <Link href={`/${locale}/small-groups`} className="cj-en-r-link">
+              {sg.cta} <span aria-hidden>→</span>
             </Link>
           </div>
         </div>

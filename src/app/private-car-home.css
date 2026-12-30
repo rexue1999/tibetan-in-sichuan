@@ -2,8 +2,8 @@
    Homepage — Premium Private Car & Driver positioning (all four locales).
 
    Nine sections, ordered strictly around the core acquisition business:
-   Hero → Vehicles → Included → Why → Popular Routes → Private Trips →
-   Small Groups → FAQ → Final CTA. Scoped under `.cj-pc-*` so no styles leak
+   Hero → Vehicles → Included → Why → Popular Routes → Private Tours →
+   Small Group Tours → FAQ → Final CTA. Scoped under `.cj-pc-*` so no styles leak
    into inner pages; base tokens come from home.css / english-private-car.css.
    ========================================================================= */
 
@@ -348,7 +348,7 @@
   color: var(--brick);
 }
 
-/* ── 6 / 7. PRIVATE TRIPS & SMALL GROUPS ─────────────────────────────────── */
+/* ── 6 / 7. PRIVATE TOURS & SMALL GROUP TOURS ─────────────────────────────────── */
 .cj-pc-split {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;

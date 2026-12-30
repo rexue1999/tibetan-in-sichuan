@@ -1,13 +1,13 @@
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import EnglishRoutesBody from '../english-routes-body';
-import { charterRoute, privateTours } from '../../../content/routes';
+import { privateTours } from '../../../content/routes';
 import { SITE_URL, ogLocale, buildLocalizedAlternates } from '../../../lib/seo';
 
 /**
- * Private Trips hub — shared by all locales. The five categories (Chengdu Day
- * Trips, Western Sichuan Trips, Short Getaways, Custom Journeys and Private
- * Car & Driver) are rendered by `EnglishRoutesBody`; all copy lives in
- * `messages/*.json`. Small Groups live on their own `/small-groups` page.
+ * Private Tours hub — shared by all locales. Three categories (Chengdu Day
+ * Tours, Western Sichuan Private Tours and Custom Private Tours) are rendered
+ * by `EnglishRoutesBody`; all copy lives in `messages/*.json`. Private Car &
+ * Driver and Small Group Tours live on their own pages.
  */
 
 export async function generateMetadata({
@@ -64,25 +64,22 @@ export default async function RoutesIndexPage({
       {
         '@type': 'ListItem',
         position: 2,
-        name: tr('labels.privateTrips' as any),
+        name: tr('labels.privateTours' as any),
         item: `${SITE_URL}/${locale}/routes`,
       },
     ],
   };
 
-  // An ItemList tells crawlers this is a curated collection of private
-  // products, not a set of unrelated links. Small-group trips are listed on
-  // their own /small-groups page.
+  // An ItemList tells crawlers this is a curated collection of Private Tours
+  // products. Private Car & Driver and Small Group Tours have separate pages.
   const listJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    itemListElement: [charterRoute, ...privateTours].map((route, i) => ({
+    itemListElement: privateTours.map((route, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       url: `${SITE_URL}/${locale}/routes/${route.slug}`,
-      name: route.kind === 'private-tour'
-        ? ((messages as any).privateTours?.[route.key]?.name ?? tr(`${route.key}.name` as any))
-        : tr(`${route.key}.name` as any),
+      name: (messages as any).privateTours?.[route.key]?.name ?? tr(`${route.key}.name` as any),
     })),
   };
 

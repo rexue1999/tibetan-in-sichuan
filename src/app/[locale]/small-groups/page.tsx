@@ -9,7 +9,7 @@ import './small-groups.css';
 
 /**
  * Independent Small Groups page — shared group travel, kept separate from
- * Private Trips in navigation, content, pricing model and quotes.
+ * Private Tours in navigation, content, pricing model and quotes.
  *
  * The three real small-group itineraries keep their existing URLs under
  * /<locale>/routes/<slug>; this page is their dedicated business-line entry.
@@ -100,7 +100,7 @@ export default async function SmallGroupsPage({
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: tr('labels.home' as any), item: `${SITE_URL}/${locale}` },
-      { '@type': 'ListItem', position: 2, name: tn('smallGroups'), item: `${SITE_URL}/${locale}/small-groups` },
+      { '@type': 'ListItem', position: 2, name: tn('smallGroupTours'), item: `${SITE_URL}/${locale}/small-groups` },
     ],
   };
   const listJsonLd = {
@@ -128,7 +128,7 @@ export default async function SmallGroupsPage({
         </div>
       </header>
 
-      {/* Business-line definition + explicit contrast with Private Trips */}
+      {/* Business-line definition + explicit contrast with Private Tours */}
       <section className="cj-en-r-sec cj-sg-def">
         <div className="cj-en-r-wrap">
           <p className="cj-en-r-eyebrow">{sg.definitionLabel}</p>

@@ -14,8 +14,8 @@ import '../private-car-home.css';
  *
  * Nine sections in conversion order:
  *   1. Hero                  2. Our Premium Vehicles   3. What's Included
- *   4. Why Choose Us         5. Popular Routes         6. Private Trips
- *   7. Small Groups          8. FAQ                    9. Final CTA
+ *   4. Why Choose Us         5. Popular Routes         6. Private Tours
+ *   7. Small Group Tours     8. FAQ                    9. Final CTA
  *
  * Detailed Tibetan-region geography and travel guides remain on /guides,
  * never as long-form essays on this page.
@@ -234,23 +234,23 @@ export default async function EnglishHome({ locale }: { locale: string }) {
         </div>
       </section>
 
-      {/* 6 — PRIVATE TRIPS (value-added complete itineraries) */}
-      <section id="private-trips" className="cj-pc-sec cj-pc-sec--paper scroll-mt-16">
+      {/* 6 — PRIVATE TOURS (value-added complete itineraries) */}
+      <section id="private-tours" className="cj-pc-sec cj-pc-sec--paper scroll-mt-16">
         <div className="cj-wrap cj-pc-split">
           <div>
-            <p className="cj-eyebrow">{t('privateTrips.eyebrow')}</p>
-            <h2 className="cj-display">{t('privateTrips.title')}</h2>
-            <p>{t('privateTrips.text')}</p>
+            <p className="cj-eyebrow">{t('privateTours.eyebrow')}</p>
+            <h2 className="cj-display">{t('privateTours.title')}</h2>
+            <p>{t('privateTours.text')}</p>
             <div className="cj-pc-btn-row">
               <Link href={`/${locale}/routes`} className="cj-btn cj-btn-dark">
-                {t('privateTrips.cta')} <span aria-hidden>→</span>
+                {t('privateTours.cta')} <span aria-hidden>→</span>
               </Link>
               <Link href={`/${locale}/routes/${charterRoute.slug}`} className="cj-pc-r-link">
-                {t('privateTrips.carCta')} <span aria-hidden>→</span>
+                {t('privateTours.carCta')} <span aria-hidden>→</span>
               </Link>
             </div>
           </div>
-          <div className="cj-pc-contrast">{t('privateTrips.contrast')}</div>
+          <div className="cj-pc-contrast">{t('privateTours.contrast')}</div>
         </div>
       </section>
 
@@ -258,13 +258,13 @@ export default async function EnglishHome({ locale }: { locale: string }) {
       <section id="small-groups" className="cj-pc-sec cj-pc-sec--cream scroll-mt-16">
         <div className="cj-wrap cj-pc-small">
           <div>
-            <p className="cj-eyebrow">{t('smallGroups.eyebrow')}</p>
-            <h2 className="cj-display">{t('smallGroups.title')}</h2>
-            <p>{t('smallGroups.text')}</p>
+            <p className="cj-eyebrow">{t('smallGroupTours.eyebrow')}</p>
+            <h2 className="cj-display">{t('smallGroupTours.title')}</h2>
+            <p>{t('smallGroupTours.text')}</p>
           </div>
           <div className="cj-pc-btn-row">
             <Link href={`/${locale}/small-groups`} className="cj-btn cj-btn-outline">
-              {t('smallGroups.cta')} <span aria-hidden>→</span>
+              {t('smallGroupTours.cta')} <span aria-hidden>→</span>
             </Link>
           </div>
         </div>

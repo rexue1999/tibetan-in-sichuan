@@ -66,6 +66,7 @@ export default async function PrivateTourDetail({
     boundaries: t('labels.boundaries' as any),
     related: t('labels.related' as any),
     duration: t('labels.duration' as any),
+    suggestedDuration: t('labels.suggestedDuration' as any),
     quote: t('labels.quote' as any),
     allTrips: t('labels.allTrips' as any),
     pricingLabel: tr('labels.price' as any),
@@ -124,6 +125,7 @@ export default async function PrivateTourDetail({
             <h2>{labels.basicInfo}</h2>
             <span className="kicker">{p.duration}</span>
           </div>
+          <p className="cj-pt-duration-note">{labels.suggestedDuration}</p>
           <p className="cj-pt-note">{p.suitableFor}</p>
           <div className="cj-pt-vehicles" style={{ marginTop: 20 }}>
             {p.vehicles.map((v) => (

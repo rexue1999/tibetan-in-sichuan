@@ -1,10 +1,10 @@
 import Link from 'next/link';
 
 /**
- * Single product card for the entire Private Trips catalog.
+ * Single product card for the entire Private Tours catalog.
  *
  * Every category on `/<locale>/routes` (Chengdu Day Trips, Western Sichuan
- * Private Journeys, Short Private Getaways) renders this same component: one
+ * Western Sichuan Private Tours, Custom Private Tours) renders this same component: one
  * 4:3 media slot, one tag/title/description/caption/CTA stack, one clickable
  * surface. Named itineraries link to their detail page; route ideas without a
  * published itinerary open a prefilled WhatsApp inquiry, so no card is a

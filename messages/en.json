@@ -9,9 +9,9 @@
     "about": "About",
     "reviews": "Reviews",
     "three": "Three Tibets",
-    "privateTrips": "Private Trips",
+    "privateTours": "Private Tours",
     "westernSichuan": "Western Sichuan",
-    "smallGroups": "Small Groups",
+    "smallGroupTours": "Small Group Tours",
     "quote": "Get a Quote",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
@@ -20,32 +20,28 @@
     "footerNav": "More",
     "subnav": {
       "overview": {
-        "label": "Private Trips Overview",
-        "desc": "All private journeys, grouped by category"
+        "label": "Private Tours Overview",
+        "desc": "Chengdu day tours, Western Sichuan private tours and custom private tours"
       },
       "dayTrips": {
-        "label": "Chengdu Day Trips",
-        "desc": "One-day private trips around Chengdu"
+        "label": "Chengdu Day Tours",
+        "desc": "Dujiangyan, Qingcheng Mountain, Panda Base, Xiling and city days from Chengdu"
       },
       "westernSichuanTrips": {
-        "label": "Western Sichuan Private Journeys",
-        "desc": "Multi-day private journeys into the highlands"
-      },
-      "shortGetaways": {
-        "label": "Short Private Getaways",
-        "desc": "2–3 day private escapes, including Guergou & Bipenggou"
+        "label": "Western Sichuan Private Tours",
+        "desc": "Siguniang, Tagong, Danba, Seda, Guergou & Bipenggou and longer highland routes"
       },
       "customJourneys": {
-        "label": "Custom Private Journeys",
-        "desc": "A private route designed around your dates and interests"
+        "label": "Custom Private Tours",
+        "desc": "A private tour designed around your dates, interests and group"
       },
       "privateCarDriver": {
         "label": "Private Car & Driver",
         "desc": "Premium SUV and MPV, private vehicle and driver by the day"
       },
       "smallGroupsOverview": {
-        "label": "Small Groups Overview",
-        "desc": "Shared journeys with other travellers"
+        "label": "Small Group Tours Overview",
+        "desc": "Shared tours with other travellers"
       },
       "smallGroupsWestern": {
         "label": "Western Sichuan Small Group Tours",
@@ -524,10 +520,10 @@
       "relatedEyebrow": "More ways to travel",
       "relatedTitle": "Related Experiences",
       "relatedCta": "Explore",
-      "privateTrips": "Private Trips",
-      "smallGroups": "Small Groups",
-      "chengduDayTrips": "Chengdu Day Trips",
-      "shortGetaways": "Short Private Getaways"
+      "privateTours": "Private Tours",
+      "smallGroupTours": "Small Group Tours",
+      "chengduDayTours": "Chengdu Day Tours",
+      "westernSichuanPrivateTours": "Western Sichuan Private Tours"
     },
     "indexTitle": "Private car journeys and small-group trips from Chengdu",
     "indexSubtitle": "Private Car & Driver is our main service: a private vehicle for your group only, with an English-speaking driver. We also offer a small selection of shared group experiences, offered separately from our private car service.",
@@ -2219,7 +2215,7 @@
       ],
       "driverLabel": "Your driver's role",
       "driverStatement": "Your driver provides English-language communication and practical assistance during the journey. A driver is not automatically a professional tour guide, so detailed sightseeing commentary is not guaranteed.",
-      "groupLabel": "Small groups & professional guides",
+      "groupLabel": "Small Group Tours & professional guides",
       "groupStatement": "Our small-group experiences have their own trip arrangements. For private journeys, a professional English-speaking guide can be arranged separately on request.",
       "cta": "See rates & inclusions",
       "ctaRoutes": "Browse all routes"
@@ -2300,11 +2296,11 @@
     "aboutDesc": "Meet the Chengdu team behind our premium private transportation and private tours. English-speaking drivers, carefully selected premium vehicles and flexible local itineraries.",
     "reviewsTitle": "Traveller Reviews - Chengdu Journeys Sichuan & Tibet Tours",
     "reviewsDesc": "Read what travellers say about our small-group journeys from Chengdu into the Tibetan highlands of Western Sichuan. Verified guest feedback.",
-    "routesIndexTitle": "Private Trips in Sichuan & Premium Private Transportation | Chengdu Journeys",
-    "routesIndexDesc": "Private journeys arranged exclusively for you: Chengdu day trips, Xiling Snow Mountain, Guergou Hot Springs & Bipenggou, Western Sichuan private tours, custom journeys and Private Car & Driver. Written quote before you book.",
+    "routesIndexTitle": "Private Tours in Sichuan & Private Car & Driver | Chengdu Journeys",
+    "routesIndexDesc": "Private tours in Sichuan: Chengdu day tours, Xiling Snow Mountain, Siguniang Mountain, Guergou & Bipenggou, Western Sichuan private tours and custom private tours. Written quote before you book.",
     "permitPageTitle": "Tibet Without a Permit: What You Can and Cannot Do",
     "permitPageDesc": "The Tibet Autonomous Region needs a permit, a licensed guide and a fixed itinerary. Two of Tibet’s three regions do not. What that means in practice.",
-    "smallGroupsTitle": "Small Groups in Sichuan — Shared Small-Group Tours from Chengdu | Chengdu Journeys",
+    "smallGroupsTitle": "Small Group Tours in Sichuan — Shared Tours from Chengdu | Chengdu Journeys",
     "smallGroupsDesc": "Shared small-group journeys from Chengdu: Tibetan culture walks, Western Sichuan highland roads and Tibetan nomad homestays. Small-group trips with dates and availability confirmed individually."
   },
   "permit": {
@@ -2769,7 +2765,7 @@
           "cta": "Plan a multi-day trip"
         },
         {
-          "title": "Custom Private Journeys",
+          "title": "Custom Private Tours",
           "text": "Have a route in mind, or none at all? Share your dates, interests and pace, and we'll design a private itinerary around them.",
           "cta": "Design my journey"
         }
@@ -2813,27 +2809,27 @@
       "cta": "Ask about this route",
       "cards": [
         {
-          "tag": "Idea for 1 day",
+          "tag": "1 Day",
           "title": "Dujiangyan & Qingcheng Mountain",
           "text": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
         },
         {
-          "tag": "Idea for 2–3 days",
+          "tag": "2–3 Days",
           "title": "Siguniang Mountain",
           "text": "Four Maidens, alpine valleys and a highland overnight."
         },
         {
-          "tag": "Idea for 3–4 days",
+          "tag": "3–4 Days",
           "title": "Tagong & Xinduqiao",
           "text": "Grasslands, a golden monastery and the photogenic road between."
         },
         {
-          "tag": "Idea for 3–5 days",
+          "tag": "3–5 Days",
           "title": "Danba",
           "text": "Tibetan stone towers and deep river valleys on the road west."
         },
         {
-          "tag": "Idea for 4+ days",
+          "tag": "4+ Days",
           "title": "Western Sichuan multi-day trips",
           "text": "Combine Siguniang, Tagong, Xinduqiao, Danba and beyond at your own pace."
         }
@@ -2847,7 +2843,7 @@
       "cta": "See group experiences"
     },
     "finalCta": {
-      "label": "Plan your private trip",
+      "label": "Plan your private tour",
       "title": "Tell us where you want to go.",
       "text": "Send your dates, group size and rough route on WhatsApp. We'll reply with a recommended vehicle, a suggested itinerary and a written quote.",
       "primary": "Get a Quote",
@@ -2856,37 +2852,35 @@
   },
   "routesIndexEn": {
     "hero": {
-      "eyebrow": "Private Trips",
-      "title": "Private Journeys in Sichuan",
-      "subtitle": "Discover Sichuan through privately arranged journeys designed around your interests, schedule and group size.",
-      "rate": "Each private trip is quoted individually based on your itinerary, group size, vehicle requirements and requested travel arrangements.",
+      "eyebrow": "Private Tours",
+      "title": "Private Tours in Sichuan",
+      "subtitle": "Explore Sichuan through privately arranged tours designed around your interests, travel dates and group size.",
+      "rate": "Each private tour is quoted individually based on your itinerary, group size, vehicle requirements and requested travel arrangements.",
       "navLabel": "Jump to a trip type",
       "nav": [
-        "Chengdu Day Trips",
-        "Western Sichuan Private Journeys",
-        "Short Private Getaways",
-        "Custom Private Journeys"
+        "Chengdu Day Tours",
+        "Western Sichuan Private Tours",
+        "Custom Private Tours"
       ]
     },
     "dayTrips": {
-      "eyebrow": "Private Trips",
-      "title": "Chengdu Day Trips",
-      "subtitle": "A private vehicle and driver for your group only, on your timetable. Pickup and drop-off in downtown Chengdu, as confirmed in your quote.",
+      "eyebrow": "Private Tours",
+      "title": "Chengdu Day Tours",
+      "subtitle": "Ancient irrigation works, giant pandas, tea-house courtyards and alpine snow views — private day tours from Chengdu, arranged around your interests and timetable.",
       "cta": "Request a Quote",
-      "detail": "Private Car & Driver details",
       "cards": [
         {
-          "tag": "Idea for 1 day",
+          "tag": "1 Day",
           "title": "Dujiangyan & Qingcheng Mountain",
           "text": "The ancient irrigation system, the Taoist mountain and a relaxed return to Chengdu."
         },
         {
-          "tag": "Idea for 1 day",
+          "tag": "1 Day",
           "title": "Chengdu Panda Base",
           "text": "An early start for a quieter visit, with the rest of the day shaped around your pace."
         },
         {
-          "tag": "Idea for 1 day",
+          "tag": "1 Day",
           "title": "Chengdu at Your Pace",
           "text": "Temples, tea houses, local streets and alleys — a private car makes a slow city day easy."
         }
@@ -2894,34 +2888,33 @@
       "productLink": "Xiling Snow Mountain Private Day Trip"
     },
     "westernSichuan": {
-      "eyebrow": "Private Trips",
-      "title": "Western Sichuan Private Journeys",
-      "subtitle": "A Western Sichuan private tour is a multi-day journey into the highlands, with a vehicle and driver matched to your group. Tell us your dates and pace, and we will propose a route around them.",
+      "eyebrow": "Private Tours",
+      "title": "Western Sichuan Private Tours",
+      "subtitle": "Highland valleys, Tibetan villages, hot springs and mountain roads — multi-day private tours across western Sichuan, shaped around your dates and pace.",
       "cta": "Request a Quote",
-      "detail": "Private Car & Driver details",
       "cards": [
         {
-          "tag": "Idea for 2–3 days",
+          "tag": "1 Day",
           "title": "Siguniang Mountain",
           "text": "Four Maidens, alpine valleys and a highland overnight."
         },
         {
-          "tag": "Idea for 3–4 days",
+          "tag": "2–3 Days",
           "title": "Tagong & Xinduqiao",
           "text": "Grasslands, a golden monastery and the photogenic road between."
         },
         {
-          "tag": "Idea for 3–5 days",
+          "tag": "3–4 Days",
           "title": "Danba",
           "text": "Tibetan stone towers and deep river valleys on the road west."
         },
         {
-          "tag": "Idea for 4–5 days",
+          "tag": "3–5 Days",
           "title": "Seda / Larung Gar",
           "text": "Highland monastery valleys and mountain views in Seda, subject to current access rules and reservations."
         },
         {
-          "tag": "Idea for 4+ days",
+          "tag": "4–5 Days",
           "title": "Longer Western Sichuan Routes",
           "text": "Combine Siguniang, Tagong, Xinduqiao, Danba and beyond at your own pace."
         }
@@ -2929,7 +2922,7 @@
       "featured": {
         "title": "Featured private tours",
         "subtitle": "Named private itineraries in western Sichuan, quoted for your dates and group.",
-        "cta": "View itinerary",
+        "cta": "View Itinerary",
         "caption": "Illustrative scenery image."
       },
       "cardsByKey": {
@@ -2942,9 +2935,9 @@
       }
     },
     "custom": {
-      "eyebrow": "Private Trips",
-      "title": "Custom Private Journeys",
-      "subtitle": "Have a route in mind, or none at all? Share your dates, interests, group size and pace, and we will design a private journey around them.",
+      "eyebrow": "Private Tours",
+      "title": "Custom Private Tours",
+      "subtitle": "Have a route in mind, or none at all? Share your dates, interests, group size and pace, and we will design a private tour around them. Accommodation, a professional guide and other travel services can be arranged on request.",
       "points": [
         "Tell us your travel dates and how many days you have.",
         "Share your group size, luggage and the places you have in mind.",
@@ -2954,25 +2947,16 @@
     },
     "smallGroup": {
       "eyebrow": "A different way to travel",
-      "title": "Looking for a shared small-group trip?",
-      "subtitle": "Small Groups are shared with other travellers and priced per person where confirmed, separately from Private Trips.",
-      "cta": "Explore Small Groups"
+      "title": "Looking for a Small Group Tour?",
+      "subtitle": "Small Group Tours are shared with other travellers and priced per person where confirmed, separately from Private Tours.",
+      "cta": "Explore Small Group Tours"
     },
     "finalCta": {
       "eyebrow": "Still deciding?",
-      "title": "Request a Private Trip Quote",
-      "text": "Share your dates, group size and where you would like to go. We will prepare a written quote for your private journey.",
+      "title": "Request a Private Tour Quote",
+      "text": "Share your dates, group size and where you would like to go. We will prepare a written quote for your private tour.",
       "primary": "Request a Quote",
       "secondary": "Book a trip"
-    },
-    "shortGetaways": {
-      "eyebrow": "Private Trips",
-      "title": "Short Private Getaways",
-      "subtitle": "Two-to-three-day private journeys when you have a little more time than a day trip, arranged around your dates and group.",
-      "cta": "Request a Quote",
-      "productLink": "Guergou Hot Springs & Bipenggou 2-Day Private Tour",
-      "caption": "Illustrative scenery image.",
-      "ctaLabel": "View itinerary"
     }
   },
   "privateCarFaq": {
@@ -3473,14 +3457,15 @@
       "vehicleNote": "Vehicle confirmation",
       "pricing": "Quote & booking",
       "boundaries": "Important details",
-      "related": "Other private journeys",
+      "related": "Other private tours",
       "duration": "Duration",
       "quote": "Request a Quote",
       "allTrips": "All trips",
       "basicInfo": "Trip at a glance",
       "included": "What's Included",
       "notIncluded": "What's Not Included",
-      "faq": "FAQ"
+      "faq": "FAQ",
+      "suggestedDuration": "Suggested duration."
     },
     "xiling": {
       "name": "Xiling Snow Mountain Private Day Trip",
@@ -3660,49 +3645,43 @@
     }
   },
   "ia": {
-    "privateTrips": {
-      "definition": "Private journeys arranged exclusively for you, your family or your own group, with a dedicated vehicle and flexible itinerary.",
+    "privateTours": {
+      "definition": "Privately arranged tours in Sichuan, built around the places you want to see, your travel dates and your group. Accommodation, a professional guide and other travel services can be arranged on request.",
       "points": [
-        "Exclusive vehicle for your own group.",
-        "Flexible itinerary shaped around your interests.",
-        "Dates arranged according to your requirements.",
-        "Pricing normally based on the vehicle or private itinerary."
+        "Itineraries shaped around your destinations, interests and pace.",
+        "Dates arranged around your travel schedule and group size.",
+        "Accommodation, a professional guide and other travel services arranged on request, never assumed by default.",
+        "Quoted individually for your dates and arrangements."
       ],
       "categories": [
         {
           "eyebrow": "A · 1 day",
-          "title": "Chengdu Day Trips",
-          "text": "Dujiangyan, Qingcheng Mountain, Xiling Snow Mountain and other private one-day trips from Chengdu.",
+          "title": "Chengdu Day Tours",
+          "text": "Dujiangyan, Qingcheng Mountain, Chengdu Panda Base, Chengdu at Your Pace and Xiling Snow Mountain.",
           "href": "/routes#day-trips"
         },
         {
           "eyebrow": "B · Multi-day",
-          "title": "Western Sichuan Private Journeys",
-          "text": "Private highland journeys around Siguniang Mountain, Tagong, Xinduqiao, Danba and Seda / Larung Gar.",
+          "title": "Western Sichuan Private Tours",
+          "text": "Siguniang Mountain, Tagong & Xinduqiao, Danba, Seda / Larung Gar, Guergou & Bipenggou and longer highland routes.",
           "href": "/routes#western-sichuan"
         },
         {
-          "eyebrow": "C · 2–3 days",
-          "title": "Short Private Getaways",
-          "text": "Short private escapes such as the Guergou Hot Springs & Bipenggou 2-Day Private Tour.",
-          "href": "/routes#short-getaways"
-        },
-        {
-          "eyebrow": "D · Tailor-made",
-          "title": "Custom Private Journeys",
-          "text": "Tell us your dates, group size, interests and budget for a private itinerary designed around you.",
+          "eyebrow": "C · Tailor-made",
+          "title": "Custom Private Tours",
+          "text": "Tell us your dates, group size, interests and budget for a private tour designed around you.",
           "href": "/routes#custom"
         }
       ],
-      "serviceNote": "Explore our Private Car & Driver Service.",
+      "serviceNote": "Explore Private Car & Driver.",
       "distinction": {
         "title": "Need a vehicle and driver only?",
         "carTitle": "Private Car & Driver",
         "carText": "You already know where you want to go and mainly need a private vehicle and driver.",
         "carCta": "Private Car & Driver details",
-        "tripsTitle": "Private Trips",
+        "tripsTitle": "Private Tours",
         "tripsText": "You want us to help plan the complete itinerary, with accommodation, a professional guide and other travel services arranged on request.",
-        "tripsCta": "Explore Private Trips"
+        "tripsCta": "Explore Private Tours"
       }
     },
     "smallGroups": {
@@ -3717,10 +3696,10 @@
     },
     "comparison": {
       "eyebrow": "Two ways to travel",
-      "title": "Private Trips vs Small Groups",
+      "title": "Private Tours vs Small Group Tours",
       "subtitle": "Two distinct ways to explore Sichuan. Choose the one that fits how you want to travel.",
-      "colPrivate": "Private Trips",
-      "colSmall": "Small Groups",
+      "colPrivate": "Private Tours",
+      "colSmall": "Small Group Tours",
       "rows": [
         {
           "label": "Who travels",
@@ -3746,16 +3725,16 @@
     },
     "home": {
       "privateEyebrow": "Exclusive private travel",
-      "privateTitle": "Private Trips",
-      "privateIntro": "Explore Sichuan with your own private vehicle, flexible itineraries and journeys arranged around your interests.",
-      "privateCta": "Explore Private Trips",
+      "privateTitle": "Private Tours",
+      "privateIntro": "Explore Sichuan’s mountain valleys, ancient towns, temples and wildlife through private tours arranged around your interests, dates and group size.",
+      "privateCta": "Explore Private Tours",
       "smallEyebrow": "Shared group travel",
-      "smallTitle": "Small Groups",
-      "smallIntro": "Discover Sichuan with other travellers through carefully arranged small-group experiences.",
-      "smallCta": "Explore Small Groups",
+      "smallTitle": "Small Group Tours",
+      "smallIntro": "Discover Sichuan with other travellers through carefully arranged small-group tours.",
+      "smallCta": "Explore Small Group Tours",
       "transportEyebrow": "Premium Private Transportation",
       "transportTitle": "Premium vehicles, private driver",
-      "transportIntro": "Carefully selected premium vehicles with a private driver for your group only — the foundation of every Private Trip.",
+      "transportIntro": "Carefully selected premium vehicles with a private driver for your group only, available as a standalone service or as part of a Private Tour.",
       "transportCta": "Private Car & Driver details",
       "vehicles": [
         {
@@ -3774,10 +3753,10 @@
     },
     "smallGroupsPage": {
       "heroEyebrow": "Shared small-group journeys",
-      "heroTitle": "Small Groups",
+      "heroTitle": "Small Group Tours",
       "heroSubtitle": "Shared small-group journeys for travellers who want to explore Sichuan together with other guests. Different travellers join the same trip and share the vehicle and itinerary.",
       "heroNote": "Small-group trips with dates and availability confirmed individually.",
-      "definitionLabel": "How small groups work",
+      "definitionLabel": "How Small Group Tours work",
       "definition": "Shared small-group journeys for travellers who want to explore Sichuan together with other guests.",
       "points": [
         "Different travellers share the same trip.",
@@ -3797,7 +3776,7 @@
       "availabilityPoints": [
         "Per-person prices, group size and accommodation are shown on each trip page and confirmed in writing.",
         "Inclusions and exclusions follow each trip’s own listed details.",
-        "Want an exclusive vehicle and a fully flexible route instead? See Private Trips."
+        "Want an exclusive tour and a fully flexible route instead? See Private Tours."
       ],
       "ctaTitle": "Ask about a small-group trip",
       "ctaText": "Tell us which trip interests you and your preferred dates. We will confirm availability and the current per-person price.",
@@ -3805,10 +3784,10 @@
       "ctaSecondary": "Small-group enquiries",
       "backLabel": "Back to homepage",
       "cardNote": "Shared small-group trip",
-      "privateLink": "Prefer a private vehicle? Explore Private Trips →",
+      "privateLink": "Prefer a private tour? Explore Private Tours →",
       "comparisonTitle": "Not sure which fits?",
-      "comparisonText": "Private Trips are arranged exclusively for your own group; Small Groups are shared with other travellers.",
-      "comparisonLink": "Compare Private Trips and Small Groups →"
+      "comparisonText": "Private Tours are arranged exclusively for your own group; Small Group Tours are shared with other travellers.",
+      "comparisonLink": "Compare Private Tours and Small Group Tours →"
     }
   },
   "homePositioning": {
@@ -3935,19 +3914,19 @@
       ],
       "note": "Every route is private and customized. Daily driving is planned around the 300 km or 9-hour allowance, whichever comes first."
     },
-    "privateTrips": {
-      "eyebrow": "Private Trips",
-      "title": "Need a complete itinerary, not just a car?",
-      "text": "Multi-day private journeys and customized Western Sichuan itineraries. Accommodation and professional guide arrangements can be added on request.",
-      "contrast": "Private Car & Driver: you already know where you want to go and mainly need the vehicle and driver. Private Trips: we help plan the full itinerary and can further arrange accommodation, a professional guide and other travel services.",
-      "cta": "Explore Private Trips",
+    "privateTours": {
+      "eyebrow": "Private Tours",
+      "title": "Private Tours in Sichuan",
+      "text": "Complete privately arranged tours around Chengdu and Western Sichuan — Dujiangyan, Xiling Snow Mountain, Siguniang Mountain, Guergou & Bipenggou and more. Accommodation, a professional guide and other travel services can be arranged on request.",
+      "contrast": "Private Car & Driver: you already know where you want to go and mainly need the vehicle and driver. Private Tours: we help plan the full itinerary and can further arrange accommodation, a professional guide and other travel services on request.",
+      "cta": "Explore Private Tours",
       "carCta": "Private Car & Driver details"
     },
-    "smallGroups": {
-      "eyebrow": "Small Groups",
+    "smallGroupTours": {
+      "eyebrow": "Small Group Tours",
       "title": "Shared journeys with other travellers",
       "text": "A separate supplement to our private car service, with shared vehicles and itineraries. Dates and availability are confirmed individually.",
-      "cta": "Explore Small Groups"
+      "cta": "Explore Small Group Tours"
     },
     "finalCta": {
       "eyebrow": "Get a Quote",
