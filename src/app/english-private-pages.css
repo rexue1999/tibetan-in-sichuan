@@ -2091,3 +2091,319 @@
     overflow-wrap: anywhere;
   }
 }
+
+/* ============================================================================
+   Premium Value Upgrade — Private Car & Driver value modules
+   Restrained editorial styling on the existing paper/cream/ink/brick tokens.
+   ============================================================================ */
+
+/* ── WHY CHOOSE CHENGDU JOURNEYS ────────────────────────────────────────── */
+.cj-en-pc-why {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 88px 0;
+}
+
+.cj-en-pc-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.cj-en-pc-why-card {
+  padding: 26px 22px 28px;
+  background: #fcfbf8;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.cj-en-pc-why-card .num {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--brick);
+}
+
+.cj-en-pc-why-card h3 {
+  margin-top: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-en-pc-why-card p {
+  margin-top: 10px;
+  font-size: 13.2px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.cj-en-pc-why-note {
+  margin: 26px 0 0;
+  padding: 16px 20px;
+  border-left: 2px solid var(--brick);
+  background: rgba(140, 59, 46, 0.05);
+  font-size: 13px;
+  line-height: 1.75;
+  color: #4c463f;
+}
+
+/* ── OUR VEHICLE OPTIONS ────────────────────────────────────────────────── */
+.cj-en-pc-vehicles {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+  padding: 88px 0;
+}
+
+.cj-en-pc-vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.cj-en-pc-vehicle-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.cj-en-pc-vehicle-card .pic {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #e9e4dc;
+  overflow: hidden;
+}
+
+.cj-en-pc-vehicle-card .pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cj-en-pc-vehicle-card .pic .tag {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(18, 16, 14, 0.72);
+  color: #fff;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+}
+
+.cj-en-pc-vehicle-card .body {
+  padding: 24px 26px 28px;
+}
+
+.cj-en-pc-vehicle-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cj-en-pc-vehicle-card .model {
+  margin-top: 4px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.cj-en-pc-vehicle-card .price {
+  margin-top: 14px;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cj-en-pc-vehicle-card .suitable {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--brick);
+}
+
+.cj-en-pc-vehicle-card .specs {
+  margin: 20px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.cj-en-pc-vehicle-card .specs > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 38%) 1fr;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cj-en-pc-vehicle-card .specs dt {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cj-en-pc-vehicle-card .specs dd {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.cj-en-pc-vehicle-note {
+  margin: 22px 0 0;
+  max-width: 60em;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* ── MORE THAN JUST TRANSPORTATION ──────────────────────────────────────── */
+.cj-en-pc-more {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 88px 0;
+}
+
+.cj-en-pc-more-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.cj-en-pc-more-grid .cj-en-r-display {
+  margin-top: 16px;
+  max-width: 13em;
+}
+
+.cj-en-pc-more-copy p {
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: #3d3934;
+}
+
+.cj-en-pc-more-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.cj-en-pc-more-note {
+  margin-top: 24px !important;
+  padding: 16px 20px;
+  border-left: 2px solid var(--brick);
+  background: rgba(140, 59, 46, 0.05);
+  font-size: 12.8px !important;
+  line-height: 1.75;
+  color: #4c463f !important;
+}
+
+/* ── LOCAL KNOWLEDGE, BETTER JOURNEYS ───────────────────────────────────── */
+.cj-en-pc-local {
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+  padding: 88px 0;
+}
+
+.cj-en-pc-local-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.cj-en-pc-local-card {
+  padding: 24px 26px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--brick);
+  border-radius: 3px;
+}
+
+.cj-en-pc-local-card h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cj-en-pc-local-card p {
+  margin-top: 8px;
+  font-size: 13.4px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.cj-en-pc-local-note {
+  margin: 24px 0 0;
+  max-width: 64em;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* ── QUOTATION CHANNELS ─────────────────────────────────────────────────── */
+.cj-inq-channels,
+.cj-en-pc-final-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 20px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.cj-inq-channels a,
+.cj-en-pc-final-channels a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cj-en-pc-final-channels {
+  justify-content: center;
+  color: rgba(246, 243, 239, 0.72);
+}
+
+@media (max-width: 1020px) {
+  .cj-en-pc-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cj-en-pc-more-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 860px) {
+  .cj-en-pc-why,
+  .cj-en-pc-vehicles,
+  .cj-en-pc-more,
+  .cj-en-pc-local {
+    padding: 64px 0;
+  }
+  .cj-en-pc-why-grid,
+  .cj-en-pc-vehicle-grid,
+  .cj-en-pc-local-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .cj-en-pc-vehicles .cj-en-r-actions .cj-en-r-btn {
+    width: 100%;
+  }
+  .cj-en-pc-vehicle-card .specs > div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+}
+
+/* Avoid a single-character orphan on narrow CJK hero headings. */
+@media (max-width: 420px) {
+  .cj-en-pc-hero .cj-en-r-display {
+    font-size: 28px;
+  }
+}

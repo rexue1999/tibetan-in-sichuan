@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
-import { whatsappLink, WA_INQUIRY } from '../../content/company';
+import { CONTACT, whatsappLink, WA_INQUIRY } from '../../content/company';
 import { charterRoute, charterFeaturedTours } from '../../content/routes';
 import '../english-private-pages.css';
 import '../private-car-detail-extra.css';
@@ -38,7 +38,23 @@ type DetailedRoutes = {
   guidesTitle: string;
   guidesSubtitle: string;
   westernLink: string;
+  westernLinkHref: string;
 };
+type ValueItem = { title: string; text: string };
+type VehicleSpec = {
+  name: string;
+  model: string;
+  price: string;
+  suitable: string;
+  exterior: string;
+  interior: string;
+  seating: string;
+  luggage: string;
+  photo: string;
+  photoAlt: string;
+  photoTag: string;
+};
+type LocalRoute = { name: string; text: string };
 
 /** Guides that answer the questions these two routes raise most often. */
 const ROUTE_GUIDES = [
@@ -69,6 +85,35 @@ export default async function EnglishPrivateCharter({
   const steps = (t.raw('process.steps') as Step[]) ?? [];
   const ideas = (tp.raw('referenceRoutes.cards') as Idea[]) ?? [];
   const detailedRoutes = (t.raw('routes') as DetailedRoutes) ?? null;
+  const whyChoose = (t.raw('whyChoose') as {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    items: ValueItem[];
+    guideNote: string;
+  } | null) ?? null;
+  const vehicleOptions = (t.raw('vehicles') as {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    note: string;
+    cta: string;
+    labels: { exterior: string; interior: string; seating: string; luggage: string };
+    cards: VehicleSpec[];
+  } | null) ?? null;
+  const moreThan = (t.raw('moreThanTransport') as {
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
+    note: string;
+  } | null) ?? null;
+  const localKnowledge = (t.raw('localKnowledge') as {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    routes: LocalRoute[];
+    note: string;
+  } | null) ?? null;
   const routeSections: { id: string; route: DetailedRoute }[] = detailedRoutes
     ? [
         { id: 'siguniang', route: detailedRoutes.siguniang },
@@ -132,7 +177,7 @@ export default async function EnglishPrivateCharter({
               >
                 {t('hero.primaryCta')} <span aria-hidden>→</span>
               </a>
-              <a href="#prices" className="cj-en-r-btn cj-en-pc-btn-outline">
+              <a href="#vehicles" className="cj-en-r-btn cj-en-pc-btn-outline">
                 {t('hero.secondaryCta')} <span aria-hidden>↓</span>
               </a>
             </div>
@@ -145,6 +190,112 @@ export default async function EnglishPrivateCharter({
           </figure>
         </div>
       </header>
+
+      {/* WHY CHOOSE CHENGDU JOURNEYS — four concrete value dimensions */}
+      {whyChoose && (
+        <section id="why-choose" className="cj-en-pc-why">
+          <div className="cj-en-r-wrap">
+            <div className="cj-en-r-head">
+              <div>
+                <p className="cj-en-r-eyebrow">{whyChoose.eyebrow}</p>
+                <h2 className="cj-en-r-display">{whyChoose.title}</h2>
+              </div>
+              <p className="cj-en-r-side">{whyChoose.subtitle}</p>
+            </div>
+            <div className="cj-en-pc-why-grid">
+              {whyChoose.items.map((item, i) => (
+                <article key={item.title} className="cj-en-pc-why-card">
+                  <span className="num" aria-hidden>
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </article>
+              ))}
+            </div>
+            <p className="cj-en-pc-why-note">{whyChoose.guideNote}</p>
+          </div>
+        </section>
+      )}
+
+      {/* OUR VEHICLE OPTIONS — real reference photos, honest specs */}
+      {vehicleOptions && (
+        <section id="vehicles" className="cj-en-pc-vehicles">
+          <div className="cj-en-r-wrap">
+            <div className="cj-en-r-head">
+              <div>
+                <p className="cj-en-r-eyebrow">{vehicleOptions.eyebrow}</p>
+                <h2 className="cj-en-r-display">{vehicleOptions.title}</h2>
+              </div>
+              <p className="cj-en-r-side">{vehicleOptions.subtitle}</p>
+            </div>
+            <div className="cj-en-pc-vehicle-grid">
+              {vehicleOptions.cards.map((card) => (
+                <article key={card.name} className="cj-en-pc-vehicle-card">
+                  <div className="pic">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={card.photo} alt={card.photoAlt} />
+                    <span className="tag">{card.photoTag}</span>
+                  </div>
+                  <div className="body">
+                    <h3>{card.name}</h3>
+                    <p className="model">{card.model}</p>
+                    <p className="price">{card.price}</p>
+                    <p className="suitable">{card.suitable}</p>
+                    <dl className="specs">
+                      <div>
+                        <dt>{vehicleOptions.labels.exterior}</dt>
+                        <dd>{card.exterior}</dd>
+                      </div>
+                      <div>
+                        <dt>{vehicleOptions.labels.interior}</dt>
+                        <dd>{card.interior}</dd>
+                      </div>
+                      <div>
+                        <dt>{vehicleOptions.labels.seating}</dt>
+                        <dd>{card.seating}</dd>
+                      </div>
+                      <div>
+                        <dt>{vehicleOptions.labels.luggage}</dt>
+                        <dd>{card.luggage}</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <p className="cj-en-pc-vehicle-note">{vehicleOptions.note}</p>
+            <div className="cj-en-r-actions">
+              <a
+                href={quoteHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cj-en-r-btn cj-en-r-btn--dark"
+              >
+                {vehicleOptions.cta} <span aria-hidden>→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* MORE THAN JUST TRANSPORTATION */}
+      {moreThan && (
+        <section id="more-than-transport" className="cj-en-pc-more">
+          <div className="cj-en-r-wrap cj-en-pc-more-grid">
+            <div>
+              <p className="cj-en-r-eyebrow">{moreThan.eyebrow}</p>
+              <h2 className="cj-en-r-display">{moreThan.title}</h2>
+            </div>
+            <div className="cj-en-pc-more-copy">
+              {moreThan.paragraphs.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+              <p className="cj-en-pc-more-note">{moreThan.note}</p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* SIMPLE QUOTATION CHECKLIST — first-time visitors see what to send */}
       {t.raw('inquiry') && (
@@ -162,6 +313,15 @@ export default async function EnglishPrivateCharter({
               >
                 {t('inquiry.waCta')} <span aria-hidden>→</span>
               </a>
+              <p className="cj-inq-channels">
+                <span>
+                  {t('inquiry.whatsappLabel')}: {CONTACT.phoneDisplay}
+                </span>
+                <span>
+                  {t('inquiry.emailLabel')}:{' '}
+                  <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+                </span>
+              </p>
             </div>
             <ul className="cj-inq-list">
               {((t.raw('inquiry.items') as string[]) ?? []).map((item, i) => (
@@ -274,6 +434,30 @@ export default async function EnglishPrivateCharter({
         </div>
       </section>
 
+      {/* LOCAL KNOWLEDGE, BETTER JOURNEYS — route experience and inspiration */}
+      {localKnowledge && (
+        <section id="local-knowledge" className="cj-en-pc-local">
+          <div className="cj-en-r-wrap">
+            <div className="cj-en-r-head">
+              <div>
+                <p className="cj-en-r-eyebrow">{localKnowledge.eyebrow}</p>
+                <h2 className="cj-en-r-display">{localKnowledge.title}</h2>
+              </div>
+              <p className="cj-en-r-side">{localKnowledge.subtitle}</p>
+            </div>
+            <div className="cj-en-pc-local-grid">
+              {localKnowledge.routes.map((route) => (
+                <article key={route.name} className="cj-en-pc-local-card">
+                  <h3>{route.name}</h3>
+                  <p>{route.text}</p>
+                </article>
+              ))}
+            </div>
+            <p className="cj-en-pc-local-note">{localKnowledge.note}</p>
+          </div>
+        </section>
+      )}
+
       {/* BOOKING PROCESS */}
       <section id="how-it-works" className="cj-en-pc-process">
         <div className="cj-en-r-wrap">
@@ -382,7 +566,7 @@ export default async function EnglishPrivateCharter({
                   </li>
                 ))}
                 <li>
-                  <Link href={`/${locale}/routes#western-sichuan`}>
+                  <Link href={`/${locale}${detailedRoutes.westernLinkHref}`}>
                     {detailedRoutes.westernLink} <span aria-hidden>→</span>
                   </Link>
                 </li>
@@ -479,6 +663,15 @@ export default async function EnglishPrivateCharter({
               ← {t('finalCta.back')}
             </Link>
           </div>
+          <p className="cj-en-pc-final-channels">
+            <span>
+              {t('finalCta.whatsappLabel')}: {CONTACT.phoneDisplay}
+            </span>
+            <span>
+              {t('finalCta.emailLabel')}:{' '}
+              <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+            </span>
+          </p>
         </div>
       </section>
     </article>

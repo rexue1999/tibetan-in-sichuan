@@ -108,9 +108,9 @@ export default async function EnglishHome({ locale }: { locale: string }) {
             >
               {t('hero.primaryCta')} <span aria-hidden>→</span>
             </a>
-            <a href="#vehicles" className="cj-btn cj-btn-ghost">
-              {t('hero.secondaryCta')} <span aria-hidden>↓</span>
-            </a>
+            <Link href={`/${locale}/routes`} className="cj-btn cj-btn-ghost">
+              {t('hero.secondaryCta')} <span aria-hidden>→</span>
+            </Link>
           </div>
         </div>
       </section>

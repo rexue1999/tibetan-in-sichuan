@@ -3036,7 +3036,15 @@
       },
       "homeQuotation": {
         "q": "How do I get a quotation?",
-        "a": "Send your travel date, number of guests, destinations or route, preferred vehicle and any special requirements on WhatsApp or through the booking page. We will review your request and send you a written quotation."
+        "a": "Send your travel date, number of guests, number of days, destinations or route, preferred vehicle and any special requirements on WhatsApp or through the booking page. We will review your request and send you a written quotation."
+      },
+      "fuelTolls": {
+        "q": "Are fuel and tolls included?",
+        "a": "Yes. Fuel, tolls and bridge fees are included in the daily rate. Other costs, such as meals, accommodation, entrance tickets and any additional charges, are set out in your written quotation."
+      },
+      "vehicleGuarantee": {
+        "q": "Is the exact vehicle model guaranteed?",
+        "a": "The exact vehicle model is confirmed before booking and depends on availability. We offer two premium vehicle classes — 5-Seat Premium SUV (Porsche Cayenne or equivalent) and 7-Seat Premium MPV (DENZA D9 or equivalent) — and specify the confirmed vehicle or equivalent model in your written quotation."
       }
     },
     "homeOrder": [
@@ -3054,8 +3062,12 @@
       "bookForForeigners",
       "private",
       "pricePerVehicle",
+      "fuelTolls",
       "vehicleChoice",
+      "vehicleGuarantee",
+      "homeVehicles",
       "driverEnglish",
+      "homeCustomize",
       "guide",
       "dailyPrice",
       "included",
@@ -3076,9 +3088,9 @@
   "privateCharterPage": {
     "hero": {
       "eyebrow": "Premium Private Car & Driver Service in Sichuan · Chengdu",
-      "title": "Premium Private Car & Driver in Sichuan",
-      "subtitle": "Explore Sichuan in comfort with carefully selected premium vehicles, private transportation and flexible local itineraries.",
-      "lead": "Travel with a private vehicle and driver for your group only, and shape the itinerary around your dates and interests. Send us your dates, group size and route; we confirm the exact vehicle model, driver and written quote before you book.",
+      "title": "Explore Sichuan Your Way.",
+      "subtitle": "A more comfortable way to explore Sichuan — with premium vehicles, a private driver and local route knowledge.",
+      "lead": "Discover Chengdu and Western Sichuan with comfortable premium vehicles, thoughtful travel assistance and local route knowledge. Send us your dates, group size and route; we confirm the exact vehicle model, driver and written quote before you book.",
       "facts": [
         {
           "k": "From",
@@ -3105,8 +3117,8 @@
           "v": "Downtown Chengdu hotel, as confirmed in your quote"
         }
       ],
-      "primaryCta": "Get a Quote",
-      "secondaryCta": "See rates & standards",
+      "primaryCta": "Get a Private Car Quote",
+      "secondaryCta": "See vehicles & rates",
       "figureTag": "WESTERN SICHUAN · REFERENCE VEHICLE",
       "imageAlt": "A black Porsche Cayenne SUV parked in front of snowy mountains in western Sichuan"
     },
@@ -3222,9 +3234,11 @@
       "eyebrow": "Plan your private trip",
       "title": "Tell us where you want to go.",
       "text": "Send your dates, group size and rough route on WhatsApp. We will reply with a recommended vehicle, a suggested itinerary and a written quote.",
-      "primary": "Get a Quote",
+      "primary": "Get a Private Car Quote",
       "secondary": "Booking form",
-      "back": "All trips"
+      "back": "All trips",
+      "whatsappLabel": "WhatsApp",
+      "emailLabel": "Email"
     },
     "routes": {
       "eyebrow": "Two routes in detail",
@@ -3282,7 +3296,8 @@
       "featuredTours": {
         "xiling": "Xiling Snow Mountain Private Day Trip",
         "guergouBipenggou": "Guergou Hot Springs & Bipenggou 2-Day Private Tour"
-      }
+      },
+      "westernLinkHref": "/routes#three-four-day"
     },
     "inquiry": {
       "eyebrow": "Tell us what you need",
@@ -3290,12 +3305,114 @@
       "items": [
         "Travel date",
         "Number of guests",
+        "Number of days",
         "Destinations or route",
         "Preferred vehicle",
         "Any special requirements"
       ],
       "note": "We will review your request and send you a quotation.",
-      "waCta": "Send on WhatsApp"
+      "waCta": "Send on WhatsApp",
+      "whatsappLabel": "WhatsApp",
+      "emailLabel": "Email"
+    },
+    "whyChoose": {
+      "eyebrow": "Why Choose Chengdu Journeys",
+      "title": "Premium service, built around your journey.",
+      "subtitle": "Clear service scope, comfortable vehicles and practical local knowledge — without vague promises.",
+      "items": [
+        {
+          "title": "Premium Vehicles",
+          "text": "Comfortable vehicles selected according to your group size and travel needs: a 5-seat premium SUV or 7-seat premium MPV. The exact model is confirmed before booking and is subject to availability."
+        },
+        {
+          "title": "Local Knowledge",
+          "text": "Practical knowledge of Chengdu and Western Sichuan routes, road conditions and travel planning, so your driving days are realistic and well paced."
+        },
+        {
+          "title": "English Communication",
+          "text": "English-language communication and practical travel assistance can be arranged with your driver, subject to confirmation. A driver is not automatically a professional licensed guide; a professional English-speaking guide can be arranged separately on request."
+        },
+        {
+          "title": "Personalized Service",
+          "text": "Flexible route discussions and travel arrangements based on your requirements, with clear inclusions and a written quotation before you book."
+        }
+      ],
+      "guideNote": "We are a premium private car and driver service, not a low-cost car rental company. Every arrangement is confirmed in writing before departure."
+    },
+    "vehicles": {
+      "eyebrow": "Our Vehicle Options",
+      "title": "Two premium vehicle classes, matched to your group.",
+      "subtitle": "Priced per vehicle, per day — not per person. Photos show reference vehicles; the exact model supplied is confirmed before booking and depends on availability.",
+      "note": "Interior details, passenger seating layout and luggage capacity depend on the actual vehicle provided. Tell us your group size and luggage when requesting a quote, and we will confirm suitability before booking.",
+      "cta": "Request a vehicle quote",
+      "labels": {
+        "exterior": "Exterior",
+        "interior": "Interior",
+        "seating": "Passenger seating",
+        "luggage": "Luggage capacity"
+      },
+      "cards": [
+        {
+          "name": "5-Seat Premium SUV",
+          "model": "Porsche Cayenne or equivalent",
+          "price": "From ¥1,200/day",
+          "suitable": "Suitable for 2–4 guests.",
+          "exterior": "Reference vehicle shown (black Porsche Cayenne in Western Sichuan).",
+          "interior": "Confirmed with the actual vehicle before booking.",
+          "seating": "5-seat class; recommended for 2–4 guests with luggage.",
+          "luggage": "Depends on the actual vehicle and bag size; confirmed before quoting.",
+          "photo": "/images/fleet-cayenne-sichuan.jpg",
+          "photoAlt": "Black Porsche Cayenne SUV in western Sichuan (reference vehicle)",
+          "photoTag": "Reference vehicle"
+        },
+        {
+          "name": "7-Seat Premium MPV",
+          "model": "DENZA D9 or equivalent",
+          "price": "From ¥1,500/day",
+          "suitable": "Suitable for 5–6 guests.",
+          "exterior": "Reference model shown (DENZA D9).",
+          "interior": "Confirmed with the actual vehicle before booking.",
+          "seating": "7-seat class; recommended for 5–6 guests with luggage.",
+          "luggage": "Depends on the actual vehicle and bag size; confirmed before quoting.",
+          "photo": "/images/fleet-denza-d9.jpg",
+          "photoAlt": "DENZA D9 7-seat premium MPV (reference model photo)",
+          "photoTag": "Reference model"
+        }
+      ]
+    },
+    "moreThanTransport": {
+      "eyebrow": "More Than Just Transportation",
+      "title": "A Good Journey Is About More Than the Drive.",
+      "paragraphs": [
+        "Exploring Sichuan often means spending long hours on the road, crossing changing landscapes and visiting places far beyond the city.",
+        "We believe the journey should be comfortable, well-organized and enjoyable — not simply a transfer from one destination to another.",
+        "From choosing a suitable vehicle to discussing practical routes and helping with travel arrangements, we aim to make your time in Sichuan easier and more rewarding."
+      ],
+      "note": "Your driver provides English-language communication and practical assistance during the journey, not professional guided sightseeing commentary. A professional English-speaking guide can be arranged separately on request."
+    },
+    "localKnowledge": {
+      "eyebrow": "Local Knowledge, Better Journeys",
+      "title": "Routes we know from Chengdu into Western Sichuan.",
+      "subtitle": "Real route examples from our private car service — shared as experience and itinerary inspiration.",
+      "routes": [
+        {
+          "name": "Chengdu – Siguniang Mountain",
+          "text": "A classic western Sichuan road trip toward the Four Maidens range, usually planned over two to three days with a highland overnight in Rilong."
+        },
+        {
+          "name": "Chengdu – Danba",
+          "text": "A longer journey through mountain valleys and Tibetan villages, typically arranged over three to four days."
+        },
+        {
+          "name": "Chengdu – Tagong – Xinduqiao",
+          "text": "Over Zheduo Pass into the Kangding, Xinduqiao and Tagong grassland area, usually planned over three to four days."
+        },
+        {
+          "name": "Chengdu – Seda",
+          "text": "A remote highland road trip in western Sichuan, generally arranged over four to five days, subject to current access rules."
+        }
+      ],
+      "note": "These routes are examples of our driving experience, not fixed departures and not included in a fixed daily rate. Daily driving is planned around the 300 km or 9-hour allowance, whichever comes first; road, weather and site access conditions vary and are confirmed before travel."
     }
   },
   "schema": {
@@ -4530,16 +4647,16 @@
   },
   "homePositioning": {
     "hero": {
-      "kicker": "Premium Private Car & Driver Service in Sichuan",
-      "title": "Premium Private Car & Driver in Sichuan",
-      "subtitle": "From Chengdu, with a private vehicle and driver for your group only — comfortable, flexible routes and English-language communication.",
-      "lead": "Explore Sichuan at your own pace. Carefully selected premium vehicles, an English-speaking driver confirmed for your booking, and itineraries built around your dates.",
-      "primaryCta": "Get a Quote",
-      "secondaryCta": "Explore Our Vehicles",
+      "kicker": "A More Comfortable Way to Explore Sichuan.",
+      "title": "Explore Sichuan Your Way.",
+      "subtitle": "Premium Private Car & Driver Service in Sichuan.",
+      "lead": "Discover Chengdu and Western Sichuan with comfortable premium vehicles, thoughtful travel assistance and local route knowledge. We help make every journey more personal, convenient and enjoyable.",
+      "primaryCta": "Get a Private Car Quote",
+      "secondaryCta": "Explore Private Tours",
       "pills": [
         "Departing from Chengdu",
         "Private vehicle for your group only",
-        "English-speaking driver",
+        "English-language communication",
         "Up to 300 km or 9 hours / day"
       ]
     },
@@ -4585,34 +4702,26 @@
     },
     "why": {
       "eyebrow": "Why Choose Chengdu Journeys",
-      "title": "Private travel, grounded in local knowledge",
+      "title": "A more comfortable way to travel in Sichuan.",
       "items": [
         {
-          "title": "Premium vehicle options",
-          "text": "A 5-seat premium SUV or 7-seat premium MPV, matched to your group size and route."
+          "title": "Premium Vehicles",
+          "text": "Comfortable vehicles selected according to your group size and travel needs — a 5-seat premium SUV or 7-seat premium MPV, with the exact model confirmed before booking."
         },
         {
-          "title": "Local Chengdu-based travel knowledge",
-          "text": "Practical knowledge of Chengdu, the highland roads and the places between."
+          "title": "Comfortable Journeys",
+          "text": "Private transportation for your group only, planned for long-distance comfort and realistic daily driving of up to 300 km or 9 hours per day, whichever comes first."
         },
         {
-          "title": "Flexible private travel",
-          "text": "Your own vehicle, your own pace — adjust stops within the daily driving allowance."
+          "title": "Local Knowledge",
+          "text": "Practical knowledge of Chengdu and Western Sichuan routes, road conditions and travel planning, so your time on the road is well paced."
         },
         {
-          "title": "English-language communication",
-          "text": "An English-speaking driver is assigned and confirmed for your booking."
-        },
-        {
-          "title": "Own fleet and trusted local vehicle partners",
-          "text": "Vehicles come from our own fleet and trusted local partners; the exact model is confirmed before booking."
-        },
-        {
-          "title": "Founder has traveled to 39 countries",
-          "text": "A personal perspective on international travel, without claiming professional guide certification."
+          "title": "Personalized Service",
+          "text": "Flexible route discussions and travel arrangements based on your requirements, with clear inclusions and a written quotation before you book."
         }
       ],
-      "guideNote": "Your driver provides English-language communication and practical assistance during the journey, but is not automatically a professional tour guide. A professional English-speaking guide can be arranged separately on request, with cost and availability confirmed before booking."
+      "guideNote": "English-language communication and practical travel assistance can be arranged with your driver. A driver is not automatically a professional tour guide; a professional English-speaking guide can be arranged separately on request, with cost and availability confirmed before booking."
     },
     "routes": {
       "eyebrow": "Popular Routes from Chengdu",
@@ -4632,12 +4741,12 @@
         {
           "name": "Xinduqiao",
           "tag": "3–4 days",
-          "href": "/routes#western-sichuan"
+          "href": "/routes/tagong-xinduqiao-private-tour"
         },
         {
           "name": "Danba",
           "tag": "3–5 days",
-          "href": "/routes#western-sichuan"
+          "href": "/routes/danba-private-tour"
         },
         {
           "name": "Seda / Larung Gar",
