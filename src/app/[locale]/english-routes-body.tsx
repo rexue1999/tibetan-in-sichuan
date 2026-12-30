@@ -152,41 +152,97 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
             <p className="cj-en-r-side">{t('dayTrips.subtitle')}</p>
           </div>
 
-          <div className="cj-en-r-ideas cj-en-r-ideas--3">
-            {dayIdeas.map((idea) => (
-              <article key={idea.title} className="cj-en-r-idea">
-                <p className="tag">{idea.tag}</p>
-                <h3>{idea.title}</h3>
-                <p>{idea.text}</p>
-              </article>
-            ))}
-          </div>
-
-          {xiling && (
-            <div className="cj-en-r-featured">
-              <div className="cj-en-r-featured-head">
-                <h3>{t('dayTrips.productLink')}</h3>
+          {(() => {
+            const dayProducts: {
+              key: string;
+              tag: string;
+              title: string;
+              text: string;
+              caption: string;
+              image?: string;
+              href?: string;
+              go: string;
+            }[] = [
+              ...dayIdeas.map((idea) => ({
+                key: idea.title,
+                tag: idea.tag,
+                title: idea.title,
+                text: idea.text,
+                caption: '',
+                href: whatsappLink(WA_INQUIRY.dayTrip),
+                go: `${t('dayTrips.cta')} →`,
+              })),
+              ...(xiling
+                ? [
+                    {
+                      key: xiling.slug,
+                      tag: tr(`${xiling.key}.duration` as any),
+                      title: t('dayTrips.productLink'),
+                      text: cardsByKey[xiling.key]?.text ?? '',
+                      caption: shortCopy.caption,
+                      image: xiling.image,
+                      href: `/${locale}/routes/${xiling.slug}`,
+                      go: `${shortCopy.ctaLabel} →`,
+                    },
+                  ]
+                : []),
+            ];
+            return (
+              <div className="cj-en-r-daygrid">
+                {dayProducts.map((p) => (
+                  <article key={p.key} className="cj-en-r-daycard">
+                    <div className="pic">
+                      {p.image ? (
+                        /* eslint-disable-next-line @next/next/no-img-element */
+                        <img src={p.image} alt={p.title} loading="lazy" />
+                      ) : (
+                        /* No verified destination photo exists for these ideas:
+                           a decorative line motif keeps the card geometry uniform
+                           without passing off an unrelated image as a real shot. */
+                        <div className="pic-placeholder" aria-hidden="true">
+                          <svg viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                              d="M4 46L28 20L44 36L60 16L92 46"
+                              stroke="currentColor"
+                              strokeWidth="1.4"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                            <path d="M4 53H92" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+                            <circle cx="74" cy="15" r="5" stroke="currentColor" strokeWidth="1.4" />
+                          </svg>
+                        </div>
+                      )}
+                    </div>
+                    <div className="body">
+                      <p className="tag">{p.tag}</p>
+                      <h3>{p.title}</h3>
+                      <p className="desc">{p.text}</p>
+                      {p.caption ? (
+                        <p className="caption">{p.caption}</p>
+                      ) : (
+                        <p className="caption" aria-hidden="true" />
+                      )}
+                      {p.href?.startsWith('http') ? (
+                        <a
+                          href={p.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="go"
+                        >
+                          {p.go}
+                        </a>
+                      ) : (
+                        <Link href={p.href ?? '#'} className="go">
+                          {p.go}
+                        </Link>
+                      )}
+                    </div>
+                  </article>
+                ))}
               </div>
-              <div className="cj-en-r-featured-grid">
-                <Link
-                  href={`/${locale}/routes/${xiling.slug}`}
-                  className="cj-en-r-tourcard"
-                >
-                  <div className="pic">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={xiling.image} alt={tr(`${xiling.key}.name` as any)} loading="lazy" />
-                  </div>
-                  <div className="body">
-                    <p className="dur">{tr(`${xiling.key}.duration` as any)}</p>
-                    <h4>{tr(`${xiling.key}.name` as any)}</h4>
-                    <p className="desc">{cardsByKey[xiling.key]?.text ?? ''}</p>
-                    <p className="caption">{shortCopy.caption}</p>
-                    <span className="go">{shortCopy.ctaLabel} →</span>
-                  </div>
-                </Link>
-              </div>
-            </div>
-          )}
+            );
+          })()}
 
           <div className="cj-en-r-actions">
             <a
