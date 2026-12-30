@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import { privateTours, charterRoute } from '../../content/routes';
 import { whatsappLink, WA_INQUIRY } from '../../content/company';
+import PrivateTripCard from './private-trip-card';
 import '../english-private-pages.css';
 import '../private-car-detail-extra.css';
 import './small-groups/small-groups.css';
@@ -23,6 +24,24 @@ import './small-groups/small-groups.css';
 
 type Idea = { tag: string; title: string; text: string };
 type Essential = { label: string; text: string };
+
+/**
+ * Verified, destination-matched photographs from the operator's own library,
+ * aligned by idea order (identical across en / es / th / zh messages).
+ * Ideas with no matching photograph render the shared neutral placeholder —
+ * never an unrelated destination or a fabricated "real trip" photo.
+ */
+const DAY_IDEA_IMAGES: (string | undefined)[] = [
+  undefined, // Dujiangyan & Qingcheng Mountain
+  undefined, // Chengdu Panda Base
+  '/images/chengdu-tea-house.jpg?v=1', // Chengdu at Your Pace — Chengdu tea house courtyard
+];
+const WEST_IDEA_IMAGES: (string | undefined)[] = [
+  undefined, // Siguniang Mountain
+  '/images/tagong.jpg?v=1', // Tagong & Xinduqiao — Tagong grasslands
+  '/images/danba.jpg?v=1', // Danba — Tibetan stone tower and valley
+  '/images/g318-hairpins.jpg?v=1', // Longer Western Sichuan Routes — G318 hairpins
+];
 
 const SECTION_IDS = ['day-trips', 'western-sichuan', 'short-getaways', 'custom', 'private-car-driver'] as const;
 
@@ -152,97 +171,37 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
             <p className="cj-en-r-side">{t('dayTrips.subtitle')}</p>
           </div>
 
-          {(() => {
-            const dayProducts: {
-              key: string;
-              tag: string;
-              title: string;
-              text: string;
-              caption: string;
-              image?: string;
-              href?: string;
-              go: string;
-            }[] = [
-              ...dayIdeas.map((idea) => ({
-                key: idea.title,
-                tag: idea.tag,
-                title: idea.title,
-                text: idea.text,
-                caption: '',
-                href: whatsappLink(WA_INQUIRY.dayTrip),
-                go: `${t('dayTrips.cta')} →`,
-              })),
-              ...(xiling
-                ? [
-                    {
-                      key: xiling.slug,
-                      tag: tr(`${xiling.key}.duration` as any),
-                      title: t('dayTrips.productLink'),
-                      text: cardsByKey[xiling.key]?.text ?? '',
-                      caption: shortCopy.caption,
-                      image: xiling.image,
-                      href: `/${locale}/routes/${xiling.slug}`,
-                      go: `${shortCopy.ctaLabel} →`,
-                    },
-                  ]
-                : []),
-            ];
-            return (
-              <div className="cj-en-r-daygrid">
-                {dayProducts.map((p) => (
-                  <article key={p.key} className="cj-en-r-daycard">
-                    <div className="pic">
-                      {p.image ? (
-                        /* eslint-disable-next-line @next/next/no-img-element */
-                        <img src={p.image} alt={p.title} loading="lazy" />
-                      ) : (
-                        /* No verified destination photo exists for these ideas:
-                           a decorative line motif keeps the card geometry uniform
-                           without passing off an unrelated image as a real shot. */
-                        <div className="pic-placeholder" aria-hidden="true">
-                          <svg viewBox="0 0 96 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                              d="M4 46L28 20L44 36L60 16L92 46"
-                              stroke="currentColor"
-                              strokeWidth="1.4"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                            />
-                            <path d="M4 53H92" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
-                            <circle cx="74" cy="15" r="5" stroke="currentColor" strokeWidth="1.4" />
-                          </svg>
-                        </div>
-                      )}
-                    </div>
-                    <div className="body">
-                      <p className="tag">{p.tag}</p>
-                      <h3>{p.title}</h3>
-                      <p className="desc">{p.text}</p>
-                      {p.caption ? (
-                        <p className="caption">{p.caption}</p>
-                      ) : (
-                        <p className="caption" aria-hidden="true" />
-                      )}
-                      {p.href?.startsWith('http') ? (
-                        <a
-                          href={p.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="go"
-                        >
-                          {p.go}
-                        </a>
-                      ) : (
-                        <Link href={p.href ?? '#'} className="go">
-                          {p.go}
-                        </Link>
-                      )}
-                    </div>
-                  </article>
-                ))}
-              </div>
-            );
-          })()}
+          <div className="cj-en-r-productgrid cj-en-r-daygrid">
+            {dayIdeas.map((idea, i) => {
+              const image = DAY_IDEA_IMAGES[i];
+              return (
+                <PrivateTripCard
+                  key={idea.title}
+                  dayCard
+                  tag={idea.tag}
+                  title={idea.title}
+                  text={idea.text}
+                  image={image}
+                  caption={image ? shortCopy.caption : undefined}
+                  href={whatsappLink(WA_INQUIRY.dayTrip)}
+                  external
+                  cta={t('dayTrips.cta')}
+                />
+              );
+            })}
+            {xiling && (
+              <PrivateTripCard
+                dayCard
+                tag={tr(`${xiling.key}.duration` as any)}
+                title={t('dayTrips.productLink')}
+                text={cardsByKey[xiling.key]?.text ?? ''}
+                image={xiling.image}
+                caption={shortCopy.caption}
+                href={`/${locale}/routes/${xiling.slug}`}
+                cta={shortCopy.ctaLabel}
+              />
+            )}
+          </div>
 
           <div className="cj-en-r-actions">
             <a
@@ -271,14 +230,23 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
             <p className="cj-en-r-side">{t('westernSichuan.subtitle')}</p>
           </div>
 
-          <div className="cj-en-r-ideas cj-en-r-ideas--4">
-            {westIdeas.map((idea) => (
-              <article key={idea.title} className="cj-en-r-idea">
-                <p className="tag">{idea.tag}</p>
-                <h3>{idea.title}</h3>
-                <p>{idea.text}</p>
-              </article>
-            ))}
+          <div className="cj-en-r-productgrid">
+            {westIdeas.map((idea, i) => {
+              const image = WEST_IDEA_IMAGES[i];
+              return (
+                <PrivateTripCard
+                  key={idea.title}
+                  tag={idea.tag}
+                  title={idea.title}
+                  text={idea.text}
+                  image={image}
+                  caption={image ? shortCopy.caption : undefined}
+                  href={whatsappLink(WA_INQUIRY.westernSichuan)}
+                  external
+                  cta={t('westernSichuan.cta')}
+                />
+              );
+            })}
           </div>
 
           <div className="cj-en-r-actions">
@@ -309,28 +277,16 @@ export default async function EnglishRoutesBody({ locale }: { locale: string }) 
           </div>
 
           {guergou && (
-            <div className="cj-en-r-featured">
-              <div className="cj-en-r-featured-head">
-                <h3>{shortCopy.productLink}</h3>
-              </div>
-              <div className="cj-en-r-featured-grid">
-                <Link
-                  href={`/${locale}/routes/${guergou.slug}`}
-                  className="cj-en-r-tourcard"
-                >
-                  <div className="pic">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={guergou.image} alt={tr(`${guergou.key}.name` as any)} loading="lazy" />
-                  </div>
-                  <div className="body">
-                    <p className="dur">{tr(`${guergou.key}.duration` as any)}</p>
-                    <h4>{tr(`${guergou.key}.name` as any)}</h4>
-                    <p className="desc">{cardsByKey[guergou.key]?.text ?? ''}</p>
-                    <p className="caption">{shortCopy.caption}</p>
-                    <span className="go">{shortCopy.ctaLabel} →</span>
-                  </div>
-                </Link>
-              </div>
+            <div className="cj-en-r-productgrid">
+              <PrivateTripCard
+                tag={tr(`${guergou.key}.duration` as any)}
+                title={tr(`${guergou.key}.name` as any)}
+                text={cardsByKey[guergou.key]?.text ?? ''}
+                image={guergou.image}
+                caption={shortCopy.caption}
+                href={`/${locale}/routes/${guergou.slug}`}
+                cta={shortCopy.ctaLabel}
+              />
             </div>
           )}
 

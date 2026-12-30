@@ -191,9 +191,13 @@ export default async function PrivateTourDetail({
               </Link>
             </div>
           </div>
-          <h2 style={{ fontSize: 18, fontWeight: 600, marginTop: 36, marginBottom: 14 }}>
-            {labels.boundaries}
-          </h2>
+        </section>
+
+        {/* Important details — same section hierarchy as every other block */}
+        <section className="cj-pt-sec" id="important-details">
+          <div className="cj-pt-sec-head">
+            <h2>{labels.boundaries}</h2>
+          </div>
           <ul className="cj-pt-boundaries">
             {p.boundaries.map((b) => (
               <li key={b}>{b}</li>

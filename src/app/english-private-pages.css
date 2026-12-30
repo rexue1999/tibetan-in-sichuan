@@ -218,167 +218,20 @@
   flex: 0 1 auto;
 }
 
-.cj-en-r-ideas {
-  display: grid;
-  gap: 20px;
-}
-
-.cj-en-r-ideas--3 {
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.cj-en-r-ideas--4 {
-  grid-template-columns: repeat(2, 1fr);
-}
-
-.cj-en-r-idea {
-  display: flex;
-  flex-direction: column;
-  min-height: 190px;
-  padding: 26px 26px 24px;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-}
-
-.cj-en-r-sec:not(.cj-en-r-sec--cream) .cj-en-r-idea {
-  background: var(--cream);
-}
-
-.cj-en-r-idea .tag {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--brick);
-}
-
-.cj-en-r-idea h3 {
-  margin-top: 14px;
-  font-size: 19px;
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-}
-
-.cj-en-r-idea p:not(.tag) {
-  margin-top: 10px;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
-/* Featured private tours (Xiling Snow Mountain / Guergou + Bipenggou) */
-.cj-en-r-featured {
-  margin-top: 44px;
-}
-
-.cj-en-r-featured-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px 20px;
-  margin-bottom: 20px;
-}
-
-.cj-en-r-featured-head h3 {
-  font-size: 20px;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-.cj-en-r-featured-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.cj-en-r-tourcard {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  text-decoration: none;
-  color: inherit;
-  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
-}
-
-.cj-en-r-tourcard:hover {
-  transform: translateY(-3px);
-  border-color: var(--brick);
-  box-shadow: 0 16px 36px rgba(60, 45, 30, 0.1);
-}
-
-.cj-en-r-tourcard .pic {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: #e8e2d9;
-}
-
-.cj-en-r-tourcard .pic img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.cj-en-r-tourcard .body {
-  padding: 22px 24px 24px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.cj-en-r-tourcard .dur {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--brick);
-}
-
-.cj-en-r-tourcard h4 {
-  margin-top: 10px;
-  font-size: 19px;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-.cj-en-r-tourcard .desc {
-  margin-top: 10px;
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--muted);
-}
-
-.cj-en-r-tourcard .go {
-  margin-top: auto;
-  padding-top: 18px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--brick);
-}
-
-.cj-en-r-tourcard .caption {
-  margin-top: 6px;
-  font-size: 10.5px;
-  color: var(--muted);
-}
-
-/* Chengdu Private Day Trips — one uniform product card across all four locales */
-.cj-en-r-daygrid {
+/* ── UNIFIED PRIVATE TRIPS PRODUCT GRID ──────────────────────────────────────
+   One card system for every Private Trips category on `/routes`: Chengdu
+   Private Day Trips, Western Sichuan Private Tours and Short Getaways.
+   16:9 media slot, fixed text slots, whole-card link and one CTA treatment.
+   `.cj-en-r-daygrid` / `.cj-en-r-daycard` remain as compatibility aliases so
+   existing visual audits keep targeting the same nodes. */
+.cj-en-r-productgrid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
+  align-items: stretch;
 }
 
-.cj-en-r-daycard {
+.cj-en-r-product {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -386,31 +239,37 @@
   background: var(--cream);
   border: 1px solid var(--line);
   border-radius: var(--r);
+  color: inherit;
+  text-decoration: none;
   transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
 }
 
-.cj-en-r-daycard:hover {
+.cj-en-r-sec--cream .cj-en-r-product {
+  background: var(--paper);
+}
+
+.cj-en-r-product:hover {
   transform: translateY(-3px);
   border-color: var(--brick);
   box-shadow: 0 16px 36px rgba(60, 45, 30, 0.1);
 }
 
-.cj-en-r-daycard .pic {
+.cj-en-r-product .pic {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #e8e2d9;
   border-bottom: 1px solid var(--line);
 }
 
-.cj-en-r-daycard .pic img {
+.cj-en-r-product .pic img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.cj-en-r-daycard .pic-placeholder {
+.cj-en-r-product .pic-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -420,20 +279,20 @@
   background: linear-gradient(145deg, #f0eae0 0%, #e4dccf 100%);
 }
 
-.cj-en-r-daycard .pic-placeholder svg {
+.cj-en-r-product .pic-placeholder svg {
   width: 60%;
   height: auto;
   opacity: 0.65;
 }
 
-.cj-en-r-daycard .body {
+.cj-en-r-product .body {
   display: flex;
   flex-direction: column;
   flex: 1;
   padding: 20px 20px 22px;
 }
 
-.cj-en-r-daycard .tag {
+.cj-en-r-product .tag {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -441,7 +300,7 @@
   color: var(--brick);
 }
 
-.cj-en-r-daycard h3 {
+.cj-en-r-product h3 {
   margin-top: 10px;
   min-height: 4.05em;
   font-size: 18px;
@@ -450,15 +309,15 @@
   letter-spacing: -0.01em;
 }
 
-.cj-en-r-daycard .desc {
+.cj-en-r-product .desc {
   margin-top: 8px;
-  min-height: calc(3 * 1.65em);
+  min-height: calc(4 * 1.65em);
   font-size: 14px;
   line-height: 1.65;
   color: var(--muted);
 }
 
-.cj-en-r-daycard .caption {
+.cj-en-r-product .caption {
   margin-top: 4px;
   min-height: 1.5em;
   font-size: 10.5px;
@@ -466,7 +325,7 @@
   color: var(--muted);
 }
 
-.cj-en-r-daycard .go {
+.cj-en-r-product .go {
   margin-top: auto;
   padding-top: 16px;
   height: 4.7em;
@@ -482,25 +341,19 @@
   text-decoration: none;
 }
 
-.cj-en-r-daycard .go:hover {
+.cj-en-r-product:hover .go {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 @media (max-width: 1100px) {
-  .cj-en-r-daygrid {
+  .cj-en-r-productgrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 560px) {
-  .cj-en-r-daygrid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 860px) {
-  .cj-en-r-featured-grid {
+  .cj-en-r-productgrid {
     grid-template-columns: 1fr;
   }
 }
@@ -701,14 +554,6 @@
   .cj-en-r-custom,
   .cj-en-r-final {
     padding: 64px 0;
-  }
-  .cj-en-r-ideas--3,
-  .cj-en-r-ideas--4 {
-    grid-template-columns: 1fr;
-  }
-  .cj-en-r-idea {
-    min-height: 0;
-    padding: 22px 22px 20px;
   }
   .cj-en-r-lede {
     font-size: 15.5px;
