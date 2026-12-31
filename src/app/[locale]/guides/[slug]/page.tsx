@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { guidesForLocale, getGuide, isGuideInLocale, type GuideSlug } from '../../../../content/guides';
+import { getRoute } from '../../../../content/routes';
 import { locales } from '../../../../i18n';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
 import {
@@ -45,6 +46,21 @@ const TRIP_LINK: Record<GuideSlug, 'charter' | 'walk'> = {
   'best-7-day-sichuan-itinerary': 'charter',
   'sichuan-5-day-private-tour-cost': 'charter',
   'sichuan-without-renting-a-car': 'charter',
+};
+
+/**
+ * Topic-matched named private itinerary shown as a second, optional next step
+ * for the guides whose destination maps cleanly to one of our private tours.
+ * Keeps the primary charter link intact while giving readers (and crawlers) a
+ * direct route to the product page that answers their specific destination.
+ */
+const GUIDE_TOUR: Partial<Record<GuideSlug, string>> = {
+  'serta-larung-gar-guide': 'seda-larung-gar-private-tour',
+  'g318-highway-guide': 'tagong-xinduqiao-private-tour',
+  'best-time-to-visit': 'guergou-hot-springs-bipenggou-private-tour',
+  'best-7-day-sichuan-itinerary': 'longer-western-sichuan-private-tour',
+  'sichuan-5-day-private-tour-cost': 'siguniang-mountain-private-tour',
+  'tibet-permit-explained': 'danba-private-tour',
 };
 
 /**
@@ -152,6 +168,10 @@ export default async function GuideArticlePage({
       ? `/${locale}/routes/private-charter`
       : `/${locale}/routes/tibetan-walk-chengdu`;
   const tripLabel = tripService === 'charter' ? tr('route4.name' as any) : tr('route1.name' as any);
+
+  const tp = await getTranslations({ locale, namespace: 'privateTours' });
+  const tourRoute = GUIDE_TOUR[guide.slug] ? getRoute(GUIDE_TOUR[guide.slug]!) : undefined;
+  const tourName = tourRoute ? tp(`${tourRoute.key}.name` as any) : undefined;
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -352,6 +372,14 @@ export default async function GuideArticlePage({
               >
                 {tripLabel} <span aria-hidden>→</span>
               </Link>
+              {tourRoute && tourName ? (
+                <Link
+                  href={`/${locale}/routes/${tourRoute.slug}`}
+                  className="inline-flex items-center gap-2 text-xs font-medium tracking-[2px] uppercase text-[#8C3B2E] hover:text-[#1F1F1F] transition-colors"
+                >
+                  {ttl('tourLabel')}: {tourName} <span aria-hidden>→</span>
+                </Link>
+              ) : null}
               {slug === 'serta-larung-gar-guide' ? (
                 <Link
                   href={`/${locale}/routes#western-sichuan`}

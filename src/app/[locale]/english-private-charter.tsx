@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { CAR_SERVICE_OPTIONS, CONTACT, whatsappLink, WA_INQUIRY } from '../../content/company';
-import { charterRoute, charterFeaturedTours } from '../../content/routes';
+import { charterRoute, charterFeaturedTours, privateTours } from '../../content/routes';
 import InquirySelector from './inquiry-selector';
 import '../english-private-pages.css';
 import '../private-car-detail-extra.css';
@@ -102,6 +102,7 @@ export default async function EnglishPrivateCharter({
   const tp = await getTranslations({ locale, namespace: 'privateCarHome' });
   const tg = await getTranslations({ locale, namespace: 'guides' });
   const tt = await getTranslations({ locale, namespace: 'privateCarTiers' });
+  const tours = await getTranslations({ locale, namespace: 'privateTours' });
 
   const facts = (t.raw('hero.facts') as Fact[]) ?? [];
   const rates = (t.raw('pricing.rates') as Rate[]) ?? [];
@@ -652,6 +653,18 @@ export default async function EnglishPrivateCharter({
             >
               {t('ideas.waCta')} <span aria-hidden>→</span>
             </a>
+          </div>
+          <div className="cj-en-pc-tourlinks">
+            <p className="cj-en-pc-tourlinks-title">{t('ideas.moreToursTitle')}</p>
+            <ul>
+              {privateTours.map((tour) => (
+                <li key={tour.slug}>
+                  <Link href={`/${locale}/routes/${tour.slug}`}>
+                    {tours(`${tour.key}.name` as any)} <span aria-hidden>→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

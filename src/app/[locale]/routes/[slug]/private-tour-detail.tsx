@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
 import { whatsappLink, WA_INQUIRY } from '../../../../content/company';
-import { privateTours, type RouteMeta } from '../../../../content/routes';
+import { charterRoute, privateTours, type RouteMeta } from '../../../../content/routes';
 import '../../../private-tour.css';
 
 type Stop = { label: string; title: string; text: string };
@@ -78,6 +78,7 @@ export default async function PrivateTourDetail({
     pricing: t('labels.pricing' as any),
     bestSeason: t('labels.bestSeason' as any),
     quickFacts: t('labels.quickFacts' as any),
+    pricingCharterLink: t('labels.pricingCharterLink' as any),
   };
 
   const p = (t.raw(route.key) as unknown as ProductCopy) ?? null;
@@ -87,7 +88,9 @@ export default async function PrivateTourDetail({
   // The product name AND slug travel with the WhatsApp quote request so the
   // team can identify the route in the existing inquiry / ops notes workflow.
   const quoteHref = whatsappLink(WA_INQUIRY.product(enName, route.slug));
-  const bookingHref = `/${locale}/booking?product=${encodeURIComponent(route.slug)}`;
+  // Client-side hash keeps the booking page's HTML (and canonical) identical
+  // for every visitor while still pre-selecting this itinerary on arrival.
+  const bookingHref = `/${locale}/booking#product=${encodeURIComponent(route.slug)}`;
   const related = privateTours.filter((r) => r.slug !== route.slug);
 
   return (
@@ -278,6 +281,11 @@ export default async function PrivateTourDetail({
             <h3>{p.pricing.title}</h3>
             <p>{p.pricing.text}</p>
             <p className="fine">{p.pricing.note}</p>
+            <p className="cj-pt-tierlink">
+              <Link href={`/${locale}/routes/${charterRoute.slug}#tiers`}>
+                {labels.pricingCharterLink} <span aria-hidden>→</span>
+              </Link>
+            </p>
             <div className="cj-pt-actions">
               <a
                 href={quoteHref}

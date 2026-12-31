@@ -2,9 +2,10 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import { locales, defaultLocale } from '../../../i18n';
 import { SITE_URL, buildLocalizedAlternates } from '../../../lib/seo';
-import { getRoute } from '../../../content/routes';
+import { privateTours } from '../../../content/routes';
 import { SocialLinks } from '../../../components/SocialLinks';
-import { contactChannels, CONTACT, whatsappLink, WA_INQUIRY, type ContactChannel } from '../../../content/company';
+import { contactChannels, CONTACT, type ContactChannel } from '../../../content/company';
+import BookingProductPreselect, { type ProductOption } from './product-preselection';
 
 /** Presentation for each contact channel. Link data comes from `contactChannels`. */
 const channelStyle: Record<ContactChannel, { icon: JSX.Element; color: string }> = {
@@ -77,10 +78,8 @@ export async function generateMetadata({
 
 export default async function BookingPage({
   params: { locale },
-  searchParams,
 }: {
   params: { locale: string };
-  searchParams?: { product?: string };
 }) {
   setRequestLocale(locale);
   const tb = await getTranslations({ locale, namespace: 'booking' });
@@ -90,20 +89,15 @@ export default async function BookingPage({
   // into the booking namespace.
   const tf = await getTranslations({ locale, namespace: 'footer' });
 
-  // A product link from a private-tour detail page carries the slug so the
-  // WhatsApp inquiry starts with the exact route name and slug. No database
-  // or form changes are needed: the team records it in ops notes/source.
-  const productRoute = searchParams?.product ? getRoute(searchParams.product) : undefined;
-  const productName = productRoute && productRoute.kind === 'private-tour'
-    ? tr(`${productRoute.key}.name` as any)
-    : undefined;
-  const trEn = await getTranslations({ locale: 'en', namespace: 'routes' });
-  const productNameEn = productRoute && productRoute.kind === 'private-tour'
-    ? trEn(`${productRoute.key}.name` as any)
-    : undefined;
-  const whatsappHref = productRoute && productNameEn
-    ? whatsappLink(WA_INQUIRY.product(productNameEn, productRoute.slug))
-    : contactChannels[0].href;
+  // Product pre-selection happens in the browser (hash or legacy query), so
+  // the server HTML is identical for every `/<locale>/booking` URL.
+  const tp = await getTranslations({ locale, namespace: 'privateTours' });
+  const tpEn = await getTranslations({ locale: 'en', namespace: 'privateTours' });
+  const products: ProductOption[] = privateTours.map((route) => ({
+    slug: route.slug,
+    name: tp(`${route.key}.name` as any),
+    enName: tpEn(`${route.key}.name` as any),
+  }));
 
   return (
     <>
@@ -122,20 +116,11 @@ export default async function BookingPage({
       {/* Contact Methods */}
       <section className="py-20 px-6 bg-white">
         <div className="max-w-3xl mx-auto">
-          {productRoute && productName && (
-            <div className="mb-8 border border-[#8C3B2E]/30 bg-[#F5F2ED] rounded-sm p-4 text-center">
-              <p className="text-xs tracking-[1px] text-stone-600">
-                {tb('productLabel')} <strong className="text-[#1F1F1F]">{productName}</strong>
-                {' · '}
-                <Link
-                  href={`/${locale}/routes/${productRoute.slug}`}
-                  className="text-[#8C3B2E] underline underline-offset-2"
-                >
-                  {tb('productView')}
-                </Link>
-              </p>
-            </div>
-          )}
+          <BookingProductPreselect
+            locale={locale}
+            products={products}
+            labels={{ productLabel: tb('productLabel'), productView: tb('productView') }}
+          />
           {/*
             Three columns only from `md`, not `sm`. At 640–767px each column is
             ~137px wide but `info@chengdujourneys.com` needs ~240px, so the
@@ -150,7 +135,7 @@ export default async function BookingPage({
               // actually goes, which the card does not otherwise say.
               const buttonText =
                 key === 'email' ? tb('emailHandle' as any) : CONTACT.phoneDisplay;
-              const channelHref = key === 'whatsapp' ? whatsappHref : href;
+              const channelHref = href;
               return (
                 <div key={key} className="border border-stone-200 rounded-sm p-5 sm:p-6 flex flex-col items-center text-center gap-3">
                   <div className="text-stone-600 mb-1">{icon}</div>
@@ -168,6 +153,7 @@ export default async function BookingPage({
                   */}
                   <a
                     href={channelHref}
+                    {...(key === 'whatsapp' ? { 'data-booking-whatsapp': '' } : {})}
                     {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                     className={`inline-flex items-center justify-center min-w-0 max-w-full py-2.5 text-center leading-snug rounded-sm transition-all mt-auto font-medium ${
                       key === 'email'
@@ -233,6 +219,30 @@ export default async function BookingPage({
             >
               ← {tr('ctaAll')}
             </Link>
+          </div>
+
+          {/* Direct internal links from an established booking page to every
+              named private itinerary, so visitors and crawlers can reach the
+              product details without passing through a single hub. */}
+          <div className="mt-12 pt-8 border-t border-stone-200 text-left">
+            <h3 className="text-[10px] font-medium tracking-[3px] uppercase text-stone-500 text-center mb-2">
+              {tb('popularToursTitle')}
+            </h3>
+            <p className="text-xs text-stone-500 text-center mb-6">
+              {tb('popularToursSubtitle')}
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2.5">
+              {products.map((product) => (
+                <li key={product.slug}>
+                  <Link
+                    href={`/${locale}/routes/${product.slug}`}
+                    className="text-sm text-[#1F1F1F] hover:text-[#8C3B2E] underline decoration-stone-300 underline-offset-4 transition-colors"
+                  >
+                    {product.name} <span aria-hidden>→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

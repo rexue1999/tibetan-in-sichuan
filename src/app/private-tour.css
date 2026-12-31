@@ -291,6 +291,18 @@
   color: rgba(255, 255, 255, 0.62);
 }
 
+.cj-pt-tierlink {
+  margin-top: 14px;
+  font-size: 12.5px;
+}
+
+.cj-pt-tierlink a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
 .cj-pt-actions {
   margin-top: 28px;
   display: flex;

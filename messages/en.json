@@ -629,7 +629,9 @@
     "note": "Tell us your dates, group size and which trip or car you have in mind. We reply personally to confirm availability and the final price before anything is agreed.",
     "charterLink": "See premium vehicle rates & standards",
     "productLabel": "Enquiring about:",
-    "productView": "View tour details"
+    "productView": "View tour details",
+    "popularToursTitle": "Private itineraries you can ask about",
+    "popularToursSubtitle": "Each one is quoted for your own dates, vehicle and pace. Open an itinerary, then message us with its name."
   },
   "howItWorks": {
     "title": "How it works",
@@ -3242,7 +3244,8 @@
       "title": "A day out, or a road trip west.",
       "subtitle": "Examples our private travellers ask for most often. They are ideas, not fixed group tours — every itinerary is adapted to your dates, group and conditions.",
       "cta": "See all routes",
-      "waCta": "Ask about a route on WhatsApp"
+      "waCta": "Ask about a route on WhatsApp",
+      "moreToursTitle": "Named private itineraries"
     },
     "smallGroup": {
       "eyebrow": "Also from Chengdu Journeys",
@@ -3558,7 +3561,8 @@
         "text": "If you would rather use trains and buses for the long legs, a private car and driver can cover just the highland days where the stops matter."
       }
     },
-    "westernSichuanCta": "Custom Western Sichuan trips"
+    "westernSichuanCta": "Custom Western Sichuan trips",
+    "tourLabel": "Matching private itinerary"
   },
   "privateTours": {
     "labels": {
@@ -3582,7 +3586,8 @@
       "pricing": "Quote & booking",
       "bestSeason": "Best Season",
       "viewItinerary": "View Itinerary",
-      "quickFacts": "Trip at a glance"
+      "quickFacts": "Trip at a glance",
+      "pricingCharterLink": "Compare Standard & Premium private car rates"
     },
     "xiling": {
       "name": "Xiling Snow Mountain Private Day Trip",
@@ -3601,35 +3606,38 @@
         "Seasonal snow play and skiing when conditions allow",
         "Cableway and mountain views according to the season",
         "Private round-trip transport from Chengdu",
-        "Flexible pace for couples, families and small groups"
+        "Flexible pace for couples, families and small groups",
+        "Flexible Chengdu hotel pick-up instead of a fixed group departure",
+        "Seasonal guidance on snow, cableways and forest walks before you book"
       ],
       "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Morning",
           "title": "Pick-up in Chengdu",
-          "text": "Pick-up from your hotel in downtown Chengdu and drive to Xiling Snow Mountain."
+          "text": "Pick-up from your downtown Chengdu hotel at a time agreed with your driver. The route heads towards the Dujiangyan corridor and climbs into the Xiling mountain area; departure is set around your group's pace and seasonal daylight."
         },
         {
           "label": "Daytime",
           "title": "Explore Xiling Snow Mountain",
-          "text": "Spend the day in the scenic area. In winter, enjoy snow scenery, snow play or skiing when the season, weather and operating conditions allow. In other seasons, take in the alpine forests and mountain views via the cableway or walking routes that are open."
+          "text": "Spend the day in the scenic area at your own pace. In winter, snow scenery, snow play or skiing may be available when weather and scenic-area operations allow; in other seasons, the visit focuses on alpine forests, mountain air and the cableway or walking routes that are open. Your driver provides transport and local assistance, not ski instruction or professional guiding."
         },
         {
           "label": "Evening",
           "title": "Return to Chengdu",
-          "text": "Return to Chengdu after your day in the mountains."
+          "text": "Leave the mountain area according to actual conditions and return to your Chengdu hotel. The drop-off point and timing are confirmed in your written quote."
         }
       ],
       "bestSeason": [
         "Winter"
       ],
       "bestSeasonShort": "Winter",
-      "bestTime": "Winter is the recommended season for Xiling Snow Mountain, when snow scenery and winter activities are most likely. Snow and ski facilities depend on the season, weather and the scenic area's operations, and cannot be guaranteed.",
+      "bestTime": "Winter is the recommended season for Xiling Snow Mountain, when snow scenery and winter activities are most likely. Snow depth, ski facilities and cableway operations depend on the weather and the scenic area's daily decisions, and cannot be guaranteed.",
       "seasonalNotes": [
         "Winter: the best chance to see snow and take part in snow play or skiing, subject to weather and scenic-area operations.",
         "Spring to autumn: snow may be absent; the visit focuses on forests, mountain air and the scenery open at that time.",
-        "Snow, cableway and activity availability are confirmed on your travel date."
+        "Snow, cableway and activity availability are confirmed on your travel date.",
+        "Weekends and public holidays are busier at the scenic area; your driver adjusts departure time where possible to reduce waiting."
       ],
       "pricing": {
         "title": "Quoted for your date and group",
@@ -3672,9 +3680,22 @@
         {
           "q": "Is snow guaranteed?",
           "a": "No. Snow is seasonal, and snow activities and cableway operations depend on the season and the scenic area's operating conditions."
+        },
+        {
+          "q": "Is this a fixed-departure group tour?",
+          "a": "No. It is a private day trip arranged around your hotel pick-up and your own pace, with a private vehicle and driver. Tickets and activities are not bundled unless they are written into your quote."
+        },
+        {
+          "q": "Can we ski, and is equipment included?",
+          "a": "Skiing and snow-play areas depend on seasonal snow, weather and scenic-area operations. Lift passes, tickets and equipment are not included unless explicitly listed in your written quotation; we confirm what is operating on your travel date."
+        },
+        {
+          "q": "Is Xiling worth visiting if nobody in our group skis?",
+          "a": "Yes. Many visitors come for the snow scenery, alpine forest and mountain views. In warmer months snow is usually absent, so the visit focuses on forest walks and whatever scenic-area routes are open."
         }
       ],
-      "cardText": "A private day into alpine forests and seasonal snow views, with skiing and snow play when conditions allow."
+      "cardText": "A private day into alpine forests and seasonal snow views, with skiing and snow play when conditions allow.",
+      "notice": "A private day trip arranged by vehicle and date, not a fixed-departure group tour. Snow play, skiing and cableway operations are decided by the scenic area and the weather on the day, so we confirm what is open before your trip."
     },
     "dujiangyan": {
       "name": "Dujiangyan & Qingcheng Mountain Private Day Trip",
@@ -3968,19 +3989,21 @@
         "Bipenggou alpine scenery",
         "Snow mountains, forests and lakes",
         "Private premium vehicle and driver",
-        "Flexible arrangements for couples, families and small groups"
+        "Flexible arrangements for couples, families and small groups",
+        "Two-day pace pairing a Guergou hot-spring evening with Bipenggou alpine scenery",
+        "Hotel and hot-spring arrangement confirmed with you before booking, not a bundled group package"
       ],
       "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Day 1 · Chengdu → Guergou",
           "title": "Into the valley to Guergou",
-          "text": "Depart from your hotel in Chengdu and enjoy the western Sichuan valley scenery along the way. Arrive in Guergou, check in to a hot-spring hotel and experience the hot springs according to the hotel's arrangements."
+          "text": "Pick-up from your Chengdu hotel and travel west along the valley corridor into the Guergou area. Check in at your hot-spring hotel and use its facilities according to the hotel's schedule. Because hotels and hot-spring access vary by property and season, we confirm the specific arrangement with you before issuing the written quote."
         },
         {
           "label": "Day 2 · Guergou → Bipenggou → Chengdu",
           "title": "Bipenggou and return to Chengdu",
-          "text": "After breakfast, drive to Bipenggou. Explore the scenic area and enjoy snow mountains, forests, lakes and alpine landscapes. Return to Chengdu in the afternoon according to actual sightseeing and road conditions."
+          "text": "After breakfast, drive to Bipenggou for alpine lakes, forests and snow-mountain views. Scenic-area shuttle buses and open routes depend on the season and daily operations. Return towards Chengdu in the afternoon; the timing follows actual sightseeing and road conditions rather than a fixed group timetable."
         }
       ],
       "bestSeason": [
@@ -3988,11 +4011,11 @@
         "Winter"
       ],
       "bestSeasonShort": "Autumn & Winter",
-      "bestTime": "Autumn and winter are the recommended seasons: autumn brings colourful mountain forests, while winter offers a stronger chance of snow scenery around Bipenggou. Winter views and road conditions are affected by weather.",
       "seasonalNotes": [
         "Autumn: forest colours in the valleys around Guergou and Bipenggou.",
         "Winter: snow scenery and hot-spring evenings, with road and scenic-area conditions dependent on weather.",
-        "Hot-spring access, hotel arrangements and Bipenggou opening are confirmed for your dates."
+        "Hot-spring access, hotel arrangements and Bipenggou opening are confirmed for your dates.",
+        "Driver meals and accommodation for the overnight are quoted separately where applicable and stated in writing."
       ],
       "accommodation": {
         "title": "Hot-spring hotel in Guergou",
@@ -4040,9 +4063,22 @@
         {
           "q": "Is this a fixed-departure group tour?",
           "a": "No. This is a private tailor-made itinerary on the route Chengdu → Guergou → Bipenggou → Chengdu only, with no additional destinations added."
+        },
+        {
+          "q": "Is the hot-spring hotel included in the price?",
+          "a": "Only if it is explicitly listed in your written quotation. We confirm the hotel, room type and hot-spring access for your dates first, then reflect them in the quote."
+        },
+        {
+          "q": "How does the two-day vehicle and driver arrangement work?",
+          "a": "The same private vehicle and driver stay with your group across both days. Daily mileage and hours follow the published Private Car & Driver tier terms, and any overage or driver overnight costs are confirmed in writing before booking."
+        },
+        {
+          "q": "Can we add another stop or an extra night?",
+          "a": "Yes. This is a private custom itinerary. Tell us the extra stop or night you have in mind and we will adjust the route, timing and written quote accordingly."
         }
       ],
-      "cardText": "Overnight hot springs in Guergou and the alpine scenery of Bipenggou, privately arranged."
+      "cardText": "Overnight hot springs in Guergou and the alpine scenery of Bipenggou, privately arranged.",
+      "notice": "A two-day private itinerary with an overnight in Guergou. Hotel selection, hot-spring access and Bipenggou opening are confirmed for your dates before we issue the written quote; this is not a fixed-departure group tour."
     },
     "siguniang": {
       "name": "Siguniang Mountain Private Tour",

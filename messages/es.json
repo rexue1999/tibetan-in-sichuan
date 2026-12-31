@@ -629,7 +629,9 @@
     "note": "Cuéntenos sus fechas, el tamaño del grupo y la ruta o el auto que les interese. Les respondemos personalmente para confirmar disponibilidad y el precio final antes de cerrar nada.",
     "charterLink": "Ver tarifas y condiciones de vehículos premium",
     "productLabel": "Consulta sobre:",
-    "productView": "Ver detalles del tour"
+    "productView": "Ver detalles del tour",
+    "popularToursTitle": "Itinerarios privados que puede consultar",
+    "popularToursSubtitle": "Cada uno se cotiza para sus fechas, vehículo y ritmo. Abra el itinerario y envíenos su nombre por WhatsApp."
   },
   "howItWorks": {
     "title": "Cómo funciona",
@@ -2598,7 +2600,8 @@
       "title": "Un día de excursión o un viaje hacia el oeste.",
       "subtitle": "Ejemplos que nuestros viajeros privados piden con más frecuencia. Son ideas, no viajes grupales fijos: cada itinerario se adapta a sus fechas, su grupo y las condiciones.",
       "cta": "Ver todas las rutas",
-      "waCta": "Consultar una ruta por WhatsApp"
+      "waCta": "Consultar una ruta por WhatsApp",
+      "moreToursTitle": "Itinerarios privados con nombre"
     },
     "smallGroup": {
       "eyebrow": "También de Chengdu Journeys",
@@ -2982,7 +2985,8 @@
         "text": "Si prefiere usar trenes y autobuses para los tramos largos, un auto privado con chofer puede cubrir solo los días de montaña en los que las paradas importan."
       }
     },
-    "westernSichuanCta": "Viajes personalizados por Sichuan Occidental"
+    "westernSichuanCta": "Viajes personalizados por Sichuan Occidental",
+    "tourLabel": "Itinerario privado correspondiente"
   },
   "privateTours": {
     "labels": {
@@ -3006,7 +3010,8 @@
       "pricing": "Presupuesto y reserva",
       "bestSeason": "Mejor época",
       "viewItinerary": "Ver itinerario",
-      "quickFacts": "El viaje de un vistazo"
+      "quickFacts": "El viaje de un vistazo",
+      "pricingCharterLink": "Comparar tarifas de auto privado Standard y Premium"
     },
     "xiling": {
       "name": "Excursión privada de un día a la montaña nevada de Xiling",
@@ -3025,35 +3030,38 @@
         "Juegos en la nieve y esquí de temporada cuando las condiciones lo permiten",
         "Teleférico y vistas de montaña según la estación",
         "Transporte privado de ida y vuelta desde Chengdu",
-        "Ritmo flexible para parejas, familias y grupos pequeños"
+        "Ritmo flexible para parejas, familias y grupos pequeños",
+        "Recogida flexible en su hotel de Chengdu, sin horario grupal fijo",
+        "Orientación de temporada sobre nieve, teleférico y senderos forestales antes de reservar"
       ],
       "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Mañana",
           "title": "Recogida en Chengdu",
-          "text": "Recogida en su hotel del centro de Chengdu y traslado a la montaña nevada de Xiling."
+          "text": "Recogida en su hotel del centro de Chengdu a la hora acordada con el chofer. La ruta se dirige hacia el corredor de Dujiangyan y asciende a la zona montañosa de Xiling; la salida se ajusta al ritmo de su grupo y a la luz de cada temporada."
         },
         {
           "label": "Durante el día",
           "title": "Explorar la montaña nevada de Xiling",
-          "text": "Pase el día en el área escénica. En invierno, disfrute del paisaje nevado, de la nieve o del esquí cuando la estación, el clima y las condiciones de operación lo permitan. En otras estaciones, recorra los bosques alpinos y las vistas de montaña por el teleférico o los senderos abiertos."
+          "text": "Pase el día en el área escénica a su propio ritmo. En invierno puede haber paisaje nevado, juegos en la nieve o esquí si el clima y la operación del área lo permiten; en otras estaciones la visita se centra en bosques alpinos, aire de montaña y los teleféricos o senderos abiertos. El chofer ofrece transporte y apoyo local, no clases de esquí ni guía profesional."
         },
         {
           "label": "Tarde",
           "title": "Regreso a Chengdu",
-          "text": "Regrese a Chengdu después de su día en la montaña."
+          "text": "Salga de la zona montañosa según las condiciones reales y regrese a su hotel en Chengdu. El punto y la hora de regreso se confirman en su presupuesto por escrito."
         }
       ],
       "bestSeason": [
         "Invierno"
       ],
       "bestSeasonShort": "Invierno",
-      "bestTime": "El invierno es la estación recomendada para la montaña nevada de Xiling, cuando es más probable ver nieve y disfrutar de actividades invernales. La nieve y las instalaciones de esquí dependen de la estación, del clima y de la operación del área escénica, y no se pueden garantizar.",
+      "bestTime": "El invierno es la temporada recomendada para la montaña nevada de Xiling, cuando es más probable ver nieve y actividades invernales. La cantidad de nieve, las instalaciones de esquí y el teleférico dependen del clima y de las decisiones diarias del área escénica, y no se pueden garantizar.",
       "seasonalNotes": [
         "Invierno: la mejor oportunidad de ver nieve y participar en juegos en la nieve o esquí, según el clima y la operación del área escénica.",
         "De primavera a otoño: puede no haber nieve; la visita se centra en los bosques, el aire de montaña y el paisaje abierto en ese momento.",
-        "La disponibilidad de nieve, teleférico y actividades se confirma en la fecha de su viaje."
+        "La disponibilidad de nieve, teleférico y actividades se confirma en la fecha de su viaje.",
+        "Los fines de semana y días festivos suelen estar más concurridos; el chofer ajusta la hora de salida cuando es posible para reducir esperas."
       ],
       "pricing": {
         "title": "Presupuesto según su fecha y grupo",
@@ -3096,9 +3104,22 @@
         {
           "q": "¿Se garantiza la nieve?",
           "a": "No. La nieve es estacional, y las actividades en la nieve y el teleférico dependen de la estación y de las condiciones de operación del área escénica."
+        },
+        {
+          "q": "¿Es un tour grupal de salida fija?",
+          "a": "No. Es un viaje privado de un día organizado según la recogida en su hotel y su propio ritmo, con vehículo y chofer privados. Las entradas y actividades no están incluidas salvo que figuren por escrito en su presupuesto."
+        },
+        {
+          "q": "¿Podemos esquiar y está incluido el equipo?",
+          "a": "El esquí y las zonas de nieve dependen de las nevadas, el clima y la operación del área escénica. Los forfaites, entradas y alquiler de equipo no están incluidos salvo indicación expresa en el presupuesto escrito; confirmamos qué está abierto en su fecha."
+        },
+        {
+          "q": "¿Vale la pena Xiling si nadie en el grupo esquía?",
+          "a": "Sí. Muchos visitantes van por el paisaje nevado, el bosque alpino y las vistas de montaña. En los meses más cálidos suele no haber nieve y la visita se centra en senderos forestales y las rutas abiertas del área."
         }
       ],
-      "cardText": "Un día privado entre bosques alpinos y nieve de temporada, con esquí y juegos en la nieve cuando las condiciones lo permiten."
+      "cardText": "Un día privado entre bosques alpinos y nieve de temporada, con esquí y juegos en la nieve cuando las condiciones lo permiten.",
+      "notice": "Un viaje privado de un día cotizado por vehículo y fecha, no un tour grupal de salida fija. Las actividades de nieve, el esquí y el teleférico dependen de las decisiones del área escénica y del clima del día; confirmamos qué está operativo antes de su viaje."
     },
     "dujiangyan": {
       "name": "Excursión privada de un día a Dujiangyan y el monte Qingcheng",
@@ -3392,19 +3413,21 @@
         "Paisaje alpino de Bipenggou",
         "Montañas nevadas, bosques y lagos",
         "Vehículo premium privado y conductor",
-        "Arreglos flexibles para parejas, familias y grupos pequeños"
+        "Arreglos flexibles para parejas, familias y grupos pequeños",
+        "Ritmo de dos días que combina una tarde de aguas termales en Guergou con los paisajes alpinos de Bipenggou",
+        "Hotel y acceso a aguas termales confirmados antes de la reserva, sin paquete grupal cerrado"
       ],
       "itinerarySuggested": false,
       "itinerary": [
         {
           "label": "Día 1 · Chengdu → Guergou",
           "title": "Hacia el valle de Guergou",
-          "text": "Salga de su hotel en Chengdu y disfrute del paisaje de los valles de Sichuan Occidental por el camino. Llegue a Guergou, haga el check-in en un hotel de aguas termales y disfrute de las termas según la organización del hotel."
+          "text": "Recogida en su hotel de Chengdu y trayecto hacia el oeste por el corredor del valle hasta la zona de Guergou. Check-in en el hotel de aguas termales y uso de sus instalaciones según el horario del establecimiento. Como los hoteles y el acceso a las aguas termales varían según el establecimiento y la temporada, confirmamos el arreglo concreto antes de emitir el presupuesto escrito."
         },
         {
           "label": "Día 2 · Guergou → Bipenggou → Chengdu",
           "title": "Bipenggou y regreso a Chengdu",
-          "text": "Después del desayuno, diríjase a Bipenggou. Explore el área escénica y disfrute de montañas nevadas, bosques, lagos y paisajes alpinos. Regrese a Chengdu por la tarde según la visita y las condiciones de la carretera."
+          "text": "Tras el desayuno, trayecto a Bipenggou para ver lagos alpinos, bosques y cumbres nevadas. Los autobuses internos y las rutas abiertas dependen de la temporada y de la operación diaria. Regreso hacia Chengdu por la tarde, ajustado al recorrido real y al estado de la carretera, sin horario grupal fijo."
         }
       ],
       "bestSeason": [
@@ -3412,11 +3435,11 @@
         "Invierno"
       ],
       "bestSeasonShort": "Otoño e Invierno",
-      "bestTime": "El otoño y el invierno son las estaciones recomendadas: el otoño trae bosques de colores vivos, mientras que el invierno ofrece más probabilidades de ver nieve en Bipenggou. Las vistas invernales y las condiciones de la carretera dependen del clima.",
       "seasonalNotes": [
         "Otoño: colores de bosque en los valles de Guergou y Bipenggou.",
         "Invierno: paisaje nevado y noches de aguas termales, con carreteras y áreas escénicas sujetas al clima.",
-        "El acceso a las termas, el arreglo del hotel y la apertura de Bipenggou se confirman para sus fechas."
+        "El acceso a las termas, el arreglo del hotel y la apertura de Bipenggou se confirman para sus fechas.",
+        "Las comidas y el alojamiento del chofer durante la pernocta se cotizan por separado cuando corresponda y se indican por escrito."
       ],
       "accommodation": {
         "title": "Hotel de aguas termales en Guergou",
@@ -3464,9 +3487,22 @@
         {
           "q": "¿Es un tour grupal con salidas fijas?",
           "a": "No. Es un itinerario privado a medida únicamente en la ruta Chengdu → Guergou → Bipenggou → Chengdu, sin destinos adicionales."
+        },
+        {
+          "q": "¿El hotel de aguas termales está incluido en el precio?",
+          "a": "Solo si figura expresamente en su presupuesto por escrito. Primero confirmamos el hotel, el tipo de habitación y el acceso a las aguas termales para sus fechas, y luego lo reflejamos en el presupuesto."
+        },
+        {
+          "q": "¿Cómo funciona el vehículo y el chofer durante los dos días?",
+          "a": "El mismo vehículo y chofer privados acompañan a su grupo ambos días. El kilometraje y las horas diarias siguen las condiciones publicadas de las tarifas de Auto Privado con Chofer; cualquier exceso o pernocta del chofer se confirma por escrito antes de la reserva."
+        },
+        {
+          "q": "¿Podemos añadir otra parada o una noche extra?",
+          "a": "Sí. Es un itinerario privado a medida. Indíquenos la parada o noche adicional que desea y ajustaremos la ruta, los tiempos y el presupuesto por escrito."
         }
       ],
-      "cardText": "Noche de aguas termales en Guergou y el paisaje alpino de Bipenggou, organizados en privado."
+      "cardText": "Noche de aguas termales en Guergou y el paisaje alpino de Bipenggou, organizados en privado.",
+      "notice": "Un itinerario privado de dos días con pernocta en Guergou. El hotel, el acceso a aguas termales y la apertura de Bipenggou se confirman para sus fechas antes de emitir el presupuesto por escrito; no es un tour grupal de salida fija."
     },
     "siguniang": {
       "name": "Tour privado al monte Siguniang",
