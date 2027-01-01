@@ -1,0 +1,45 @@
+# Chengdu Journeys
+
+> Chengdu Journeys is a Chengdu-based travel service focused on private car and driver transportation and private tours in Chengdu and Western Sichuan. It also offers a small selection of shared small-group experiences. Journeys depart from Chengdu and cover city culture, Tibetan heritage in the city, and highland routes on the eastern edge of the Tibetan plateau.
+
+## About Chengdu Journeys
+
+Canonical host: https://www.chengdujourneys.com. The website supports English, Spanish, Thai and Chinese (/en, /es, /th, /zh). Named private itineraries are presented with suggested daily plans, highlights, seasonal notes and FAQs, and are quoted for the traveler's dates and group. Private car service has two tiers: Standard with a Chinese-speaking driver, and Premium with an English-speaking driver included by default. Exact vehicle model, driver language availability and final itinerary are confirmed in writing before booking. A driver is not a tour guide; guiding is arranged as a separate service.
+
+## Overview and Inquiries
+
+- [Homepage](https://www.chengdujourneys.com/en): Introduction to private car and driver service, Standard and Premium tiers, and private tours in Sichuan.
+- [About Chengdu Journeys](https://www.chengdujourneys.com/en/about): Background of the Chengdu-based team and how private journeys and small-group trips are arranged.
+- [Private Tours in Sichuan](https://www.chengdujourneys.com/en/routes): Hub of ten named private itineraries grouped by duration, from one-day Chengdu trips to multi-day Western Sichuan routes.
+- [Get a Quote / Booking](https://www.chengdujourneys.com/en/booking): Inquiry page for private car service and named itineraries, with links to all ten private tours.
+
+## English-Speaking Driver and Private Car Charter
+
+- [Private Car & Driver in Sichuan](https://www.chengdujourneys.com/en/routes/private-charter): Vehicle options, Standard and Premium service tiers, driver language policy, daily allowance, inclusions and booking process. English-speaking driver is included by default on Premium; Standard comes with a Chinese-speaking driver.
+
+## Chengdu Private Custom Tours
+
+- [Chengdu at Your Pace](https://www.chengdujourneys.com/en/routes/chengdu-at-your-pace-private-day-tour): One-day private city tour shaped around historic neighbourhoods, tea houses, Sichuan food and local street life.
+- [Chengdu Panda Base Private Day Trip](https://www.chengdujourneys.com/en/routes/chengdu-panda-base-private-day-trip): Early-morning private visit to the Chengdu Panda Base with a private vehicle and driver.
+- [Dujiangyan & Qingcheng Mountain Private Day Trip](https://www.chengdujourneys.com/en/routes/dujiangyan-qingcheng-mountain-private-day-trip): One-day private trip to the ancient Dujiangyan irrigation system and Qingcheng Mountain.
+- [Xiling Snow Mountain Private Day Trip](https://www.chengdujourneys.com/en/routes/xiling-snow-mountain-private-day-trip): One-day private mountain trip for seasonal snow views, alpine forests and mountain scenery.
+
+## Western Sichuan Private Tours
+
+- [Guergou Hot Springs & Bipenggou 2-Day Private Tour](https://www.chengdujourneys.com/en/routes/guergou-hot-springs-bipenggou-private-tour): Overnight in Guergou with hot springs, followed by Bipenggou's snow mountains, forests and lakes.
+- [Siguniang Mountain Private Tour (2–3 Days)](https://www.chengdujourneys.com/en/routes/siguniang-mountain-private-tour): Private trip to Siguniang Mountain covering Shuangqiao Valley and Changping Valley.
+- [Tagong & Xinduqiao Private Tour (3–4 Days)](https://www.chengdujourneys.com/en/routes/tagong-xinduqiao-private-tour): Tagong Monastery, Tagong Grassland, Mount Yala views and Xinduqiao landscapes.
+- [Danba Private Tour (3–4 Days)](https://www.chengdujourneys.com/en/routes/danba-private-tour): Jiaju Tibetan Village, Gyalrong Tibetan architecture and ancient stone watchtowers.
+- [Seda / Larung Gar Private Tour](https://www.chengdujourneys.com/en/routes/seda-larung-gar-private-tour): Inquiry-only highland route; access for foreign visitors is subject to current regulations and cannot be guaranteed.
+- [Longer Western Sichuan Routes (4+ Days)](https://www.chengdujourneys.com/en/routes/longer-western-sichuan-private-tour): Multi-day private combinations of Siguniang Mountain, Danba, Tagong and Xinduqiao.
+
+## Tibetan Culture Experiences in Chengdu
+
+- [Chengdu Tibetan Walking Tour](https://www.chengdujourneys.com/en/routes/tibetan-walk-chengdu): Two-hour guided walking introduction to the Wuhouci Tibetan Quarter, temples, tea houses and Tibetan snacks in Chengdu.
+- [Tibetan Culture Etiquette](https://www.chengdujourneys.com/en/guides/tibetan-culture-etiquette): Practical visitor guide to monastery rules, dress, photography and local customs.
+
+## Small Groups and Practical Guides
+
+- [Small Group Tours](https://www.chengdujourneys.com/en/small-groups): Shared small-group formats including the Chengdu Tibetan walking tour, highland roads and a Tibetan nomad homestay; dates and availability are confirmed individually.
+- [Tibet Without a Permit](https://www.chengdujourneys.com/en/tibet-without-permit): Explains permit requirements for the Tibet Autonomous Region versus Tibetan areas of Sichuan.
+- [Travel Guides Index](https://www.chengdujourneys.com/en/guides): Guides on altitude, seasons, packing, transport, permits and itinerary planning.
