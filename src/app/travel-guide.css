@@ -72,11 +72,6 @@
   color: var(--muted);
 }
 
-.cj-tg-serif {
-  font-weight: 600;
-  letter-spacing: -0.015em;
-}
-
 .cj-tg-lede {
   font-size: 18px;
   line-height: 1.72;
