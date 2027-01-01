@@ -3,6 +3,11 @@ import { SITE_URL } from '../lib/seo';
 import { guidesForLocale } from '../content/guides';
 import { publishedReviews } from '../content/reviews';
 import { routes as allRoutes } from '../content/routes';
+import {
+  TRAVEL_GUIDE_ROOT,
+  TRAVEL_GUIDE_UPDATED,
+  listDestinations,
+} from '../content/travel-guide';
 
 /**
  * Content revision dates, per page type and locale.
@@ -153,6 +158,34 @@ export default function sitemap() {
         priority: 0.6,
       });
     }
+  }
+
+  // Sichuan Travel Guide — English-only in Phase 1. Listed under /en alone:
+  // /es, /th and /zh intentionally do not serve these pages, so advertising
+  // translated URLs here would create soft 404s.
+  entries.push({
+    url: `${SITE_URL}/en${TRAVEL_GUIDE_ROOT}`,
+    lastModified: new Date(TRAVEL_GUIDE_UPDATED),
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  });
+  // /en/travel-guide/chengdu is both region 01 and the Chengdu destination
+  // guide, so the destination list also covers that region entry.
+  for (const dest of listDestinations()) {
+    entries.push({
+      url: `${SITE_URL}/en${TRAVEL_GUIDE_ROOT}/${dest.slug}`,
+      lastModified: new Date(dest.updated),
+      changeFrequency: 'monthly',
+      priority: dest.slug === 'chengdu' ? 0.85 : 0.8,
+    });
+  }
+  for (const slug of ['around-chengdu', 'western-sichuan']) {
+    entries.push({
+      url: `${SITE_URL}/en${TRAVEL_GUIDE_ROOT}/${slug}`,
+      lastModified: new Date(TRAVEL_GUIDE_UPDATED),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    });
   }
 
   return entries;

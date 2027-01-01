@@ -94,7 +94,7 @@ export default function MobileMenu({
               return (
                 <div key={item.id} className="cj-m-group">
                   <Link
-                    href={`/${locale}${item.href ?? '/'}`}
+                    href={item.absoluteHref ?? `/${locale}${item.href ?? '/'}`}
                     className="cj-m-top-link"
                     onClick={close}
                   >

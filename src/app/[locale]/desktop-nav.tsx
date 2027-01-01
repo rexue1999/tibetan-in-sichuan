@@ -66,12 +66,13 @@ export default function DesktopNav({
               </div>
             );
           }
+          const href = item.absoluteHref ?? `/${locale}${item.href ?? '/'}`;
+          const active = item.absoluteHref
+            ? pathname === href || pathname.startsWith(`${href}/`)
+            : pathname === `/${locale}${item.href}`;
           return (
             <div key={item.id} className="cj-nav-item">
-              <Link
-                href={`/${locale}${item.href ?? '/'}`}
-                className={`cj-nav-link${pathname === `/${locale}${item.href}` ? ' is-active' : ''}`}
-              >
+              <Link href={href} className={`cj-nav-link${active ? ' is-active' : ''}`}>
                 {item.label}
               </Link>
             </div>

@@ -343,10 +343,11 @@ export default async function LocaleLayout({
 
   const quoteHref = whatsappLink(WA_INQUIRY.general);
 
-  // Five primary entries in every locale. Private Car & Driver leads as the
+  // Six primary entries in every locale. Private Car & Driver leads as the
   // core acquisition business and is a direct link, never buried in a
   // submenu. Private Tours is the value-added complete-itinerary service,
-  // Small Group Tours is an independent supplement, and Get a Quote remains the
+  // Sichuan Travel Guide is free English-only destination advice, Small Group
+  // Tours is an independent supplement, and Get a Quote remains the
   // single highlighted CTA in the desktop nav and mobile drawer footer.
   const navItems: NavItem[] = [
     {
@@ -379,6 +380,13 @@ export default async function LocaleLayout({
           href: '/routes#custom',
         },
       ],
+    },
+    {
+      id: 'travel-guide',
+      // English-only in Phase 1, so the link always points at /en. The labels
+      // in es/th/zh are translated, but the destination page is English.
+      label: tn('travelGuide'),
+      absoluteHref: '/en/travel-guide',
     },
     {
       id: 'small-groups',
@@ -456,6 +464,9 @@ export default async function LocaleLayout({
                   className="text-white/60 hover:text-white transition-colors"
                 >
                   {tn('privateCarDriver')}
+                </Link>
+                <Link href="/en/travel-guide" className="text-white/60 hover:text-white transition-colors">
+                  {tn('travelGuide')}
                 </Link>
                 <Link href={`/${locale}/guides`} className="text-white/60 hover:text-white transition-colors">
                   {tn('guides')}

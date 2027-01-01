@@ -193,6 +193,8 @@ export const WA_INQUIRY = {
     `Hi Chengdu Journeys, I'd like to ask about the "${name}" trip. Dates: ___ · Travellers: ___`,
   guide: (title: string) =>
     `Hi Chengdu Journeys, I read your guide "${title}" and have a question. Dates: ___ · Travellers: ___`,
+  travelGuide: (topic: string) =>
+    `Hi Chengdu Journeys, I read your Sichuan Travel Guide on "${topic}" and would like help planning. Travel dates: ___ · Travellers: ___ · Places or interests: ___ · Private tour or car and driver: ___`,
   /* English-homepage entry points (Phase 1, English only). Kept alongside the
      older templates so existing locale pages keep their prefilled text. */
   privateCharter:
