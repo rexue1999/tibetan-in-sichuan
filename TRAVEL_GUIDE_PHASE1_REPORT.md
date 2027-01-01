@@ -102,7 +102,7 @@
 - 内链：Hub ↔ 三大区域 ↔ 9 个目的地 ↔ 真实产品页面；攻略内所有 `routeSlug` 均由脚本核对存在于 `src/content/routes.ts`。
 - 图片：内容图片均带描述性 `alt`；Wikimedia 图片均带署名——Dujiangyan（CC BY 2.0，`xiquinhosilva / Wikimedia Commons, CC BY 2.0 (cropped)`）与 Leshan Giant Buddha（CC BY-SA 2.5，`Ariel Steiner / Wikimedia Commons, CC BY-SA 2.5`，已在 Hub 目的地卡、Around Chengdu 区域卡、目的地 Hero 三处显示）；OG 固定使用尺寸已验证的 `og-image.png`（1200×630），避免拿比例不同的 Hero 图虚报 OG 尺寸。
 - 未改 `robots.ts`；`sitemap.xml` 已含 12 条新 URL。
-- `public/llms.txt` 本次**未改**：其中的链接校验以生产环境为准，新 URL 尚未上线，待部署后再补 Travel Guide 分组。
+- `public/llms.txt` 已新增 **Sichuan Travel Guide** 分组（12 个攻略 URL：Hub、Chengdu / Around Chengdu / Western Sichuan 入口及 8 个其余目的地）；全文件 32 条链接均通过 `llms-txt-check.cjs` 对线上校验（200 + 自指 canonical + sitemap 收录）。
 
 ---
 
@@ -135,7 +135,7 @@
 
 ## 8. 未完成事项 / 后续建议
 
-1. **待部署后补 `llms.txt`**：增加 Travel Guide 分组（hub + 3 个区域/目的地链接），并更新 `llms-txt-check.cjs` 的预期。
+1. **`llms.txt` 已补 Travel Guide 分组**：后续如新增目的地指南页，需同步在 `public/llms.txt` 该分组下加一条，并跑一遍 `llms-txt-check.cjs`。
 2. **Xiling Snow Mountain 与 Sanxingdui 尚无独立攻略页**：目前在 Around Chengdu 页标记 `Guide in preparation`；Xiling 有既有产品可点，Sanxingdui 只有询价入口。可按同一模板补两篇。
 3. **多语言内容**：Phase 1 明确仅英文；后续若要 es/th/zh 版本，需要为每篇正文做翻译并改为 `Record<locale, ...>` 数据，同时去掉 `absoluteHref` 指向 `/en` 的写法。
 4. **Leshan & Mount Emei 产品**：目前无固定私人团，页面如实说明；如未来发布该产品，只需在目的地数据 `relatedTours` 中补一条并在 `routes.ts` 建档。
