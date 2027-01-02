@@ -65,6 +65,19 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     },
     robots: { index: true, follow: true },
     verification: { google: 'PxCoM2vTKeM9_A0VDPQSkVSZjhaTof13lLe7VPGXlEA' },
+    // Brand icons, declared once via the Metadata API. Next still injects its
+    // own <link rel="icon" href="/favicon.ico" sizes="16x16"> for the
+    // src/app/favicon.ico convention, so that file is deliberately NOT listed
+    // under `icon` here — otherwise the favicon link would be emitted twice.
+    // `shortcut` reuses the same multi-size .ico for legacy bookmarks.
+    icons: {
+      icon: [
+        { url: '/icons/icon.svg', type: 'image/svg+xml' },
+        { url: '/icons/favicon-32.png', type: 'image/png', sizes: '32x32' },
+      ],
+      shortcut: [{ url: '/favicon.ico', type: 'image/x-icon' }],
+      apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+    },
   };
 }
 
