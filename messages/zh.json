@@ -653,12 +653,12 @@
   },
   "seoPages": {
     "homeTitle": "成都旅程 | 四川 Standard 与 Premium 包车带司机服务",
-    "homeDesc": "成都出发的四川包车带司机服务：Standard 5 座轿车 ¥1,000/天起，配中文司机；Premium 5 座 SUV ¥1,200/天起、7 座 MPV ¥1,500/天，默认配备英文司机。含燃油与过路费，每天最多 300 公里或 9 小时。",
+    "homeDesc": "成都出发的四川包车带司机服务：Standard 5 座轿车 ¥1,000/天起，配中文司机；Premium 5 座 SUV ¥1,200/天起、7 座 MPV ¥1,500/天，默认配备英语沟通司机。含燃油与过路费，每天最多 300 公里或 9 小时。",
     "bookingTitle": "获取四川包车带司机报价 | 成都旅程",
     "bookingDesc": "通过 WhatsApp、电话或邮件联系成都旅程，咨询四川 Standard 与 Premium 包车带司机服务：¥1,000/天起（中文司机）或 ¥1,200/天起（默认配备英文司机）。预订前提供书面报价。",
     "homeOgTitle": "成都旅程 — 四川 Standard 与 Premium 包车带司机服务",
-    "homeOgDesc": "从成都出发的 Standard 与 Premium 专属车辆与司机，按档位配中文或英文司机，含燃油与过路费，川西路线灵活安排。",
-    "homeOgAlt": "成都出发前往川西的高端包车带司机服务"
+    "homeOgDesc": "从成都出发的 Standard 与 Premium 专属车辆与司机：Standard 配中文司机，Premium 默认配备英语沟通司机；含燃油与过路费，川西路线灵活安排。",
+    "homeOgAlt": "成都出发前往川西的 Standard 与 Premium 包车带司机服务"
   },
   "faq": {
     "label": "须知",
@@ -4146,8 +4146,8 @@
     "hero": {
       "kicker": "更舒适地探索四川",
       "title": "按自己的方式探索四川。",
-      "subtitle": "四川高端私人用车与司机服务。",
-      "lead": "从成都出发前往川西，以舒适的高端车型、贴心的出行协助与熟悉当地路况的路线经验，陪伴每一段旅程，更自在、更省心，也更有自己的节奏。",
+      "subtitle": "成都与川西私人包车带司机服务。",
+      "lead": "探索成都与川西，按您的预算和出行需求安排私人用车。可选择实用经济的 Standard 车型，或升级至更舒适的 Premium 车型，并享有本地路线经验与贴心的出行协助。",
       "primaryCta": "获取包车报价",
       "secondaryCta": "浏览私人旅游",
       "pills": [
@@ -4159,8 +4159,8 @@
     },
     "vehicles": {
       "eyebrow": "私人包车服务 · 两档可选",
-      "title": "Standard 或 Premium —— 选适合您行程的一档。",
-      "subtitle": "Standard ¥1,000/天起 · Premium ¥1,200/天起。前往私人包车页面查看具体车型与司机语言区别。",
+      "title": "Standard 与 Premium 车型",
+      "subtitle": "可选择实用型轿车与 MPV，或升级至更高品质的 SUV 与 MPV。每辆车均为您的团队专属安排，服务档位与司机语言都会在预订前明确确认。",
       "cards": [
         {
           "name": "Standard 普通型私人包车",
@@ -4175,9 +4175,9 @@
           "suitable": "默认配备英语沟通司机 · 高品质车型与个性化协助"
         }
       ],
-      "note": "价格按车按天计算。Standard：5 座轿车 ¥1,000/天、7 座 MPV ¥1,200/天；Premium：5 座 SUV ¥1,200/天、7 座 MPV ¥1,500/天。Standard 配备中文司机，不含英语沟通司机服务；Premium 默认配备英语沟通司机。具体车型视供应情况而定。",
+      "note": "价格按车按天计算。Standard：5 座轿车 ¥1,000/天、7 座 MPV ¥1,200/天；Premium：5 座 SUV ¥1,200/天、7 座 MPV ¥1,500/天。Standard 配备中文司机，不含英语沟通司机；Premium 默认配备英语沟通司机。专业英语导游另行安排。具体车型视供应情况而定。",
       "cta": "在私人包车页面对比 Standard 与 Premium",
-      "photoAlt": "川西雪山前的黑色 Porsche Cayenne SUV（参考车辆）",
+      "photoAlt": "川西雪山前的黑色 Porsche Cayenne SUV（Premium 5 座 SUV 参考车辆）",
       "photoTag": "参考车辆",
       "photoAltMpv": "DENZA D9 7 座高品质 MPV（参考车型照片）",
       "photoModelTag": "参考车型",
@@ -4192,10 +4192,9 @@
       "items": [
         "专属于贵团的私人车辆与司机。",
         "Standard 配中文司机；Premium 默认配备英语沟通司机。",
-        "默认配备英文沟通司机。",
         "燃油。",
         "过路费与桥梁费。",
-        "每天最多 300 公里或 9 小时，以先达到者为准。",
+        "每天最多 300 公里或 9 小时，以先到者为准。",
         "成都市区酒店接送，以报价确认为准。"
       ],
       "note": "保险保障范围、超出每日额度的额外行程及取消条款，均在书面报价中确认。"
@@ -4205,8 +4204,8 @@
       "title": "更舒适的四川出行方式。",
       "items": [
         {
-          "title": "高端车型",
-          "text": "按团队人数与出行需求甄选舒适车型：5 座高端 SUV 或 7 座高端 MPV，具体车型在预订前确认。"
+          "title": "Standard 与 Premium 车型",
+          "text": "可按团队人数与出行需求，选择实用经济的 Standard 轿车与 MPV，或升级至更舒适的 Premium SUV 与 MPV，具体车型在预订前确认。"
         },
         {
           "title": "舒适长途体验",
