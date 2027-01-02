@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic';
 const ERRORS: Record<string, string> = {
   fields: '请填写姓名和有效邮箱。',
   role: '角色无效。',
-  password: '密码至少需要 10 位。',
+  password: '密码长度需为 10–256 位。',
   exists: '该邮箱已被注册。',
   self: '不能降级或停用你自己的负责人账号。',
   lastowner: '必须至少保留一位有效负责人。',

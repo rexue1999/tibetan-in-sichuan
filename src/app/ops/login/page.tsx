@@ -12,7 +12,7 @@ export const dynamic = 'force-dynamic';
 const ERRORS: Record<string, string> = {
   invalid: '邮箱或密码不正确。',
   missing: '请输入邮箱和密码。',
-  locked: '失败次数过多，请 5 分钟后再试。',
+  locked: '失败次数过多，请稍后再试。',
   db: '当前环境尚未配置数据库。',
 };
 
@@ -65,7 +65,7 @@ export default async function OpsLoginPage({ searchParams }: { searchParams: { e
               </label>
               <label className="block">
                 <span className={labelCls}>密码</span>
-                <input name="password" type="password" autoComplete="current-password" required className={inputCls} />
+                <input name="password" type="password" autoComplete="current-password" required maxLength={256} className={inputCls} />
               </label>
               <button type="submit" className={btnPrimary + ' w-full'}>
                 登录

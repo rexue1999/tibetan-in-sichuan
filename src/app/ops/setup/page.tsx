@@ -12,7 +12,7 @@ const ERRORS: Record<string, string> = {
   token: '初始化令牌不正确。',
   no_token: '服务器未设置 OPS_SETUP_TOKEN。',
   fields: '请填写姓名和有效邮箱。',
-  password: '密码至少需要 10 位。',
+  password: '密码长度需为 10–256 位。',
   db: '尚未配置数据库。',
 };
 
@@ -68,7 +68,7 @@ export default async function OpsSetupPage({ searchParams }: { searchParams: { e
               </label>
               <label className="block">
                 <span className={labelCls}>密码（至少 10 位）</span>
-                <input name="password" type="password" required minLength={10} className={inputCls} autoComplete="new-password" />
+                <input name="password" type="password" required minLength={10} maxLength={256} className={inputCls} autoComplete="new-password" />
               </label>
               <button type="submit" className={btnPrimary + ' w-full'}>
                 创建负责人账号

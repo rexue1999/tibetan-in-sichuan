@@ -1,7 +1,7 @@
 'use server';
 
 import { redirect } from 'next/navigation';
-import { actionUserWith, createUser, hashPassword, logAudit, type OpsUser } from '@/lib/ops/auth';
+import { actionUserWith, createUser, hashPassword, logAudit, PASSWORD_MAX_LENGTH, PASSWORD_MIN_LENGTH, type OpsUser } from '@/lib/ops/auth';
 import { one, run } from '@/lib/ops/db';
 import { DEFAULT_SETTINGS, uid, type Role } from '@/lib/ops/constants';
 import { s } from './util';
@@ -18,7 +18,7 @@ export async function createStaffAction(fd: FormData) {
   const password = s(fd, 'password');
   if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) redirect('/ops/team?error=fields');
   if (!ROLES.includes(role)) redirect('/ops/team?error=role');
-  if (password.length < 10) redirect('/ops/team?error=password');
+  if (password.length < PASSWORD_MIN_LENGTH || password.length > PASSWORD_MAX_LENGTH) redirect('/ops/team?error=password');
   const existing = await one<{ id: string }>(`SELECT id FROM ops_users WHERE lower(email) = ?`, [email]);
   if (existing) redirect('/ops/team?error=exists');
   await createUser({ email, name, role, password, createdBy: user.id });
@@ -47,7 +47,7 @@ export async function resetPasswordAction(fd: FormData) {
   const user = await actionUserWith('team.manage');
   const id = s(fd, 'id');
   const password = s(fd, 'password');
-  if (password.length < 10) redirect('/ops/team?error=password');
+  if (password.length < PASSWORD_MIN_LENGTH || password.length > PASSWORD_MAX_LENGTH) redirect('/ops/team?error=password');
   const target = await one<OpsUser>(`SELECT * FROM ops_users WHERE id = ?`, [id]);
   if (!target) redirect('/ops/team?error=fields');
   await run(`UPDATE ops_users SET password_hash=? WHERE id=?`, [hashPassword(password), id]);

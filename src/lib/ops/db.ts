@@ -29,6 +29,14 @@ const SCHEMA: string[] = [
     expires_at TEXT NOT NULL,
     user_agent TEXT
   )`,
+  `CREATE TABLE IF NOT EXISTS ops_login_attempts (
+    bucket_key TEXT PRIMARY KEY,
+    scope TEXT NOT NULL,
+    fail_count INTEGER NOT NULL DEFAULT 0,
+    first_fail_at TEXT NOT NULL,
+    last_fail_at TEXT NOT NULL,
+    locked_until TEXT
+  )`,
   `CREATE TABLE IF NOT EXISTS ops_clients (
     id TEXT PRIMARY KEY,
     name TEXT NOT NULL,
@@ -196,6 +204,7 @@ const SCHEMA: string[] = [
   `CREATE INDEX IF NOT EXISTS idx_ops_tasks_client ON ops_tasks(client_id)`,
   `CREATE INDEX IF NOT EXISTS idx_ops_reviews_client ON ops_reviews(client_id)`,
   `CREATE INDEX IF NOT EXISTS idx_ops_sessions_user ON ops_sessions(user_id)`,
+  `CREATE INDEX IF NOT EXISTS idx_ops_login_attempts_last_fail ON ops_login_attempts(last_fail_at)`,
 ];
 
 declare global {
