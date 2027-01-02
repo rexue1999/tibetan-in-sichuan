@@ -11,6 +11,8 @@ import { all, one, run } from './db';
 import { can, uid, type Perm, type Role } from './constants';
 
 export const SESSION_COOKIE = 'ops_session';
+export const PASSWORD_MIN_LENGTH = 10;
+export const PASSWORD_MAX_LENGTH = 256;
 const SESSION_DAYS = 7;
 
 export type OpsUser = {
@@ -23,13 +25,19 @@ export type OpsUser = {
   last_login_at: string | null;
 };
 
+let dummyPasswordHash: string | null = null;
+
 export function hashPassword(password: string): string {
+  if (!password || password.length > PASSWORD_MAX_LENGTH) {
+    throw new Error('INVALID_PASSWORD_LENGTH');
+  }
   const salt = randomBytes(16).toString('hex');
   const hash = scryptSync(password, salt, 64).toString('hex');
   return `scrypt$${salt}$${hash}`;
 }
 
 export function verifyPassword(password: string, stored: string): boolean {
+  if (!password || password.length > PASSWORD_MAX_LENGTH) return false;
   try {
     const [scheme, salt, hash] = stored.split('$');
     if (scheme !== 'scrypt' || !salt || !hash) return false;
@@ -39,6 +47,15 @@ export function verifyPassword(password: string, stored: string): boolean {
   } catch {
     return false;
   }
+}
+
+/** Constant-work check used when a user does not exist, avoiding timing enumeration. */
+export function burnPasswordCheck(password: string): void {
+  if (!password || password.length > PASSWORD_MAX_LENGTH) return;
+  if (!dummyPasswordHash) {
+    dummyPasswordHash = hashPassword(randomBytes(24).toString('hex'));
+  }
+  verifyPassword(password, dummyPasswordHash);
 }
 
 const hashToken = (token: string) => createHash('sha256').update(token).digest('hex');

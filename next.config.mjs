@@ -9,9 +9,13 @@ const nextConfig = {
     serverComponentsExternalPackages: ['@libsql/client', 'libsql'],
   },
   images: {
-    formats: ['image/avif', 'image/webp'],
+    // AVIF disabled on Next.js 14.2.35 to reduce exposure to GHSA-2xp9-vwfh-vxw4
+    // (Image Optimizer AVIF RCE) until the Next.js 15.5.x upgrade is completed.
+    formats: ['image/webp'],
     deviceSizes: [640, 768, 1024, 1280, 1536],
-    dangerouslyAllowSVG: true,
+    // SVG optimization disabled to mitigate GHSA-2464-fhr4-w9xw (Image Optimizer SVG RCE).
+    // Local brand SVG (/icon.svg) renders with `unoptimized`.
+    dangerouslyAllowSVG: false,
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
