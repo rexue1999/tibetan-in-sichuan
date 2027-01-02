@@ -7,13 +7,13 @@ import '../english-private-car.css';
 import '../private-car-home.css';
 
 /**
- * Homepage — Premium Private Car & Driver in Sichuan.
+ * Homepage — Standard & Premium Private Car & Driver in Sichuan.
  *
  * Shared by all four locales (en / es / th / zh); all copy lives in
  * `messages/*.json` under `homePositioning` and `privateCarFaq`.
  *
  * Nine sections in conversion order:
- *   1. Hero                  2. Our Premium Vehicles   3. What's Included
+ *   1. Hero                  2. Standard & Premium Vehicles   3. What's Included
  *   4. Why Choose Us         5. Popular Routes         6. Private Tours
  *   7. Small Group Tours     8. FAQ                    9. Final CTA
  *

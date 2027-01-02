@@ -657,8 +657,8 @@
     "bookingTitle": "Solicitar presupuesto de auto privado con chofer en Sichuan | Chengdu Journeys",
     "bookingDesc": "Contacte a Chengdu Journeys por WhatsApp, teléfono o correo para su auto privado con chofer Standard y Premium en Sichuan: desde ¥1,000/día (chofer que habla chino) o desde ¥1,200/día (chofer que habla inglés incluido). Presupuesto por escrito antes de reservar.",
     "homeOgTitle": "Chengdu Journeys — Auto privado con chofer Standard y Premium en Sichuan",
-    "homeOgDesc": "Vehículos y choferes privados Standard y Premium desde Chengdu, chofer de habla china o inglesa según el nivel, combustible y peajes incluidos, y rutas flexibles por Sichuan.",
-    "homeOgAlt": "Servicio de auto privado con chofer premium desde Chengdu hacia Sichuan Occidental"
+    "homeOgDesc": "Vehículos y choferes privados Standard y Premium desde Chengdu: chofer que habla chino en Standard y chofer que habla inglés incluido en Premium. Combustible y peajes incluidos y rutas flexibles por Sichuan.",
+    "homeOgAlt": "Servicio de auto privado con chofer Standard y Premium desde Chengdu hacia Sichuan Occidental"
   },
   "faq": {
     "label": "Bueno saber",
@@ -4146,8 +4146,8 @@
     "hero": {
       "kicker": "Una forma más cómoda de explorar Sichuan.",
       "title": "Explore Sichuan a tu manera.",
-      "subtitle": "Servicio Premium de Auto Privado con Chofer en Sichuan.",
-      "lead": "Descubre Chengdu y Sichuan Occidental con vehículos premium confortables, asistencia de viaje atenta y conocimiento local de las rutas. Te ayudamos a hacer cada trayecto más personal, cómodo y disfrutable.",
+      "subtitle": "Servicio de auto privado con chofer en Chengdu y Sichuan Occidental.",
+      "lead": "Explora Chengdu y Sichuan Occidental con transporte privado adaptado a tu presupuesto y necesidades de viaje. Elige vehículos Standard prácticos o mejora a la comodidad Premium, con conocimiento local de las rutas y asistencia personalizada durante el viaje.",
       "primaryCta": "Solicitar presupuesto de auto privado",
       "secondaryCta": "Explorar tours privados",
       "pills": [
@@ -4159,8 +4159,8 @@
     },
     "vehicles": {
       "eyebrow": "Coche privado con conductor · Dos niveles de servicio",
-      "title": "Standard o Premium — elige lo que encaja con tu viaje.",
-      "subtitle": "Standard desde ¥1,000/día · Premium desde ¥1,200/día. Compara categorías e idioma del conductor en la página del servicio.",
+      "title": "Vehículos Standard y Premium",
+      "subtitle": "Elige entre sedanes y monovolúmenes prácticos o mejora a SUV y monovolúmenes premium. Cada vehículo se organiza de forma privada para tu grupo, con el nivel de servicio y el idioma del chofer confirmados claramente antes de reservar.",
       "cards": [
         {
           "name": "Coche privado Standard",
@@ -4175,9 +4175,9 @@
           "suitable": "Conductor que habla inglés incluido · Vehículos premium y asistencia personalizada"
         }
       ],
-      "note": "Precios por vehículo y día. Standard: sedán 5 plazas ¥1,000/día, monovolumen 7 plazas ¥1,200/día; Premium: SUV 5 plazas ¥1,200/día, monovolumen 7 plazas ¥1,500/día. Standard incluye conductor que habla chino y no incluye conductor que hable inglés. En Premium, el conductor habla inglés de serie. Modelo exacto sujeto a disponibilidad.",
+      "note": "Los precios son por vehículo y día. Standard: sedán 5 plazas ¥1,000/día, monovolumen 7 plazas ¥1,200/día; Premium: SUV 5 plazas ¥1,200/día, monovolumen 7 plazas ¥1,500/día. Standard incluye chofer que habla chino y no incluye chofer que hable inglés. Premium incluye chofer que habla inglés de serie. El guía profesional de habla inglesa se organiza por separado. El modelo exacto está sujeto a disponibilidad.",
       "cta": "Comparar Standard y Premium en la página de coche privado",
-      "photoAlt": "SUV Porsche Cayenne negro en Sichuan Occidental (vehículo de referencia)",
+      "photoAlt": "SUV Porsche Cayenne negro en Sichuan Occidental (vehículo de referencia del SUV Premium de 5 plazas)",
       "photoTag": "Vehículo de referencia",
       "photoAltMpv": "DENZA D9, monovolumen premium de 7 plazas (foto de modelo de referencia)",
       "photoModelTag": "Modelo de referencia",
@@ -4191,12 +4191,7 @@
       "allowance": "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
       "items": [
         "Vehículo y chofer privados exclusivamente para su grupo.",
-        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
-        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
-        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
-        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
-        "Conductor que habla chino (Standard) o conductor que habla inglés (Premium).",
-        "Chofer que habla inglés, asignado y confirmado para su reserva.",
+        "Chofer que habla chino (Standard) o chofer que habla inglés incluido en Premium.",
         "Combustible.",
         "Peajes y puentes.",
         "Hasta 300 km o 9 horas por día, lo que ocurra primero.",
@@ -4209,8 +4204,8 @@
       "title": "Una forma más cómoda de viajar por Sichuan.",
       "items": [
         {
-          "title": "Vehículos premium",
-          "text": "Vehículos cómodos seleccionados según el tamaño de su grupo y sus necesidades: SUV premium de 5 plazas o monovolumen premium de 7 plazas, con el modelo exacto confirmado antes de la reserva."
+          "title": "Vehículos Standard y Premium",
+          "text": "Elige entre sedanes y monovolúmenes Standard prácticos o mejora a SUV y monovolúmenes Premium, seleccionados según el tamaño de tu grupo y tus necesidades de viaje, con el modelo exacto confirmado antes de reservar."
         },
         {
           "title": "Trayectos confortables",

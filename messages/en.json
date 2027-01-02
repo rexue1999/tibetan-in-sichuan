@@ -657,8 +657,8 @@
     "bookingTitle": "Get a Quote for Private Car & Driver in Sichuan | Chengdu Journeys",
     "bookingDesc": "Contact Chengdu Journeys on WhatsApp, by phone or email for Standard and Premium Private Car & Driver in Sichuan — from ¥1,000/day (Chinese-speaking driver) or from ¥1,200/day (English-speaking driver included). Written quote before you book.",
     "homeOgTitle": "Chengdu Journeys — Standard & Premium Private Car & Driver in Sichuan",
-    "homeOgDesc": "Standard and Premium private vehicles and drivers from Chengdu, Chinese- or English-speaking driver by tier, fuel and tolls included, and flexible routes across Sichuan.",
-    "homeOgAlt": "Premium private car and driver service from Chengdu into Western Sichuan"
+    "homeOgDesc": "Standard and Premium private vehicles and drivers from Chengdu: a Chinese-speaking driver with Standard, an English-speaking driver included with Premium, fuel and tolls included, and flexible routes across Sichuan.",
+    "homeOgAlt": "Standard and Premium private car and driver service from Chengdu into Western Sichuan"
   },
   "faq": {
     "label": "Good to know",
@@ -4722,8 +4722,8 @@
     "hero": {
       "kicker": "A More Comfortable Way to Explore Sichuan.",
       "title": "Explore Sichuan Your Way.",
-      "subtitle": "Premium Private Car & Driver Service in Sichuan.",
-      "lead": "Discover Chengdu and Western Sichuan with comfortable premium vehicles, thoughtful travel assistance and local route knowledge. We help make every journey more personal, convenient and enjoyable.",
+      "subtitle": "Private Car & Driver Services in Chengdu and Western Sichuan.",
+      "lead": "Explore Chengdu and Western Sichuan with private transportation tailored to your budget and travel needs. Choose practical Standard vehicles or upgrade to Premium comfort, with local route knowledge and personalized travel assistance.",
       "primaryCta": "Get a Private Car Quote",
       "secondaryCta": "Explore Private Tours",
       "pills": [
@@ -4735,8 +4735,8 @@
     },
     "vehicles": {
       "eyebrow": "Private Car & Driver · Two Service Tiers",
-      "title": "Standard or Premium — choose what fits your journey.",
-      "subtitle": "Standard from ¥1,000/day · Premium from ¥1,200/day. Compare vehicle classes and driver language on the Private Car & Driver page.",
+      "title": "Standard & Premium Vehicles",
+      "subtitle": "Choose from practical sedans and MPVs or upgrade to premium SUVs and MPVs. Every vehicle is privately arranged for your group, with the service tier and driver language clearly confirmed before booking.",
       "cards": [
         {
           "name": "Standard Private Car",
@@ -4751,9 +4751,9 @@
           "suitable": "English-speaking driver included · Premium vehicles and personalized assistance"
         }
       ],
-      "note": "Prices are per vehicle, per day. Standard 5-seat Sedan ¥1,000/day, Standard 7-seat MPV ¥1,200/day; Premium 5-seat SUV ¥1,200/day, Premium 7-seat MPV ¥1,500/day. Standard includes a Chinese-speaking driver; English-speaking driver service is not included. For Premium, an English-speaking driver is included by default. Exact vehicle model is subject to availability.",
+      "note": "Prices are per vehicle, per day. Standard 5-seat Sedan ¥1,000/day, Standard 7-seat MPV ¥1,200/day; Premium 5-seat SUV ¥1,200/day, Premium 7-seat MPV ¥1,500/day. Standard includes a Chinese-speaking driver; an English-speaking driver is not included. Premium includes an English-speaking driver by default. A professional English-speaking tour guide is arranged separately. Exact vehicle model is subject to availability.",
       "cta": "Compare Standard & Premium on the Private Car & Driver page",
-      "photoAlt": "Black Porsche Cayenne SUV in western Sichuan (reference vehicle)",
+      "photoAlt": "Black Porsche Cayenne SUV in western Sichuan (Premium 5-seat SUV reference vehicle)",
       "photoTag": "Reference vehicle",
       "photoAltMpv": "DENZA D9 7-seat premium MPV (reference model photo)",
       "photoModelTag": "Reference model",
@@ -4780,8 +4780,8 @@
       "title": "A more comfortable way to travel in Sichuan.",
       "items": [
         {
-          "title": "Premium Vehicles",
-          "text": "Comfortable vehicles selected according to your group size and travel needs — a 5-seat premium SUV or 7-seat premium MPV, with the exact model confirmed before booking."
+          "title": "Standard & Premium Vehicles",
+          "text": "Choose practical Standard sedans and MPVs or upgrade to Premium SUVs and MPVs, selected for your group size and travel needs, with the exact model confirmed before booking."
         },
         {
           "title": "Comfortable Journeys",
